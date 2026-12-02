@@ -1,0 +1,19 @@
+exercise_id: '458'
+language: sv
+status: ai_raw
+translated_from: en
+name: Plankan
+description: Ställ dig på golvet med kroppsvikten på underarmar och tår. Armarna är böjda och placerade
+  direkt under axlarna. Håll kroppen rak hela tiden och behåll positionen så länge som möjligt. För att
+  öka svårigheten kan du lyfta en arm eller ett ben under övningen.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: YYCfit / BFad07
+  source_id: '238'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,19 @@
+exercise_id: '1630'
+language: sv
+status: ai_raw
+translated_from: en
+name: Blaze
+description: BLAZE är ett högintensivt intervallpass för hela kroppen, utformat för att ge kondition och
+  styrka en rejäl skjuts. Det genomförs i en särskilt utformad studio och är en unik blandning av kampsport,
+  intensiv konditionsträning och styrketräning.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: ricwheatley
+  source_id: '2739'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,19 @@
+exercise_id: '1582'
+language: sv
+status: ai_raw
+translated_from: en
+name: Inåtrotation liggande på sidan
+description: Ligg på sidan och använd armen närmast bänken. Håll armbågen böjd 90 grader och låt vikten
+  falla mot golvet förbi bänken så långt det känns bekvämt. För vikten upp mot motsatt axel enbart genom
+  att rotera axeln.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: CptnFatbeard
+  source_id: '2530'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

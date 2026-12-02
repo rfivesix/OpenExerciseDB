@@ -1,0 +1,29 @@
+exercise_id: '1003'
+language: sv
+status: ai_raw
+translated_from: en
+name: Marklyft med kettlebell
+description: 'Startposition: Stå upprätt med fötterna höft- till axelbrett isär och en kettlebell mitt emellan fötterna
+  i linje med anklarna.
+
+  Utförande: Fäll i höfterna, för sätet bakåt och böj knäna lätt med rak rygg. Greppa handtaget stadigt med båda
+  händerna. Pressa genom fötterna och skjut höfterna framåt till stående; spänn sätet i toppläget.
+
+  Återgång: Fäll i höfterna och sänk kettlebellen kontrollerat till golvet mellan fötterna.
+
+  Tänk på: Håll axlarna sänkta och ryggraden neutral; runda inte ryggen.'
+search_terms:
+- Marklyft med kettlebell
+upstream:
+  license: CC-BY-SA-4.0
+  source_id: '1803'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

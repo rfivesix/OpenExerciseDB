@@ -1,0 +1,18 @@
+exercise_id: '371'
+language: sv
+status: ai_raw
+translated_from: en
+name: Benpress
+description: Benpress är en styrketräningsövning där man pressar en vikt eller ett motstånd bort från
+  kroppen med benen.
+upstream:
+  license: CC0-1.0
+  license_author: BFad07
+  source_id: '788'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,28 @@
+exercise_id: '1384'
+language: sv
+status: ai_raw
+translated_from: en
+name: Pullover i maskin
+description: 'Startposition: Sitt i pullovermaskinen och justera sätets höjd så att axellederna ligger
+  i linje med maskinens rotationsaxel. Placera armbågarna stadigt på de vadderade hävarmarna och håll
+  lätt i handtagen. Spänn fast höftbältet om det finns.
+
+
+  Rörelse: För armbågarna nedåt i en mjuk båge mot låren och fokusera på att dra med breda ryggmuskeln.
+  Spänn muskeln ordentligt i bottenläget och låt sedan dynorna långsamt stiga tillbaka så att ryggen sträcks
+  ordentligt.
+
+
+  Obs: Starta och driv rörelsen med armbågarna i stället för att dra med händerna. Håll ländryggen mot
+  ryggstödet.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Paul@Chemistry
+  source_id: '2352'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

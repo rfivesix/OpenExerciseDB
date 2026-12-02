@@ -1,0 +1,19 @@
+exercise_id: '538'
+language: sv
+status: ai_raw
+translated_from: en
+name: Lutande bänkpress med skivstång
+description: Sitt på den lutande bänken med fötterna stadigt i golvet för stabilitet och huvudet mot bänken.
+  Lyft av skivstången med ett grepp något bredare än axelbrett och pressa upp den. Sänk stången tills
+  den kort vidrör bröstet och pressa sedan upp vikten igen. Utför rörelsen långsamt i tempo 4010.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '163'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

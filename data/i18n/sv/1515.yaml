@@ -1,0 +1,17 @@
+exercise_id: '1515'
+language: sv
+status: ai_raw
+translated_from: en
+name: Tåpress i benpress
+description: Placera fötterna längst ned på plattan och flytta benpressen med hjälp av vaderna.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Expenses7000
+  source_id: '2474'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

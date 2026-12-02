@@ -1,0 +1,19 @@
+exercise_id: '445'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bänkpress med paus
+description: Sänk stången till bröstet och pausa där i två sekunder utan att vila stången. Pressa upp
+  den igen. Använd samma vikt som vid bänkpress men gör bara enstaka repetitioner. Gör totalt lika många
+  repetitioner som i ett set bänkpress; om du gjorde tre set med åtta repetitioner, gör åtta enstaka pausrepetitioner.
+upstream:
+  license: CC0-1.0
+  license_author: Mens Fitness
+  source_id: '270'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

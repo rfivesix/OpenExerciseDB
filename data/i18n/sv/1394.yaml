@@ -1,0 +1,24 @@
+exercise_id: '1394'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sittande framåtböj
+description: Sitt på golvet med benen rakt framför dig. Sträck båda händerna framåt och försök nå förbi
+  tårna eller så långt du kan. Återgå till startpositionen och upprepa.
+search_terms:
+- Sittande framåtfällning
+- Sittande tåberöring
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: captive0592
+  source_id: '2361'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

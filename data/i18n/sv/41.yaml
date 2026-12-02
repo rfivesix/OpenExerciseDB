@@ -1,0 +1,17 @@
+exercise_id: '41'
+language: sv
+status: ai_raw
+translated_from: en
+name: Utrullning med skivstång
+description: Stå på knä på mattan och placera en skivstång på golvet framför dig. Greppa stången axelbrett med överhandsgrepp. Rulla långsamt och kontrollerat stången framåt tills kroppen är utsträckt och ryggen rak. Dra tillbaka stången med magmusklerna till startpositionen.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: sevae
+  source_id: '343'

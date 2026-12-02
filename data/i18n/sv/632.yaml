@@ -1,0 +1,27 @@
+exercise_id: '632'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sumoknäböj
+description: 'Stå med fötterna bredare än axlarna och tårna riktade utåt i 45 graders vinkel.
+
+
+  Håll ryggen rak och sänk dig långsamt genom att böja knän och höfter som när du sätter dig ned.
+
+
+  Sänk dig tills låren är parallella med golvet.
+
+
+  Återgå till startpositionen genom att pressa uppåt och sträcka benen med jämn viktfördelning mellan
+  framfot och häl.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: sophialj
+  source_id: '570'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,17 @@
+exercise_id: '257'
+language: sv
+status: ai_raw
+translated_from: en
+name: Frontböj
+description: Denna variant av knäböj tränar hamstrings och gluteus maximus. Den arbetar även med ryggsträckarna och abduktorerna.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: sistab2
+  source_id: '191'

@@ -1,0 +1,17 @@
+exercise_id: '1501'
+language: sv
+status: ai_raw
+translated_from: en
+name: Växelvis gorillarodd med hantlar
+description: Böj dig lätt framåt och böj knäna för att efterlikna en gorillas position. Dra eller ro hantlarna upp mot bröstet. Hantlarna hålls raka med tummarna uppåt.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: JohnPreston
+  source_id: '2463'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

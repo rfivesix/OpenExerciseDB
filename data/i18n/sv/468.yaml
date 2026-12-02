@@ -1,0 +1,18 @@
+exercise_id: '468'
+language: sv
+status: ai_raw
+translated_from: en
+name: Skulderbladssammandragning på mage med armarna åt sidan
+description: Ligg på mage med huvudet på en handduk. Sträck armarna rakt ut åt sidorna. Lyft långsamt
+  armarna samtidigt som du drar ihop skulderbladen och håll i tre sekunder.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: donaddon
+  source_id: '429'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

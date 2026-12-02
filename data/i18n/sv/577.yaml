@@ -1,0 +1,24 @@
+exercise_id: '577'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sidoböjning med hantel
+description: Kallas även sidoböj med hantel. Stå med fötterna i linje med höfterna och lätt böjda knän.
+  Behåll ryggradens naturliga kurva, håll armen utsträckt längs kroppen och greppa hanteln med ena handen.
+  Böj överkroppen långsamt och kontrollerat åt sidan till ungefär 45 graders vinkel.
+search_terms:
+- Sidoböj
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: GiglioRosso
+  source_id: '278'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

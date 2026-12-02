@@ -1,0 +1,27 @@
+exercise_id: '1429'
+language: sv
+status: ai_raw
+translated_from: en
+name: Axelrotationer med hantel
+description: 'Axelrotationer med hantel är avsedda att stärka rotatorkuffen och förbättra axelns stabilitet
+  och rörlighet.
+
+
+  Utåtrotation: Håll en hantel i ena handen med armbågen böjd 90 grader och nära kroppen. Rotera underarmen
+  utåt från kroppen utan att flytta armbågen. Återgå långsamt till startpositionen.
+
+
+  Inåtrotation: Håll en hantel i ena handen med armbågen böjd 90 grader och nära kroppen. Rotera underarmen
+  inåt mot kroppen och återgå långsamt till startpositionen. Utför rörelsen kontrollerat för att undvika
+  belastningsbesvär.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2393'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

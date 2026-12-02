@@ -1,0 +1,27 @@
+exercise_id: '1411'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hälberöring
+description: 'Startposition: Ligg på rygg på en träningsmatta med böjda knän och fötterna platt på golvet
+  höftbrett isär. Håll armarna längs sidorna, strax ovanför golvet, med handflatorna inåt.
+
+
+  Spänn bålen och lyft huvudet, axlarna och övre ryggen något från golvet. Håll nacken neutral och hakan
+  lätt indragen.
+
+
+  Böj åt höger och sträck höger hand mot höger häl. Återgå till mitten och böj åt vänster mot vänster
+  häl. Fortsätt växla sida kontrollerat. Andas ut när du sträcker dig mot hälen och in när du återgår
+  till mitten.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2376'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

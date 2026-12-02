@@ -1,0 +1,20 @@
+exercise_id: '1248'
+language: sv
+status: ai_raw
+translated_from: en
+name: Ice cream maker
+description: Börja i toppläget av en chin-up eller pull-up med böjda armar och bröstet nära stången. Tryck överkroppen
+  bakåt med axlar och armar medan du håller bålen spänd. Sträck armarna tills du når ett horisontellt front lever-läge.
+  Dra sedan kroppen tillbaka i en mjuk båge till pull-upens toppläge. Upprepa med kontrollerat tempo. Övningen kräver
+  mycket styrka i lats och dynamisk bålkontroll.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '2210'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

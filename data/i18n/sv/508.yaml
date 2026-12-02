@@ -1,0 +1,27 @@
+exercise_id: '508'
+language: sv
+status: ai_raw
+translated_from: en
+name: Rodd
+description: Inom styrketräning är rodd en övning, ofta med en beskrivande bestämning som i sittande rodd.
+  Syftet är att stärka musklerna som drar armarna mot kroppen, främst latissimus dorsi, liksom de som
+  drar ihop skulderbladen, trapezius och rhomboideerna, och de som stöder ryggraden, ryggsträckarna. Vid
+  rodd i roddmaskin tränas även muskler som sträcker och stöder benen, däribland quadriceps och lårmusklerna.
+  I samtliga fall måste mag- och ländryggsmusklerna arbeta för att stötta kroppen och förebygga ryggskador.
+search_terms:
+- Skivstångsrodd
+- Framåtlutad skivstångsrodd
+upstream:
+  license: CC0-1.0
+  license_author: BFad07
+  source_id: '801'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

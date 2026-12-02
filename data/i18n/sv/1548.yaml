@@ -1,0 +1,25 @@
+exercise_id: '1548'
+language: sv
+status: ai_raw
+translated_from: en
+name: StairMaster (trappmaskin)
+description: En konditions- och styrkemaskin för underkroppen som simulerar trappgång. Den ger högintensiv
+  träning med låg stötbelastning för ben, säte och bål och förbättrar konditionen.
+search_terms:
+- Stair Master
+- Trappmaskin
+- StairMaster
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: MisterPinnacle
+  source_id: '2496'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

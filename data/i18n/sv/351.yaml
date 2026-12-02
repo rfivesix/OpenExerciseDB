@@ -1,0 +1,20 @@
+exercise_id: '351'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sidolyft till frontlyft
+description: 'Utför ett sidolyft och pausa i toppläget i axelhöjd. För sedan ihop hantlarna framför kroppen
+  med raka armar utan att sänka vikterna, tills du är i toppläget för ett frontlyft. Sänk hantlarna framför
+  låren som vid ett frontlyft. Vänd rörelsen: Lyft hantlarna rakt framför dig till axelhöjd, för armarna
+  ut åt sidorna till toppläget för ett sidolyft och sänk vikterna till sidorna. Det är en repetition.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: nate303303
+  source_id: '306'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

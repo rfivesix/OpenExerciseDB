@@ -1,0 +1,18 @@
+exercise_id: '382'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hängande L-sit
+description: Häng i en chinsstång och lyft benen raka tills vinkeln mellan benen och överkroppen är 90
+  grader, så att kroppen formar ett L. Håll positionen.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: bizyguy
+  source_id: '281'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

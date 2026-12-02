@@ -1,0 +1,18 @@
+exercise_id: '495'
+language: sv
+status: ai_raw
+translated_from: en
+name: Omvänd curl
+description: Skivstångscurl med omvänt grepp är en variant av bicepscurl där handflatorna är vända nedåt.
+  Bytet från underhands- till överhandsgrepp involverar underarmsmusklerna och brachialis mer i övningen.
+upstream:
+  license: CC0-1.0
+  license_author: BFad07
+  source_id: '771'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

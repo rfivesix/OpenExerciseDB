@@ -1,0 +1,22 @@
+exercise_id: '1120'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sittande maskinrodd med underhandsgrepp
+description: Sittande rodd i maskin eller kabel med smalt underhandsgrepp.
+search_terms:
+- Maskinrodd med smalt underhandsgrepp
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Franpol
+  source_id: '2089'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

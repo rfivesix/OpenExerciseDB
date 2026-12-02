@@ -1,0 +1,20 @@
+exercise_id: '1245'
+language: sv
+status: ai_raw
+translated_from: en
+name: Front lever
+description: Häng i en stadig chinsstång med axelbrett överhandsgrepp. Sänk och dra ihop skulderbladen och aktivera
+  lats, bål och säte. Dra kroppen uppåt med raka armar tills hela kroppen är horisontell och parallell med golvet.
+  Håll statiskt under önskad tid med en rak, spänd linje från huvud till hälar. Håll armar och ben helt raka och
+  låt inte höfterna sjunka. Detta är ett avancerat statiskt kroppsviktsmoment.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '2207'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

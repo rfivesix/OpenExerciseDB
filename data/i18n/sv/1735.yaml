@@ -1,0 +1,20 @@
+exercise_id: '1735'
+language: sv
+status: ai_raw
+translated_from: en
+name: Enbens benpress åt sidan för sätet
+description: 'Detta är en variant av benpress där kroppen vrids åt sidan mot dynan och ena foten placeras högt och lätt vinklad för att pressa vikten. Övningen riktar sig kraftfullt mot yttre sätet (gluteus medius och minimus) och baksida lår för balanserad benutveckling och stabilitet. Pressa genom hälen och behåll kontrollen utan att låsa knät.
+
+
+  Sitt i benpressmaskinen och vrid kroppen mot ena höften. Placera ena foten högt på plattan i ungefär 45 graders vinkel med tårna lätt utåt eller framåt. Håll höft, knä och fotled i linje och ländryggen mot dynan. Sänk långsamt vikten och böj knät djupt, nära 90 grader, tills du känner en sträckning i säte och baksida lår. Pressa genom hälen, inte tårna, och spänn säte och baksida lår. Stanna strax innan benet är helt sträckt. Undvik att studsa eller lyfta ländryggen från dynan och behåll spänningen genom hela rörelsen.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Tierrasverdes
+  source_id: '2863'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

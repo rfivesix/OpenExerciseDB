@@ -1,0 +1,23 @@
+exercise_id: '960'
+language: sv
+status: ai_raw
+translated_from: en
+name: Kettlebellsving
+description: 'Startposition: Stå med fötterna något bredare än axelbrett och kettlebellen på golvet ungefär 30 cm framför dig. Fäll i höfterna med rak rygg och greppa handtaget med båda händerna.
+
+  Utförande: Svinga kettlebellen bakåt mellan benen som vid en snap i amerikansk fotboll. Skjut explosivt fram höfterna, pressa genom hälarna och spänn sätet för att svinga kettlebellen till brösthöjd.
+
+  Återgång: Låt kettlebellen falla tillbaka och fäll i höfterna för att styra den mellan benen, och gå direkt in i nästa repetition.
+
+  Tänk på: Rörelsen är en ren höftfällning, inte en knäböj. Kraften kommer från höfter och säte, inte från axlar eller armar.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '1252'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

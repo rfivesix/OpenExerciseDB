@@ -1,0 +1,21 @@
+exercise_id: '1608'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bicepscurl med kroppsvikt
+description: Placera dig under en rak stång ungefär i midje- eller brösthöjd. Greppa stången med handflatorna
+  mot dig i underhandsgrepp, ungefär axelbrett. Luta dig bakåt med raka armar så att kroppen bildar en
+  vinkel mot golvet. Håll armbågarna högt och nära stången och dra överkroppen mot den genom att böja
+  armbågarna, som i en bicepscurl. Sänk dig kontrollerat. Håll bålen spänd och rörelsen långsam för att
+  maximera spänningen i biceps.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: tenebrizz
+  source_id: '2583'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

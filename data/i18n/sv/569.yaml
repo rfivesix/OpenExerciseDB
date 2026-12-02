@@ -1,0 +1,26 @@
+exercise_id: '569'
+language: sv
+status: ai_raw
+translated_from: en
+name: Axelpress i smithmaskin
+description: 'Övningen utförs i princip som med fri skivstång.
+
+
+  Sitt på en bänk med ryggstödet nästan lodrätt. Greppa stången axelbrett och för ned den till brösthöjd.
+  Pressa upp vikten utan att sträcka armarna helt. Sänk långsamt och upprepa.'
+search_terms:
+- Axelpress i multipress
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '155'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

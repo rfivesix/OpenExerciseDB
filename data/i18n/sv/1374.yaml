@@ -1,0 +1,26 @@
+exercise_id: '1374'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bålrotation i maskin
+description: 'Startposition: Sitt i rotationsmaskinen och justera bröst- och knädynorna så att underkroppen
+  hålls bekvämt på plats. Ta tag i handtagen och sitt upprätt med rak rygg.
+
+
+  Rörelse: Rotera överkroppen åt ena sidan med hjälp av de sneda magmusklerna. Pausa kort i ytterläget
+  med maximal anspänning och återgå sedan långsamt till startpositionen mot viktmagasinets motstånd.
+
+
+  Obs: Välj en måttlig vikt för att kunna kontrollera rotationen mjukt. Undvik att rycka eller ta fart
+  med axlar eller armar.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: 6LXBO
+  source_id: '2340'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

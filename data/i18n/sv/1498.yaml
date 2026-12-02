@@ -1,0 +1,17 @@
+exercise_id: '1498'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hantelpress med armbågarna nära kroppen
+description: En bröstpressrörelse med fokus på triceps. Hantlarna hålls parallellt med kroppen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: JohnPreston
+  source_id: '2460'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

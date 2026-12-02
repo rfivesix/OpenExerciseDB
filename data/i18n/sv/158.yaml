@@ -1,0 +1,17 @@
+exercise_id: '158'
+language: sv
+status: ai_raw
+translated_from: en
+name: Latsdrag med smalt grepp
+description: Greppa latsdragsstången med händerna närmare varandra än axelbrett och handflatorna vända bort från dig. Luta dig lätt bakåt. Dra stången mot bröstet med armbågarna nära sidorna. Dra axlarna bakåt i slutet av rörelsen.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: tuckerm
+  source_id: '213'

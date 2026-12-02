@@ -1,0 +1,21 @@
+exercise_id: '1700'
+language: sv
+status: ai_raw
+translated_from: en
+name: Rumänskt marklyft med skivstång
+description: 'Utförande
+
+
+  Fäll i höfterna: Skjut höfterna bakåt med lätt böjda knän. Sänk skivstången längs framsidan av låren
+  och skenbenen med neutral ryggrad. Håll stången nära kroppen.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: daiben
+  source_id: '2819'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

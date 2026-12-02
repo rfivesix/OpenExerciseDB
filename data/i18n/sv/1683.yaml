@@ -1,0 +1,33 @@
+exercise_id: '1683'
+language: sv
+status: ai_raw
+translated_from: en
+name: Zottmancurl
+description: 'Startposition: Stå upprätt med en hantel i varje hand vid sidorna, med handflatorna framåt
+  i underhandsgrepp.
+
+
+  Rörelse:
+
+  1. Curla vikterna mot axlarna i en jämn och kontrollerad rörelse.
+
+  2. Vrid handlederna i toppläget så att handflatorna riktas nedåt i överhandsgrepp.
+
+  3. Sänk långsamt hantlarna under kontroll i detta pronerade läge.
+
+  4. Vrid handflatorna framåt igen i bottenläget.
+
+
+  Tips: Håll armbågarna stilla intill sidorna och undvik att svinga. Den kontrollerade sänkningen med
+  överhandsgrepp engagerar brachioradialis och underarmsmusklerna kraftigt.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: meldun
+  source_id: '2803'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

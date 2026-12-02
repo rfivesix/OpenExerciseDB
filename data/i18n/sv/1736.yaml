@@ -1,0 +1,17 @@
+exercise_id: '1736'
+language: sv
+status: ai_raw
+translated_from: en
+name: Enbensmarklyft med hantel
+description: Stå upprätt med lätt böjda knän och en hantel i ena eller båda händerna. Flytta vikten till stödbenet, till exempel höger ben, och lyft den andra foten något från golvet. Håll ryggen rak och bålen spänd, fäll i höfterna och skjut sätet bakåt. Sträck samtidigt det fria benet rakt bakåt för balans och håll höfterna parallella med golvet. Sänk hanteln eller hantlarna mot golvet längs stödbenet. Fortsätt tills bålen är nästan parallell med golvet eller du känner en kraftig sträckning i stödbenets baksida lår, med neutral rygg hela tiden. Pausa i bottenläget och spänn sedan säte och baksida lår för att långsamt resa bålen. För tillbaka det fria benet i linje med stödbenet. Byt sida efter önskat antal repetitioner.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Tierrasverdes
+  source_id: '2865'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

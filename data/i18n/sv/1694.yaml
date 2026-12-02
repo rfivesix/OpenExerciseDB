@@ -1,0 +1,29 @@
+exercise_id: '1694'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bröstpress i plan maskin
+description: 'Utförande
+
+
+  Startposition: Håll armbågarna böjda ungefär 90 grader och händerna strax utanför bröstet. Håll handlederna
+  raka och i linje med underarmarna.
+
+
+  Pressfas: Pressa handtagen framåt tills armarna nästan är helt utsträckta, utan att låsa dem. Fokusera
+  på att spänna bröstet i slutet av rörelsen.
+
+
+  Återgång: För långsamt tillbaka handtagen mot bröstet och känn sträckningen i bröstmusklerna. Behåll
+  spänningen och låt inte viktmagasinet slå ned mellan repetitionerna.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: daiben
+  source_id: '2813'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

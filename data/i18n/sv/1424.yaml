@@ -1,0 +1,20 @@
+exercise_id: '1424'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bicepscurl i maskin
+description: Bicepscurlmaskinen är avsedd att isolera biceps och ge ett kontrollerat rörelseomfång. Sitt
+  i maskinen med ryggen mot stödet och justera sitsen så att armarna är i linje med handtagen eller dynorna.
+  Greppa handtagen stadigt, håll armbågarna på plats och böj upp handtagen genom att spänna biceps. Sänk
+  långsamt handtagen till startpositionen med kontroll under hela rörelsen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2387'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

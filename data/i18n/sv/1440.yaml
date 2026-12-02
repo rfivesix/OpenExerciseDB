@@ -1,0 +1,23 @@
+exercise_id: '1440'
+language: sv
+status: ai_raw
+translated_from: en
+name: Push press
+description: 'Startposition: Stå med fötterna höft- till axelbrett och vila skivstången stadigt på främre
+  axlarna och nyckelbenen i främre rackposition. Håll armbågarna lätt framåt och bålen spänd.
+
+
+  Böj knäna några centimeter rakt ned med helt upprätt överkropp. Sträck explosivt knän och höfter och
+  använd bendrivet för att föra stången upp från axlarna. Avsluta med armarna och sträck ut dem så att
+  stången hamnar rakt ovanför huvudet. Sänk stången kontrollerat till främre rackposition.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: M9
+  source_id: '2404'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

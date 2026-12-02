@@ -1,0 +1,17 @@
+exercise_id: '308'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hantelflyes på lutande bänk
+description: Använd en lutande bänk. Håll hantlarna rakt ut åt sidorna med lätt böjda armbågar. För ihop armarna ovanför dig och behåll armbågarnas vinkel.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: tuckerm
+  source_id: '206'

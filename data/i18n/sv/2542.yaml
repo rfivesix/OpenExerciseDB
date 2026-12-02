@@ -1,0 +1,41 @@
+exercise_id: '2542'
+language: sv
+status: ai_raw
+translated_from: en
+name: Boxningsträning
+description: 'Startposition:
+
+  Ställ dig i en balanserad boxningsställning framför en tung säck eller på en fri golvyta (ortodox: vänster fot fram; southpaw: höger fot fram). Håll knäna lätt böjda, studsa lätt på främre delen av fötterna, håll händerna uppe som skydd för hakan och armbågarna nära revbenen.
+
+
+  Utförande:
+
+  1. Slå rytmiska, explosiva kombinationer med jabbar, raka slag, krokar och uppercuts mot säcken eller i luften (skuggboxning).
+
+  2. Rotera höfter, axlar och bål vid varje slag för att skapa kraft genom rörelsekedjan.
+
+  3. Håll fotarbetet aktivt genom att röra dig runt säcken, vrida på fötterna och återgå till defensiv gard direkt efter varje kombination.
+
+
+  Tänk på:
+
+  Linda alltid händerna och använd lämpliga boxningshandskar när du slår på en tung säck. Håll handlederna raka vid träffen och andas ut kraftigt vid varje slag.'
+search_terms:
+- Boxning
+- Träning på tung säck
+- Träning med boxningssäck
+- Skuggboxning
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: SAH
+  source_id: '5013'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,31 @@
+exercise_id: '580'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sidoplanka
+description: 'Startposition: Ligg på sidan med raka ben och underarmen direkt under axeln, vinkelrät mot
+  kroppen.
+
+
+  Utförande: Spänn de sneda magmusklerna och lyft höfterna från golvet tills kroppen bildar en rak linje
+  från huvud till vrister.
+
+
+  Håll: Håll den stabila positionen under angiven tid med höfterna lyfta utan att sjunka ned.'
+search_terms:
+- Sidobrygga
+- Planka på sidan
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: http://www.bodybuilding.com/
+  source_id: '325'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

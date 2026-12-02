@@ -1,0 +1,32 @@
+exercise_id: '1686'
+language: sv
+status: ai_raw
+translated_from: en
+name: Enarms hantelpress i sätesbrygga
+description: 'Startposition: Ligg på rygg med böjda knän och fötterna plant på golvet och håll en hantel
+  i ena handen. Pressa genom hälarna för att lyfta höfterna till en stabil sätesbrygga och pressa hanteln
+  rakt ovanför bröstet.
+
+
+  Rörelse:
+
+  1. Sänk hanteln kontrollerat tills överarmen eller armbågen vidrör golvet i ungefär 45 graders vinkel
+  mot kroppen.
+
+  2. Pressa upp hanteln till startpositionen medan höfterna hålls helt utsträckta.
+
+  3. Utför föreskrivet antal repetitioner och upprepa sedan på andra sidan.
+
+
+  Tips: Spänn säte och bål genom hela rörelsen så att höfterna inte roterar eller sjunker.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: meldun
+  source_id: '2805'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

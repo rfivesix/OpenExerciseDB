@@ -1,0 +1,27 @@
+exercise_id: '1905'
+language: sv
+status: ai_raw
+translated_from: en
+name: Kabeldrag bakåt med ryggsträckning
+description: Ställ kabeltrissorna mellan höft- och brösthöjd och fäst lämpliga handtag. Greppa handtagen,
+  ta några steg bakåt, böj knäna lätt och fäll framåt i höfterna med rak rygg och armarna sträckta framåt.
+  Dra handtagen mot bålen samtidigt som du sträcker ryggraden och lyfter bröstet. Dra ihop skulderbladen
+  i slutläget. Återgå långsamt och kontrollerat till den framåtfällda positionen med raka armar. Håll
+  bålen spänd och kombinera det horisontella draget med ryggsträckningen utan ryck.
+search_terms:
+- Kabeldrag bakåt
+- Stående kabeldrag bakåt
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cybro
+  source_id: '3052'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

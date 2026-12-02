@@ -1,0 +1,17 @@
+exercise_id: '1724'
+language: sv
+status: ai_raw
+translated_from: en
+name: Stående höftadduktion i kabel
+description: Håll höfterna raka och stilla och dra kabeln framför det motsatta benet med enbart insidan av låret. Låt inte bålen luta eller vridas och böj dig inte åt sidan för att hjälpa rörelsen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: barry
+  source_id: '2850'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

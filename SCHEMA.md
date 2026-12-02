@@ -276,6 +276,8 @@ One file per exercise per language under `data/i18n/<lang>/<id>.yaml`. Fields:
   enabling client apps to render structured workout guides.
 - `search_terms` contains synonyms, alternative names, and common misspellings for search indexing;
   they are never rendered directly in the UI.
+- `provenance` optionally records the source and model for each generated text field, using
+  the same field-to-provenance mapping as exercise facts. Machine-generated text must declare it.
 - `status` per document: `human` | `ai_reviewed` | `ai_authored` | `ai_raw` | `upstream_unreviewed`.
   This allows targeted future improvements rather than broad distrust:
   - `upstream_unreviewed`: Inherited from upstream, written by humans but never audited by this project.

@@ -1,0 +1,18 @@
+exercise_id: '375'
+language: sv
+status: ai_raw
+translated_from: en
+name: Benpress i hackenschmidtmaskin
+description: Sitt i hackenschmidtmaskinen med axlarna mot dynorna och fötterna ungefär axelbrett isär.
+  Sänk dig ned i en knäböj och pressa dig sedan upp igen utan att låsa knäna helt.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '130'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,20 @@
+exercise_id: '456'
+language: sv
+status: ai_raw
+translated_from: en
+name: Pistolböj
+description: Stå med fötterna höftbrett isär, tårna riktade framåt och bröstet upprätt. Sträck ut ena
+  benet rakt framför dig och båda armarna framåt i axelhöjd. Spänn bålen och blicka rakt fram. Sänk dig
+  långsamt ned i en knäböj. Pausa eventuellt i bottenläget. Håll det fria benet och armarna utsträckta
+  under hela övningen.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: minifigmaster125
+  source_id: '160'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

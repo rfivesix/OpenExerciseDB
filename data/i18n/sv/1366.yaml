@@ -1,0 +1,27 @@
+exercise_id: '1366'
+language: sv
+status: ai_raw
+translated_from: en
+name: Split squat med hantlar
+description: 'Startposition: Stå med en hantel i varje hand längs sidorna och raka armar. Ta ett steg
+  fram till en delad stående position med fötterna höftbrett isär för balansen. Håll främre foten plant
+  i golvet och bakre hälen lyft.
+
+
+  Rörelse: Böj båda knäna och sänk höfterna rakt ned tills bakre knäet nästan nuddar golvet och främre
+  låret är ungefär parallellt med golvet. Pressa genom främre hälen för att resa dig till startpositionen
+  utan att flytta fötterna.
+
+
+  Obs: Håll överkroppen upprätt och bålen spänd. Gör alla repetitioner på ett ben innan du byter sida.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Anastasious
+  source_id: '2333'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

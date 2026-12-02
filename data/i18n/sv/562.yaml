@@ -1,0 +1,27 @@
+exercise_id: '562'
+language: sv
+status: ai_raw
+translated_from: en
+name: Shotgun-rodd
+description: 'Fäst ett enkelt handtag i en låg kabel.
+
+
+  Välj rätt vikt och ställ dig ungefär 60 centimeter bakåt med bred, delad fotställning. Armen ska
+  vara utsträckt och axeln förd framåt. Detta är startläget.
+
+
+  Dra axeln bakåt och böj armbågen. Vrid handleden medan du drar så att handflatan vänds uppåt.
+
+
+  Återgå till startläget efter en kort paus.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cal.zabel
+  source_id: '339'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

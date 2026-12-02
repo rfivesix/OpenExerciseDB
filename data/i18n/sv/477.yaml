@@ -1,0 +1,25 @@
+exercise_id: '477'
+language: sv
+status: ai_raw
+translated_from: en
+name: Assisterade chins i maskin
+description: Ställ in motvikten i den assisterade chinsmaskinen så att den ger önskad hjälp. Placera knäna
+  eller fötterna på dynan och greppa handtagen ovanför dig med ett överhandsgrepp något bredare än axelbrett.
+  Dra dig upp tills hakan kommer över stången och fokusera på att föra armbågarna nedåt och bakåt. Sänk
+  kroppen långsamt och kontrollerat tills armarna är helt utsträckta och upprepa.
+search_terms:
+- Chins i maskin
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '140'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,18 @@
+exercise_id: '584'
+language: sv
+status: ai_raw
+translated_from: en
+name: Enarms scottcurl
+description: Sitt på en scottbänk och gör en bicepscurl med en hantel i ena handen. Den andra handen kan
+  vila eller placeras under den arbetande armens armbåge.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: tuckerm
+  source_id: '205'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

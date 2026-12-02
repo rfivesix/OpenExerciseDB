@@ -1,0 +1,20 @@
+exercise_id: '570'
+language: sv
+status: ai_raw
+translated_from: en
+name: Axellyft
+description: Axellyft, ofta kallat shrugs, är en styrkeövning för att utveckla övre delen av kappmuskeln.
+  Stå upprätt med händerna ungefär axelbrett isär och lyft axlarna så högt som möjligt. Sänk dem sedan
+  utan att böja armbågarna eller röra kroppen. Rörelseomfånget kan vara mindre än vid ett vanligt axellyft
+  för aktiv rörlighet. Det brukar betraktas som god teknik om axlarnas lutning är vågrät i toppläget.
+upstream:
+  license: CC0-1.0
+  license_author: BFad07
+  source_id: '805'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

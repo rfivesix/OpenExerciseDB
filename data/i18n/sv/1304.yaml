@@ -1,0 +1,20 @@
+exercise_id: '1304'
+language: sv
+status: ai_raw
+translated_from: en
+name: Meadowsrodd
+description: Meadowsrodd är en enarmsrodd med landminefäste, överhandsgrepp och förskjuten fotställning.
+  Luta överkroppen framåt och greppa skivstången. Vila den andra underarmen på det främre benet. För armbågen
+  bakåt och dra ihop skulderbladet för att börja rörelsen. Håll den arbetande axeln nere. Dra mot höften
+  på samma sida tills armbågen är i höjd med överkroppen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: carlos3c
+  source_id: '2267'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

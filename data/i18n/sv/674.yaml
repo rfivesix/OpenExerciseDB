@@ -1,0 +1,17 @@
+exercise_id: '674'
+language: sv
+status: ai_raw
+translated_from: en
+name: TRX-rodd
+description: Greppa handtagen på suspensionstränaren med neutralt grepp och luta dig bakåt med raka armar. Håll kroppen rak från huvud till hälar genom att spänna bål och säte. Dra bröstet mot handtagen genom att föra armbågarna bakåt och dra ihop skulderbladen. Sänk dig kontrollerat tills armarna är raka igen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Skadi
+  source_id: '1044'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

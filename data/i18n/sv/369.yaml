@@ -1,0 +1,21 @@
+exercise_id: '369'
+language: sv
+status: ai_raw
+translated_from: en
+name: Benspark
+description: Benspark är en styrketräningsövning som riktar sig mot framsida lår. Den utförs i en bensparksmaskin.
+  Maskiner från olika tillverkare skiljer sig något åt och finns på de flesta gym. Benspark är en isolationsövning
+  för en specifik muskelgrupp, framsida lår. Den bör inte betraktas som ett heltäckande benpass på samma
+  sätt som knäböj eller marklyft. Övningen består av att böja knäna, sträcka benen och sedan sänka dem
+  tillbaka till utgångsläget.
+upstream:
+  license: CC0-1.0
+  license_author: BFad07
+  source_id: '804'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,22 @@
+exercise_id: '820'
+language: sv
+status: ai_raw
+translated_from: en
+name: Häng på 20 mm kant på fingerbräda
+description: Greppa fingerbrädans 20 mm kant med båda händerna med öppet grepp eller halvcrimp. Aktivera axlarna genom att dra dem nedåt från öronen och håll armbågarna lätt böjda. Lyft fötterna från golvet och häng stadigt under angiven tid, till exempel 10 sekunder, med spänning i hela kroppen.
+search_terms:
+- Fingerbräda, 20 mm kant
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: marcelbader
+  source_id: '1074'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,17 @@
+exercise_id: '909'
+language: sv
+status: ai_raw
+translated_from: en
+name: Omvänd nordisk curl
+description: Stå upprätt på knä på en vadderad matta med tårna riktade bakåt och höfterna helt utsträckta, så att kroppen bildar en rak linje från knä till huvud. Luta överkroppen långsamt och kontrollerat bakåt genom att enbart böja knäna. Håll emot med framsida lår och gå så långt bakåt som styrkan tillåter utan att böja i höfterna. Spänn framsida lår kraftfullt för att dra dig tillbaka till upprätt knästående.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: karly
+  source_id: '1188'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

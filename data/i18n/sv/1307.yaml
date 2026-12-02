@@ -1,0 +1,23 @@
+exercise_id: '1307'
+language: sv
+status: ai_raw
+translated_from: en
+name: Plankan
+description: 'Plankan är en kroppsviktsövning som tränar magmusklerna samt ryggraden och höften. Den stärker
+  och stramar upp hela kroppen, förbättrar hållning och balans, minskar kroppsfett och kan öka ämnesomsättningen.
+
+
+  Övningar som plankan kan öka uthålligheten i de stabiliserande magmusklerna och lindra ryggsmärta som
+  hänger ihop med försvagad stabiliserande muskelfunktion. Plankan kan användas för att förbättra uthållighet
+  och allmän kroppsstyrka.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hektkaso
+  source_id: '2272'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

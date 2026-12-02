@@ -1,0 +1,18 @@
+exercise_id: '1637'
+language: sv
+status: ai_raw
+translated_from: en
+name: Enarmsrodd
+description: Sitt på golvet och använd ett enhandsgrepp i en hög kabel för att utföra latsdrag med fokus
+  på en lång stretch i lats.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Rottekongen
+  source_id: '2743'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

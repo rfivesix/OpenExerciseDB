@@ -1,0 +1,27 @@
+exercise_id: '1353'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hexpress med hantlar
+description: 'Startposition: Ligg plant på en bänk med fötterna stadigt på golvet. Håll två hantlar med
+  neutralt grepp och pressa dem stadigt mot varandra rakt ovanför bröstet; sexkantiga hantlar fungerar
+  bäst.
+
+
+  Rörelse: Fortsätt pressa hantlarna mot varandra medan du kontrollerat sänker dem mot mitten av bröstet.
+  Pressa dem tillbaka upp till raka armar med bibehållen spänning i bröstet.
+
+
+  Obs: Låt inte hantlarna glida isär under rörelsen. Det konstanta trycket inåt maximerar bröstaktiveringen
+  genom hela rörelsebanan.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Anastasious
+  source_id: '2323'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

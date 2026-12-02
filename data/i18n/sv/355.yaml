@@ -1,0 +1,18 @@
+exercise_id: '355'
+language: sv
+status: ai_raw
+translated_from: en
+name: Latsdrag med rak rygg
+description: Latsdrag används för att bygga ryggmusklerna. Övningen riktar sig främst mot de breda ryggmusklerna
+  men aktiverar även biceps och musklerna i mitten av ryggen i betydande grad.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: drthurlow
+  source_id: '187'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

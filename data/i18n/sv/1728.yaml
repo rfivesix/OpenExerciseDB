@@ -1,0 +1,17 @@
+exercise_id: '1728'
+language: sv
+status: ai_raw
+translated_from: en
+name: Inåtrotation i axeln med kabel
+description: Håll armbågen tätt intill sidan som om den vore fastlimmad. Vrid inte bålen – endast underarmen ska röra sig.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: barry
+  source_id: '2854'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

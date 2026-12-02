@@ -1,0 +1,19 @@
+exercise_id: '1260'
+language: sv
+status: ai_raw
+translated_from: en
+name: TRX-hammercurl
+description: Placera handtagen som en förlängning av banden. Sträck armarna framåt och luta kroppen bakåt med kroppen
+  helt rak. Aktivera biceps och böj armbågarna för att dra kroppen mot banden. Avsluta sammandragningen med en lätt
+  utåtrörelse av händerna på grund av greppet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cynomops
+  source_id: '2214'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,17 @@
+exercise_id: '1502'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hammercurl med hantel tvärs över kroppen
+description: Bicepscurl med hantel tvärs över kroppen som tränar brachialis.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: JohnPreston
+  source_id: '2464'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

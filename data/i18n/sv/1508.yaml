@@ -1,0 +1,17 @@
+exercise_id: '1508'
+language: sv
+status: ai_raw
+translated_from: en
+name: Smithpress på brant lutande bänk
+description: Ställ in bänken på 45–60 graders lutning. Låt stången nudda övre delen av bröstet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Expenses7000
+  source_id: '2467'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

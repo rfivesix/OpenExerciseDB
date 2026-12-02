@@ -1,0 +1,30 @@
+exercise_id: '962'
+language: sv
+status: ai_raw
+translated_from: en
+name: Crosstrainer
+description: 'Startposition: Ställ dig på pedalerna och håll i de rörliga handtagen eller den fasta stången. Stå
+  upprätt med lyft bröst och spänd bål.
+
+  Utförande: Tryck med fötterna i en jämn, oavbruten elliptisk rörelse och skjut och dra handtagen motsatt benens
+  rörelse.
+
+  Tänk på: Håll hela foten mot pedalen för att minska belastningen på vaderna och aktivera säte och baksida lår.
+  Håll dig upprätt utan att sjunka ihop.'
+search_terms:
+- Elliptisk träningsmaskin
+- Crosstrainer
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '1257'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

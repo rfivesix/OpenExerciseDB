@@ -1,0 +1,18 @@
+exercise_id: '527'
+language: sv
+status: ai_raw
+translated_from: en
+name: Löpning
+description: Spring eller jogga utomhus på bana, väg eller stig i jämnt eller varierat tempo för att träna
+  kondition och uthållighet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: BeLikeWater
+  source_id: '397'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

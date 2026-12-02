@@ -1,0 +1,18 @@
+exercise_id: '1259'
+language: sv
+status: ai_raw
+translated_from: en
+name: TRX-knäindrag mot armbågen
+description: Placera fötterna i öglorna och inta en hög planka med händerna rakt under axlarna. Dra knäna mot höger
+  armbåge och skjut sedan tillbaka dem utåt och mot mitten.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cynomops
+  source_id: '2212'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,20 @@
+exercise_id: '448'
+language: sv
+status: ai_raw
+translated_from: en
+name: Pendlayrodd
+description: En ryggövning med skivstång som utförs framåtböjd med överkroppen parallell med golvet. Skivstången
+  vilar på golvet inför varje repetition. Greppa stången med ett axelbrett överhandsgrepp, spänn bålen
+  och dra stången explosivt till nedre delen av bröstet eller övre delen av magen utan att ändra höftvinkeln.
+  Sänk stången helt tillbaka till golvet innan nästa repetition.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: Nallitnas
+  source_id: '202'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

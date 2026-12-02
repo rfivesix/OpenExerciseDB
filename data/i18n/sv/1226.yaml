@@ -1,0 +1,26 @@
+exercise_id: '1226'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bicepscurl till axelpress med hantlar
+description: Stå upprätt med fötterna höftbrett och en hantel i varje hand längs sidorna, med raka armar. Spänn
+  bålen och dra axlarna bakåt. Böj armbågarna och curla hantlarna mot axlarna. Vrid sedan handlederna utåt och pressa
+  hantlarna rakt över huvudet tills armarna är helt sträckta. Sänk långsamt till axelhöjd och sänk därefter hantlarna
+  genom curlens nedåtfas till startpositionen.
+search_terms:
+- Hantelcurl till press
+- Curl till press
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Lynn_McIntyre
+  source_id: '2191'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

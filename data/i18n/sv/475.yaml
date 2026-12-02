@@ -1,0 +1,19 @@
+exercise_id: '475'
+language: sv
+status: ai_raw
+translated_from: en
+name: Chins med överhandsgrepp
+description: Greppa chinsstången brett och låt kroppen hänga fritt. Håll fram bröstet och dra dig upp
+  tills hakan når stången eller, om du vill dra bakom huvudet, tills stången nuddar nacken. Sänk dig långsamt
+  och kontrollerat medan du hela tiden håller fram bröstet.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '107'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

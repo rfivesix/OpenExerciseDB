@@ -1,0 +1,23 @@
+exercise_id: '1391'
+language: sv
+status: ai_raw
+translated_from: en
+name: Elefantgång
+description: Fäll i höfterna tills du känner en sträckning bakom knäna. Böj ena benet medan det andra
+  är rakt, och böj sedan mjukt det andra knäet medan du sträcker det första.
+search_terms:
+- Gående stretch för baksida lår
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: captive0592
+  source_id: '2358'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

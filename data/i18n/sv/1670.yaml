@@ -1,0 +1,18 @@
+exercise_id: '1670'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bensving framåt och bakåt
+description: Stå upprätt intill en vägg eller ett stabilt stöd. Svinga ett ben framåt och bakåt i en kontrollerad
+  rörelse, med upprätt överkropp och spänd bål. Byt ben efter repetitionerna.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Jhonatan
+  source_id: '2793'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

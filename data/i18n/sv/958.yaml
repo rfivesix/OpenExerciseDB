@@ -1,0 +1,23 @@
+exercise_id: '958'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bicepscurl i TRX
+description: 'Startposition: Greppa TRX-handtagen med underhandsgrepp och stå vänd mot fästpunkten. Luta dig bakåt med raka armar och fötterna placerade framför dig, med kroppen rak som en planka.
+
+  Utförande: Håll armbågarna högt i axelhöjd och riktade framåt. Böj armbågarna och dra pannan mot händerna med hjälp av biceps.
+
+  Återgång: Sänk kroppen långsamt och kontrollerat bakåt genom att sträcka armarna till startpositionen.
+
+  Tänk på: Sänk inte armbågarna och ta inte sats med höfterna; håll bålen spänd hela tiden.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '1238'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,31 @@
+exercise_id: '984'
+language: sv
+status: ai_raw
+translated_from: en
+name: Utfall med kroppsvikt
+description: 'Startposition: Stå upprätt med fötterna höftbrett isär, lyft bröst och händerna på höfterna eller
+  ihop framför bröstet.
+
+  Utförande: Ta ett långt, kontrollerat steg framåt. Sänk höfterna tills båda knäna är böjda ungefär 90 grader och
+  det bakre knät är strax ovanför golvet.
+
+  Återgång: Pressa genom den främre hälen till stående startposition.
+
+  Tänk på: Håll överkroppen upprätt och låt främre knät följa tårnas riktning utan att falla inåt.'
+search_terms:
+- Utfall
+- Framåtutfall
+- Kroppsviktsutfall
+upstream:
+  license: CC-BY-SA-4.0
+  source_id: '1544'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,17 @@
+exercise_id: '908'
+language: sv
+status: ai_raw
+translated_from: en
+name: Löpning i zon 2
+description: Spring i ett jämnt tempo där du kan samtala, motsvarande konditionszon 2, vanligtvis 60–70 procent av maxpulsen. Håll en intensitet där du bekvämt kan tala i hela meningar eller huvudsakligen andas genom näsan. Håll pulsen jämn under löprundan för att utveckla din aeroba grund och metabola effektivitet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: karly
+  source_id: '1187'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

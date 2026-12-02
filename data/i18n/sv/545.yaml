@@ -1,0 +1,19 @@
+exercise_id: '545'
+language: sv
+status: ai_raw
+translated_from: en
+name: Saxningar
+description: Ligg på rygg med raka ben och händerna som stöd under ländryggen eller längs sidorna. Lyft
+  benen något från golvet. Saxa benen vågrätt eller lodrätt genom att växelvis korsa det ena benet över
+  det andra. Håll bålen spänd och ländryggen mot golvet under hela rörelsen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: vkylamba
+  source_id: '631'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

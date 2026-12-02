@@ -1,0 +1,17 @@
+exercise_id: '145'
+language: sv
+status: ai_raw
+translated_from: en
+name: Vedhugg i kabelmaskin
+description: Ställ kabeltrissan strax under brösthöjd. Håll kroppen riktad framåt och höfterna stabila. Ta handtaget, sträck ut armarna helt och för dem framåt och tvärs över kroppen. Håll en sekund i slutläget och återgå långsamt till startpositionen.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: robhoyt
+  source_id: '167'

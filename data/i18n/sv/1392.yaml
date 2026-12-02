@@ -1,0 +1,23 @@
+exercise_id: '1392'
+language: sv
+status: ai_raw
+translated_from: en
+name: Good morning med kroppsvikt
+description: Stå bredare än axelbrett med händerna på höfterna. Fäll i höfterna och sänk överkroppen mot
+  golvet med rak rygg. Res dig sedan igen.
+search_terms:
+- Good morning
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: captive0592
+  source_id: '2359'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,30 @@
+exercise_id: '630'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sumomarklyft
+description: 'Börja med en lastad stång på golvet. Gå fram så att stången är över mitten av fötterna.
+  Placera fötterna mycket brett, nära stångens viktskivor. Böj i höfterna och greppa stången. Armarna
+  ska vara rakt under axlarna och innanför benen. Du kan använda överhandsgrepp, mixat grepp eller krokgrepp.
+  Slappna av i axlarna så att armarna förlängs.
+
+
+  Andas in och sänk sedan höfterna med blicken framåt och bröstet uppåt. Tryck mot golvet och för isär
+  fötterna med vikten på bakre halvan av fötterna. Sträck höfter och knän.
+
+
+  När stången passerar knäna lutar du dig bakåt, för höfterna mot stången och drar ihop skulderbladen.
+
+
+  För tillbaka vikten till golvet genom att böja i höfterna och kontrollera vikten på vägen ned.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: magdy
+  source_id: '557'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

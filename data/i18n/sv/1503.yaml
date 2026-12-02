@@ -1,0 +1,17 @@
+exercise_id: '1503'
+language: sv
+status: ai_raw
+translated_from: en
+name: Grodpress med hantel
+description: Liknar hip thrust, men med fötterna ihop och sätet lyft från golvet i en grodlik position.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: JohnPreston
+  source_id: '2465'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

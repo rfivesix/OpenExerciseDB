@@ -1,0 +1,30 @@
+exercise_id: '1461'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bröstpress med hantlar utan bendriv
+description: 'Startposition: Ligg på en plan bänk med två hantlar vid bröstet. Lyft fötterna från golvet,
+  antingen med benen utsträckta på bänken eller upplyfta i luften, för att helt ta bort bendriv. Håll
+  armbågarna i cirka 45 graders vinkel mot överkroppen.
+
+
+  Pressa hantlarna lodrätt upp över bröstet med enbart styrka från bröst och triceps. Spänn bröstet upptill
+  utan att låsa armbågarna hårt. Sänk vikterna långsamt och kontrollerat tills överarmarna är i nivå med
+  bänkens dyna.'
+search_terms:
+- Larsenpress med hantlar
+- Bänkpress med hantlar och upplyfta fötter
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Expenses7000
+  source_id: '2424'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

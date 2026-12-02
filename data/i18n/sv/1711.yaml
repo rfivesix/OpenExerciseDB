@@ -1,0 +1,19 @@
+exercise_id: '1711'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sleeper stretch
+description: Ligg på sidan med lite vikt mot skulderbladet för att hålla det stilla. Sträck armen 90 grader
+  framför dig och låt den vila på golvet eller mattan. Lyft handen med armbågen så att fingrarna pekar
+  mot taket och handflatan mot fötterna. Håll armbågen stilla och sänk försiktigt handflatan mot golvet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Croak6728
+  source_id: '2834'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

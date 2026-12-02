@@ -1,0 +1,20 @@
+exercise_id: '1511'
+language: sv
+status: ai_raw
+translated_from: en
+name: Kong-curl
+description: 'Övningen liknar till viss del en kabelcurl och en kabelcross. I stället för att vara en bröst- eller bicepsövning riktar den sig mot brachialis, muskeln som ger armen bredd sedd framifrån.
+
+
+  Håll underarmen pronerad under övningen, med cirka 45 graders pronation i startläget. Börja med lätt böjda armbågar och curla växelvis tills händerna, med tummen först, möter den övre mitten av bröstet, ungefär som när Kong slår sig för bröstet. Därav namnet.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Moffi
+  source_id: '2470'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

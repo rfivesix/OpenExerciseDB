@@ -1,0 +1,17 @@
+exercise_id: '341'
+language: sv
+status: ai_raw
+translated_from: en
+name: Knäböj i smithmaskin
+description: Ställ in stången i en smithmaskin i axelhöjd och stå med smal fotställning under den. Sänk dig ned i en knäböj och pressa sedan genom fötterna för att resa dig igen.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '1054'

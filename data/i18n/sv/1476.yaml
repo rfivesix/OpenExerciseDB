@@ -1,0 +1,20 @@
+exercise_id: '1476'
+language: sv
+status: ai_raw
+translated_from: en
+name: Butterfly-situp
+description: 'I denna övning i mellanregistret ger armarna lite fart som hjälper dig upp från golvet. När de öppnas ovanför huvudet engageras även övre ryggen.
+
+
+  Ligg med fötterna plant i golvet, böjda knän och armarna korsade mot bröstet. Använd magmusklerna för att lyfta överkroppen från golvet medan du öppnar armarna till en målburposition. Sänk dig sedan långsamt tillbaka till start.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Moffi
+  source_id: '2439'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

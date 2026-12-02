@@ -1,0 +1,23 @@
+exercise_id: '314'
+language: sv
+status: ai_raw
+translated_from: en
+name: Isometriska torkare
+description: 'Ställ dig i armhävningsposition med händerna något bredare än axelbrett.
+
+  Flytta kroppsvikten så långt som möjligt åt ena sidan och låt armbågen på den sidan böjas.
+
+  Vänd rörelsen och flytta dig helt över till andra sidan.
+
+  Återgå till startpositionen och upprepa önskat antal gånger.'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cal.zabel
+  source_id: '338'

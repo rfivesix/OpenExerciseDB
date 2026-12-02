@@ -1,0 +1,32 @@
+exercise_id: '1372'
+language: sv
+status: ai_raw
+translated_from: en
+name: Assisterade tricepsdips i maskin
+description: 'Startposition: Välj lämplig motvikt i dipmaskinen; högre vikt ger mer hjälp. Ta tag i parallellhandtagen,
+  placera knäna eller fötterna på stödplattformen och pressa dig upp tills armarna nästan är helt raka.
+
+
+  Rörelse: Sänk kroppen kontrollerat genom att böja armbågarna bakåt tills överarmarna är ungefär parallella
+  med golvet, med cirka 90 graders böjning i armbågarna. Pressa genom handflatorna och spänn triceps för
+  att komma tillbaka till startpositionen.
+
+
+  Obs: Håll armbågarna nära kroppen för att betona triceps snarare än bröstet. Lås inte ut armbågarna
+  hårt i toppläget.'
+search_terms:
+- Assisterade tricepsdips
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: matpn
+  source_id: '2338'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

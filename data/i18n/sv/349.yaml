@@ -1,0 +1,24 @@
+exercise_id: '349'
+language: sv
+status: ai_raw
+translated_from: en
+name: Enarms sidolyft i kabelmaskin
+description: Ställ in kabeln i midjehöjd. Börja med armen framför magen och lyft handen uppåt och ut åt
+  sidan, en arm i taget.
+search_terms:
+- Sidolyft i kabelmaskin
+- Enarms sidolyft i kabelmaskin
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '149'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

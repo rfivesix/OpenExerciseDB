@@ -1,0 +1,20 @@
+exercise_id: '1109'
+language: sv
+status: ai_raw
+translated_from: en
+name: Koncentrationscurl i kabelmaskin
+description: Ställ en bänk framför en låg kabeltrissa. Sitt på bänken, greppa enhandshandtaget med underhandsgrepp
+  och stöd överarmens baksida mot insidan av låret. Böj armbågen och dra handtaget mot axeln med överarmen
+  stadigt mot låret. Spänn biceps i toppläget mot kabelns motstånd. Sänk långsamt och kontrollerat tills
+  armen nästan är rak. Gör alla repetitioner med ena armen innan du byter.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cshep442
+  source_id: '2072'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,17 @@
+exercise_id: '260'
+language: sv
+status: ai_raw
+translated_from: en
+name: Full sit-out
+description: '(A) Ställ dig i hög planka på händer och tår. (B) Flytta vikten till vänster hand medan du vrider kroppen åt höger; böj höger ben bakom dig och sträck höger arm uppåt. Återgå till mitten och upprepa åt andra sidan. Fortsätt växelvis. Lättare: Lyft inte armen när du böjer benet bakom dig. Svårare: Balansera med armen och benet sträckta i två takter.'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: http://www.realsimple.com/health/fitness-exercise/
+  source_id: '326'

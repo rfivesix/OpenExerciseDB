@@ -1,0 +1,23 @@
+exercise_id: '1442'
+language: sv
+status: ai_raw
+translated_from: en
+name: Kreispress med hantlar
+description: 'Startposition: Sitt på en lutande bänk inställd på cirka 45 grader. Håll två hantlar ovanför
+  huvudet med raka armar.
+
+
+  Sänk hantlarna utåt och nedåt i en cirkelbana till axelhöjd. Vänd rörelsen och pressa dem tillbaka över
+  huvudet i en jämn cirkelbana. Behåll spänningen i främre och mellersta axlarna under hela rörelsen utan
+  att använda svung.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: M9
+  source_id: '2406'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

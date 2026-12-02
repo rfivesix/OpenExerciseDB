@@ -1,0 +1,17 @@
+exercise_id: '284'
+language: sv
+status: ai_raw
+translated_from: en
+name: Herkulespelare
+description: Ta tag i två kablar, stå i mitten så att båda är spända och håll positionen.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: GrosseHund
+  source_id: '291'

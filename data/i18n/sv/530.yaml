@@ -1,0 +1,24 @@
+exercise_id: '530'
+language: sv
+status: ai_raw
+translated_from: en
+name: Löpning på löpband
+description: Löpning på löpband är en effektiv konditionsövning som höjer pulsen och tränar uthålligheten
+  och främst arbetar med vader, lår och sätesmuskler.
+search_terms:
+- Löpning – löpband
+- Löpning på löpband
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: foguinho.peruca
+  source_id: '269'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

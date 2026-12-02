@@ -1,0 +1,28 @@
+exercise_id: '1906'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sätesbrygga med växelvis bensträckning
+description: Ligg på rygg på en matta med böjda knän och fötterna höftbrett isär med stöd på hälarna.
+  Håll armarna längs sidorna. Tryck genom hälarna och lyft höfterna till en brygga där lår och bål bildar
+  en rak linje. Spänn sätet och sträck ett ben rakt ut i linje med låret medan höfterna hålls högt. Sätt
+  tillbaka foten och upprepa mjukt med andra benet. Håll bäckenet jämnt utan att höfterna sjunker eller
+  vrids och behåll spänningen i bål och säte.
+search_terms:
+- Höftbrygga
+- Brygga med bensträckning
+- Enbens sätesbrygga med växlande ben
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cybro
+  source_id: '3053'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

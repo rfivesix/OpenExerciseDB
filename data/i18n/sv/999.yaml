@@ -1,0 +1,30 @@
+exercise_id: '999'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bakåtutfall
+description: 'Startposition: Stå upprätt med fötterna höftbrett isär, lyft bröst och händerna på höfterna eller
+  framför bröstet.
+
+  Utförande: Ta ett kontrollerat steg bakåt och landa på främre delen av foten. Sänk höfterna tills det främre låret
+  är parallellt med golvet och det bakre knät strax ovanför golvet.
+
+  Återgång: Pressa genom främre hälen till stående startposition.
+
+  Tänk på: Håll överkroppen upprätt och främre knät i linje med tårna.'
+search_terms:
+- Bakåtutfall
+- Utfall bakåt
+upstream:
+  license: CC-BY-SA-4.0
+  source_id: '1753'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

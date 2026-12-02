@@ -1,0 +1,19 @@
+exercise_id: '1852'
+language: sv
+status: ai_raw
+translated_from: en
+name: L-sit
+description: Sitt på golvet med benen ihop och armarna längs sidorna. Pressa upp kroppen från golvet med
+  händerna och behåll samma sittställning så att benen är raka och fötterna inte nuddar golvet. Håll så
+  länge som önskas.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Croak6728
+  source_id: '2987'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

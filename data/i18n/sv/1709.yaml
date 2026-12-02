@@ -1,0 +1,20 @@
+exercise_id: '1709'
+language: sv
+status: ai_raw
+translated_from: en
+name: Stående omvända flyes
+description: Stå med god hållning vänd mot maskinen och håll en kabel i varje hand. Börja med händerna
+  framför bröstet och för armarna ut åt sidorna till ett T med nästan raka armbågar. För långsamt armarna
+  framåt till startpositionen. Upprepa med armarna i form av ett Y, därefter ett W och sedan ett L vid
+  sidan av kroppen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Croak6728
+  source_id: '2832'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,22 @@
+exercise_id: '51'
+language: sv
+status: ai_raw
+translated_from: en
+name: Handledscurl med skivstång
+description: Sitt på en bänk och greppa en skivstång axelbrett med handflatorna uppåt. Vila underarmarna på låren och låt handlederna hänga över knäna. Böj handlederna och handflatorna mot ansiktet. Pausa kort i toppläget och sänk sedan långsamt tillbaka stången.
+search_terms:
+- Underarmscurl
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: burenl
+  source_id: '758'

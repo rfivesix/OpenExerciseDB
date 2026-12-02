@@ -1,0 +1,18 @@
+exercise_id: '1288'
+language: sv
+status: ai_raw
+translated_from: en
+name: Dynamisk sidoplanka
+description: Ligg på sidan med stöd på ena armbågen och fotens utsida. Sänk och höj höfterna medan du
+  håller kroppen i en rak linje.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: painDpice
+  source_id: '2255'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

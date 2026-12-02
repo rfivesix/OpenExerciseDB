@@ -1,0 +1,19 @@
+exercise_id: '549'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sittande tricepspress
+description: Sätt dig på en bänk, helst med ryggstöd. Håll en hantel stadigt med båda händerna och sträck
+  armarna över huvudet. Håll handflatorna uppåt och stöd hantelns vikt medan du långsamt sänker den bakom
+  huvudet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: richmr2174
+  source_id: '386'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

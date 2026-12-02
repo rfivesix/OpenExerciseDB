@@ -1,0 +1,18 @@
+exercise_id: '1666'
+language: sv
+status: ai_raw
+translated_from: en
+name: Curl med höjd överarm
+description: Placera armbågen ungefär i axelhöjd. Curla vikten mot axeln. Fokusera på sträckningen i curlens
+  excentriska fas.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Shiladree
+  source_id: '2785'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

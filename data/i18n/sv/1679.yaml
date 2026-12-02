@@ -1,0 +1,18 @@
+exercise_id: '1679'
+language: sv
+status: ai_raw
+translated_from: en
+name: Väggänglar
+description: Väggänglar tränar främst övre rygg och axlar och hjälper till att förbättra hållning, axelrörlighet
+  och skulderbladskontroll.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: bbayuwega
+  source_id: '2801'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

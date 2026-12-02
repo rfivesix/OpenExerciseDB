@@ -1,0 +1,21 @@
+exercise_id: '1141'
+language: sv
+status: ai_raw
+translated_from: en
+name: Arabesk
+description: Stå upprätt och flytta hela kroppsvikten till ett stödben. Håll stödbenets knä lätt böjt
+  och höfter och bäcken jämna och riktade framåt. Håll ryggen neutral och spänn bålen. Fäll framåt i höfterna
+  samtidigt som du sträcker det fria benet rakt bakåt och uppåt. Sänk bålen och lyft bakre benet tills
+  de bildar en vågrät linje parallellt med golvet. Spänn stödbenets säte och baksida lår för att långsamt
+  resa dig till startpositionen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cleen
+  source_id: '2120'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

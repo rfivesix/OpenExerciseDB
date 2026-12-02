@@ -1,0 +1,32 @@
+exercise_id: '1436'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bänkpress med stopp på säkerhetspinnar
+description: 'Startposition: Placera en plan bänk i ett styrkeställ och ställ säkerhetspinnarna på önskad
+  höjd, vanligtvis vid din svåraste punkt några centimeter ovanför bröstet. Ligg på bänken, greppa stången
+  något bredare än axelbrett och sätt fötterna stadigt i golvet.
+
+
+  Sänk stången kontrollerat tills den vilar helt på pinnarna. Pausa en till två sekunder med bibehållen
+  spänning i överkroppen och pressa sedan explosivt upp stången till raka armar utan att studsa.
+
+
+  Behåll muskelspänningen när stången vilar på pinnarna. Press från stillastående stärker svaga punkter
+  och startstyrka.'
+search_terms:
+- Bänkpress med stopp på pinnar
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: M9
+  source_id: '2400'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

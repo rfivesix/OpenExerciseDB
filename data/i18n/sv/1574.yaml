@@ -1,0 +1,34 @@
+exercise_id: '1574'
+language: sv
+status: ai_raw
+translated_from: en
+name: Simning
+description: 'Startposition: Gå ned i bassängen och förbered dig för längder med valfritt simsätt, exempelvis
+  frisim eller bröstsim.
+
+
+  Utförande: Simma sammanhängande längder i jämn rytm med fokus på jämn andning och effektiv framdrivning.
+  Använd lats, deltamuskler och bål för att dra genom vattnet med fullt utsträckta armar. Håll kroppen
+  strömlinjeformad och vågrät under passet.
+
+
+  Att tänka på: Simning ger effektiv konditions- och muskeluthållighetsträning med låg stötbelastning
+  och engagerar särskilt rygg, axlar och bål.'
+search_terms:
+- Frisim
+- Längdsimning
+- Simning
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: delta@romeo
+  source_id: '2522'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

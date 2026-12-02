@@ -1,0 +1,25 @@
+exercise_id: '501'
+language: sv
+status: ai_raw
+translated_from: en
+name: Dips i ringar
+description: 'Startposition: Håll dig uppe i gymnastikringarna med helt utsträckta armar. Spänn bålen,
+  håll kroppen stadig och vrid ringarna lätt utåt.
+
+  Utförande: Sänk kroppen kontrollerat genom att böja armbågarna tills axlarna är strax under armbågarna,
+  ungefär 90 graders böjning. Håll ringarna nära sidorna.
+
+  Återgång: Pressa kraftfullt tillbaka till startpositionen tills armarna är helt utsträckta.
+
+  Tänk på: Stabilisera ringarna aktivt genom hela rörelsen så att de inte glider utåt.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Nash
+  source_id: '360'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

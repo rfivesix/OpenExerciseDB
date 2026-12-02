@@ -1,0 +1,35 @@
+exercise_id: '1579'
+language: sv
+status: ai_raw
+translated_from: en
+name: Broncotest
+description: 'Startposition: Placera koner vid 0 meter som startlinje samt vid 20, 40 och 60 meter på
+  en bana eller plan.
+
+
+  Utförande: Spring 20 meter från start, nudda linjen eller konen och spring tillbaka. Vänd genast och
+  spring 40 meter till markeringen och tillbaka. Vänd genast och spring 60 meter till markeringen och
+  tillbaka. Detta är en repetition på 240 meter. Upprepa totalt fem sammanhängande repetitioner utan vila,
+  sammanlagt 1 200 meter, så snabbt som möjligt.
+
+
+  Att tänka på: Ett gyllene standardtest för aerob och anaerob löpkondition som används inom rugby och
+  andra plansporter.'
+search_terms:
+- Bronco
+- Bronco vändlöpning
+- Broncotest för rugby
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: MU5H
+  source_id: '2527'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

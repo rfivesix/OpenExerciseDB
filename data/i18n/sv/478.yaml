@@ -1,0 +1,20 @@
+exercise_id: '478'
+language: sv
+status: ai_raw
+translated_from: en
+name: Push press med hantlar
+description: Vänd upp två hantlar till axelhöjd med handflatorna inåt i neutralt grepp eller något framåt.
+  Andas in och spänn bålen. Böj lätt på knän och höfter och sträck sedan explosivt benen genom att pressa
+  genom hälarna för att hjälpa hantlarna upp över huvudet tills armarna är helt utsträckta. Sänk vikterna
+  kontrollerat tillbaka till axlarna och upprepa.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: sistab2
+  source_id: '190'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

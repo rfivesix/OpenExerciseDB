@@ -1,0 +1,19 @@
+exercise_id: '1620'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sittande tåhävning med hantel
+description: 'Sittande tåhävning med hantel är en riktad övning för att stärka underbenens muskler. Rörelsen
+  följer samma mönster som i maskinvarianten: placera vikten på knäna och förflytta den genom att sträcka
+  och böja fotlederna.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: AlucardEvil40
+  source_id: '2602'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

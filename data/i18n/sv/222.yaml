@@ -1,0 +1,30 @@
+exercise_id: '222'
+language: sv
+status: ai_raw
+translated_from: en
+name: Face pull
+description: 'Fäst ett rep i en kabelstation inställd ungefär i brösthöjd.
+
+  Ta ett steg bakåt så att du håller vikten med helt utsträckta armar och ställ dig med ena foten framför den andra. Böj knäna lätt för en stabil ställning.
+
+  Dra ihop skulderbladen (som om du klämde din partners finger mellan dem) och dra repets mitt lätt uppåt mot ansiktet. En bra tanke är att dra isär repändarna, inte bara dra bakåt.
+
+  När du närmar dig ansiktet roterar du utåt så att knogarna pekar mot taket.
+
+  Håll en sekund i toppläget och sänk långsamt.'
+search_terms:
+- Facepull
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: abeworld
+  source_id: '394'

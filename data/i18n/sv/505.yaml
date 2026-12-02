@@ -1,0 +1,23 @@
+exercise_id: '505'
+language: sv
+status: ai_raw
+translated_from: en
+name: Crunch i romersk stol
+description: 'Startposition: Placera dig i den romerska stolen med fötterna säkert fast under rullarna
+  och överkroppen i linje.
+
+  Utförande: Böj överkroppen framåt genom att spänna magmusklerna. Undvik att komma ända upp till lodrätt
+  eller att ligga helt bakåt, så att spänningen i magen bibehålls.
+
+  Återgång: Återgå kontrollerat till startpositionen utan att översträcka ländryggen.'
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: MaddieBeasley
+  source_id: '263'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

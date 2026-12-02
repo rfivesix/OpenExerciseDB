@@ -1,0 +1,20 @@
+exercise_id: '1902'
+language: sv
+status: ai_raw
+translated_from: en
+name: Armhävningar med vikt
+description: Börja i vanlig plankposition med en viktskiva säkert balanserad på övre delen av ryggen.
+  Håll kroppen rak från huvud till hälar och spänn bålen så att ryggen inte sjunker. Sänk kroppen tills
+  bröstet nästan vidrör golvet med armbågarna i 45 graders vinkel. Pressa genom handflatorna tillbaka
+  till startpositionen och sträck armarna helt.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: nishant0712
+  source_id: '3049'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

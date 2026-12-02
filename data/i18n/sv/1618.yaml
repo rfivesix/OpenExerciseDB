@@ -1,0 +1,33 @@
+exercise_id: '1618'
+language: sv
+status: ai_raw
+translated_from: en
+name: Konditionsträning på motionscykel
+description: 'Konditionsträning på motionscykel ger flera fördelar för hälsa och välbefinnande.
+
+
+  Hjärta och cirkulation: Regelbunden träning förbättrar hjärtats effektivitet och minskar risken för
+  hjärt-kärlsjukdom. Den förbättrar blodflödet, vilket kan bidra till lägre blodtryck.
+
+
+  Kaloriförbrukning och vikt: Beroende på intensitet kan du förbränna 400–600 kalorier per timme. Tillsammans
+  med en balanserad kost kan motionscykling hjälpa vid viktnedgång.
+
+
+  Muskler: Träningen stärker benen, särskilt framsida lår, baksida lår och vader, och kan med tiden förbättra
+  benens uthållighet och styrka.
+
+
+  Psykisk hälsa: Träning frisätter endorfiner som kan förbättra humöret och minska stress. Regelbunden
+  fysisk aktivitet kan öka energinivån och förbättra sömnkvaliteten.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Tierrasverdes
+  source_id: '2601'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

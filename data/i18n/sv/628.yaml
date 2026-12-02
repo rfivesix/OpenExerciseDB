@@ -1,0 +1,19 @@
+exercise_id: '628'
+language: sv
+status: ai_raw
+translated_from: en
+name: Latsdrag med raka armar och rak stång
+description: Använd en rak stång i en hög kabeltrissa. Greppa stångens båda ändar med handflatorna nedåt
+  och armarna rakt framför dig. Dra händerna ned mot höfterna med raka armar och för dem sedan tillbaka
+  till startläget.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: tuckerm
+  source_id: '216'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

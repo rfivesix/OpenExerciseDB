@@ -1,0 +1,29 @@
+exercise_id: '615'
+language: sv
+status: ai_raw
+translated_from: en
+name: Knäböj
+description: Placera en skivstång i en ställning strax under axelhöjd. Gå in under stången så att den
+  ligger bakom nacken över övre ryggen och greppa den bredare än axelbrett. Lyft bröstet och dra ihop
+  skulderbladen för att hålla ryggen rak under hela rörelsen. Res dig så att stången lämnar ställningen,
+  ta ett steg bakåt och placera fötterna något bredare än axelbrett. Sätt dig bakåt i höfterna med rak
+  rygg och upplyft bröst tills höfterna är lägre än knäna. Tryck fötterna mot golvet och för höfterna
+  framåt för att återgå till stående.
+search_terms:
+- Knäböj med skivstång
+- Knäböj med stången på ryggen
+- Skivstångsknäböj med stången på ryggen
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '111'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

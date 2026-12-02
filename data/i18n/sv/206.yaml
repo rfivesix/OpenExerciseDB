@@ -1,0 +1,28 @@
+exercise_id: '206'
+language: sv
+status: ai_raw
+translated_from: en
+name: Gående utfall med hantlar
+description: 'Startposition: Stå med fötterna höftbrett isär och händerna antingen på höfterna eller med hantlar vid sidorna.
+
+  Steget: Ta ett långt steg framåt med höger ben.
+
+  Sänkningen: Sänk höfterna tills båda knäna är böjda i ungefär 90 grader.
+
+  Övergången: Tryck genom främre hälen för att resa dig och för den bakre foten framåt direkt in i nästa utfall.'
+search_terms:
+- Gående utfall
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '113'

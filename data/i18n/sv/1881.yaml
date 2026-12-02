@@ -1,0 +1,20 @@
+exercise_id: '1881'
+language: sv
+status: ai_raw
+translated_from: en
+name: Handledssträckning med hantlar
+description: Sitt på en bänk och håll två hantlar med överhandsgrepp. Vila underarmarna på låren eller
+  knäna med handlederna strax bortom knäna. Sänk hantlarna genom att böja handlederna helt nedåt mot golvet.
+  Sträck sedan handlederna uppåt så högt det känns bekvämt och spänn handledssträckarna i toppläget. Håll
+  underarmarna stilla under rörelsen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Deflation
+  source_id: '3025'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

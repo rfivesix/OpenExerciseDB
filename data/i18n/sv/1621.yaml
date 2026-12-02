@@ -1,0 +1,24 @@
+exercise_id: '1621'
+language: sv
+status: ai_raw
+translated_from: en
+name: Enarms kabelrodd
+description: Placera en upprätt sittbänk framför kabelroddmaskinen. Ställ den så att du kan fokusera på
+  ena sidan och dra sedan långsamt med fokus på sidomusklerna och på att hålla spänning i dem i utsträckt
+  läge.
+search_terms:
+- Kabelrodd med en arm
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Rottekongen
+  source_id: '2604'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

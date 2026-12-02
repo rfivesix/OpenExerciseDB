@@ -1,0 +1,17 @@
+exercise_id: '379'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bröstpress i hävarmsmaskin
+description: Justera sitthöjden så att handtagen är i höjd med den nedre delen av bröstmusklerna.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: tuckerm
+  source_id: '211'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

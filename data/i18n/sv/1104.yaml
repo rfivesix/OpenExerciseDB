@@ -1,0 +1,20 @@
+exercise_id: '1104'
+language: sv
+status: ai_raw
+translated_from: en
+name: Promenad
+description: 'Stå avslappnat och upprätt med axlarna nedåt och bakåt och blicken framåt. Gå framåt med
+  jämna, rytmiska steg: landa mjukt på hälen, rulla över foten och skjut ifrån med främre delen av foten.
+  Pendla naturligt med armarna i motsatt takt till benen och håll armbågarna lätt böjda. Håll ett aktivt
+  och raskt tempo på minst 100 steg per minut för bästa hjärt- och kärleffekt. Spänn bålen lätt och andas
+  jämnt.'
+upstream:
+  license: CC-BY-SA-4.0
+  source_id: '2067'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

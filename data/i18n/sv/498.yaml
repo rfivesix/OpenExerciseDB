@@ -1,0 +1,20 @@
+exercise_id: '498'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bänkpress med omvänt grepp
+description: Ligg plant på en bänk med fötterna stadigt på golvet. Greppa skivstången med underhandsgrepp
+  något bredare än axelbrett och håll handlederna i linje. Lyft stången ur ställningen och sänk den kontrollerat
+  mot nedre delen av bröstet medan armbågarna hålls nära kroppen i en bekväm vinkel. Pressa stången uppåt
+  tills armarna är helt utsträckta och aktivera särskilt övre delen av bröstet och triceps.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: bl0sh
+  source_id: '399'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

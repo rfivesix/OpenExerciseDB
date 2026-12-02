@@ -1,0 +1,19 @@
+exercise_id: '1269'
+language: sv
+status: ai_raw
+translated_from: en
+name: TRX-dips
+description: Börja med händerna på suspensionstränaren och fötterna i golvet. Håll händerna under axlarna och fötterna
+  något framför dig. Sänk dig genom att föra höfterna mellan handtagen och böja armbågarna. Sträck armbågarna för
+  att återgå till startpositionen och upprepa.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cynomops
+  source_id: '2223'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

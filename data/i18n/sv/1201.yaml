@@ -1,0 +1,25 @@
+exercise_id: '1201'
+language: sv
+status: ai_raw
+translated_from: en
+name: Drakknäböj
+description: Stå upprätt med fötterna höftbrett och händerna knäppta framför bröstet för balans. Spänn bålen och
+  håll bröstet upp. Sätt ena foten diagonalt bakåt bakom det andra benet och böj båda knäna i en djup korsad knäböj,
+  som en nigning. Sänk höfterna tills det främre låret nästan är parallellt med golvet, med axlar och höfter framåt.
+  Tryck genom främre hälen för att återgå och upprepa på andra sidan.
+search_terms:
+- Drakknäböj med nigning
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cynomops
+  source_id: '2160'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

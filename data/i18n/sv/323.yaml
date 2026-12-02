@@ -1,0 +1,17 @@
+exercise_id: '323'
+language: sv
+status: ai_raw
+translated_from: en
+name: Kabelkorsdrag
+description: Börja med kablarna ungefär i axelhöjd och ett handtag i varje hand. Ta ett steg framåt så att ena foten står framför den andra för stabilitet och så att kablarna är spända. För händerna ihop framför dig. Försök låta händerna överlappa varandra några centimeter så att kablarna korsas.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '207'

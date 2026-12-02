@@ -1,0 +1,26 @@
+exercise_id: '566'
+language: sv
+status: ai_raw
+translated_from: en
+name: Axelpress med skivstång
+description: Sitt på en bänk med ryggstödet nästan lodrätt. Greppa en skivstång axelbrett och för upp
+  den till brösthöjd. Pressa upp vikten utan att sträcka armarna helt. Sänk långsamt och upprepa.
+search_terms:
+- OHP med skivstång
+- Press över huvudet med skivstång
+- Militärpress med skivstång
+- Axelpress med skivstång
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '119'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

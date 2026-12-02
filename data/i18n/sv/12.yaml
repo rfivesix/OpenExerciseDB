@@ -1,0 +1,27 @@
+exercise_id: '12'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sittande höftadduktion
+description: 'Sitt upprätt i maskinen med ryggen stadigt mot ryggstödet och dynorna mot insidan av låren eller knäna. Håll i sidohandtagen för stabilitet.
+
+
+  1. Pressa ihop låren mot dynornas motstånd i en kontrollerad rörelse genom att spänna adduktorerna.
+
+  2. Håll den maximala kontraktionen kort när dynorna närmar sig varandra.
+
+  3. Återgå långsamt och öppna benen medan du kontrollerar viktmagasinet utan att låta vikterna slå ihop.
+
+
+  Håll överkroppen stabil och ryggen mot ryggstödet under hela rörelsen.'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: flori
+  source_id: '377'

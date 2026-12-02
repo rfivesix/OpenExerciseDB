@@ -1,0 +1,31 @@
+exercise_id: '1684'
+language: sv
+status: ai_raw
+translated_from: en
+name: Thruster med hantlar
+description: 'Startposition: Stå upprätt med fötterna axelbrett isär och håll ett par hantlar i axelhöjd
+  med armbågarna lätt framåt.
+
+
+  Rörelse:
+
+  1. Sänk höfterna nedåt och bakåt i en djup knäböj tills låren är minst parallella med golvet.
+
+  2. Pressa explosivt upp genom hälarna och använd kraften uppåt för att pressa hantlarna över huvudet
+  i en sammanhängande rörelse.
+
+  3. Sänk hantlarna kontrollerat till axlarna medan du mjukt övergår till nästa knäböj.
+
+
+  Tips: Håll bröstet uppe och bålen spänd genom hela rörelsen för en stabil ryggrad.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: meldun
+  source_id: '2804'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

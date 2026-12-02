@@ -1,0 +1,17 @@
+exercise_id: '713'
+language: sv
+status: ai_raw
+translated_from: en
+name: Armhävning mot vägg
+description: Stå ungefär en armlängd från en plan vägg med fötterna höftbrett. Placera handflatorna mot väggen i axelhöjd och något bredare än axelbrett. Håll kroppen rak från huvud till hälar och böj armbågarna för att kontrollerat sänka bröstet mot väggen. Pressa genom händerna till startpositionen utan att svanka eller låta höfterna sjunka.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: Dexter
+  source_id: '203'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

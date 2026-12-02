@@ -1,0 +1,27 @@
+exercise_id: '1132'
+language: sv
+status: ai_raw
+translated_from: en
+name: Höftsträckning i GHD
+description: Ligg på mage i en GHD-maskin eller 45-graders ryggresningsbänk med fotlederna stadigt under
+  rullarna. Placera höfterna strax framför dynans kant så att de kan böjas fritt. Korsa armarna över bröstet
+  eller håll händerna lätt bakom huvudet. Sänk överkroppen genom att fälla framåt i höfterna med neutral
+  och rak rygg. Spänn säte och baksida lår för att sträcka höfterna och lyfta bålen tills kroppen bildar
+  en rak linje. Pausa kort med fokus på sätesmusklerna och sänk kontrollerat.
+search_terms:
+- Höftsträckning i maskin
+- Höftsträckning i GHD
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Franpol
+  source_id: '2109'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

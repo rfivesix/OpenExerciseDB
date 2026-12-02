@@ -1,0 +1,26 @@
+exercise_id: '484'
+language: sv
+status: ai_raw
+translated_from: en
+name: Marklyft från rack
+description: En variant av marklyft som utförs från säkerhetsstopp i ett rack eller en smithmaskin, vanligtvis
+  med stången strax under eller i knähöjd. Stå höftbrett, fäll i höfterna och greppa stången strax utanför
+  benen. Dra genom att sträcka höfter och knän, pressa genom hälarna och spänna sätesmusklerna i slutläget.
+  Sänk stången kontrollerat tillbaka till stoppen. Övningen betonar övre och nedre delen av ryggen samt
+  sätesmusklerna.
+search_terms:
+- Rack pull
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: Mahoney
+  source_id: '161'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,23 @@
+exercise_id: '1443'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sidolyft och framåtlyft med hantlar
+description: 'Startposition: Stå upprätt med fötterna axelbrett, en hantel i varje hand vid sidorna och
+  lätt böjda armbågar.
+
+
+  Lyft hantlarna ut åt sidorna till axelhöjd. Håll armarna i axelhöjd och för dem horisontellt framåt
+  tills hantlarna möts framför bröstet. Sänk långsamt hantlarna rakt ned framför låren. Vänd ordningsföljden
+  varannan repetition genom att först lyfta framåt, sedan föra armarna ut åt sidorna och sänka dem.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: M9
+  source_id: '2407'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

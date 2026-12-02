@@ -1,0 +1,25 @@
+exercise_id: '636'
+language: sv
+status: ai_raw
+translated_from: en
+name: Superman
+description: 'Ligg platt på mage med raka ben och armarna utsträckta över huvudet på golvet.
+
+
+  Lyft samtidigt armar, bröst och lår några centimeter från golvet genom att spänna ländrygg, säte och
+  övre rygg.
+
+
+  Håll toppläget i två till fem sekunder medan du andas lugnt och sänk sedan långsamt och kontrollerat
+  igen.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: baldurmen
+  source_id: '330'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

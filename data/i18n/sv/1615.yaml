@@ -1,0 +1,32 @@
+exercise_id: '1615'
+language: sv
+status: ai_raw
+translated_from: en
+name: Konditionsträning på löpband
+description: 'Konditionsträning på löpband syftar till att förbättra uthålligheten, förbränna kalorier
+  och främja hjärthälsan. Hastighet och lutning kan enkelt anpassas för varierade pass, från backgång
+  till högintensiva intervaller och tempolöpning. För bästa resultat är det viktigt att variera träningen.
+
+
+  Fördelar: Regelbunden aerob träning stärker hjärta och lungor och kan bidra till att förebygga hjärtsjukdom.
+  Kaloriförbrukningen kan stödja viktnedgång och viktunderhåll. Ben och säte stärks, vilket kan motverka
+  muskelförlust, särskilt med stigande ålder. Hastighet, lutning och intervaller kan anpassas till olika
+  träningsnivåer.
+
+
+  Träningsformer: Backgång innebär ökad lutning och rask gång för uthållighet och benmuskler. Uthållighetsjogg
+  sker i bekvämt jämnt tempo med puls i en målzon, till exempel zon 2. Intervallträning växlar snabb löpning
+  med lugn gång eller jogg för att maximera kaloriförbrukning och konditionsförbättring. Tempolöpning
+  sker i ett jämnt, uthålligt tempo något snabbare än vanlig jogg och utmanar förmågan att hålla en högre
+  intensitet under längre tid.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Tierrasverdes
+  source_id: '2592'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

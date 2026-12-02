@@ -1,0 +1,20 @@
+exercise_id: '1283'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bröststödd hantelrodd på lutande bänk
+description: Ställ in en justerbar bänk på 45 graders lutning. Ligg på mage med huvudet strax ovanför
+  bänkens kant. Ta en hantel i varje hand och inta en god hållning med spänd bål och rygg och neutrala
+  axlar. Dra hantlarna mot övre delen av magen och spänn ryggen i toppläget. Sänk sedan hantlarna till
+  startpositionen och upprepa tills alla repetitioner är klara.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: carlos3c
+  source_id: '2250'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,33 @@
+exercise_id: '1963'
+language: sv
+status: ai_raw
+translated_from: en
+name: Långsam knäböj
+description: 'En tempobaserad knäböj med kontrollerad rörelse för ökad muskelspänning och bättre stabilitet
+  i underkroppen.
+
+
+  Sänk: Gå långsamt ned under 3 sekunder.
+
+  Pausa: Håll bottenläget i 1 sekund.
+
+  Res dig: Återgå till startpositionen i normalt tempo.
+
+  Teknik: Håll bröstet uppe och vikten på hälarna.'
+search_terms:
+- Tempoknäböj
+- Knäböj 3-1-1
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Anon#2
+  source_id: '3118'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

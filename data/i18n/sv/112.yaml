@@ -1,0 +1,22 @@
+exercise_id: '112'
+language: sv
+status: ai_raw
+translated_from: en
+name: Planka till raka armar
+description: Ställ dig i plankan på golvet med kroppsvikten på tår och underarmar, rak överkropp och underarmarna axelbrett isär. Pressa handflatorna stadigt mot golvet och sträck armbågarna för att lyfta kroppen. Håll överkroppen stadig under rörelsen. Böj långsamt armbågarna och sänk underarmarna till golvet igen. Upprepa efter behov.
+search_terms:
+- Planka upp på händer
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cal.zabel
+  source_id: '341'

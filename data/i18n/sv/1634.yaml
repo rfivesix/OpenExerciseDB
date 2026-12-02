@@ -1,0 +1,19 @@
+exercise_id: '1634'
+language: sv
+status: ai_raw
+translated_from: en
+name: Pulloverrodd med kabelrep
+description: Placera en lutande bänk framför en låg kabeltrissa med rephandtag. Luta dig framåt över bänkens
+  ryggstöd och inled rörelsen genom att dra repet mot höfterna i en svepande pulloverbåge. Avsluta med
+  en rodd genom att föra armbågarna bakåt för att dra ihop lats helt.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Rottekongen
+  source_id: '2740'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,17 @@
+exercise_id: '1513'
+language: sv
+status: ai_raw
+translated_from: en
+name: Tricepssträckning över huvudet i kabelmaskin
+description: Använd ett rephandtag och stå med ryggen mot kabelmaskinen. Sträck armarna helt och vänd rörelsen medan du bromsar på vägen tillbaka.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Expenses7000
+  source_id: '2472'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

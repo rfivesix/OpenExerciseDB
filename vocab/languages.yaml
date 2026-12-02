@@ -126,8 +126,8 @@ languages:
     wger_language_id: 14
     fallback_chain: [en]
   - code: sv
-    names: { en: Swedish, de: Schwedisch }
-    tier: upstream
+    names: { en: Swedish, de: Schwedisch, sv: Svenska }
+    tier: machine
     wger_language_id: 10
     fallback_chain: [en]
   - code: fa

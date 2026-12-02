@@ -1,0 +1,17 @@
+exercise_id: '716'
+language: sv
+status: ai_raw
+translated_from: en
+name: Armglidning mot vägg
+description: Stå med hälar, axlar, bakhuvud och höfter mot väggen. Börja med överarmarna rakt ut åt sidorna och armbågarna böjda 90 grader. Sträck armarna medan du håller kontakten med väggen utan att svanka bort ryggen från den, som i en axelpress.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Whythebigpaws
+  source_id: '548'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

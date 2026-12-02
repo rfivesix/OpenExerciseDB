@@ -1,0 +1,19 @@
+exercise_id: '1262'
+language: sv
+status: ai_raw
+translated_from: en
+name: TRX-bicepscurl med en arm
+description: Stå bekvämt och greppa suspensionstränarens handtag. Luta dig bakåt med vikten på ena armen och håll
+  ryggraden neutral. Böj långsamt armen för att dra upp kroppsvikten. Vrid underarmen till underhandsgrepp och spänn
+  i slutläget. Sänk dig igen och upprepa.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cynomops
+  source_id: '2218'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

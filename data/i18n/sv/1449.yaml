@@ -1,0 +1,28 @@
+exercise_id: '1449'
+language: sv
+status: ai_raw
+translated_from: en
+name: Trappmaskin (ClimbMill)
+description: 'Startposition: Kliv upp på de roterande trappstegen i ClimbMill-maskinen och håll dig upprätt.
+  Lägg händerna lätt på räckena för balans utan att lägga överkroppsvikten på dem.
+
+
+  Kliv jämnt och medvetet från ett roterande trappsteg till nästa och sätt hela foten på varje steg. Håll
+  bröstet upp, axlarna bakåt och bålen spänd. Anpassa hastigheten efter din kondition.'
+search_terms:
+- ClimbMill
+- Trappmaskin
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2413'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,34 @@
+exercise_id: '1446'
+language: sv
+status: ai_raw
+translated_from: en
+name: Stöt i tyngdlyftning
+description: 'Startposition: Stå höftbrett över skivstången och greppa den något bredare än axelbrett,
+  gärna med krokgrepp. Håll ryggen neutral, höfterna bakåt och bröstet upp.
+
+
+  1. Frivändning: Dra stången från golvet, sträck explosivt höfter och knän när stången passerar låren
+  och dra dig snabbt under stången. Ta emot den i en djup frontböj och res dig helt.
+
+  2. Överstöt: Med stången i främre rackposition, böj knäna rakt ned och driv explosivt uppåt. Gå ned
+  under stången i utfallsposition med raka armar över huvudet.
+
+  3. Återgång: Ta främre foten halvvägs bakåt och bakre foten framåt tills fötterna är parallella. Håll
+  stången stadigt över huvudet.'
+search_terms:
+- Olympisk stöt
+- Frivändning och överstöt
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: M9
+  source_id: '2410'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

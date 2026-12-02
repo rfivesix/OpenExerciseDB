@@ -1,0 +1,19 @@
+exercise_id: '591'
+language: sv
+status: ai_raw
+translated_from: en
+name: Situp med benen på bänk
+description: Sitt på en matta med vaderna vilande på en bänk och knäna i rät vinkel. Håll händerna bakom
+  nacken. Rulla upp ryggen så att du känner hur kotorna en efter en lämnar mattan. Spänn magmusklerna
+  så mycket du kan i toppläget och håll i två sekunder. Rulla sedan långsamt ned ryggen igen.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '95'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,17 @@
+exercise_id: '1510'
+language: sv
+status: ai_raw
+translated_from: en
+name: Latsdrag med neutralt grepp
+description: Gör latsdrag med neutralt grepp om stången.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Expenses7000
+  source_id: '2469'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

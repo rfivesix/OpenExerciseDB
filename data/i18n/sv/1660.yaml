@@ -1,0 +1,19 @@
+exercise_id: '1660'
+language: sv
+status: ai_raw
+translated_from: en
+name: Uppåtriktad bröstpress i kabelmaskin
+description: Utför en enarms bröstpress i kabelmaskin. Ta stöd med den andra armen för kroppsvikten så
+  att du kan fokusera på pressens styrka snarare än balansen. Börja med handen så nära bröstet som möjligt
+  och pressa mot kabelmotståndet något uppåt och mot mitten av bröstet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Shiladree
+  source_id: '2781'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

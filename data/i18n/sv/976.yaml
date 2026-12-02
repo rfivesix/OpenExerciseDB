@@ -1,0 +1,32 @@
+exercise_id: '976'
+language: sv
+status: ai_raw
+translated_from: en
+name: V-crunch med medicinboll
+description: 'Startposition: Ligg på rygg på en matta med raka ben och armarna utsträckta över huvudet. Håll en
+  medicinboll med båda händerna.
+
+  Utförande: Lyft samtidigt de raka benen och överkroppen från golvet och för bollen mot smalbenen eller fötterna
+  så att kroppen bildar ett V. Spänn magen ordentligt i toppläget.
+
+  Återgång: Sänk långsamt överkroppen och benen till golvet utan att översträcka ländryggen.
+
+  Tänk på: Rör dig jämnt och kontrollerat; kasta inte bollen och använd inte okontrollerad fart.'
+search_terms:
+- Bokcrunch med medicinboll
+- Bokcrunch
+- Fällkniv med medicinboll
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '1286'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,23 @@
+exercise_id: '1680'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sittande fyran
+description: Sitt på en bänk med fötterna plant på golvet. Placera vänster fotled över höger knä. Höger
+  knä förblir plant. Håll ryggen rak och pressa försiktigt ned vänster knä.
+search_terms:
+- sittande fyran
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: ricardodavidrd
+  source_id: '2802'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

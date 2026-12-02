@@ -1,0 +1,17 @@
+exercise_id: '910'
+language: sv
+status: ai_raw
+translated_from: en
+name: Nordic curl
+description: Stå på knä på ett vadderat underlag och fäst fotlederna stadigt under en stillaliggande skivstång eller låt en träningspartner hålla fast dem. Håll överkroppen upprätt och spänn säte och bål så att kroppen bildar en stadig linje från knä till huvud. Sänk överkroppen framåt mot golvet så långsamt och kontrollerat som möjligt och håll emot enbart med baksida lår. Ta lätt emot dig med händerna på golvet och tryck försiktigt ifrån för att hjälpa baksida lår att dra dig tillbaka till upprätt position.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: karly
+  source_id: '1189'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

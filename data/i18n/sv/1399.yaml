@@ -1,0 +1,19 @@
+exercise_id: '1399'
+language: sv
+status: ai_raw
+translated_from: en
+name: Nedrullning
+description: Stå med fötterna höftbrett isär och rulla långsamt överkroppen framåt, kota för kota, tills
+  händerna når golvet eller så långt det känns bekvämt. Rulla upp till startpositionen på samma kontrollerade
+  sätt.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: captive0592
+  source_id: '2366'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

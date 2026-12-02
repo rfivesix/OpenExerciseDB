@@ -1,0 +1,22 @@
+exercise_id: '914'
+language: sv
+status: ai_raw
+translated_from: en
+name: Omvänd kabelcurl med EZ-stång
+description: Fäst en EZ-stång vid en låg kabeltrissa och stå vänd mot maskinen. Greppa stångens inre vinklade delar med överhandsgrepp. Håll armbågarna tätt mot sidorna och curla stången uppåt tills underarmarna närmar sig bröstet. Sänk stången långsamt och kontrollerat till startpositionen med konstant spänning i underarmarna och brachialis.
+search_terms:
+- Omvänd EZ-curl i kabel
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: novadani
+  source_id: '1193'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

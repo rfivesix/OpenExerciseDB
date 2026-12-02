@@ -1,0 +1,20 @@
+exercise_id: '1091'
+language: sv
+status: ai_raw
+translated_from: en
+name: Axelklapp i planka
+description: Stå stabilt i hög planka med händerna direkt under axlarna och fötterna något bredare än
+  höftbrett. Spänn bål, säte och lår för att hålla bäckenet jämnt och undvika höftrotation. Lyft höger
+  hand och nudda vänster axel kontrollerat. Sätt tillbaka handen och nudda höger axel med vänster hand.
+  Fortsätt växla sida och håll kroppen så stabil som möjligt.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '2044'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

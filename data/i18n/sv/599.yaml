@@ -1,0 +1,19 @@
+exercise_id: '599'
+language: sv
+status: ai_raw
+translated_from: en
+name: Ryck
+description: Stå med fötterna höftbrett isär och smalbenen mot stången. Greppa stången dubbelt axelbrett
+  och håll ländryggen rak medan du trycker hälarna i golvet för att börja lyfta. När stången passerat
+  knäna sträcker du explosivt ut höfterna och lyfter axlarna. Låt rörelsemomentet föra vikten över huvudet.
+upstream:
+  license: CC0-1.0
+  license_author: Mens Fitness
+  source_id: '271'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

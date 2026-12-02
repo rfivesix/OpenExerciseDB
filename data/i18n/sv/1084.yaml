@@ -1,0 +1,20 @@
+exercise_id: '1084'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hantelpress på golv
+description: Ligg på rygg på golvet med böjda knän och fötterna i golvet. Håll en hantel i varje hand
+  över bröstet med överarmarna mot golvet och armbågarna cirka 45 grader från bålen. Pressa hantlarna
+  kontrollerat och kraftfullt uppåt tills armarna är raka över bröstet. Spänn bröstmusklerna i toppläget.
+  Sänk långsamt tills överarmarnas baksidor försiktigt vidrör golvet. Pausa kort för att ta bort rörelsemomentet
+  och pressa upp igen.
+upstream:
+  license: CC-BY-SA-4.0
+  source_id: '2034'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

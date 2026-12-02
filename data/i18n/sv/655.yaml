@@ -1,0 +1,33 @@
+exercise_id: '655'
+language: sv
+status: ai_raw
+translated_from: en
+name: Tricepskickback med hantlar
+description: 'Börja med en hantel i varje hand och handflatorna vända mot överkroppen. Håll ryggen rak,
+  böj lätt på knäna och fäll framåt i midjan. Överkroppen ska vara nästan parallell med golvet. Håll huvudet
+  uppe. Överarmarna ska vara nära kroppen och parallella med golvet. Underarmarna pekar mot golvet medan
+  du håller vikterna. Det ska vara 90 graders vinkel mellan överarm och underarm. Detta är startläget.
+
+
+  Håll överarmarna stilla, andas ut och använd triceps för att lyfta vikterna tills armarna är helt sträckta.
+  Fokusera på att röra underarmarna.
+
+
+  Pausa kort i toppläget, andas in och sänk långsamt hantlarna till startläget. Upprepa angivet antal
+  gånger.
+
+
+  Variationer: Övningen kan också utföras med en arm i taget, ungefär som enarmsrodd. Vid enarmsvarianten
+  kan du använda ett handtag i låg kabeltrissa i stället för en hantel för bättre kontraktion i toppläget.
+  Handflatan ska då vara vänd uppåt, i supinerat grepp, i stället för mot kroppen, i neutralt grepp.'
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: http://www.bodybuilding.com/
+  source_id: '279'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

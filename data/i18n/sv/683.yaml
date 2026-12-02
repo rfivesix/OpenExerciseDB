@@ -1,0 +1,17 @@
+exercise_id: '683'
+language: sv
+status: ai_raw
+translated_from: en
+name: Frivändning
+description: Stå över skivstången med fötterna höftbrett och greppa stången något bredare än axelbrett med krokgrepp. Håll ryggen rak och bröstet upplyft när du inleder draget genom att sträcka knän och höfter mjukt tills stången når knähöjd. Sträck explosivt på höfter, knän och fotleder samtidigt som du rycker upp axlarna och drar stången uppåt nära kroppen. Gå snabbt ned i en grund knäböj och för armbågarna framåt så att du fångar stången över framsidan av axlarna. Res dig sedan upprätt.
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '189'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

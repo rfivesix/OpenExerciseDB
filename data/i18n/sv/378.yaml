@@ -1,0 +1,24 @@
+exercise_id: '378'
+language: sv
+status: ai_raw
+translated_from: en
+name: Benlyft i dipsställning
+description: Placera underarmarna på dynorna i benlyftsmaskinen så att kroppen hänger fritt. Lyft benen
+  snabbt så högt du kan, pausa kort i en sekund i toppläget och sänk dem igen. Se till att kroppen inte
+  gungar under övningen; bara benen ska röra sig.
+search_terms:
+- Benlyft, stående
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '126'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

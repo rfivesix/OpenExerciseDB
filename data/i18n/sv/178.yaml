@@ -1,0 +1,17 @@
+exercise_id: '178'
+language: sv
+status: ai_raw
+translated_from: en
+name: Dead bug
+description: Ligg på rygg med höfter och knän böjda 90 grader och armarna sträckta mot taket. Pressa ländryggen mot golvet. Sänk långsamt ett ben och nudda golvet med hälen medan ländryggen hålls kvar mot golvet. För tillbaka knät till startpositionen och upprepa på andra sidan. För större svårighet kan du sänka motsatt arm och ben samtidigt.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Metin
+  source_id: '544'

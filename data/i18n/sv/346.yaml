@@ -1,0 +1,17 @@
+exercise_id: '346'
+language: sv
+status: ai_raw
+translated_from: en
+name: Landminepress
+description: Håll den fria änden av en skivstång som sitter fast i en landmine med ena handen. Pressa den bort från kroppen utan att föra den mot kroppens mittlinje, och håll kroppen rak och spänd.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Torsten Linnecke
+  source_id: '1066'

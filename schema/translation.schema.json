@@ -67,6 +67,44 @@
       },
       "description": "Synonyms and common misspellings. Indexed for search, never displayed."
     },
+    "provenance": {
+      "type": "object",
+      "description": "Field name -> provenance. Field names are top-level keys in this file.",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source"
+        ],
+        "properties": {
+          "source": {
+            "enum": [
+              "wger",
+              "ai",
+              "human",
+              "derived"
+            ]
+          },
+          "model": {
+            "type": "string"
+          },
+          "at": {
+            "type": "string",
+            "format": "date"
+          },
+          "reviewed_by": {
+            "type": "string"
+          },
+          "reviewed_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
     "upstream": {
       "type": [
         "object",

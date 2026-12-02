@@ -1,0 +1,21 @@
+exercise_id: '1704'
+language: sv
+status: ai_raw
+translated_from: en
+name: L-sit med böjda knän
+description: L-sit med böjda knän är en statisk kroppsviktsövning där du stödjer dig på barr, parallettes
+  eller golvet med raka armar och drar knäna mot bröstet. Höfterna hålls lyfta, ryggraden upprätt och
+  fötterna svävar över marken. Målet är att hålla bålen spänd, axlarna sänkta och armarna helt utsträckta
+  medan du behåller positionen. Den statiska övningen belastar bålen och stabiliserar axlarna och används
+  ofta som ett steg mot en fullständig L-sit.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '2825'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,17 @@
+exercise_id: '265'
+language: sv
+status: ai_raw
+translated_from: en
+name: Höftlyft
+description: Ligg på rygg med böjda höfter och knän och fötterna på golvet. Lyft rumpan från golvet tills kroppen bildar en rak linje från knäna till axlarna. För att göra övningen tyngre kan du lägga en skivstång på höfterna medan du utför rörelsen, eller placera fötterna på en något högre yta, exempelvis ett trappsteg eller en bänk.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: tdprice12
+  source_id: '408'

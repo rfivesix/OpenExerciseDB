@@ -1,0 +1,30 @@
+exercise_id: '1885'
+language: sv
+status: ai_raw
+translated_from: en
+name: YTWL-övning
+description: 'Övningen syftar till bättre axelstabilitet, hållning och kontroll över skulderbladen och
+  används ofta i fysioterapi och uppvärmning. Stå axelbrett och fäll framåt i höfterna med rak rygg, som
+  vid ett marklyft, eller ligg på mage på en lutande bänk. Håll tummarna riktade uppåt hela tiden.
+
+  Y: Sträck armarna framåt och uppåt i 135 graders vinkel från kroppen så att de bildar ett Y. Dra ihop
+  skulderbladen i toppläget.
+
+  T: Sträck armarna rakt åt sidorna, vinkelrätt mot kroppen, till ett T och dra ihop skulderbladen.
+
+  W: Dra armbågarna bakåt, böj dem 90 grader och dra ihop skulderbladen till ett W. Håll handlederna stabila.
+
+  L: Börja med armbågarna böjda 90 grader nära kroppen och rotera underarmarna utåt som en målställning
+  till ett L eller en grind. Rör dig långsamt och kontrollerat, låt tummarna leda och tänk på att röra
+  skulderbladen, inte bara armarna.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: teus_ergaster
+  source_id: '3030'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

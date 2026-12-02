@@ -1,0 +1,17 @@
+exercise_id: '1738'
+language: sv
+status: ai_raw
+translated_from: en
+name: Chins med neutralt grepp eller TRX-rodd
+description: 'Chins: vertikalt drag som fokuserar mer på lats (ryggbredd). TRX-rodd: horisontellt drag som fokuserar mer på romboiderna och trapezius (tjocklek i mitten av ryggen och hållning).'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: 54str
+  source_id: '2868'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

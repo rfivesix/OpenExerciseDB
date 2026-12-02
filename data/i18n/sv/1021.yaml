@@ -1,0 +1,23 @@
+exercise_id: '1021'
+language: sv
+status: ai_raw
+translated_from: en
+name: Tåhävning på höger ben
+description: Stå på golvet eller på kanten av ett trappsteg för större rörelseomfång. Lyft ena foten. Lyft hälen
+  tills du står på tå. Håll eventuellt positionen i tre sekunder. Sänk långsamt foten tills hälen nästan nuddar
+  golvet; dunsa inte ned foten.
+search_terms:
+- Tåhävningar höger ben
+upstream:
+  license: CC-BY-SA-4.0
+  source_id: '1952'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

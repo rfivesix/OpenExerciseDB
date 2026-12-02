@@ -1,0 +1,17 @@
+exercise_id: '294'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hip thrust
+description: Stången ska ligga direkt på övre delen av låren, precis nedanför grenen. Fötterna ska vara rakt under knäna. Pressa höfterna uppåt så att kroppen bildar en rak linje från knäna till axlarna. Använd en dyna för komfort.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Bret Contreras
+  source_id: '854'

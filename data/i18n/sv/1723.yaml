@@ -1,0 +1,17 @@
+exercise_id: '1723'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bakåtspark för säte i maskin
+description: Placera dig i maskinen med överkroppen mot stöddynan. Sätt fotsulan stadigt mot fotplattan med tonvikt på hälen. Pressa genom hälen och skjut plattan bakåt och uppåt tills höften är helt sträckt. Spänn sätet i slutläget och för långsamt tillbaka pedalen med full kontroll. Pressa genom hälen snarare än tårna för att isolera stora sätesmuskeln. Undvik att översträcka ländryggen i toppläget.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: barry
+  source_id: '2849'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

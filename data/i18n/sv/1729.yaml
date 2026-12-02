@@ -1,0 +1,17 @@
+exercise_id: '1729'
+language: sv
+status: ai_raw
+translated_from: en
+name: Utåtrotation i axeln med kabel
+description: Håll armbågen stilla intill sidan och vrid underarmen mjukt utåt. Låt inte handleden eller armbågen glida uppåt, utan håll rörelsen i ett plan.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: barry
+  source_id: '2855'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

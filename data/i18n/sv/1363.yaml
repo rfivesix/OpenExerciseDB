@@ -1,0 +1,31 @@
+exercise_id: '1363'
+language: sv
+status: ai_raw
+translated_from: en
+name: Rullning med skumrulle (Blackroll)
+description: 'Startposition: Placera skumrullen på en träningsmatta och lägg den muskelgrupp du vill behandla,
+  till exempel framsida eller baksida lår, säte, övre rygg eller vader, tvärs över rullen. Stöd kroppsvikten
+  med händer och fötter för att reglera trycket.
+
+
+  Rörelse: Rulla långsamt och medvetet fram och tillbaka över muskeln. När du hittar en öm triggerpunkt,
+  stanna där i 20–30 sekunder och andas djupt tills spänningen släpper.
+
+
+  Obs: Rulla inte direkt över ben, leder eller ländrygg. Håll rörelsen kontrollerad utan att ta fart.'
+search_terms:
+- Blackroll
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Anastasious
+  source_id: '2330'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,29 @@
+exercise_id: '1001'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hög planka
+description: 'Startposition: Placera händerna direkt under axlarna med helt raka armar. Sträck fötterna bakåt och
+  balansera på tårna med kroppen i en rak linje från huvud till hälar.
+
+  Utförande: Håll hela kroppen statiskt spänd: spänn magen och sätet och pressa bort golvet så att övre delen av
+  ryggen hålls bred.
+
+  Tänk på: Låt inte höfterna sjunka mot golvet eller skjutas uppåt. Håll nacken neutral och blicken något framför
+  händerna.'
+search_terms:
+- Hög planka
+- Planka på raka armar
+upstream:
+  license: CC-BY-SA-4.0
+  source_id: '1779'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,19 @@
+exercise_id: '376'
+language: sv
+status: ai_raw
+translated_from: en
+name: Liggande benlyft
+description: Benlyft är en styrkeövning som riktar sig mot iliopsoas, höftböjarna på framsidan. Eftersom
+  magmusklerna arbetar isometriskt för att stabilisera kroppen under rörelsen används benlyft ofta även
+  för att stärka raka bukmuskeln samt de inre och yttre sneda bukmusklerna.
+upstream:
+  license: CC0-1.0
+  license_author: BFad07
+  source_id: '791'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

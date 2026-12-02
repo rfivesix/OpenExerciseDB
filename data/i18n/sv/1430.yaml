@@ -1,0 +1,20 @@
+exercise_id: '1430'
+language: sv
+status: ai_raw
+translated_from: en
+name: Nypgrepp med viktskivor
+description: Nypgrepp med viktskivor tränar greppstyrka och underarmar samt förbättrar grepputhålligheten.
+  Välj en eller två viktskivor, helst med släta kanter, och nyp ihop dem mellan tumme och fingrar. Håll
+  skivorna med armen rakt ned vid sidan eller lätt utsträckt framför dig. Håll så länge du kan med avslappnade
+  axlar och ett stadigt grepp. Övningen kan utföras på tid eller i repetitioner.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2395'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,31 @@
+exercise_id: '980'
+language: sv
+status: ai_raw
+translated_from: en
+name: Commando-chins
+description: 'Startposition: Stå direkt under chinsstången i dess längdriktning. Greppa tätt med händerna förskjutna,
+  en framåtvänd med överhandsgrepp och en bakåtvänd med underhandsgrepp. Häng med raka armar.
+
+  Utförande: Dra dig upp med rak överkropp utan rotation och för huvudet på ena sidan om stången tills axeln nuddar
+  den.
+
+  Återgång: Sänk dig jämnt till fullt häng och dra dig sedan upp med huvudet på andra sidan. Växla sida varje repetition.
+
+  Tänk på: Spänn bålen för att motverka rotation. Byt handposition mellan seten för jämn utveckling.'
+search_terms:
+- Commando-chins
+- Chins med förskjutet grepp
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '1296'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

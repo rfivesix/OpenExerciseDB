@@ -1,0 +1,32 @@
+exercise_id: '1437'
+language: sv
+status: ai_raw
+translated_from: en
+name: Knäböj med stopp på säkerhetspinnar
+description: 'Startposition: Ställ säkerhetspinnarna i ett styrkeställ på önskat djup, exempelvis parallellt
+  eller strax ovanför den svåraste punkten. Lyft ut stången på övre ryggen och inta din vanliga knäböjsposition
+  med spänd bål.
+
+
+  Sänk dig kontrollerat tills stången vilar lätt på pinnarna. Pausa helt i en till två sekunder med bibehållen
+  spänning i bål och ben och pressa kraftfullt genom mellanfot och häl upp till stående.
+
+
+  Sjunk inte ihop och släpp inte bålspänningen när stången vilar på pinnarna. Knäböj från stillastående
+  bygger stor startstyrka och stabilitet ur bottenläget.'
+search_terms:
+- Knäböj med stopp på pinnar
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: M9
+  source_id: '2401'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

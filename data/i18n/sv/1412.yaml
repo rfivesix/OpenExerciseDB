@@ -1,0 +1,25 @@
+exercise_id: '1412'
+language: sv
+status: ai_raw
+translated_from: en
+name: Cykelcrunch
+description: Cykelcrunch är en bålövning på golvet. Ligg på rygg med händerna bakom huvudet och benen
+  utsträckta. Lyft axlarna från golvet, för ena knät mot bröstet och vrid överkroppen så att motsatt armbåge
+  möter knät. Växla sida i en trampande rörelse och håll rörelserna kontrollerade och bålen spänd hela
+  tiden.
+search_terms:
+- Cykelcrunches
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2378'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

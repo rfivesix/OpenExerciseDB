@@ -1,0 +1,20 @@
+exercise_id: '1415'
+language: sv
+status: ai_raw
+translated_from: en
+name: Crunch med hantel
+description: Crunch med hantel är en belastad variant av vanliga crunches avsedd att träna magmusklerna
+  mer intensivt. Ligg på rygg med böjda knän och fötterna platt på golvet. Håll en hantel med båda händerna
+  nära bröstet eller ovanför huvudet. Lyft axlarna och övre ryggen från golvet i en crunch och spänn bålen.
+  Sänk dig långsamt till startpositionen. Håll rörelsen kontrollerad för att undvika belastningsbesvär.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2385'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

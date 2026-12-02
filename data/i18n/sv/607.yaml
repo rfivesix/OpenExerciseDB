@@ -1,0 +1,25 @@
+exercise_id: '607'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sprintersitup
+description: Ligg på rygg med raka ben och armarna längs sidorna, med armbågarna böjda i 90 grader. När
+  du sätter dig upp vrider du överkroppen åt höger och för vänster knä mot höger armbåge samtidigt som
+  du svingar vänster arm bakåt. Sänk kroppen till startläget och upprepa åt höger. Det är en repetition.
+search_terms:
+- Splintersitup
+- Sprintercrunch
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: djblitzd
+  source_id: '170'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,24 @@
+exercise_id: '1203'
+language: sv
+status: ai_raw
+translated_from: en
+name: Tåhävning på vänster ben
+description: Stå på golvet eller på kanten av ett trappsteg för större rörelseomfång. Lyft ena foten. Höj hälen
+  tills du står på tå. Håll eventuellt positionen i tre sekunder. Sänk foten långsamt tills hälen nästan vidrör
+  golvet – slå inte ned foten!
+search_terms:
+- Tåhävning vänster ben
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: wakanda90
+  source_id: '2162'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

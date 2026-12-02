@@ -1,0 +1,20 @@
+exercise_id: '1900'
+language: sv
+status: ai_raw
+translated_from: en
+name: Tricepspress med rep i kabel
+description: Stå vänd mot kabeln med fötterna axelbrett isär och luta dig lätt framåt. Håll repet med
+  handflatorna mot varandra och armbågarna tätt intill revbenen. Pressa repet nedåt tills armarna är helt
+  raka och dra isär repändarna längst ned. Håll överarmarna stilla och återgå långsamt och kontrollerat
+  till startläget.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: nishant0712
+  source_id: '3047'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

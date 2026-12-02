@@ -1,0 +1,23 @@
+exercise_id: '135'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bröstflyes i pec deck
+description: Sitt i butterflymaskinen med fötterna stadigt i golvet och överarmarna parallella med golvet. Pressa ihop armarna tills handtagen nästan möts, men inte riktigt. Återgå långsamt. Håll vikterna lyfta hela tiden.
+search_terms:
+- Butterfly
+- Flyes i maskin
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '98'

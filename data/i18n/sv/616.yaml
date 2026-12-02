@@ -1,0 +1,26 @@
+exercise_id: '616'
+language: sv
+status: ai_raw
+translated_from: en
+name: Squat thrust
+description: 'Burpee, eller squat thrust, är en helkroppsövning som används i styrke- och konditionsträning.
+  Grundrörelsen utförs i fyra steg och kallas en fyrtaktsburpee: Börja stående. Gå ned i knäböj med händerna
+  på golvet (ett). Sparka fötterna bakåt till plankposition med raka armar (två). För genast tillbaka
+  fötterna till knäböjspositionen (tre). Res dig upp från knäböjen (fyra).'
+search_terms:
+- Burpee utan armhävning
+- Fyrtaktsburpee
+upstream:
+  license: CC0-1.0
+  license_author: BFad07
+  source_id: '795'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

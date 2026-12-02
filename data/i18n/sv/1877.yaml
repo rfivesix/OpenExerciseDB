@@ -1,0 +1,18 @@
+exercise_id: '1877'
+language: sv
+status: ai_raw
+translated_from: en
+name: Skulderbladstillbakadragning med gummiband
+description: Fäst ena änden av ett gummiband i en vägg, stolpe eller liknande i axelhöjd. För in armen
+  i öglan vid triceps. Kliv bakåt tills bandet är sträckt. Dra armbågen och axeln bakåt mot bandets motstånd.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hurr99
+  source_id: '3019'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

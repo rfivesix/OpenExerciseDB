@@ -1,0 +1,29 @@
+exercise_id: '1933'
+language: sv
+status: ai_raw
+translated_from: en
+name: Omvänd crunch
+description: Ligg på rygg på en matta med armarna vid höfterna som stöd. Lyft benen med höfter och knän
+  böjda ungefär 90 grader. Spänn magen och rulla upp bäckenet från golvet så att knäna förs mot bröstet
+  i en mjuk, kontrollerad rörelse. Pausa kort i toppläget. Rulla långsamt ned ryggraden och sänk bäckenet
+  kontrollerat utan att fötterna nuddar golvet. Inled genom att rulla bäckenet i stället för att sparka
+  med benen eller trycka hårt med armarna.
+search_terms:
+- Magcrunch
+- Omvänd crunch
+- Omvänd magcrunch
+- Crunch med bäckentippning
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: amaesc
+  source_id: '3082'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

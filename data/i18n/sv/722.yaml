@@ -1,0 +1,22 @@
+exercise_id: '722'
+language: sv
+status: ai_raw
+translated_from: en
+name: Step-up med vikt
+description: Lägg en skivstång över övre delen av ryggen eller håll en hantel i varje hand och stå upprätt framför en stadig låda eller bänk. Sätt ena foten stadigt på upphöjningen med hela foten understödd. Pressa genom främre hälen, sträck höft och knä och kliv upp tills du står upprätt. Kliv ned kontrollerat med spänning under hela den nedåtgående fasen innan du upprepar eller byter ben.
+search_terms:
+- Uppsteg med vikt
+upstream:
+  license: CC0-1.0
+  license_author: jigglychipmunk
+  source_id: '321'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

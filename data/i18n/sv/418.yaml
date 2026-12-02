@@ -1,0 +1,24 @@
+exercise_id: '418'
+language: sv
+status: ai_raw
+translated_from: en
+name: Militärpress med EZ-stång
+description: Stå upprätt och håll en EZ-stång i axelhöjd framför övre delen av bröstet med överhandsgrepp.
+  Spänn bålen och pressa stången lodrätt över huvudet tills armarna är helt utsträckta. Sänk stången mjukt
+  och kontrollerat tillbaka till övre delen av bröstet och upprepa.
+search_terms:
+- Militärpress med EZ-stång
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: mbozi1
+  source_id: '256'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

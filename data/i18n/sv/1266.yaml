@@ -1,0 +1,22 @@
+exercise_id: '1266'
+language: sv
+status: ai_raw
+translated_from: en
+name: TRX-tricepsextension
+description: Fäst TRX eller en annan suspensionstränare ovanför huvudet så att handtagen hänger i brösthöjd eller
+  något lägre. Prova vilken höjd som ger bäst startposition. Stå framför handtagen och greppa dem med handflatorna
+  nedåt. Spänn mage och säte, andas in och luta dig framåt medan du lyfter hälarna från golvet. Håll armbågarna
+  raka. Andas in igen och sänk dig långsamt genom att böja armbågarna. Sänk tills armbågarna bildar 90 graders vinkel
+  och handlederna är ovanför armbågarna. Håll ett ögonblick. Sträck armarna med hjälp av triceps och återgå till
+  startpositionen medan du andas ut.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cynomops
+  source_id: '2221'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

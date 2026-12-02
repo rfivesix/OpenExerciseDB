@@ -1,0 +1,17 @@
+exercise_id: '711'
+language: sv
+status: ai_raw
+translated_from: en
+name: Handstående mot vägg
+description: Sparka upp eller gå med fötterna upp mot en stadig vägg till handstående, med händerna axelbrett på golvet. Håll armarna raka och pressa aktivt golvet ifrån dig genom axlarna, med spänd bål och säte. Håll kroppen rak och stadig utan att svanka för mycket och andas jämnt under den statiska positionen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Nash
+  source_id: '359'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

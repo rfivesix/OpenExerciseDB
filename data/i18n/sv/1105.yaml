@@ -1,0 +1,21 @@
+exercise_id: '1105'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sittande knäindrag
+description: Sitt på golvet eller en matta med händerna som stöd något bakom höfterna. Luta bålen lätt
+  bakåt och lyft fötterna med lätt böjda knän. Sträck benen framåt medan du lutar dig något längre bakåt
+  och håller fötterna ovanför golvet. Böj höfter och knän och dra knäna mot bröstet samtidigt som du för
+  bålen något framåt för att spänna magen. Pausa kort i toppläget med fokus på raka magmuskeln och höftböjarna.
+  Sträck långsamt ut benen igen utan att sätta ned fötterna och upprepa i jämn rytm.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: utkb
+  source_id: '2070'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

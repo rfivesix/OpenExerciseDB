@@ -1,0 +1,17 @@
+exercise_id: '915'
+language: sv
+status: ai_raw
+translated_from: en
+name: Busschauffören
+description: Sitt upprätt på en bänk eller på golvet och håll en viktskiva med båda händerna i positionerna klockan nio och tre. Sträck armarna framåt med lätt böjda armbågar och håll skivan strax under ögonhöjd. Vrid skivan mjukt från sida till sida i en kontrollerad rattrörelse, så att först ena och sedan andra handen kommer överst. Håll armarna upplyfta i axelhöjd och bålen spänd under hela setet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: novadani
+  source_id: '1194'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

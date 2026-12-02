@@ -1,0 +1,28 @@
+exercise_id: '1969'
+language: sv
+status: ai_raw
+translated_from: en
+name: Enarms tricepspress i kabel
+description: 'Enarms tricepspress i kabel är en ensidig isolationsövning för triceps. Genom att arbeta
+  med en arm åt gången hjälper den till att korrigera styrkeskillnader mellan sidorna och aktiverar samtidigt
+  bålen för stabilitet.
+
+
+  Startposition: Stå vänd mot kabelmaskinen med fötterna axelbrett. Fäst ett enhandshandtag i den höga
+  trissan. Greppa handtaget med överhandsgrepp, armbågen böjd cirka 90 grader och nära kroppen. Spänn
+  bålen och håll ryggen rak.
+
+
+  Utförande: Pressa handtaget kontrollerat nedåt genom att sträcka armbågen tills armen är helt utsträckt.
+  Håll spänningen i en sekund i bottenläget och återgå sedan långsamt till startpositionen.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: evtimovgeorg
+  source_id: '3124'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

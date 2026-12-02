@@ -1,0 +1,17 @@
+exercise_id: '202'
+language: sv
+status: ai_raw
+translated_from: en
+name: Koncentrationscurl med hantel
+description: Sitt på en bänk. Ta tag i hanteln mellan fötterna. Placera överarmens baksida mot insidan av låret. Luta dig mot benet så att armbågen höjs något.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: http://www.exrx.net/WeightExercises/Brachialis/DBC
+  source_id: '275'

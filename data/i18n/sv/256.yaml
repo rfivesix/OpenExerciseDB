@@ -1,0 +1,29 @@
+exercise_id: '256'
+language: sv
+status: ai_raw
+translated_from: en
+name: Frontlyft
+description: 'Stå med fötterna axelbrett isär och håll vikter eller motståndshandtag vid sidorna med pronerat grepp (överhandsgrepp).
+
+  Lyft armarna framför kroppen till ögonhöjd med endast en lätt böjning i armbågarna. Detta isolerar främre deltoideus (axelns framsida), som används för att lyfta vikten.
+
+  Håll kroppen stilla så att främre deltoideus används fullt ut. Om vikten inte kan lyftas med stilla kropp är den för tung och bör minskas. Håll armbågarna lätt böjda; låsta armbågar belastar lederna och kan orsaka skada.
+
+  Ett neutralt grepp, likt det vid hammercurl, kan också användas. I denna variant lyfts vikten åter till ögonhöjd men i 45 graders vinkel ut från kroppens framsida. Detta kan vara fördelaktigt för personer med axelskador, särskilt i rotatorkuffen.'
+search_terms:
+- Frontlyft med hantlar
+- Hantelfrontlyft
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: Manu, wikipedia
+  source_id: '233'

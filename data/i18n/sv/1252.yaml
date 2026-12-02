@@ -1,0 +1,20 @@
+exercise_id: '1252'
+language: sv
+status: ai_raw
+translated_from: en
+name: Front lever-pull-up
+description: Inta en horisontell front lever-position, antingen med raka eller indragna ben, hängande under chinsstången
+  med raka armar. Dra bröstet mot stången genom att föra armbågarna nedåt och bakåt. Spänn bål och lats ordentligt
+  för att hålla kroppen helt horisontell under hela draget. Sänk dig kontrollerat tillbaka till startpositionen
+  i front lever.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: clafal
+  source_id: '2211'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

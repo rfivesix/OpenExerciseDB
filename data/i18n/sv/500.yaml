@@ -1,0 +1,20 @@
+exercise_id: '500'
+language: sv
+status: ai_raw
+translated_from: en
+name: Omvänd planka
+description: Sitt på golvet med benen rakt utsträckta framför dig. Placera händerna på golvet bakom höfterna
+  med fingrarna riktade framåt mot tårna. Pressa ned handflator och hälar för att lyfta höfterna från
+  golvet tills kroppen bildar en rak linje från huvud till hälar. Spänn sätesmusklerna, baksida lår och
+  övre ryggen medan du håller bröstet upplyft och höfterna högt. Håll positionen statiskt.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: spacetowaste
+  source_id: '409'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

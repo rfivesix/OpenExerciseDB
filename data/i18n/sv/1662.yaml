@@ -1,0 +1,18 @@
+exercise_id: '1662'
+language: sv
+status: ai_raw
+translated_from: en
+name: Tricepssträckning i kabelmaskin med inåtrotation
+description: En enarmsövning där kabeln hålls vid motsatt axel med böjd armbåge. Vrid dig mot kabeln och
+  sträck sedan armbågen över kroppen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Shiladree
+  source_id: '2783'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

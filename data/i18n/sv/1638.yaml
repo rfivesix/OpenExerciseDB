@@ -1,0 +1,19 @@
+exercise_id: '1638'
+language: sv
+status: ai_raw
+translated_from: en
+name: Frivändning och press med skivstång
+description: Lyft en skivstång från golvet till axlarna och pressa den sedan över huvudet. Det är en flerledsrörelse
+  som tränar flera muskelgrupper, bland annat ben, rygg, axlar och armar. Den används ofta inom styrke-
+  och konditionsträning för att förbättra allmän explosivitet och atletisk förmåga.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Rottekongen
+  source_id: '2744'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

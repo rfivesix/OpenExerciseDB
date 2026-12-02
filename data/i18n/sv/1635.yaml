@@ -1,0 +1,18 @@
+exercise_id: '1635'
+language: sv
+status: ai_raw
+translated_from: en
+name: Modifierat latsdrag
+description: Placera en lutande bänk framför latsdragsmaskinen och utför latsdrag med smalt grepp och
+  fokus på lats.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Rottekongen
+  source_id: '2741'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

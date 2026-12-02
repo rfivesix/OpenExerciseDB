@@ -1,0 +1,17 @@
+exercise_id: '283'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hängande benlyft
+description: Häng i en chinsstång med överhandsgrepp och raka armar. Håll bålen spänd och lyft benen tills de är parallella med golvet eller högre, med raka eller lätt böjda knän. Sänk dem sedan långsamt och kontrollerat.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: robhoyt
+  source_id: '166'

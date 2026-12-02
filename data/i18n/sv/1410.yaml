@@ -1,0 +1,26 @@
+exercise_id: '1410'
+language: sv
+status: ai_raw
+translated_from: en
+name: Planka med växelvisa benlyft
+description: 'Startposition: Stå i underarmsplanka med armbågarna rakt under axlarna, underarmarna mot
+  golvet och kroppen i en stabil, rak linje från huvud till hälar.
+
+
+  Utförande: Håll benet rakt, spänn sätet och lyft kontrollerat ena foten några centimeter från golvet.
+  Håll kort i toppläget utan att förskjuta vikten alltför mycket och sänk sedan foten. Upprepa med andra
+  benet och växla sida.
+
+
+  Låt inte höfterna rotera, skjutas upp eller sjunka mot golvet. Håll bålen spänd hela tiden.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2374'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

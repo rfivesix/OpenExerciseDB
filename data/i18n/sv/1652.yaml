@@ -1,0 +1,18 @@
+exercise_id: '1652'
+language: sv
+status: ai_raw
+translated_from: en
+name: Rumänskt marklyft med hantlar
+description: Håll en hantel i varje hand och fäll framåt i höfterna med rak rygg. Återgå sedan till stående.
+  Övningen tränar främst baksida lår och säte.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: AlucardEvil40
+  source_id: '2770'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

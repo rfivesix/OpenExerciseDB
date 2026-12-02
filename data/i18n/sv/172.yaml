@@ -1,0 +1,17 @@
+exercise_id: '172'
+language: sv
+status: ai_raw
+translated_from: en
+name: Crunch i maskin
+description: Rörelsen liknar vanliga crunches men med extra vikt från maskinen. Sitt i maskinen med båda fötterna stadigt på golvet. Greppa vikterna, kablarna eller motsvarande och rulla framåt; helst ska ryggen lämna stödet kota för kota. Återgå långsamt till startpositionen.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '94'

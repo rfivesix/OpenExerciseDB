@@ -1,0 +1,23 @@
+exercise_id: '310'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hantelrodd på lutande bänk
+description: 'Luta dig mot en lutande bänk med neutralt grepp.
+
+  Ta en hantel i varje hand med neutralt grepp och börja med raka armar. Detta är startpositionen.
+
+  Dra ihop skulderbladen och böj armbågarna för att ro hantlarna mot sidorna.
+
+  Pausa i toppläget och återgå sedan till startpositionen.'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cal.zabel
+  source_id: '340'

@@ -1,0 +1,17 @@
+exercise_id: '137'
+language: sv
+status: ai_raw
+translated_from: en
+name: Butterfly med smalt grepp
+description: Rörelsen är densamma som vid vanlig butterfly, men med smalt grepp. Sitt i maskinen med fötterna stadigt i golvet och överarmarna parallella med golvet. Pressa ihop armarna tills handtagen nästan möts, men inte riktigt. Återgå långsamt. Håll vikterna lyfta hela tiden.
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '99'

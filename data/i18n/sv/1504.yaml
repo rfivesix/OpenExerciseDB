@@ -1,0 +1,17 @@
+exercise_id: '1504'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bradfordpress med hantlar
+description: Börja med hantlarna framför dig som vid en axelpress. Pressa dem över huvudet, för dem bakåt mot axlarnas baksida och ned, och pressa dem sedan framåt igen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: JohnPreston
+  source_id: '2466'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,21 @@
+exercise_id: '1702'
+language: sv
+status: ai_raw
+translated_from: en
+name: Latsdrag med brett grepp
+description: Latsdrag är en dragövning som främst tränar latissimus dorsi, ofta kallad lats, i ryggen.
+  Sitt i en maskin avsedd för övningen och dra en kabelstång eller ett handtag ned mot bröstet. Latsdrag
+  utförs vanligtvis med brett grepp men kan också göras med smalt grepp eller underhandsgrepp för att
+  träna olika muskelgrupper i rygg och armar. Övningen är populär för att bygga styrka i överkroppen och
+  förbättra hållningen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Mariano_O
+  source_id: '2821'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,23 @@
+exercise_id: '1966'
+language: sv
+status: ai_raw
+translated_from: en
+name: Bröstryggsrotation i halvknästående
+description: 'Börja i halvknästående med benet bort från väggen stabiliserat mot väggen med en boll.
+
+
+  Håll båda händerna rakt framför dig och rotera upp ena armen för att försöka nå väggen bakom dig.
+
+
+  Andas ut under rotationen och in när du återgår till neutralläget. Upprepa.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: amwang4
+  source_id: '3121'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

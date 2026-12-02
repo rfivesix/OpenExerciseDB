@@ -1,0 +1,25 @@
+exercise_id: '1882'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sidolyft i kabel från midjehöjd
+description: Stå bredvid en kabelmaskin med trissan i midjehöjd. Greppa handtaget på motsatt sida med
+  handen längst från trissan och håll handflatan inåt. Spänn bålen, lyft bröstet och slappna av i axlarna.
+  Håll armbågen lätt böjd och lyft armen åt sidan tills armbågen når axelhöjd, med handleden i linje med
+  armbågen. Pausa kort och sänk sedan handtaget kontrollerat till sidan. Upprepa önskat antal gånger.
+search_terms:
+- Sidolyft i hög kabel
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Deflation
+  source_id: '3026'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

@@ -1,0 +1,25 @@
+exercise_id: '377'
+language: sv
+status: ai_raw
+translated_from: en
+name: Liggande benlyft
+description: Ligg på en bänk och håll i ryggstödet med händerna för att ligga stadigt. Håll benen raka
+  och lyft dem tills de bildar en vinkel på cirka 45 grader. Pausa kort i en sekund och sänk dem långsamt
+  till startpositionen. För att öka intensiteten kan du göra en längre paus på sju sekunder var femte
+  repetition.
+search_terms:
+- Benlyft, liggande
+upstream:
+  license: CC-BY-SA-3.0
+  license_author: wger.de
+  source_id: '125'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
+  search_terms:
+    source: ai
+    model: GPT-6

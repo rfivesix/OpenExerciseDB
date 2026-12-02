@@ -1,0 +1,27 @@
+exercise_id: '454'
+language: sv
+status: ai_raw
+translated_from: en
+name: Pikearmhävning
+description: 'Startposition: Ställ dig i nedåtgående hund eller pikposition med händerna axelbrett isär,
+  höfterna högt och kroppen som ett uppochnedvänt V.
+
+  Utförande:
+
+  1. Böj armbågarna och sänk hjässan framåt mot golvet mellan eller något framför händerna.
+
+  2. Pressa stadigt genom handflatorna tillbaka till startpositionen.
+
+  3. Håll bålen spänd och benen så raka som möjligt under hela rörelsen. Fötterna kan placeras på en bänk
+  eller låda för att öka svårigheten.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Nash
+  source_id: '361'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

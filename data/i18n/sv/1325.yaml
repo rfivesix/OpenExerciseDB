@@ -1,0 +1,21 @@
+exercise_id: '1325'
+language: sv
+status: ai_raw
+translated_from: en
+name: Sidledsfrånskjut
+description: 'Startposition: Stå i en balanserad atletisk position med lätt böjda knän och spänd bål.
+
+
+  Utförande: Skjut explosivt ifrån åt sidan med stödbenet. Landa mjukt på det andra benet och fånga upp
+  stöten genom knä och höft. Återfå balansen kort och skjut sedan tillbaka åt andra sidan.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: cleen
+  source_id: '2298'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

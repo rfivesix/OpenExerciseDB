@@ -1,0 +1,20 @@
+exercise_id: '490'
+language: sv
+status: ai_raw
+translated_from: en
+name: Renegade row
+description: Ställ dig i hög planka eller armhävningsposition med händerna runt ett par sexkantiga hantlar
+  som ligger på golvet. Placera fötterna något bredare än axelbrett för stabilitet. Gör en armhävning
+  och ro sedan upp den ena hanteln genom att föra armbågen mot bröstkorgen medan höfterna hålls raka.
+  Sänk hanteln kontrollerat, gör ytterligare en armhävning och ro med motsatt arm för att avsluta en repetition.
+upstream:
+  license: CC0-1.0
+  license_author: fletchgraham
+  source_id: '670'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

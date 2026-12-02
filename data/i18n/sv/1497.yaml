@@ -1,0 +1,17 @@
+exercise_id: '1497'
+language: sv
+status: ai_raw
+translated_from: en
+name: Hantelpress med underhandsgrepp
+description: Håll hantlarna med underhandsgrepp och utför en vanlig bänkpressrörelse med armbågarna nära bröstet.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: JohnPreston
+  source_id: '2459'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

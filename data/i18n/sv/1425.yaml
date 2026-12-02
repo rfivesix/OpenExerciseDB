@@ -1,0 +1,20 @@
+exercise_id: '1425'
+language: sv
+status: ai_raw
+translated_from: en
+name: Tådopp
+description: Tådopp är en bålövning som utförs liggande på rygg. Ligg med armarna längs sidorna och benen
+  lyfta i bordsposition med knäna böjda i 90 grader. Sänk långsamt ena foten tills den lätt nuddar golvet,
+  håll bålen spänd och ländryggen mot golvet. Återgå till startpositionen och växla ben. Övningen stärker
+  bålen samtidigt som belastningen på ländryggen minimeras.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: hpmbala
+  source_id: '2389'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

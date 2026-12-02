@@ -1,0 +1,17 @@
+exercise_id: '1726'
+language: sv
+status: ai_raw
+translated_from: en
+name: Kabeldrag nedåt med raka armar
+description: Håll armarna raka men inte låsta och dra med latsmusklerna, inte axlarna. Låt inte axlarna höjas under rörelsen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: barry
+  source_id: '2852'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

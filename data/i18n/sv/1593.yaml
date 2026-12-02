@@ -1,0 +1,21 @@
+exercise_id: '1593'
+language: sv
+status: ai_raw
+translated_from: en
+name: Split squat i smithmaskin
+description: Split squat i smithmaskin är en styrkeövning i smithmaskin som är idealisk för att träna
+  ben och säte. Placera ena foten framför och den andra bakom dig och sänk kroppen tills det främre låret
+  är parallellt med golvet medan stången glider lodrätt i maskinen. Övningen hjälper till att förbättra
+  stabiliteten, korrigera muskelobalanser och minska belastningen på ryggen samt ger en säker miljö för
+  styrketräning.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: workout
+  source_id: '2542'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

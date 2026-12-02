@@ -1,0 +1,29 @@
+exercise_id: '1606'
+language: sv
+status: ai_raw
+translated_from: en
+name: Armlyft T/Y/I
+description: 'Stå upprätt med fötterna höftbrett isär, spänd bål och armarna avslappnade vid sidorna.
+  Utför tre olika armlyft för axlar och övre rygg.
+
+
+  T-lyft: Lyft armarna rakt åt sidorna tills de är parallella med golvet och bildar ett T.
+
+  Y-lyft: Lyft armarna uppåt i cirka 45 graders vinkel från kroppen så att de bildar ett Y.
+
+  I-lyft: Lyft armarna tätt ihop rakt över huvudet så att de bildar ett I.
+
+
+  Håll ryggen neutral, undvik att svanka och rör dig långsamt och kontrollerat. Fokusera på att dra ihop
+  skulderbladen och hålla axlarna nedåt, bort från öronen.'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: WiNNiE
+  source_id: '2580'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

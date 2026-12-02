@@ -1,0 +1,17 @@
+exercise_id: '1727'
+language: sv
+status: ai_raw
+translated_from: en
+name: Stående sidodrag nedåt med rak arm i kabel
+description: Håll bålen stilla och dra handtaget ned längs sidan med den yttre delen av latsmuskeln. Vrid inte kroppen eller bålen för att hjälpa rörelsen.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: barry
+  source_id: '2853'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6

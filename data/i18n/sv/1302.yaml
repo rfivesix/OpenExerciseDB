@@ -1,0 +1,19 @@
+exercise_id: '1302'
+language: sv
+status: ai_raw
+translated_from: en
+name: JM-press
+description: Vid JM-press hålls axlarna stilla medan vikten flyttas genom att armbågarna böjs och sträcks
+  med hjälp av triceps. Därmed får du fördelarna av effektiva tricepsövningar utan att överbelasta den
+  känsliga axelleden.
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: Epiphany8424
+  source_id: '2265'
+provenance:
+  name:
+    source: ai
+    model: GPT-6
+  description:
+    source: ai
+    model: GPT-6
