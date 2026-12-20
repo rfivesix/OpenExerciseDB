@@ -1,0 +1,64 @@
+exercise_id: x-053b2356c0f4
+language: fr
+status: ai_authored
+translated_from: en
+name: Sprints en course à pied
+description: |-
+  Des intervalles courts à haute intensité courus à vitesse maximale ou quasi maximale sur des distances mesurées pour développer la puissance anaérobie, la vitesse de pointe et l'économie de course.
+instructions:
+  - |-
+    Échauffez-vous minutieusement avec un footing léger, des balanciers de jambes dynamiques, des montées de genoux et deux ou trois accélérations progressives.
+  - |-
+    Placez-vous sur la ligne de départ d'une piste plate, d'un terrain synthétique ou d'une ligne droite sûre pour une distance cible de 40 à 400 mètres.
+  - |-
+    Accélérez avec fluidité le buste légèrement penché vers l'avant, en poussant les genoux vers l'avant et en actionnant les bras de la joue à la hanche.
+  - |-
+    Passez à une posture verticale à vitesse maximale en posant l'appui sous votre centre de gravité et en griffant puissamment le sol.
+  - |-
+    Ralentissez progressivement sur plusieurs foulées après la ligne au lieu de vous arrêter net, puis récupérez complètement avant l'effort suivant.
+cues:
+  - Gardez le visage, la nuque et les épaules relâchés même à effort maximal.
+  - |-
+    Tirez les coudes droit vers l'arrière et faites aller les mains de la hanche à la joue.
+  - Posez le pied sous les hanches avec une cheville tonique et réactive.
+common_mistakes:
+  - |-
+    Partir à pleine vitesse sans échauffement progressif, augmentant le risque de lésion des ischio-jambiers.
+  - |-
+    Allonger excessivement la foulée en posant le pied loin devant le centre de gravité.
+  - S'arrêter brutalement sur la ligne d'arrivée au lieu de décélérer en sécurité.
+search_terms:
+  - sprints
+  - fractionné vitesse
+  - sprint piste
+  - sprint court
+  - accélérations course
+  - travail de vitesse
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

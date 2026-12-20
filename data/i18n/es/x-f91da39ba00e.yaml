@@ -1,0 +1,61 @@
+exercise_id: x-f91da39ba00e
+language: es
+status: ai_authored
+translated_from: en
+name: Burpees con salto de longitud
+description: |-
+  Exigente ejercicio de potencia y acondicionamiento que combina un burpee completo pecho al suelo con un salto horizontal a dos pies. Suele realizarse a lo largo de una distancia medida y desafía explosividad de piernas, resistencia de empuje y capacidad cardiovascular.
+instructions:
+  - |-
+    Sitúate en la línea de salida de un carril plano y despejado con amplio espacio por delante.
+  - |-
+    Apoya las manos en el suelo, camina o salta atrás a plancha y baja el pecho y los muslos completamente hasta tocar el suelo.
+  - |-
+    Empuja hacia arriba con limpieza y lleva los pies hacia las manos con el peso equilibrado sobre el mediopié.
+  - |-
+    Carga ligeramente las caderas, balancea los brazos hacia delante y salta en horizontal con dos pies de forma controlada.
+  - |-
+    Aterriza suave con ambos pies y rodillas siguiendo las puntas, apoyando enseguida las manos delante para el siguiente burpee hasta cubrir la distancia objetivo.
+cues:
+  - |-
+    Encuentra una longitud de salto repetible y sostenible para mantener en todo el recorrido.
+  - |-
+    Aterriza suave con rodillas flexionadas para cuidar las articulaciones y enlazar rápido la siguiente repetición.
+  - Respira con ritmo al bajar al suelo para no agotarte antes de tiempo.
+common_mistakes:
+  - Saltar al máximo en las primeras repeticiones y fundirse a mitad de pista.
+  - Aterrizar duro con las piernas rígidas golpeando el suelo con los talones.
+  - Dejar caer las caderas arqueando la zona lumbar al empujar desde el suelo.
+search_terms:
+  - burpee broad jump
+  - burpees con salto hacia delante
+  - burpees salto horizontal
+  - burpees HYROX
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

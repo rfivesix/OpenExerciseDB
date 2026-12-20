@@ -1,0 +1,54 @@
+exercise_id: x-32913e0b8750
+language: ja
+status: ai_authored
+translated_from: en
+name: リング・プッシュアップ
+description: |-
+  体操用の吊り輪（リング）に手を置いて行う高強度の水平プッシュアップ。不安定なストラップが肩甲帯と体幹の持続的な安定を求めるとともに、ボトムでの深い胸のストレッチとトップでのリングターンアウト（外旋）による自然な収縮が得られる。
+instructions:
+  - 吊り輪を床の少し上に調整する（難易度を下げたい場合は高めに設定する）。リングをしっかり握り、足を後ろへ引いて真っ直ぐなホローボディ・プランク姿勢を取る。
+  - 手首を肩の真下に置き、お尻と腹筋をしっかり締めて頭からかかとまで一直線を作る。
+  - 肘を胴体から約30〜45度に保ちながら、胸に強くコントロールされたストレッチを感じるまでリングの間へ滑らかに体を下ろす。
+  - 肩や前腕に対してリングを安定させたまま、手のひらで押し返して体を上げる。
+  - 肘が完全に伸び切った位置で背中上部を軽く外転させ、ピーク収縮を高めるために任意でリングをわずかに外へ回旋（親指を外向きに）させる。
+cues:
+  - 腰が落ちないようお尻を締め、肋骨を引き下げておく。
+  - 疲労してきてもリングが外に広がらないよう、体の近くに保つ。
+  - 肩を耳から離したまま、リングの高さより下までしっかり下ろす。
+common_mistakes:
+  - 腰が反って骨盤が床の方へ落ちてしまう。
+  - 肘を90度まで大きく開いてしまい、ストラップが腕に不自然に擦れる。
+  - 深さが浅くなったり、トップのロックアウトで内側へ寄せる緊張が抜けたりする。
+search_terms:
+  - 吊り輪 プッシュアップ
+  - リング 腕立て伏せ
+  - サスペンション プッシュアップ
+  - RTO プッシュアップ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

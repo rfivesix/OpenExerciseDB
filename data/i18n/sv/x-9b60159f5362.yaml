@@ -1,0 +1,63 @@
+exercise_id: x-9b60159f5362
+language: sv
+status: ai_authored
+translated_from: en
+name: Sidohopp på låda
+description: |-
+  Ett plyometriskt hopp från sidan upp på en stadig plyolåda med jämfota frånskjut och landning. Övningen bygger explosiv sidostyrka, höftstabilitet och atletisk landningsteknik.
+instructions:
+  - |-
+    Ställ dig med sidan mot en stabil plyolåda på bekvämt avstånd med fötterna ungefär höftbrett isär.
+  - |-
+    Fäll lätt ner i en kvarts knäböj medan du drar armarna bakåt för att ladda höfter och ben.
+  - |-
+    Svinga armarna uppåt och hoppa explosivt upp och åt sidan upp på mitten av lådan.
+  - |-
+    Landa mjukt med båda fötterna helt och stadigt ovanpå lådan och böj höfter och knän för att absorbera kraften.
+  - |-
+    Res dig rak kort för att avsluta repetitionen, kliv sedan säkert ner en fot i taget och jämna ut repetitionerna på båda sidor.
+cues:
+  - Sikta på en tyst landning med hela foten mitt på lådan.
+  - Håll båda fötterna raka och parallella i både frånskjut och landning.
+  - Kliv alltid ner i stället för att studsa bakåt åt sidan.
+  - Träna lika många repetitioner åt både vänster och höger.
+common_mistakes:
+  - Att välja en för hög låda och landa i en alltför djup, ihopsjunken knäböj.
+  - Att slå i lådans kant genom att hoppa för långt ifrån eller skynda.
+  - Att låta knäna slå ihop i frånskjutet eller landningen.
+  - Att hoppa rakt ner åt sidan när du är trött, vilket ökar risken för stukning.
+search_terms:
+  - sidohopp på låda
+  - lateral box jump
+  - box jump från sidan
+  - plyohopp sida
+  - hopp upp på låda sida
+  - sidohopp box
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

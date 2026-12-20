@@ -1,0 +1,59 @@
+exercise_id: x-569263915c94
+language: it
+status: ai_authored
+translated_from: en
+name: Rematore a Busto Flesso con Elastico
+description: |-
+  Un rematore bilaterale in hip hinge eseguito in piedi su una banda elastica, offrendo tensione elastica progressiva che raggiunge il picco in massima retrazione scapolare.
+instructions:
+  - |-
+    Posiziona il centro di una banda elastica piatto sotto entrambi i piedi alla larghezza delle spalle e afferra saldamente estremità o maniglie.
+  - |-
+    Regola la lunghezza dell'impugnatura così che l'elastico sia già in leggera tensione quando inclini il busto avanti con schiena piatta e ginocchia morbide.
+  - Mantieni il core attivo e il busto inclinato stabilmente a circa 45 gradi.
+  - |-
+    Tira entrambe le mani verso costole inferiori e anche spingendo i gomiti indietro e avvicinando le scapole nel punto di massima tensione elastica.
+  - |-
+    Mantieni brevemente, poi distendi lentamente le braccia contro la trazione senza far perdere tensione all'elastico.
+cues:
+  - Impugna più in basso l'elastico o allarga lo stance per aumentare la resistenza.
+  - Domina davvero la pausa di un secondo in cima dove la tensione è massima.
+  - Tieni le spalle abbassate lontano dalle orecchie.
+common_mistakes:
+  - |-
+    Lasciare che l'elastico tiri bruscamente avanti le braccia nella fase di ritorno.
+  - Partire senza alcuna tensione rendendo inefficace la prima metà del movimento.
+  - Arrotondare la schiena o far molleggiare il busto su e giù.
+search_terms:
+  - rematore elastico
+  - rematore busto flesso banda elastica
+  - band bent over row
+  - rematore casa elastico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

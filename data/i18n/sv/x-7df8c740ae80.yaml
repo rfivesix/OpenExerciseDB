@@ -1,0 +1,62 @@
+exercise_id: x-7df8c740ae80
+language: sv
+status: ai_authored
+translated_from: en
+name: Press under med skivstång
+description: |-
+  En olympisk teknikövning med fokus på att trycka kroppen snabbt ned under en skivstång in i en stabil utlåsning över huvudet i kvartsböj eller ryckböj för att träna snabb vändning och överhuvudsposition.
+instructions:
+  - |-
+    Håll en lätt till måttlig skivstång över övre ryggen (ryckgrepp) eller i främre rackposition (stötgrepp), stå rakt med fötterna i mottagningsbredd och spänd bål.
+  - |-
+    Utan att ta hjälp av någon stor bendipp inleder du genom att trycka uppåt mot stången samtidigt som du droppar höfterna rakt ned under den.
+  - |-
+    Håll överkroppen lodrät och pressa aktivt in i stången tills armbågarna låser ut skarpt och stadigt rakt över mellanfoten.
+  - |-
+    Håll bottenpositionen (kvarts-, halv- eller full ryckböj beroende på mål) ett kort ögonblick för att känna balans och axelstabilitet.
+  - |-
+    Res dig rent upp till full sträckning med stången låst över huvudet och sänk den sedan säkert tillbaka till startläget.
+cues:
+  - |-
+    Tänk att du trycker ned dig själv under stången i stället för att muskelpressa stången uppåt.
+  - |-
+    Håll blicken framåt och övre ryggen spänd så att stången ligger rakt bakom öronen.
+  - Lås armbågarna bestämt i exakt samma ögonblick som fötterna landar i botten.
+common_mistakes:
+  - |-
+    Att pressa stången för långt framåt i stället för att stapla den rent över mellanfoten.
+  - Att lasta för tungt och tappa snabbhet eller sjunka ihop i axlarna.
+  - Mjuka, böjda armbågar eller för stor svank i ländryggen i mottagningsläget.
+search_terms:
+  - press under
+  - snatch press under
+  - pressing snatch balance
+  - ryckteknik skivstång
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

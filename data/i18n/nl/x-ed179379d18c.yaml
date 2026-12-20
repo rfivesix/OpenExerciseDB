@@ -1,0 +1,62 @@
+exercise_id: x-ed179379d18c
+language: nl
+status: ai_authored
+translated_from: en
+name: Seated Dip Machine
+description: |-
+  Een geleide zittende drukmachine die parallelle dips nabootst met schaalbare weerstand — gericht op triceps, onderborst en voorste schouderspieren.
+instructions:
+  - |-
+    Stel de zithoogte zo in dat je handen bovenaan de bewegingsuitslag de zijgrepen prettig ter hoogte van onderborst of oksel vastpakken.
+  - |-
+    Zit rechtop tegen de rugleuning (maak een heupgordel of dijbeenkussen vast als het toestel die heeft, zodat zware gewichten je niet optillen).
+  - Houd je schouders laag weg van je oren en span je core aan.
+  - |-
+    Druk de handgrepen vloeiend omlaag door je ellebogen te strekken en je schouders omlaag te houden tot volledige, gecontroleerde armstrekking.
+  - |-
+    Pauzeer kort met stevige tricepsspanning en keer rustig terug omhoog tot een prettige rek zonder dat je schouders naar je oren kruipen.
+cues:
+  - |-
+    Houd je romp rechter en ellebogen dichterbij voor meer triceps; leun licht voorover voor meer borst.
+  - |-
+    Houd je schouderbladen omlaag en naar achteren wanneer de handgrepen omhoog komen.
+  - |-
+    Laat gordel of dijbeenkussen je stevig op het zitje verankeren bij zwaar gewicht.
+common_mistakes:
+  - De schouders bovenaan elke herhaling hoog naar de oren laten zakken.
+  - Dieper zakken dan comfortabel is voor je schouderextensie.
+  - |-
+    Je heupen van het zitje laten zweven omdat de lading hoger is dan je lichaamsgewicht zonder verankering.
+search_terms:
+  - seated dip machine
+  - zittende dip machine
+  - triceps dip apparaat
+  - chest dip machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

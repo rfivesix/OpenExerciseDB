@@ -1,0 +1,67 @@
+exercise_id: x-1dbdea1cf671
+language: fr
+status: ai_authored
+translated_from: en
+name: Fire Hydrant au poids du corps
+description: |-
+  Un exercice d'abduction de hanche en quadrupédie réalisé sur les mains et les genoux qui isole l'extérieur des fessiers tout en renforçant la stabilité pelvienne.
+instructions:
+  - |-
+    Placez-vous à quatre pattes sur un tapis, les mains directement sous les épaules et les genoux sous les hanches.
+  - |-
+    Gainez légèrement la sangle abdominale pour garder le dos neutre et la tête alignée dans le prolongement du buste.
+  - |-
+    En conservant le genou fléchi à environ 90 degrés, levez une cuisse directement sur le côté jusqu'à approcher la hauteur de la hanche.
+  - |-
+    Marquez une pause en haut en contractant le côté du fessier qui travaille sans vriller le bassin.
+  - |-
+    Redescendez le genou avec contrôle sans le poser complètement avant d'enchaîner la répétition suivante, puis changez de côté.
+cues:
+  - |-
+    Gardez les coudes tendus et repoussez doucement le sol pour ne pas vous affaisser entre les omoplates.
+  - |-
+    Bougez uniquement depuis l'articulation de la hanche en gardant le nombril orienté vers le tapis.
+  - |-
+    Initiez la montée par l'extérieur du genou et du tibia plutôt que de balancer le pied vers le haut.
+  - Expirez en ouvrant la jambe sur le côté et inspirez sur le retour contrôlé.
+common_mistakes:
+  - |-
+    Transférer tout le poids du corps sur la hanche d'appui et pencher sur le côté pour monter plus haut.
+  - Cambrer ou vriller le bas du dos pendant l'élévation de la jambe.
+  - Tendre le genou ou lever le pied plus haut que le genou.
+  - |-
+    Enchaîner les répétitions avec de l'élan au lieu de maintenir la tension sur le moyen fessier.
+search_terms:
+  - fire hydrant
+  - abduction de hanche quadrupédie
+  - élévation latérale genou fléchi
+  - activation moyen fessier
+  - exercice chien qui lève la patte
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,60 @@
+exercise_id: x-6993b9a222c6
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación de gemelos de pie con barra
+description: |-
+  Elevación pesada y bilateral de gemelos de pie realizada con una barra apoyada con seguridad sobre el trapecio superior, enfocada en el gastrocnemio mediante flexión plantar completa.
+instructions:
+  - |-
+    Coloca una barra en un rack de sentadillas justo por debajo de la altura de los hombros y sitúa un bloque bajo o un disco firme bajo tus pies si deseas mayor estiramiento.
+  - |-
+    Colócate debajo de la barra para que descanse de manera uniforme sobre el trapecio superior (como en una sentadilla trasera barra alta), agárrala con firmeza, ponte de pie y da un paso atrás.
+  - |-
+    Ponte erguido con los pies al ancho de las caderas, las puntas hacia delante o ligeramente hacia fuera, las rodillas casi extendidas y el core activo.
+  - |-
+    Baja suavemente los talones hasta sentir un estiramiento controlado en los gemelos, haz una breve pausa y empuja verticalmente con los metatarsos tan alto como puedas.
+  - |-
+    Mantén la contracción máxima un instante antes de bajar despacio y, al terminar, camina con cuidado hacia delante para devolver la barra al rack.
+cues:
+  - |-
+    Mantén la caja torácica alineada sobre las caderas y las rodillas rectas para no convertirlo en una media sentadilla.
+  - Haz una pausa breve abajo para eliminar el rebote del tendón de Aquiles.
+  - Sube recto pasando por la línea del dedo gordo y el segundo dedo.
+common_mistakes:
+  - Flexionar las rodillas y las caderas para impulsar la barra con rebote.
+  - Subirse a una superficie elevada inestable o resbaladiza con mucho peso.
+  - Volcar el peso hacia el borde exterior de los pies en la parte más alta.
+search_terms:
+  - gemelos de pie con barra
+  - elevación de talones con barra
+  - gemelos con barra en espalda
+  - pantorrillas de pie con barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

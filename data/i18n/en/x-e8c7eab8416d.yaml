@@ -1,0 +1,62 @@
+exercise_id: x-e8c7eab8416d
+language: en
+status: ai_authored
+name: Machine Lat Pulldown
+description: |-
+  A seated lever-arm lat pulldown machine with thigh restraint pads that guides the hands along a converging vertical arc toward the upper chest.
+instructions:
+  - |-
+    Adjust the seat height and thigh pads so your legs lock down comfortably and you can grasp the overhead handles with nearly straight arms.
+  - |-
+    Sit upright with your chest lifted and take a firm grip on the fixed or converging lever handles.
+  - |-
+    Initiate each rep by gently depressing your shoulder blades out of a controlled stretch.
+  - |-
+    Pull the handles downward toward your upper chest while driving your elbows down toward the sides of your ribs, pausing to squeeze the lats.
+  - |-
+    Return the arms smoothly back upward to full stretch without letting the stack slam or shoulders jerk upward.
+cues:
+  - |-
+    Drive your elbows straight down along your sides rather than curling backward with your wrists.
+  - Keep a slight, rigid torso angle instead of swinging back to move heavier loads.
+  - Press evenly through both handles to train both lats symmetrically.
+  - Keep your gaze straight ahead with a neutral neck throughout the set.
+common_mistakes:
+  - Rocking far backward with torso momentum on heavy repetitions.
+  - Leaving the thigh pads loose so the hips rise off the seat.
+  - Shrugging the shoulders up toward the ears at peak contraction.
+  - Releasing the top stretch abruptly instead of controlling the return.
+search_terms:
+  - lat pulldown machine
+  - lever lat pulldown
+  - plate-loaded lat pulldown
+  - converging lat pulldown
+  - seated pulldown machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

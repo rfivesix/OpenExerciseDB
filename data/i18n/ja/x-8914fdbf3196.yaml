@@ -1,0 +1,54 @@
+exercise_id: x-8914fdbf3196
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルアーム・ケーブルバイセップスカール
+description: 低いケーブルプーリーにDハンドルを取り付けて立位で行う片腕カール。肘屈曲の全可動域にわたって上腕二頭筋に途切れない滑らかな張力を維持できる。
+instructions:
+  - ケーブルプーリーを最も低い位置に設定し、シングルDハンドルを取り付ける。
+  - ウェイトスタックに正面を向け、アンダーハンド（回外）グリップでハンドルを握り、腕を伸ばした状態で軽く張力がかかる位置まで少し後ろに下がる。
+  - 足を腰幅に開いて背筋を伸ばし、体幹を固め、空いている手は腰または体側に置き、動作側の肘を肋骨の近くに引き締める。
+  - 肘だけを曲げる意識でハンドルを肩へコントロールされた軌道でカールし、トップで上腕二頭筋を強く収縮させる。
+  - ケーブルの張力を保ったまま肘が伸び切る位置までゆっくり下ろし、規定回数終えてから腕を入れ替える。
+cues:
+  - 上腕が前へ流れないよう、体側で垂直に固定しておく。
+  - 上腕二頭筋のピーク収縮を高めるため、トップで小指側をわずかに内側へ回旋させる。
+  - ボトムでウェイトプレートをぶつけたり張力を完全に抜いたりしない。
+common_mistakes:
+  - ハンドルを無理に引き上げようとして体を後ろに反らしたりひねったりする。
+  - トップで肩が前方に巻き込んでしまう。
+  - プーリーに近すぎて、腕が伸び切った位置で張力が抜けてしまう。
+search_terms:
+  - ワンハンド ケーブルカール
+  - 片腕 ケーブルカール
+  - シングルアーム ロープーリーカール
+  - Dハンドル バイセップスカール
+  - ケーブル アームカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

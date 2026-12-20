@@ -1,0 +1,62 @@
+exercise_id: x-849c5e7c8812
+language: it
+status: ai_authored
+translated_from: en
+name: Pushdown Tricipiti ai Cavi con Presa Inversa
+description: |-
+  Una variante di isolamento per i tricipiti al cavo alto eseguita con presa supina (palmi in alto), che impone un allineamento rigoroso dei gomiti e coinvolge moderatamente gli avambracci.
+instructions:
+  - |-
+    Collega una barra dritta o EZ al cavo alto e posizionati di fronte alla macchina con piedi sfalsati o alla larghezza delle anche.
+  - |-
+    Afferra la barra con presa supina (palmi verso l'alto) alla larghezza delle spalle e porta i gomiti aderenti alle costole.
+  - |-
+    Una leggera inclinazione avanti aiuta a stabilizzare il busto; attiva l'addome e tieni i polsi dritti.
+  - |-
+    Estendi i gomiti verso il basso spingendo la barra verso le cosce finché le braccia sono completamente tese, contraendo con forza i tricipiti.
+  - |-
+    Torna fluidamente piegando solo i gomiti finché gli avambracci superano leggermente l'orizzontale tenendo ferma la parte superiore delle braccia.
+cues:
+  - |-
+    Mantieni la parte superiore delle braccia bloccata contro i fianchi dall'inizio alla fine.
+  - |-
+    Usa un carico più leggero rispetto alla presa prona affinché i polsi restino neutri.
+  - Concentrati nello spingere fluidamente il lato del mignolo verso il basso.
+common_mistakes:
+  - |-
+    Lasciare scivolare i gomiti avanti trasformando l'esercizio in una spinta verso il basso.
+  - Piegare indietro i polsi sotto la trazione del cavo.
+  - Caricare troppo facendo ruotare avanti le spalle per forzare la chiusura.
+search_terms:
+  - pushdown tricipiti presa inversa
+  - pushdown tricipiti supino
+  - estensioni tricipiti cavo inverso
+  - reverse grip pushdown
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

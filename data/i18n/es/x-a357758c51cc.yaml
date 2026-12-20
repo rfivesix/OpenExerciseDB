@@ -1,0 +1,63 @@
+exercise_id: x-a357758c51cc
+language: es
+status: ai_authored
+translated_from: en
+name: Press de pecho con banda elástica
+description: |-
+  Press horizontal de pecho realizado frente a la resistencia creciente de una banda elástica anclada o pasada por la parte alta de la espalda, ideal para viajes, casa o series altas de repeticiones.
+instructions:
+  - |-
+    Ancla una banda elástica con seguridad detrás de ti a media altura del pecho o rodea tu espalda alta justo bajo los omóplatos con una banda cerrada.
+  - |-
+    Sujeta los extremos con muñecas neutras y adelanta un pie para crear una ligera tensión inicial.
+  - |-
+    Coloca los codos a unos 45 grados de los costados, eleva un poco el pecho y activa el abdomen.
+  - |-
+    Empuja ambas manos rectas hacia delante hasta extender los brazos frente al pecho apretando los pectorales al bloquear.
+  - |-
+    Regresa despacio bajo control hasta que las manos queden junto a la parte externa del pecho sin dejar que la banda tire de los codos hacia atrás.
+cues:
+  - |-
+    Mantén las muñecas rectas en línea con los antebrazos para que la banda trabaje con limpieza.
+  - |-
+    Empuja desde una caja torácica estable sin arquear la zona lumbar al aumentar la tensión.
+  - |-
+    Haz una breve pausa con los brazos estirados para aprovechar la tensión elástica máxima.
+common_mistakes:
+  - Dejar que la banda se suba hacia el cuello cuando se rodea la espalda.
+  - Abrir los codos a 90 grados comprimendo los hombros.
+  - Inclinarse hacia delante con el torso en lugar de empujar solo con los brazos.
+search_terms:
+  - press de pecho con banda
+  - press de banca con goma
+  - press elástico de pecho
+  - empuje de pecho con banda de pie
+  - press con banda de resistencia
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-9832bb40a764
+language: sv
+status: ai_authored
+translated_from: en
+name: Assisterade bröstdips i maskin
+description: |-
+  Motviktsassisterad dipsövning i ställning med framåtlutad överkropp och bredare grepp för att lägga fokus på nedre bröstet samtidigt som kroppsvikten avlastas. Högre viktpinne ger mer hjälp.
+instructions:
+  - |-
+    Välj en motvikt i magasinet – kom ihåg att en högre siffra lyfter bort mer kroppsvikt och gör repetitionen lättare.
+  - |-
+    Vrid handtagen till det bredare läget om det finns, greppa stadigt och kliv eller lägg knäna försiktigt på hjälpdynan.
+  - |-
+    Luta överkroppen framåt ungefär 20 till 30 grader, dra ned axlarna bort från öronen och spänn bålen.
+  - |-
+    Sänk dig mjukt ned genom att böja armbågarna måttligt utåt tills du känner en behaglig sträckning i bröstet med överarmarna ungefär parallella med golvet.
+  - |-
+    Pressa stadigt genom handtagen för att komma upp till startläget med bibehållen framåtlutning, och stanna strax innan full utlåsning.
+cues:
+  - |-
+    Behåll den lätta framåtlutningen genom hela setet för att hålla spänningen i bröstmusklerna.
+  - Tryck ned skulderbladen så att nacken förblir lång och avslappnad.
+  - Följ din utveckling genom att gradvis sänka hjälpviktens inställning över tid.
+common_mistakes:
+  - |-
+    Att sjunka rakt ned upprätt, vilket flyttar mesta arbetet till triceps i stället för bröstet.
+  - Att dra upp axlarna mot öronen i bottensträckningen.
+  - Att gå djupare än vad axeln känns bekväm med och belasta framsidan av axelleden.
+search_terms:
+  - dipsmaskin bröst
+  - assisterad dips
+  - motviktsdips
+  - bröstdips med hjälp
+  - gravitron dips
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

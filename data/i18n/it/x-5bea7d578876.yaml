@@ -1,0 +1,62 @@
+exercise_id: x-5bea7d578876
+language: it
+status: ai_authored
+translated_from: en
+name: Alzate Laterali con Elastico
+description: |-
+  Un esercizio di isolamento per le spalle eseguito in piedi su una banda elastica, stimolando i deltoidi laterali con resistenza progressiva fino all'altezza delle spalle.
+instructions:
+  - |-
+    Posizionati in piedi al centro di un elastico con piedi alla larghezza di anche o spalle e afferra maniglie o estremità ai fianchi con palmi rivolti all'interno.
+  - |-
+    Imposta una leggera tensione iniziale, attiva il core e mantieni una lieve flessione nei gomiti.
+  - |-
+    Solleva entrambe le braccia lateralmente (leggermente in avanti sul piano scapolare) fino a raggiungere circa l'altezza delle spalle.
+  - |-
+    Fai una breve pausa in cima tenendo le spalle basse e rilassate lontano dalle orecchie.
+  - |-
+    Riabbassa lentamente le braccia ai fianchi contrastando il ritorno elastico fino in fondo.
+cues:
+  - |-
+    Appoggia un solo piede per meno tensione o allarga entrambi i piedi per aumentare la resistenza.
+  - |-
+    Spingi le mani idealmente verso le pareti laterali anziché semplicemente sollevarle.
+  - |-
+    Fermati circa all'altezza delle spalle evitando che i trapezi prendano il sopravvento.
+common_mistakes:
+  - Sollevare forzatamente le spalle verso le orecchie mentre l'elastico si tende.
+  - Inclinarsi in avanti o molleggiare sulle ginocchia per arrivare in cima.
+  - Far ricadere bruscamente le braccia invece di controllare l'eccentrica.
+search_terms:
+  - alzate laterali elastico
+  - alzate laterali banda elastica
+  - band lateral raise
+  - deltoidi laterali elastico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

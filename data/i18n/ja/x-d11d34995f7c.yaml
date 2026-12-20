@@ -1,0 +1,57 @@
+exercise_id: x-d11d34995f7c
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・ワイドスクワット（スモウスクワット）
+description: 足幅を広く取りつま先を外へ開いて行うバーベルバックスクワットです。上体を比較的起こしたまま高重量を扱いやすく、大腿四頭筋に加えて内転筋と大臀筋の動員を高めます。
+instructions:
+  - スクワットラックにバーをセットし、背中上部にしっかり担いでラックアウトし、ステップバックします。
+  - 肩幅よりかなり広いスタンスを取り、つま先を約35〜45度外側へ開きます。
+  - 腹部に強く力を入れ、膝をつま先の向きに沿って外へ積極的に押し広げながらコントロールして下ろします。
+  - 腰のニュートラルを崩さない範囲で、太ももが平行かわずかに下になるまで下げます。
+  - 足裏全体で床を押して立ち上がり、股関節と膝を伸ばして直立でフィニッシュします。
+cues:
+  - 下降・上昇の全局面を通じて膝を積極的に外へ開き続けます。
+  - バーの軌道は足の中央の真下を真っ直ぐ通るようにします。
+  - バーベルに対して背中上部の強い緊張を保ちます。
+  - 無理なく十分な深さへ入れる適切なワイド幅を見つけましょう。
+common_mistakes:
+  - 立ち上がる際に膝同士が内側へ倒れ込んでしまうこと。
+  - 股関節の柔軟性を超えて広げすぎ、内ももの張りやかかと浮きを起こすこと。
+  - ボトム位置で腰が鋭く丸まってしまうこと。
+  - 足裏全体で押せず、つま先側へ重心が前傾してしまうこと。
+search_terms:
+  - ワイドスタンススクワット
+  - バーベルスモウスクワット
+  - スモウバックスクワット
+  - バーベルプリエスクワット
+  - 内転筋スクワットバーベル
+  - ワイドスクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

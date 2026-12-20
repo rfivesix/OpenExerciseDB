@@ -1,0 +1,58 @@
+exercise_id: x-6bc2784a6afe
+language: de
+status: ai_authored
+translated_from: en
+name: Shrugs an der Maschine
+description: |-
+  Geführtes Schulterheben an einer speziellen Shrug-Maschine für eine stabile, hohe Belastung des oberen Trapezmuskels ohne Balanceaufwand.
+instructions:
+  - |-
+    Stelle Sitz- bzw. Plattformhöhe so ein, dass du die Griffe mit gestreckten Armen sicher umfassen kannst.
+  - |-
+    Halte Oberkörper und Brust aufgerichtet, den Nacken neutral und den Rumpf fest gespannt.
+  - |-
+    Ziehe die Schultern bei komplett gestreckten Armen gerade nach oben Richtung Ohren (je nach Griffwinkel leicht nach hinten oben).
+  - Halte die Spannung oben für eine Sekunde, ohne den Kopf vorzuschieben.
+  - Senke die Schultern langsam und kontrolliert in eine spürbare Dehnung ab.
+cues:
+  - Deine Arme dienen nur als gerade Haken – beuge die Ellbogen nicht.
+  - Lass den Trapez unten sauber dehnen, bevor du die nächste Wiederholung startest.
+  - Zughilfen sind sinnvoll, wenn die Griffkraft vor dem Nacken ermüdet.
+common_mistakes:
+  - |-
+    Die Schultern unter Last kreisen lassen statt sauber gerade hoch- und tiefzuführen.
+  - Den Kopf bei jeder Wiederholung nach vorne schieben.
+  - Mit zu viel Gewicht nur kurze, ruckartige Teilwiederholungen ausführen.
+search_terms:
+  - Shrugs an der Maschine
+  - Schulterheben Maschine
+  - Machine Shrug
+  - Trapez Maschine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

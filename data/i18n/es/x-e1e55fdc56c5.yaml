@@ -1,0 +1,58 @@
+exercise_id: x-e1e55fdc56c5
+language: es
+status: ai_authored
+translated_from: en
+name: Abducción de cadera en polea
+description: |-
+  Un ejercicio unilateral de pie en polea usando una tobillera para trabajar el glúteo medio y los abductores de cadera con tensión lateral constante.
+instructions:
+  - |-
+    Engancha una tobillera a la polea baja y ajústala alrededor del tobillo exterior colocándote de lado junto a la torre.
+  - |-
+    Apoya ligeramente la mano interior en la estructura para equilibrarte y mantente erguido sobre la pierna interior con la rodilla ligeramente flexionada.
+  - |-
+    Lleva la pierna con la tobillera recta hacia un lado contra la resistencia de la polea, manteniendo la punta del pie mirando hacia delante.
+  - |-
+    Haz una pausa breve arriba y regresa despacio pasando ligeramente por delante de la pierna de apoyo bajo control; cambia de lado al terminar la serie.
+cues:
+  - |-
+    Mantén el torso totalmente erguido y evita inclinarte lateralmente para compensar.
+  - |-
+    Guía el movimiento con el talón exterior ligeramente adelantado para activar mejor el glúteo medio.
+common_mistakes:
+  - Inclinar el tronco hacia un lado para subir la pierna de forma artificial.
+  - |-
+    Rotar la punta del pie hacia fuera haciendo que los flexores de la cadera sustituyan al glúteo.
+search_terms:
+  - abducción de cadera de pie en polea
+  - elevación lateral de pierna con tobillera
+  - glúteo medio en polea
+  - patada lateral en polea
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

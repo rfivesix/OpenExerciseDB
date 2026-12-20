@@ -1,0 +1,58 @@
+exercise_id: x-63e1a745ca93
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl concentré en pronation à l'haltère
+description: |-
+  Un curl haltère unilatéral strictement calé en prise pronation (paume vers le bas) afin d'isoler le brachio-radial, le brachial et les extenseurs de l'avant-bras.
+instructions:
+  - |-
+    Asseyez-vous sur un banc plat, pieds plus écartés que la largeur des épaules, et penchez légèrement le buste en avant.
+  - |-
+    Tenez un haltère dans une main en prise pronation (paume vers le bas) et calez fermement l'arrière du bras contre l'intérieur de votre cuisse.
+  - |-
+    Gardez le poignet droit et montez l'haltère vers l'épaule sans tordre l'avant-bras.
+  - |-
+    Redescendez lentement la charge jusqu'à l'extension complète du bras ; terminez toutes les répétitions avant de changer de côté.
+cues:
+  - |-
+    Gardez les phalanges tournées vers l'avant et le haut pour que le poignet reste neutre et ferme.
+  - |-
+    Appuyez légèrement l'arrière du triceps contre la cuisse pour bloquer tout mouvement d'épaule.
+common_mistakes:
+  - |-
+    Pivoter la paume vers l'intérieur en cours de mouvement pour en faire un curl marteau ou classique.
+  - Laisser le poignet fléchir mollement vers l'arrière sous la charge.
+search_terms:
+  - curl concentré inversé
+  - curl concentré pronation
+  - curl un bras pronation haltère
+  - reverse concentration curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

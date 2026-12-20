@@ -1,0 +1,64 @@
+exercise_id: x-1fce11d23476
+language: en
+status: ai_authored
+name: Trap Bar Deadlift
+description: |-
+  A bilateral deadlift performed standing inside a hexagonal trap bar with neutral side handles, distributing load evenly between the hips and legs.
+instructions:
+  - |-
+    Step into the center of the trap bar with your feet roughly hip-width apart and toes slightly turned out.
+  - |-
+    Hinge at the hips and bend your knees to grasp the middle of each neutral side handle firmly.
+  - |-
+    Pull the slack out of the frame by lifting your chest, depressing your shoulders, and bracing your midsection hard.
+  - |-
+    Drive straight through the full foot to stand up smoothly, keeping your torso angle steady until the bar clears knee height.
+  - |-
+    Finish tall by squeezing your glutes without leaning backward, then reverse the hinge and knee bend to set the plates down quietly.
+cues:
+  - Align your shins and heels squarely with the handle midline before pulling.
+  - |-
+    Think of pushing the floor away with your legs rather than yanking upward with your arms.
+  - Pack the lats down as if tucking your shoulder blades into your back pockets.
+  - Maintain a neutral gaze a few meters ahead instead of craning your neck upward.
+common_mistakes:
+  - |-
+    Gripping too far forward or backward on the handles, causing the bar to tilt in the air.
+  - |-
+    Rounding the lower back off the floor because the core was not braced before initiating the pull.
+  - Shooting the hips up first and turning the lift into a stiff-legged pull.
+  - Hyperextending the spine at lockout by leaning back past vertical.
+search_terms:
+  - hex bar deadlift
+  - trap bar DL
+  - hexagonal bar deadlift
+  - neutral grip deadlift
+  - shrug bar deadlift
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

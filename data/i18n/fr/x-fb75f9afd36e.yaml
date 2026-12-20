@@ -1,0 +1,61 @@
+exercise_id: x-fb75f9afd36e
+language: fr
+status: ai_authored
+translated_from: en
+name: Flexion de nuque allongée (Neck Curl)
+description: |-
+  Un exercice d'isolation au poids du corps sur le dos ciblant les fléchisseurs antérieurs du cou contre la gravité. Il offre une base contrôlée et accessible pour renforcer le cou, la stabilité et l'endurance posturale.
+instructions:
+  - |-
+    Allongez-vous sur le dos sur un banc plat, les épaules alignées près du bord afin que la tête et le cou dépassent librement.
+  - Gardez le buste, les bras et les épaules détendus et bien à plat contre le banc.
+  - Abaissez lentement la tête vers l'arrière dans une légère extension confortable.
+  - |-
+    Enroulez fluidement le menton vers la poitrine jusqu'à ressentir une contraction nette à l'avant du cou.
+  - |-
+    Maintenez brièvement la position haute puis redescendez lentement avec un contrôle continu.
+cues:
+  - 'Gardez les épaules plaquées sur le banc : ne décollez pas le haut du dos.'
+  - Bougez lentement et sans aucun à-coup.
+  - Arrêtez-vous juste avant toute gêne dans le cou ou la gorge.
+  - Respirez régulièrement tout au long de la série.
+common_mistakes:
+  - Utiliser de l'élan ou secouer rapidement le menton.
+  - Soulever les épaules et le haut du buste du banc comme lors d'un crunch.
+  - Laisser tomber la tête trop loin en arrière dans une extension excessive.
+  - Retenir sa respiration et serrer inutilement la mâchoire.
+search_terms:
+  - flexion nuque allongée
+  - neck curl poids du corps
+  - flexion cervicale sur banc
+  - renforcement cou avant
+  - exercice fléchisseurs du cou
+  - menton poitrine allongé
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

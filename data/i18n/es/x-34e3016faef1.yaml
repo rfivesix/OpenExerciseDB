@@ -1,0 +1,67 @@
+exercise_id: x-34e3016faef1
+language: es
+status: ai_authored
+translated_from: en
+name: Peso muerto rumano en máquina Smith
+description: |-
+  Un peso muerto con bisagra de cadera guiado en máquina Smith que mantiene la barra en una trayectoria vertical fija para trabajar isquiotibiales y glúteos.
+instructions:
+  - |-
+    Ajusta los topes de seguridad justo por debajo de tu punto más bajo controlado y colócate cerca de la barra con los pies al ancho de las caderas.
+  - |-
+    Agarra la barra justo por fuera de los muslos en pronación, activa el tronco y gírala para desengancharla a la altura de la cadera.
+  - |-
+    Mantén una flexión suave y fija en las rodillas y lleva las caderas directamente hacia atrás mientras la barra se desliza por la parte frontal de muslos y espinillas.
+  - |-
+    Desciende bajo control hasta sentir un estiramiento profundo en los isquiotibiales —normalmente a mitad de espinilla— sin redondear la zona lumbar.
+  - |-
+    Empuja las caderas hacia delante para incorporarte y aprieta los glúteos sin inclinarte atrás; luego vuelve a enganchar la barra al terminar la serie.
+cues:
+  - |-
+    Coloca los pies para que la barra guiada roce suavemente los muslos sin golpear las rodillas.
+  - Mantén los dorsales activos y los hombros retraídos durante toda la bajada.
+  - |-
+    Conserva el mismo ligero ángulo de rodilla de arriba abajo para que la tensión permanezca en los isquiotibiales.
+  - Piensa en deslizar las caderas hacia la pared situada detrás de ti.
+common_mistakes:
+  - |-
+    Ponerse demasiado adelante o detrás de la trayectoria de la barra, trasladando tensión a la zona lumbar.
+  - |-
+    Redondear la columna para bajar la barra más allá del rango activo de bisagra de cadera.
+  - |-
+    Flexionar cada vez más las rodillas abajo convirtiendo el ejercicio en una sentadilla.
+  - Arquear en exceso arriba en lugar de detenerse en una postura erguida neutra.
+search_terms:
+  - peso muerto rumano en smith
+  - peso muerto rumano multipower
+  - rumano guiado
+  - peso muerto piernas rígidas en smith
+  - isquiotibiales en máquina smith
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,53 @@
+exercise_id: x-2b7ffa78ab1c
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルアーム・オーバーヘッド・ダンベルトライセプスエクステンション
+description: 片腕ずつ頭上でダンベルを上下させるユニラテラル種目で、上腕三頭筋の長頭に深いオーバーヘッドストレッチを与えます。
+instructions:
+  - 立位またはベンチに真っ直ぐ座り、片手で1つのダンベルを頭上に腕を伸ばして保持します。
+  - 上腕を耳のすぐ近くに保ち、肋骨を骨盤の真上に揃えるよう体幹を締めます。
+  - 上腕を静止させたまま肘だけを丁寧に曲げ、前腕に深く心地よいストレッチを感じる位置まで頭の後ろへダンベルを下ろします。
+  - 上腕を動かさず、肘を滑らかに伸展させて頭上の完全ロックアウトへ押し戻します。
+  - 片腕の目標回数をすべて終えてから反対側へ切り替えます。
+cues:
+  - 動作中ずっと肘を天井へ向けて立てて保ちます。
+  - 空いた手は肋骨に軽く添えます（肩の快適上必要な場合のみ肘を軽くサポート）。
+  - 顎が前腕側へ落ちていかないよう頭を起こして保ちます。
+common_mistakes:
+  - 働く肘が横へ大きく開き、ストレッチが減って肩にストレスがかかること。
+  - 広背筋や肩の硬さを補うために腰を過剰に反らせてしまうこと。
+  - 重すぎるダンベルを選んでボトムのストレッチを切り上げてしまうこと。
+search_terms:
+  - ワンハンドフレンチプレス
+  - 片手オーバーヘッドトライセプスエクステンション
+  - シングルアームダンベルエクステンション
+  - 上腕三頭筋長頭片手
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

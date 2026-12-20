@@ -1,0 +1,62 @@
+exercise_id: x-a357758c51cc
+language: de
+status: ai_authored
+translated_from: en
+name: Brustdrücken mit Widerstandsband
+description: |-
+  Horizontales Brustdrücken gegen zunehmenden elastischen Widerstand mit einem hinter dem Körper verankerten oder um den oberen Rücken gelegten Widerstandsband – ideal für zu Hause, unterwegs oder höhere Wiederholungszahlen.
+instructions:
+  - |-
+    Verankere ein Widerstandsband sicher auf Brusthöhe hinter dir oder lege ein geschlossenes Band flach über den oberen Rücken unterhalb der Schulterblätter.
+  - |-
+    Greife die Enden mit geraden Handgelenken und stelle dich in einen stabilen Ausfallstand, sodass bereits eine leichte Grundspannung anliegt.
+  - |-
+    Positioniere die Ellbogen etwa im 45-Grad-Winkel zum Körper, hebe die Brust leicht an und spanne den Bauch fest an.
+  - |-
+    Drücke beide Hände kraftvoll nach vorne, bis die Arme vor der Brust fast gestreckt sind, und spanne die Brustmuskulatur aktiv an.
+  - |-
+    Führe die Hände langsam und kontrolliert zurück neben die äußere Brust, ohne die Arme ruckartig nach hinten reißen zu lassen.
+cues:
+  - Halte die Handgelenke gerade in Verlängerung der Unterarme.
+  - |-
+    Stabilisiere den Brustkorb und vermeide ein Hohlkreuz bei steigender Bandspannung.
+  - Pausiere kurz am vorderen Umkehrpunkt bei maximalem Bandzug.
+common_mistakes:
+  - Das Band beim Umlegen in den Nacken hochrutschen zu lassen.
+  - Die Ellbogen im 90-Grad-Winkel zur Seite abzuspreizen.
+  - |-
+    Den Oberkörper nach vorne fallen zu lassen, statt sauber aus Brust und Armen zu drücken.
+search_terms:
+  - Band Chest Press
+  - Brustpresse Widerstandsband
+  - Bankdrücken mit Band
+  - Brustdrücken stehend Band
+  - Fitnessband Brustdrücken
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

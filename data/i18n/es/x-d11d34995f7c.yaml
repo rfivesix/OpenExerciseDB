@@ -1,0 +1,64 @@
+exercise_id: x-d11d34995f7c
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla sumo con barra
+description: |-
+  Una sentadilla trasera con barra de postura ancha y puntas hacia fuera para aumentar el reclutamiento de aductores y glúteos junto al empuje de cuádriceps. Permite cargar pesado manteniendo el torso relativamente erguido.
+instructions:
+  - |-
+    Coloca la barra en la jaula, métete debajo apoyándola firmemente en la espalda alta, desengánchala y da un paso atrás.
+  - |-
+    Adopta una postura amplia bastante más abierta que los hombros y gira las puntas unos 35 a 45 grados hacia fuera.
+  - |-
+    Activa fuerte el abdomen, empuja las rodillas activamente hacia fuera alineadas con los pies y desciende con control.
+  - |-
+    Baja hasta que los muslos queden paralelos o ligeramente por debajo sin perder la neutralidad lumbar.
+  - |-
+    Empuja con toda la planta de los pies para incorporarte, terminando erguido con caderas y rodillas extendidas.
+cues:
+  - Abre activamente las rodillas hacia fuera durante toda la bajada y la subida.
+  - Mantén la barra viajando en línea recta sobre el centro de los pies.
+  - Conserva gran firmeza en la parte alta de la espalda contra la barra.
+  - Elige una apertura amplia que te permita alcanzar buena profundidad cómodamente.
+common_mistakes:
+  - Dejar que las rodillas se junten hacia dentro al subir.
+  - |-
+    Abrir más de lo que permite la movilidad de cadera, causando molestia en ingles o despegando talones.
+  - Redondear bruscamente la zona lumbar en el punto más bajo.
+  - Inclinarse hacia las puntas en vez de empujar parejo con toda la planta del pie.
+search_terms:
+  - sentadilla sumo con barra
+  - sentadilla abierta con barra
+  - sentadilla trasera sumo
+  - sentadilla plié con barra
+  - sentadilla aductores barra
+  - sentadilla amplia barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

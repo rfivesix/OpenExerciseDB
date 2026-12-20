@@ -1,0 +1,61 @@
+exercise_id: x-47b51d31c740
+language: de
+status: ai_authored
+translated_from: en
+name: Froschsprünge
+description: |-
+  Eine explosive plyometrische Körpergewichtsübung aus der tiefen, breiten Kniebeuge mit dynamischen Sprüngen nach vorne und oben. Sie trainiert Sprungkraft, sichere Landekontrolle und Ausdauer.
+instructions:
+  - |-
+    Stelle die Füße etwas breiter als schulterbreit mit leicht auswärts zeigenden Spitzen auf und senke das Gesäß tief ab, bis die Fingerspitzen locker zwischen den Füßen den Boden berühren.
+  - |-
+    Halte den Brustkorb aufrecht und den Rücken neutral, während Hüfte, Beine und Waden unter Spannung stehen.
+  - |-
+    Drücke dich explosiv ab und schwinge die Arme nach vorne-oben, um schwungvoll nach vorne und oben zu springen.
+  - |-
+    Lande weich über den Fußballen und rolle sofort auf den gesamten Fuß ab, indem du direkt in die nächste tiefe Kniebeuge abfederst.
+  - Stabilisiere die Position kurz und leite den nächsten Sprung kontrolliert ein.
+cues:
+  - Leise landen und die Energie über Hüfte und Knie abfedern
+  - Den Blick und den Brustkorb nach vorne richten
+  - Knie sowohl beim Absprung als auch bei der Landung nach außen drücken
+  - Saubere Technik vor maximaler Sprungweite stellen
+common_mistakes:
+  - Mit zu gestreckten Beinen und lautem Aufprall landen
+  - Den Rücken runden, um mit den Händen den Boden zu erreichen
+  - Bei der Landung die Knie nach innen knicken lassen
+  - Bei Ermüdung überhastet und unkontrolliert weiterspringen
+search_terms:
+  - Froschsprung
+  - Frog Jumps
+  - Frog Hops
+  - Plyo Squat Jump
+  - Tiefe Kniebeugesprünge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,57 @@
+exercise_id: x-5e589262e2c5
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・ステップアップ
+description: 両手にダンベルを持って安定したボックスやベンチへ片脚で昇降するエクササイズです。左右差を改善しながら大腿四頭筋と大臀筋の片脚筋力を高めます。
+instructions:
+  - 膝程度の高さの安定したボックスまたはベンチに向き合い、両手にダンベルを持って直立します。
+  - かかとが縁から出ないように、踏み込む足裏全体を台の中央にしっかりと置きます。
+  - 上体をわずかに前傾させて体幹を締め、後ろ脚で強く蹴らずに前脚だけで真っ直ぐ立ち上がります。
+  - トップで股関節と膝を伸ばして直立し、必要であれば後ろ足を台の上に軽くタッチさせます。
+  - ゆっくりコントロールしながら床へ下ろし、左右交互に行うか片側を終えてから切り替えます。
+cues:
+  - 後ろ足のつま先は軽く保ち、上の脚にしっかり仕事をさせましょう。
+  - 前膝が足裏中央の上を滑らかに通るようにします。
+  - 勢いで落ちず、下降局面をゆっくりコントロールします。
+  - 肩を後ろに引き、ダンベルを体側に安定させて保持します。
+common_mistakes:
+  - 後ろ足で強く床を蹴り上げて反動で昇ってしまうこと。
+  - 押し上げる際に前膝が内側へ崩れてしまうこと。
+  - エキセントリックを制御せず床へドスンと落ちてしまうこと。
+  - 台が高すぎて骨盤が傾き、腰が丸まってしまうこと。
+search_terms:
+  - ダンベルステップアップ
+  - DBステップアップ
+  - ウエイテッドボックスステップアップ
+  - ベンチステップアップ
+  - 片脚ステップアップ
+  - 踏み台昇降ダンベル
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

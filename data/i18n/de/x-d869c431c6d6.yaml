@@ -1,0 +1,56 @@
+exercise_id: x-d869c431c6d6
+language: de
+status: ai_authored
+translated_from: en
+name: Kellner-Curl mit Kurzhantel
+description: |-
+  Beidhändiger Curl mit einer einzelnen Kurzhantel, bei dem die offenen Handflächen flach unter der oberen Scheibe liegen, um Supination und Spitzenkontraktion des Bizeps hervorzuheben.
+instructions:
+  - |-
+    Stelle dich aufrecht und hüftbreit hin und halte eine Kurzhantel senkrecht, indem beide offenen Handflächen flach unter der oberen Scheibe liegen.
+  - |-
+    Halte die Ellbogen eng an den Körperseiten fixiert; die untere Scheibe hängt ruhig nach unten.
+  - |-
+    Beuge beide Arme nach oben vor der Brust, während die Handflächen durchgehend flach zur Decke zeigen.
+  - |-
+    Spanne den Bizeps oben kurz stark an und senke die Hantel langsam zurück in die Streckung ab.
+cues:
+  - Stelle dir vor, du balancierst ein Tablett waagerecht auf beiden Handflächen.
+  - |-
+    Halte die Schultern tief und entspannt, damit die vordere Schulter nicht übernimmt.
+common_mistakes:
+  - Kippen der Kurzhantel oder Eindrehen der Handgelenke nach innen.
+  - Vorschieben der Ellbogen beim Anheben statt reiner Ellbogenbeugung.
+search_terms:
+  - Waiter Curl
+  - Tablett-Curl
+  - Kellnercurl
+  - einzelne Kurzhantel Bizepscurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

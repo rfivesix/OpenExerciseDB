@@ -1,0 +1,55 @@
+exercise_id: x-3884c72ae812
+language: it
+status: ai_authored
+translated_from: en
+name: Jackknife sit-up
+description: |-
+  Un esercizio addominale coordinato a corpo libero in cui il busto e le gambe tese si chiudono contemporaneamente verso l'alto per incontrarsi sopra il bacino.
+instructions:
+  - Sdraiati supino con le gambe tese e unite e le braccia distese dietro la testa.
+  - |-
+    Contrai gli addominali e solleva contemporaneamente da terra la parte superiore del corpo e le gambe tese.
+  - |-
+    Porta le mani in avanti per toccare tibie o caviglie al culmine della chiusura mantenendo il petto aperto.
+  - |-
+    Riabbassa busto e gambe verso il pavimento con controllo, fermandoti appena prima di appoggiarti completamente tra una ripetizione e l'altra.
+cues:
+  - |-
+    Muovi spalle e talloni allo stesso ritmo così da chiuderti in modo simmetrico al centro.
+  - Espira con decisione mentre ti chiudi in alto.
+common_mistakes:
+  - Tirare il collo in avanti schiacciando il mento sul petto.
+  - Lasciar cadere pesantemente i talloni sul tappetino tra le ripetizioni.
+search_terms:
+  - jackknife crunch
+  - chiusura a libretto addominali
+  - sit-up a libro
+  - jackknife a corpo libero
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,58 @@
+exercise_id: x-8c9ed364e333
+language: it
+status: ai_authored
+translated_from: en
+name: Woodchopper ai cavi dall'alto al basso
+description: |-
+  Un esercizio di rotazione diagonale verso il basso al cavo che allena gli obliqui e gli stabilizzatori profondi del tronco tramite una rotazione controllata del torace e delle anche.
+instructions:
+  - |-
+    Posiziona la puleggia del cavo sopra l'altezza della testa con una maniglia singola e mettiti di lato rispetto alla torre, con i piedi leggermente più larghi delle anche.
+  - |-
+    Afferra la maniglia con entrambe le mani sopra la spalla vicina al cavo, mantenendo le braccia quasi tese e il core contratto.
+  - |-
+    Ruota gabbia toracica e anche diagonalmente verso il basso, portando la maniglia attraverso il corpo oltre l'anca opposta.
+  - |-
+    Controlla il ritorno alla posizione iniziale senza lasciare che il peso ti sbilanci il busto; completa tutte le ripetizioni prima di cambiare lato.
+cues:
+  - |-
+    Sposta la maniglia ruotando il busto mentre mantieni le braccia distese davanti al petto.
+  - |-
+    Ruota leggermente sul piede arretrato per far fluire la rotazione anche attraverso le anche.
+common_mistakes:
+  - |-
+    Tirare la maniglia dritta verso il basso con braccia e dorsali invece di ruotare il tronco.
+  - Inarcare eccessivamente la zona lombare nella posizione iniziale in alto.
+search_terms:
+  - woodchopper cavo alto
+  - taglialegna ai cavi dall'alto al basso
+  - rotazione ai cavi verso il basso
+  - cable chop diagonale
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

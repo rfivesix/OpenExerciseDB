@@ -1,0 +1,56 @@
+exercise_id: x-b72ff9856cf1
+language: de
+status: ai_authored
+translated_from: en
+name: Kurzhantel-Reverse-Curl
+description: |-
+  Stehender Kurzhantelcurl im Obergriff zur gezielten Kräftigung von Brachioradialis, Brachialis und Unterarmstreckern.
+instructions:
+  - |-
+    Stelle dich aufrecht hin und halte zwei Kurzhanteln im Obergriff (Handrücken nach vorn bzw. oben) seitlich vor den Oberschenkeln.
+  - |-
+    Fixiere die Ellbogen dicht am Körper und halte die Handgelenke gerade und stabil.
+  - |-
+    Beuge beide Arme kontrolliert nach oben in Richtung Schultern, ohne die Hände nach innen zu drehen.
+  - |-
+    Senke die Kurzhanteln langsam bis in die vollständige Streckung zurück, ohne Schwung aus dem Oberkörper zu holen.
+cues:
+  - |-
+    Halte die Handgelenke flach und fest, damit die Knöchel nicht nach unten abknicken.
+  - Kontrolliere die Abwärtsbewegung langsam für optimale Spannung im Unterarm.
+common_mistakes:
+  - Schwungholen aus der Hüfte oder Vorziehen der Schultern.
+  - Unbewusstes Eindrehen in den Hammergriff während des Beugens.
+search_terms:
+  - Obergriff Curl Kurzhantel
+  - Reverse Curl
+  - Unterarm Curl Kurzhantel
+  - pronierter Bizepscurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

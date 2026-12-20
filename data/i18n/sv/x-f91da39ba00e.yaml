@@ -1,0 +1,59 @@
+exercise_id: x-f91da39ba00e
+language: sv
+status: ai_authored
+translated_from: en
+name: Burpee broad jumps
+description: |-
+  En krävande konditions- och kraftövning som kombinerar en full burpee med bröstet i golvet med ett jämfota längdhopp framåt för att bygga benexplosivitet, pressuthållighet och flås.
+instructions:
+  - Ställ dig vid startlinjen på en fri, plan bana med gott om utrymme framåt.
+  - |-
+    Sätt händerna i golvet, kliv eller hoppa bakåt med fötterna till planka och sänk bröst och lår helt ned i marken.
+  - |-
+    Tryck dig upp rent och kliv eller hoppa fram med fötterna nära händerna med vikten stabilt över mellanfoten.
+  - |-
+    Ladda höfterna lätt, svinga armarna framåt och hoppa horisontellt i ett kontrollerat jämfota längdhopp.
+  - |-
+    Landa mjukt på båda fötterna med knäna i tårnas riktning och sätt direkt händerna framåt för nästa burpee tills du nått målsträckan.
+cues:
+  - Hitta en upprepbar och hållbar hopplängd som du orkar hålla hela banan.
+  - |-
+    Landa mjukt med böjda knän för att skona lederna och flyta smidigt in i nästa repetition.
+  - Andas rytmiskt när du går ned mot golvet så att du inte tappar orken för tidigt.
+common_mistakes:
+  - Att hoppa maximalt på första repetitionerna och stumna halvvägs.
+  - Att landa tungt och stelt med hälarna dunkande i golvet.
+  - Att låta höfterna sjunka i en djup svank när du pressar dig upp från golvet.
+search_terms:
+  - BBJ
+  - burpee längdhopp
+  - HYROX burpee broad jumps
+  - burpees med längdhopp
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

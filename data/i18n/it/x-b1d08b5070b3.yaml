@@ -1,0 +1,65 @@
+exercise_id: x-b1d08b5070b3
+language: it
+status: ai_authored
+translated_from: en
+name: Trazioni allo Sterno alla Gironda
+description: |-
+  Una variante impegnativa di trazione stretta alla sbarra in cui il busto si inclina indietro e la parte alta della schiena si inarca per portare la parte inferiore del petto fino alla sbarra.
+instructions:
+  - |-
+    Appenditi alla sbarra con una presa prona salda o una presa supina medio-stretta, in base al comfort delle spalle.
+  - |-
+    Tieni le gambe leggermente avanti, inclina delicatamente la testa indietro guardando verso il soffitto e avvia il movimento deprimendo con forza le scapole.
+  - |-
+    Mentre sali, inclina progressivamente il busto all'indietro inarcando il dorso fino a avvicinarti a un angolo di circa 45 gradi.
+  - |-
+    Spingi i gomiti in basso e dietro le costole finché la parte inferiore dello sterno non sfiora la sbarra, contraendo forte dorso alto e dorsali.
+  - |-
+    Scendi sotto stretto controllo lungo lo stesso arco fino a distendere fluidamente le braccia in sospensione.
+cues:
+  - |-
+    Pensa di remare il basso petto verso la sbarra anziché portare semplicemente il mento sopra di essa.
+  - Avvicina con forza le scapole mentre lo sterno si avvicina alla sbarra.
+  - Mantieni una tirata rigorosamente controllata senza slanci d'anca o di gambe.
+  - |-
+    Costruisci l'altezza gradualmente: all'inizio è normale toccare la parte alta del petto mentre sviluppi forza.
+common_mistakes:
+  - |-
+    Incurvare la parte alta della schiena in avanti chiudendo come una normale trazione al mento.
+  - Oscillare le gambe verso l'alto per lanciare il petto contro la sbarra.
+  - Usare una presa troppo larga che limita l'escursione e la retrazione scapolare.
+  - Lasciarsi cadere rapidamente dalla posizione inarcata superiore.
+search_terms:
+  - trazioni allo sterno
+  - gironda sternum pull up
+  - trazioni gironda
+  - trazioni petto alla sbarra
+  - sternum pull up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

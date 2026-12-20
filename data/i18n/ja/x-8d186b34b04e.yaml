@@ -1,0 +1,50 @@
+exercise_id: x-8d186b34b04e
+language: ja
+status: ai_authored
+translated_from: en
+name: フロア・シットアップ
+description: 床の上で行う定番のフルレンジ腹筋運動。脊柱と股関節の屈曲によって上体全体を太ももへ引き上げる。
+instructions:
+  - マットの上で仰向けになり、膝を曲げて足裏を床につける（必要に応じて足元を固定する）。
+  - 両腕を胸の前で組むか、頭を引っ張らないよう指先をこめかみに軽く添える。
+  - 息を吐きながら頭、肩、そして上体全体を滑らかに起こし、胸を太ももに近づける。
+  - 息を吸いながら、背骨を1つずつマットにつけるイメージでコントロールして下ろす。
+cues:
+  - 足を床に安定させ、腕を前に振り出して反動をつけない。
+  - 下ろす際に肩を落とさず、ゆっくりと背中を丸めながら戻る。
+common_mistakes:
+  - 頭の後ろで指を組み、首を強く引っ張ってしまう。
+  - 毎回勢いよく反動を使ってマットから体を跳ね上げる。
+search_terms:
+  - シットアップ
+  - 腹筋運動
+  - 自重シットアップ
+  - クラシック シットアップ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

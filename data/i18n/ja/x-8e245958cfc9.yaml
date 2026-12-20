@@ -1,0 +1,56 @@
+exercise_id: x-8e245958cfc9
+language: ja
+status: ai_authored
+translated_from: en
+name: スキー
+description: |-
+  アルペンスキー（滑降）とクロスカントリー（ノルディック）の両方を含む屋外スノースポーツ。継続的な有酸素運動に脚の持久力、バランス、エッジコントロールが組み合わさる。
+instructions:
+  - 雪上に出る前に、ビンディング、ブーツ、ポール、ウェア、ヘルメットなどの保護具を点検する。
+  - 股関節・膝・足首を目覚めさせるため、緩やかな斜面でのウォームアップ滑走や軽い滑走から始める。
+  - アルペンの場合は足首と膝を曲げてスキーの中央でバランスを取り、上体を谷側に向けたまま滑らかなエッジターンを行う。
+  - クロスカントリーの場合は、背筋を伸ばしたリラックス姿勢で、リズミカルな脚の蹴り出しと連動したポールワークをつなげる。
+  - セッション中の反応速度を鋭く保つため、計画的な休憩とこまめな水分補給で疲労を管理する。
+cues:
+  - 後傾にならず、すねをブーツの前側に軽く押し当てる。
+  - バランスを良くするため、手は胴体の前の見える位置に保つ。
+  - 滑らかな切り替えができるよう、コースや斜面の先を見通す。
+common_mistakes:
+  - いわゆる「後傾姿勢」になってしまい、大腿四頭筋がすぐ疲労し操作性も落ちる。
+  - 地形の変化を動的に吸収せず、硬く突っ張った脚で滑ってしまう。
+  - 怪我のリスクが急増する終盤の強い疲労状態で無理に滑り続ける。
+search_terms:
+  - アルペンスキー
+  - ダウンヒルスキー
+  - クロスカントリースキー
+  - ノルディックスキー
+  - スキー セッション
+  - スノースキー
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-d3d03228f467
+language: de
+status: ai_authored
+translated_from: en
+name: Frontheben mit Widerstandsband
+description: |-
+  Gelenkschonendes Frontheben mit einem Widerstandsband unter den Füßen, bei dem die Belastung auf der vorderen Schulter bis auf Schulterhöhe gleichmäßig ansteigt.
+instructions:
+  - |-
+    Stelle dich hüftbreit mittig auf ein Widerstandsband und halte beide Enden oder Griffe im Obergriff vor deinen Oberschenkeln.
+  - |-
+    Stelle eine leichte Grundspannung ein, spanne Rumpf und Gesäß an und halte die Ellbogen leicht gebeugt.
+  - Hebe beide Arme flüssig nach vorne oben bis auf Schulterhöhe an.
+  - |-
+    Halte am Punkt der höchsten Spannung kurz inne und lasse die Schultern dabei tief.
+  - |-
+    Senke die Arme langsam und kontrolliert zurück, ohne sie vom Band herunterreißen zu lassen.
+cues:
+  - |-
+    Ein Fuß auf dem Band reduziert die Last, ein breiterer beidbeiniger Stand erhöht sie.
+  - Halte den Oberkörper aufrecht und lehne dich oben nicht zurück.
+  - Kontrolliere die Abwärtsbewegung genauso sauber wie das Anheben.
+common_mistakes:
+  - Bei hoher Bandspannung ins Hohlkreuz ausweichen oder sich zurücklehnen.
+  - Die Schultern zu den Ohren hochziehen.
+  - Die Arme schnell nach unten schnellen lassen.
+search_terms:
+  - Frontheben mit Widerstandsband
+  - Band Frontheben
+  - Resistance Band Front Raise
+  - Fitnessband Frontheben
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

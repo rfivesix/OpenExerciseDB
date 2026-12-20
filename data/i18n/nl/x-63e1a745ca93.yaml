@@ -1,0 +1,58 @@
+exercise_id: x-63e1a745ca93
+language: nl
+status: ai_authored
+translated_from: en
+name: Reverse-Grip Dumbbell Concentration Curl
+description: |-
+  Een strikt ondersteunde unilaterale dumbbell curl met de handpalm omlaag om de brachioradialis, brachialis en onderarmstrekkers te isoleren.
+instructions:
+  - |-
+    Ga op een vlak bankje zitten met je voeten breder dan schouderbreedte en leun met je bovenlichaam licht naar voren.
+  - |-
+    Houd in één hand een dumbbell met een geproneerde greep (handpalm omlaag) en druk de achterkant van die bovenarm stevig tegen de binnenkant van je bovenbeen.
+  - |-
+    Houd je pols recht en curl de dumbbell omhoog richting je schouder zonder je onderarm te draaien.
+  - |-
+    Laat het gewicht langzaam zakken tot volledige armstrekking; maak alle herhalingen aan één arm af voordat je van kant wisselt.
+cues:
+  - |-
+    Houd je knokkels naar voren en omhoog gericht zodat je pols neutraal en stevig blijft.
+  - |-
+    Druk de achterkant van je triceps licht tegen je bovenbeen om schouderbeweging te blokkeren.
+common_mistakes:
+  - |-
+    De handpalm halverwege naar binnen draaien zodat het een hammer curl of gewone curl wordt.
+  - De pols slap achterover laten buigen onder de belasting.
+search_terms:
+  - geproneerde concentration curl
+  - bovenhandse concentration curl
+  - reverse concentration curl
+  - reverse eenarmige dumbbell curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

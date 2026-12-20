@@ -1,0 +1,63 @@
+exercise_id: x-84383a6760aa
+language: es
+status: ai_authored
+translated_from: en
+name: Senderismo
+description: |-
+  Caminata prolongada al aire libre por senderos, colinas y terrenos irregulares con desnivel, que ofrece trabajo aeróbico de bajo impacto con mayor demanda en glúteos, cuádriceps y gemelos que caminar en llano.
+instructions:
+  - |-
+    Elige calzado con buena tracción y lleva agua, ropa adecuada para el clima y orientación básica acorde a la ruta.
+  - |-
+    Comienza a un ritmo cómodo los primeros 10 minutos para calentar tobillos, rodillas y caderas antes de las subidas pronunciadas.
+  - |-
+    En los tramos de subida, acorta la zancada, inclínate ligeramente desde los tobillos y empuja de forma constante con los glúteos y toda la planta del pie.
+  - |-
+    En las bajadas, mantén una ligera flexión de rodillas, da pasos más cortos y controlados y pisa con atención sobre piedras sueltas o raíces.
+  - |-
+    Ajusta tu ritmo al desnivel y al terreno manteniendo una respiración regular durante toda la marcha.
+cues:
+  - |-
+    Acorta el paso en cuestas empinadas para conservar un ritmo constante y cuidar los gemelos.
+  - Observa el terreno unos pasos por delante en superficies irregulares.
+  - Mantén los hombros relajados incluso cuando lleves mochila.
+common_mistakes:
+  - Dar zancadas demasiado largas cuesta arriba y fatigarse antes de tiempo.
+  - |-
+    Bloquear las rodillas en bajadas empinadas, aumentando el estrés articular y el riesgo de resbalón.
+  - Salir demasiado rápido y descuidar la hidratación en rutas largas.
+search_terms:
+  - senderismo
+  - trekking
+  - ruta de montaña
+  - caminata por sendero
+  - excursión a pie
+  - marcha de montaña
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

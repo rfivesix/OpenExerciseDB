@@ -1,0 +1,57 @@
+exercise_id: x-36de57a66d9e
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・スモウスクワット
+description: ワイドスタンスで脚の間または胸の前でダンベルを縦に保持して行うスクワットです。つま先を外へ開くことで大腿四頭筋に加えて内ももと大臀筋を強く刺激します。
+instructions:
+  - 肩幅よりかなり広く足を開き、つま先を約35〜45度外側へ向けます。
+  - 重めのダンベル1つを上部プレートから両手で挟み、脚の間に真っ直ぐ垂らして持ちます（胸の前で抱えても構いません）。
+  - 胸を張り体幹を締め、膝をつま先方向へ外に押し開きながらお尻を真下へ落とします。
+  - ダンベルを揺らさず、太ももが少なくとも床と平行になるまで下げます。
+  - 両足で均等に押して立ち上がり、トップで大臀筋を締めます。
+cues:
+  - 開いたつま先と一直線に膝をコントロールします。
+  - 前へ折り畳むように倒さず、上体を起こして保ちます。
+  - ダンベルはスタンスの中央を真上・真下に往復させます。
+  - 立ち上がる際に両足で床を左右に押し広げる意識を持ちます。
+common_mistakes:
+  - 膝が正中線側（内側）へ倒れ込んでしまうこと。
+  - ダンベルを床に触れさせようとして腰が丸まったり深く前傾したりすること。
+  - スタンスが広すぎて快適なフルデプスに入れなくなること。
+  - かかとが床から浮いてしまうこと。
+search_terms:
+  - ダンベルスモウスクワット
+  - DBスモウスクワット
+  - ワイドスクワットダンベル
+  - プリエスクワットダンベル
+  - 内転筋スクワット
+  - スモウゴブレットスクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

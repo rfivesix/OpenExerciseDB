@@ -1,0 +1,64 @@
+exercise_id: x-dd459702b13e
+language: es
+status: ai_authored
+translated_from: en
+name: Press de banca plano en polea
+description: |-
+  Press bilateral en banco plano realizado entre dos poleas bajas con agarres en D, que combina el arco convergente natural de las mancuernas con la tensión constante hacia dentro del cable.
+instructions:
+  - |-
+    Centra un banco plano de forma simétrica entre dos torres de poleas y coloca ambas en la posición más baja con agarres individuales en D.
+  - |-
+    Coge un asa cada vez, recuéstate con cuidado en el banco con los pies planos, retrae y deprime las escápulas y lleva las asas junto a los lados externos del pecho.
+  - |-
+    Mantén las muñecas neutras y los codos en un ángulo aproximado de 45 grados respecto al torso.
+  - |-
+    Empuja ambas asas hacia arriba y ligeramente hacia dentro en un arco fluido hasta extender los brazos sobre la mitad del pecho, apretando fuerte los pectorales.
+  - |-
+    Baja las asas con total control superando la línea del pecho hasta sentir un estiramiento cómodo, conservando tensión constante en ambos cables.
+cues:
+  - Mantén los omóplatos pegados al banco de principio a fin.
+  - |-
+    Acerca ligeramente las manos arriba para aprovechar la línea convergente de las poleas.
+  - |-
+    Comprueba que el peso y la altura de ambas torres sean idénticos antes de empezar.
+common_mistakes:
+  - |-
+    Colocar el banco descentrado generando resistencia desigual entre brazo izquierdo y derecho.
+  - |-
+    Abrir los codos a 90 grados en lugar de mantener una ligera rotación cómoda hacia dentro.
+  - Perder la firmeza escapular dejando que los hombros se adelanten al bloquear.
+search_terms:
+  - press de banca en polea
+  - press de pecho plano con cables
+  - press doble en polea baja
+  - press tumbado con poleas
+  - bench press en polea
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

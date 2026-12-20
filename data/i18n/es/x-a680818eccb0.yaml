@@ -1,0 +1,56 @@
+exercise_id: x-a680818eccb0
+language: es
+status: ai_authored
+translated_from: en
+name: Curl de arrastre con barra (drag curl)
+description: |-
+  Un curl con barra recta en el que los codos tiran directamente hacia atrás mientras la barra roza el torso, limitando el deltoides anterior y enfatizando la contracción pico del bíceps.
+instructions:
+  - |-
+    Ponte de pie erguido sujetando una barra recta con agarre supino al ancho de los hombros apoyada en la parte frontal de los muslos.
+  - |-
+    En lugar de alejar la barra hacia delante en arco, lleva los codos rectos hacia atrás deslizando la barra pegada al abdomen y la parte baja del pecho.
+  - |-
+    Sube la barra hasta que los antebrazos queden aproximadamente horizontales y aprieta con fuerza los bíceps.
+  - |-
+    Recorre exactamente el mismo trayecto vertical pegado al torso hasta extender por completo los brazos.
+cues:
+  - Mantén la barra rozando ligeramente la camiseta durante la subida y la bajada.
+  - |-
+    Empuja los codos hacia atrás por detrás de las costillas evitando que se adelanten.
+common_mistakes:
+  - Encoger los hombros hacia las orejas cuando la barra pasa por las costillas.
+  - Adelantar los codos y convertir el ejercicio en un curl con barra convencional.
+search_terms:
+  - drag curl con barra
+  - curl de arrastre
+  - curl codos atrás
+  - curl estricto pegado al cuerpo
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

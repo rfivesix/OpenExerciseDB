@@ -1,0 +1,61 @@
+exercise_id: x-befae27ad7da
+language: en
+status: ai_authored
+name: General Stretching Session
+description: |-
+  An open-ended full-body stretching session tracked by total duration. Ideal for logging post-workout cooldowns, dedicated recovery routines, or flexible daily mobility stretches.
+instructions:
+  - |-
+    Choose the tight or heavily trained muscle groups you want to address, optionally using a mat for floor positions.
+  - |-
+    Ease smoothly into each static or gentle dynamic stretch until you feel mild, comfortable tension—never sharp pain.
+  - |-
+    Hold static stretches for 20 to 60 seconds per side while breathing slowly and deeply through the nose and mouth.
+  - |-
+    Keep both left and right sides balanced before transitioning to the next muscle group.
+  - Stop the timer once you finish your planned routine.
+cues:
+  - Breathe slowly to encourage muscles to relax deeper into the stretch
+  - Aim for mild pulling tension, not discomfort or pinching
+  - Avoid bouncing forcefully at the end range of a static hold
+  - Spend extra time on areas that felt stiff during your workout
+common_mistakes:
+  - Holding your breath and tensing the exact muscle you are trying to stretch
+  - Pushing aggressively into sharp joint or tendon pain
+  - Bouncing repeatedly in deep passive stretches
+  - Rushing through holds in only a few seconds without allowing tissues to settle
+search_terms:
+  - stretching
+  - stretch session
+  - full body stretching
+  - cooldown stretch
+  - flexibility session
+  - recovery stretching
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

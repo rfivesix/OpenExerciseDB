@@ -1,0 +1,68 @@
+exercise_id: x-1dbdea1cf671
+language: it
+status: ai_authored
+translated_from: en
+name: Fire Hydrant a Corpo Libero
+description: |-
+  Un esercizio di abduzione d'anca in quadrupedia eseguito su mani e ginocchia che isola la parte esterna dei glutei e sviluppa stabilità pelvica.
+instructions:
+  - |-
+    Posizionati in quadrupedia su un tappetino con le mani esattamente sotto le spalle e le ginocchia sotto le anche.
+  - |-
+    Attiva delicatamente il core in modo da mantenere la colonna neutra e la testa allineata al busto.
+  - |-
+    Tenendo il ginocchio piegato a circa 90 gradi, solleva una coscia lateralmente finché non si avvicina all'altezza dell'anca.
+  - |-
+    Fai una breve pausa in cima contraendo la parte esterna del gluteo attivo senza ruotare il bacino.
+  - |-
+    Riporta il ginocchio verso il pavimento con controllo, fermandoti appena prima di appoggiarlo prima della ripetizione successiva, poi cambia lato.
+cues:
+  - |-
+    Mantieni entrambi i gomiti distesi e spingi leggermente via il pavimento per evitare di crollare tra le scapole.
+  - |-
+    Muoviti esclusivamente dall'articolazione dell'anca tenendo il bacino sempre rivolto verso il tappetino.
+  - |-
+    Guida il movimento con il lato esterno del ginocchio e della tibia anziché slanciare il piede verso l'alto.
+  - Espira quando abduci la gamba e inspira durante il ritorno controllato.
+common_mistakes:
+  - |-
+    Spostare il peso corporeo sull'anca d'appoggio e inclinarsi di lato per simulare una maggiore altezza.
+  - Inarcare o ruotare la zona lombare mentre la gamba lavora verso l'alto.
+  - |-
+    Estendere il ginocchio che lavora o sollevare il piede più in alto del ginocchio.
+  - |-
+    Eseguire ripetizioni frettolose con slancio invece di mantenere tensione sul medio gluteo.
+search_terms:
+  - fire hydrant
+  - abduzione anca quadrupedia
+  - slanci laterali in quadrupedia
+  - attivazione medio gluteo
+  - idrante glutei
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

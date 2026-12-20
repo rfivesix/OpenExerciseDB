@@ -1,0 +1,64 @@
+exercise_id: x-84383a6760aa
+language: it
+status: ai_authored
+translated_from: en
+name: Escursionismo (Trekking)
+description: |-
+  Camminata sostenuta all'aperto su sentieri, colline e terreni irregolari con dislivello, che offre condizionamento aerobico a basso impatto con maggiore lavoro su glutei, quadricipiti e polpacci rispetto alla camminata in piano.
+instructions:
+  - |-
+    Scegli calzature con ottima aderenza e porta acqua, strati adatti al meteo e orientamento essenziale per il percorso.
+  - |-
+    Parti a ritmo comodo per i primi 10 minuti così da scaldare caviglie, ginocchia e anche prima delle salite più ripide.
+  - |-
+    In salita accorcia il passo, inclinati leggermente avanti dalle caviglie e spingi costantemente con glutei e tutta la pianta del piede.
+  - |-
+    In discesa tieni una leggera flessione delle ginocchia, fai passi più brevi e controllati e appoggia con attenzione il piede su rocce o radici mobili.
+  - |-
+    Adatta il ritmo a pendenza e fondo mantenendo una respirazione regolare per tutta l'escursione.
+cues:
+  - |-
+    Accorcia la falcata nei tratti ripidi per conservare un ritmo costante e proteggere i polpacci.
+  - |-
+    Osserva il terreno qualche passo avanti sui sentieri irregolari per scegliere bene dove poggiare il piede.
+  - Mantieni le spalle rilassate anche se porti uno zaino.
+common_mistakes:
+  - Fare passi troppo lunghi in salita affaticandosi prematuramente.
+  - |-
+    Bloccare le ginocchia nelle discese ripide aumentando stress articolare e rischio di scivolare.
+  - Partire troppo forte trascurando l'idratazione nelle uscite lunghe.
+search_terms:
+  - trekking
+  - camminata in montagna
+  - escursione
+  - sentiero
+  - camminata collinare
+  - hiking
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

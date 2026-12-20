@@ -1,0 +1,57 @@
+exercise_id: x-32a8f701a659
+language: es
+status: ai_authored
+translated_from: en
+name: Balanceo en hollow
+description: |-
+  Un ejercicio dinámico de gimnasia para el core que mantiene una postura rígida en hueco mientras se balancea suavemente hacia delante y atrás para entrenar la fuerza antiextensión.
+instructions:
+  - |-
+    Túmbate boca arriba sobre una esterilla, presiona firmemente la zona lumbar contra el suelo y extiende los brazos por encima de la cabeza con las piernas juntas y rectas.
+  - |-
+    Despega los omóplatos y las piernas rectas unos centímetros del suelo formando una curva suave en forma de plátano.
+  - |-
+    Manteniendo el mismo ángulo fijo en caderas, rodillas y codos, inicia un suave balanceo desde la parte alta de la espalda hasta los glúteos.
+  - |-
+    Continúa balanceándote con fluidez durante el tiempo indicado sin dejar que la zona lumbar se despegue del suelo ni que se flexionen las extremidades.
+cues:
+  - |-
+    Aprieta los muslos y los glúteos entre sí para mover todo el cuerpo como un solo bloque rígido.
+  - Baja las costillas hacia la pelvis antes de iniciar el primer balanceo.
+common_mistakes:
+  - |-
+    Perder el contacto de la zona lumbar con el suelo de modo que el torso golpea plano en vez de rodar.
+  - Agitar los brazos o flexionar las caderas para generar impulso al balancearse.
+search_terms:
+  - hollow rock
+  - balanceo abdominal hueco
+  - balanceo en banana
+  - hollow body rock
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

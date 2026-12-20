@@ -1,0 +1,53 @@
+exercise_id: x-fc6662956a2b
+language: ja
+status: ai_authored
+translated_from: en
+name: スミスマシン・スタンディングカーフレイズ
+description: スミスマシンのガイド付きバーを僧帽筋上部に担いで行う両足スタンディングカーフレイズ。フリーバーでのバランス制約なく安定した高負荷をかけられる。
+instructions:
+  - ストレッチ可動域を広げたい場合は、縁が傾かないことを確認した上で頑丈なカーフブロックまたは平らなバンパープレートをバーの下に置く。
+  - バーを肩よりわずかに低い位置に設定して下に入り、僧帽筋上部に担いでセーフティフックを外し、ブロックまたは床に母趾球を安定して乗せる。
+  - 膝を軽く伸ばして足を腰幅に開き、体幹を固めて直立する。
+  - ふくらはぎにコントロールされた深いストレッチを感じるまでかかとを安定して下ろし、一瞬静止してから母趾球で真上へできるだけ高く押し上げる。
+  - トップで力強く収縮させてゆっくり下ろし、セット終了後は安全にバーを回転させてフックに戻す。
+cues:
+  - ガイドレールの軌道に沿って胴体を垂直に保ち、前後に傾けない。
+  - バウンドを防ぐため、ボトムで一瞬静止する。
+  - 親指側のラインを意識しながら、母趾球全体で均等に押す。
+common_mistakes:
+  - 薄いプレートの端を中央から外しすぎて置き、負荷がかかった時に傾く。
+  - 足関節の底屈を分離せず、膝を曲げてバーを跳ね上げてしまう。
+  - 最大の高さや深いストレッチの手前で可動域を止めてしまう。
+search_terms:
+  - スミス カーフレイズ
+  - スミスマシン カーフプレス
+  - ガイド付き バーベル カーフレイズ
+  - スタンディング カーフレイズ スミス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

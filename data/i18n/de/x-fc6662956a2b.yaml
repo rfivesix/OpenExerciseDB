@@ -1,0 +1,58 @@
+exercise_id: x-fc6662956a2b
+language: de
+status: ai_authored
+translated_from: en
+name: Wadenheben stehend an der Multipresse
+description: |-
+  Beidbeiniges Wadenheben im Stehen an der geführten Multipresse (Smith Machine) – erlaubt hohe Trainingslasten bei maximaler Stabilität ohne Balancieraufwand.
+instructions:
+  - |-
+    Lege bei Bedarf eine stabile, rutschfeste Erhöhung exakt unter die Stange der Multipresse, sodass sie unter Last sicher nicht kippen kann.
+  - |-
+    Stelle die Stange knapp unter Schulterhöhe ein, lege sie auf dem oberen Trapez ab, entriegele die Sicherungshaken und platziere beide Fußballen sicher auf der Kante oder dem Boden.
+  - Stehe aufrecht und hüftbreit mit fast gestreckten Knien und stabilem Rumpf.
+  - |-
+    Senke die Fersen langsam bis in eine volle, kontrollierte Dehnung ab, pausiere kurz und drücke dich senkrecht über die Fußballen bis ganz nach oben.
+  - |-
+    Halte die Spitzenkontraktion kurz, senke kontrolliert ab und hänge die Stange nach dem Satz sauber zurück in die Haken.
+cues:
+  - Halte den Oberkörper exakt entlang der vertikalen Schienenführung.
+  - Nutze eine kurze Pause in der Dehnung statt Schwung.
+  - Drücke gleichmäßig über die Fußballen und besonders den Großzehenballen.
+common_mistakes:
+  - Eine instabile Erhöhung unter die Füße zu legen.
+  - Die Knie einzubeugen, um die Stange mit Schwung nach oben zu bewegen.
+  - Den Bewegungsumfang oben oder unten unnötig abzukürzen.
+search_terms:
+  - Multipresse Wadenheben
+  - Smith Machine Calf Raise
+  - Wadenheben Smith Machine
+  - geführtes Wadenheben
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

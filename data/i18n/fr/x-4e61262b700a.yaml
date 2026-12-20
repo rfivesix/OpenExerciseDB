@@ -1,0 +1,62 @@
+exercise_id: x-4e61262b700a
+language: fr
+status: ai_authored
+translated_from: en
+name: Épaulé en suspension à la barre (Hang Clean)
+description: |-
+  Un épaulé d'haltérophilie amorcé depuis la position suspendue — juste au-dessus des genoux ou à mi-cuisse — plutôt que depuis le sol. En raccourcissant le premier tirage, il affine l'extension explosive des hanches, le timing du haussement et la chute rapide en squat avant.
+instructions:
+  - |-
+    Soulevez la barre jusqu'à la position debout en prise d'épaulé largeur d'épaules (hook grip recommandé), pieds largeur des hanches.
+  - |-
+    Reculez les hanches genoux légèrement fléchis et dos plat gainé pour descendre la barre avec fluidité à mi-cuisse ou juste au-dessus des genoux, épaules au-dessus de la barre.
+  - |-
+    Poussez violemment dans le sol jusqu'à la triple extension complète (chevilles, genoux, hanches) en haussant droit les épaules, bras relâchés jusqu'au pic d'extension.
+  - |-
+    Guidez la barre tout près du buste, tirez-vous rapidement en dessous et lancez vivement les coudes vers l'avant et le haut pour réceptionner la barre sur les deltoïdes antérieurs en squat avant profond.
+  - |-
+    Absorbez la réception buste vertical et coudes hauts, remontez debout jusqu'au verrouillage, puis ramenez la barre en suspension pour la répétition suivante.
+cues:
+  - Gardez la barre collée aux cuisses au chargement et au décollage.
+  - Terminez la poussée verticale avant de vous glisser sous la barre.
+  - |-
+    Fouettez rapidement les coudes vers l'avant pour que la barre repose sur les épaules et non sur les poignets.
+common_mistakes:
+  - Envoyer la barre vers l'avant loin des cuisses au lieu de tirer verticalement.
+  - |-
+    Plier les coudes trop tôt pour tirer la barre au lieu d'utiliser la poussée des hanches.
+  - |-
+    Laisser tomber les coudes à la réception, faisant basculer le buste vers l'avant.
+search_terms:
+  - hang clean
+  - épaulé en suspension
+  - hang squat clean
+  - épaulé mi-cuisse barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

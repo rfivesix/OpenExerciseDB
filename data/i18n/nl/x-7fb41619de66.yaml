@@ -1,0 +1,68 @@
+exercise_id: x-7fb41619de66
+language: nl
+status: ai_authored
+translated_from: en
+name: Smith Machine Deadlift
+description: |-
+  Een bilaterale deadlift langs de geleide verticale rail van een Smith machine om bilspieren, hamstrings, quadriceps en rug met extra stabiliteit te trainen.
+instructions:
+  - |-
+    Stel de Smith-stang en veiligheidsstops in op midden-scheenhoogte — of ga op een laag platform staan als de laagste stand van het apparaat te hoog zit.
+  - |-
+    Ga met je scheenbenen dicht bij de stang staan met voeten op heupbreedte, buig vanuit de heupen en knieën en pak de stang stevig net buiten je dijen vast.
+  - |-
+    Draai de stang uit de haken, maak je rug vlak, activeer je lats en neem een stevige aanspanadem in.
+  - |-
+    Duw door je hele voet om rustig op te staan waarbij heupen en knieën vloeiend strekken langs de verticale rails.
+  - |-
+    Eindig rechtop met aangespannen bilspieren, scharnier daarna weer terug en laat de stang netjes dalen naar de starthoogte.
+cues:
+  - |-
+    Plaats je voeten iets achter of recht onder de verticale baan zodat je scheenbenen vrij blijven.
+  - |-
+    Houd je schouders omlaag en naar achteren zodat je borst vanaf de start opgericht blijft.
+  - |-
+    Strek knieën en heupen gelijktijdig in plaats van alleen de heupen omhoog te gooien.
+  - |-
+    Beheers de dalende fase rustig in plaats van de stang op de veiligheidsstops te laten vallen.
+common_mistakes:
+  - |-
+    Zo dichtbij staan dat de knieën tegen de vaste verticale baan van de stang botsen.
+  - De onderrug bollen om de laagste stand te halen.
+  - |-
+    De stang te hoog of te laag laten starten zonder je stahoogte aan te passen, waardoor de hoeken niet kloppen.
+  - Bovenaan voorbij de verticale lijn achteroverleunen.
+search_terms:
+  - smith deadlift
+  - smith machine deadlift
+  - multipress deadlift
+  - geleide deadlift
+  - smith DL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

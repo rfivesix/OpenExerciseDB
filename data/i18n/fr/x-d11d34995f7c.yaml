@@ -1,0 +1,65 @@
+exercise_id: x-d11d34995f7c
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat sumo à la barre
+description: |-
+  Un back squat à la barre avec écartement large et orteils tournés vers l'extérieur pour renforcer les adducteurs et les fessiers en plus des quadriceps. Il permet de charger lourd tout en gardant un buste relativement vertical.
+instructions:
+  - |-
+    Placez la barre dans un rack à squat, glissez-vous dessous avec un bon appui sur le haut du dos, décrochez et reculez.
+  - |-
+    Adoptez un écartement nettement plus large que les épaules et ouvrez les pointes de pieds d'environ 35 à 45 degrés.
+  - |-
+    Gainez fort les abdominaux, poussez activement les genoux vers l'extérieur dans l'axe des orteils et descendez sous contrôle.
+  - |-
+    Descendez jusqu'à avoir les cuisses à la parallèle ou légèrement en dessous sans perdre la neutralité lombaire.
+  - |-
+    Poussez dans l'ensemble des pieds pour remonter et verrouillez hanches et genoux en position haute.
+cues:
+  - |-
+    Ouvrez activement les genoux vers l'extérieur pendant toute la descente et la montée.
+  - Gardez la barre dans un axe vertical au-dessus du centre des pieds.
+  - Maintenez une forte tension du haut du dos contre la barre.
+  - Trouvez un écartement large permettant tout de même une profondeur confortable.
+common_mistakes:
+  - Laisser les genoux s'effondrer l'un vers l'autre à la remontée.
+  - |-
+    Écarter davantage que la mobilité de hanche ne le permet, causant une gêne aux adducteurs ou un décollement des talons.
+  - Arrondir nettement le bas du dos en bas de la répétition.
+  - Basculer sur les orteils au lieu de pousser uniformément dans tout le pied.
+search_terms:
+  - squat sumo barre
+  - back squat large
+  - squat plié barre
+  - squat adducteurs barre
+  - barbell sumo squat
+  - squat prise large jambes
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

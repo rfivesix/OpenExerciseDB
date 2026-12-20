@@ -26,14 +26,14 @@ eventually. Attribution is owed to those individual contributors, not to "wger"
 as a whole.
 
 <!-- BEGIN GENERATED LIST -->
-Across 909 exercises and 7454 translations, **247 distinct upstream authors** are credited. 1156 of 8363 records carry no author upstream.
-Additionally, **2775 descriptions** have been newly authored (`status: ai_authored`) where upstream descriptions were missing, placeholder-only, or fundamentally rewritten. Upstream attribution is preserved for exercise provenance.
+Across 1059 exercises and 8654 translations, **248 distinct upstream authors** are credited. 1156 of 9563 records carry no author upstream.
+Additionally, **3977 descriptions** have been newly authored (`status: ai_authored`) where upstream descriptions were missing, placeholder-only, or fundamentally rewritten. Upstream attribution is preserved for exercise provenance.
 
 ### Original licenses
 
 | License | Records |
 |---|---|
-| `CC-BY-SA-4.0` | 7086 |
+| `CC-BY-SA-4.0` | 8286 |
 | `CC-BY-SA-3.0` | 1088 |
 | `CC0-1.0` | 189 |
 
@@ -44,23 +44,23 @@ Additionally, **2775 descriptions** have been newly authored (`status: ai_author
 | `ar` | 48 | 11 | 1 |
 | `az` | 1 | 1 | 0 |
 | `cs` | 51 | 15 | 7 |
-| `de` | 908 | 140 | 289 |
+| `de` | 1058 | 141 | 440 |
 | `el` | 48 | 11 | 0 |
-| `en` | 909 | 240 | 360 |
+| `en` | 1059 | 241 | 510 |
 | `eo` | 2 | 0 | 0 |
-| `es` | 880 | 240 | 878 |
+| `es` | 1030 | 241 | 1028 |
 | `fa` | 3 | 2 | 0 |
-| `fr` | 870 | 116 | 162 |
+| `fr` | 1020 | 117 | 312 |
 | `he` | 22 | 7 | 3 |
 | `hr` | 31 | 8 | 5 |
 | `id` | 48 | 11 | 1 |
-| `it` | 868 | 239 | 171 |
-| `ja` | 868 | 241 | 20 |
-| `nl` | 868 | 240 | 868 |
+| `it` | 1018 | 240 | 321 |
+| `ja` | 1018 | 242 | 170 |
+| `nl` | 1018 | 241 | 1018 |
 | `pl` | 4 | 2 | 0 |
 | `pt` | 66 | 18 | 1 |
 | `ru` | 10 | 6 | 2 |
-| `sv` | 868 | 240 | 0 |
+| `sv` | 1018 | 241 | 151 |
 | `tr` | 31 | 10 | 3 |
 | `uk` | 2 | 1 | 0 |
 | `zh` | 48 | 11 | 4 |
@@ -238,6 +238,7 @@ Listed by the name each contributor recorded upstream, with the number of record
 - novadani (115)
 - oboema (7)
 - OGhTebfCxhexZXuf35mUxV9C--A (9)
+- OpenExerciseDB (1200)
 - p177erpher (1)
 - painDpice (30)
 - Papazit (10)

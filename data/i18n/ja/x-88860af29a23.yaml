@@ -1,0 +1,58 @@
+exercise_id: x-88860af29a23
+language: ja
+status: ai_authored
+translated_from: en
+name: ウエイテッド・ライイング・ネックカール
+description: |-
+  額の上にクッション付きで軽いウェイトプレートを乗せて行う、首前側（頚部屈筋群）のアイソレーション種目です。ゆっくり正確に行うことで首の屈曲筋力と持久力を安全に高めます。
+instructions:
+  - フラットベンチに仰向けになり、頭と首が縁から自由に出る位置に肩を合わせます。
+  - 折りたたんだタオルを額に乗せ、軽いウェイトプレートを両手で優しく安定して添えます。
+  - コントロールを失わずに、心地よく軽い伸展位置まで頭をゆっくり後方へ下ろします。
+  - 首の前側に強い収縮を感じるまで、顎を上部胸部の方へ滑らかに巻き上げます。
+  - トップで一瞬止め、一定の緊張を保ったままゆっくりと元の位置へ戻します。
+cues:
+  - 動くのは首だけになるよう、肩をベンチにしっかり固定します。
+  - 両手はプレートを持ち上げるためではなく、安定させるためだけに添えます。
+  - すべてのレップをゆっくりと丁寧なテンポで動かします。
+  - 軽いプレートから始め、徐々にボリュームを増やしましょう。
+common_mistakes:
+  - 重すぎる重量を扱い、頚椎に負担をかけてしまうこと。
+  - 首の力ではなく手でプレートを少し持ち上げてしまうこと。
+  - 勢いで顎を跳ね上げたり背中上部をベンチから浮かしたりすること。
+  - 頭を後方へ落としすぎて過度に伸展させてしまうこと。
+search_terms:
+  - ウエイテッドネックカール
+  - プレートネックカール
+  - 加重ネックフレクション
+  - 仰向けプレートネックカール
+  - 首前トレーニング加重
+  - ネックトレーニングプレート
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

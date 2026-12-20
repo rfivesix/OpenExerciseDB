@@ -1,0 +1,65 @@
+exercise_id: x-36de57a66d9e
+language: it
+status: ai_authored
+translated_from: en
+name: Squat Sumo con Manubrio
+description: |-
+  Uno squat a stance largo eseguito tenendo un manubrio verticalmente tra le gambe o al petto. Ruotare le punte verso l'esterno enfatizza adduttori e glutei insieme a un forte coinvolgimento dei quadricipiti.
+instructions:
+  - |-
+    Posiziona i piedi nettamente più larghi delle spalle e ruota le punte verso l'esterno di circa 35-45 gradi.
+  - |-
+    Afferra un manubrio pesante verticalmente sotto il disco superiore con entrambe le mani lasciandolo pendere dritto tra le gambe (o al petto).
+  - |-
+    Tieni il petto fiero, attiva il core e abbassa il bacino dritto verso il basso spingendo le ginocchia in fuori sopra le punte.
+  - |-
+    Scendi finché le cosce sono almeno parallele al pavimento senza lasciar oscillare il manubrio.
+  - |-
+    Spingi uniformemente con entrambi i piedi per tornare eretto, contraendo i glutei in cima.
+cues:
+  - Allinea le ginocchia esattamente alla direzione delle punte extra-ruotate.
+  - Mantieni il busto eretto anziché chiuderti in avanti.
+  - |-
+    Lascia viaggiare il manubrio verticalmente sopra il centro della base d'appoggio.
+  - Spingi il pavimento verso l'esterno con i piedi mentre risali.
+common_mistakes:
+  - Lasciare collassare le ginocchia verso il centro.
+  - |-
+    Incurvare la zona lombare o piegarsi troppo in avanti per toccare terra col manubrio.
+  - Adottare uno stance troppo largo che impedisce una profondità comoda.
+  - Permettere ai talloni di sollevarsi da terra.
+search_terms:
+  - squat sumo manubrio
+  - sumo squat manubrio
+  - squat largo manubrio
+  - squat plie manubrio
+  - squat interno coscia manubrio
+  - goblet sumo squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

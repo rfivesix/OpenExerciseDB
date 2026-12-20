@@ -1,0 +1,58 @@
+exercise_id: x-c347b10e781a
+language: sv
+status: ai_authored
+translated_from: en
+name: Stående vadpress med hantlar
+description: |-
+  Enkel och lättillgänglig stående vadpress med hantlar längs sidorna som utvecklar styrka och volym i yttre vadmuskeln utan behov av särskild maskin.
+instructions:
+  - |-
+    Ta upp ett par hantlar och låt dem hänga bekvämt längs sidorna (eller håll dem stadigt vid axlarna om du föredrar det).
+  - |-
+    Stå rakt med höftbrett mellan fötterna på plant golv eller med främre trampdynorna balanserade på kanten av en stadig upphöjning.
+  - Håll knäna nästan raka, axlarna bakåt och bålen lätt spänd.
+  - |-
+    Sänk hälarna stadigt tills du känner en bekväm sträckning i vaderna och pressa sedan rakt upp genom trampdynorna så högt som möjligt.
+  - |-
+    Pausa ett ögonblick i toppläget för att spänna vaderna innan du sänker långsamt ned igen.
+cues:
+  - Driv mjukt genom stortåsidan av trampdynan på båda fötterna.
+  - Håll hantlarna stilla längs sidorna och undvik att svinga dem uppåt.
+  - Pausa kort i både topp- och bottenläge för renare vadspänning.
+common_mistakes:
+  - Att studsa snabbt upp ur bottenläget med elastisk rekyl.
+  - Att dra upp axlarna för att hjälpa rörelsen uppåt.
+  - Att låta fötterna rulla utåt i repetitionens toppläge.
+search_terms:
+  - stående tåhävningar hantlar
+  - hantel vadpress
+  - tåhävningar med hantlar
+  - vadpress med vikt
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

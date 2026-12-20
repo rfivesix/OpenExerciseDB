@@ -1,0 +1,62 @@
+exercise_id: x-053b2356c0f4
+language: nl
+status: ai_authored
+translated_from: en
+name: Hardloopsprints
+description: |-
+  Korte, intensieve hardloopintervallen op maximale of bijna maximale snelheid over vastgestelde afstanden om anaerobe power, topsnelheid en loopeconomie op te bouwen.
+instructions:
+  - |-
+    Warm uitgebreid op met rustig joggen, dynamische beenzwaaien, knieheffen en twee tot drie opbouwende versnellingen.
+  - |-
+    Ga klaarstaan bij de startlijn op een vlakke baan, kunstgrasveld of veilige rechte strook voor een afstand tussen 40 en 400 meter.
+  - |-
+    Versnel soepel met een lichte voorwaartse kanteling van de romp, krachtige knie-inzet en armbeweging van wang tot heup.
+  - |-
+    Kom op topsnelheid rechtop, land licht onder je zwaartepunt en trek krachtig door de grond.
+  - |-
+    Vertraag geleidelijk over enkele passen voorbij de finishlijn in plaats van abrupt te stoppen, en rust volledig uit voor de volgende sprint.
+cues:
+  - Houd gezicht, nek en schouders ontspannen, ook op maximale snelheid.
+  - Trek je ellebogen recht naar achteren en beweeg je handen van heup naar wang.
+  - Land onder je heupen met een stevige, veerkrachtige enkel.
+common_mistakes:
+  - |-
+    Zonder opbouwende warming-up voluit sprinten, wat de kans op hamstringblessures vergroot.
+  - Te grote passen maken waardoor de voet ver voor het zwaartepunt landt.
+  - Op de finishlijn ineens stil gaan staan in plaats van veilig uit te lopen.
+search_terms:
+  - sprints
+  - sprintintervallen
+  - baansprints
+  - korte sprints
+  - sprinttraining
+  - snelheidstraining
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,50 @@
+exercise_id: x-41800a59c7d3
+language: ja
+status: ai_authored
+translated_from: en
+name: ディップステーション・ニーレイズ
+description: ディップステーションやキャプテンズチェアを使って行うサポート付きのニーレイズ。握力に負担をかけずに腹直筋と股関節屈筋群を鍛えられる。
+instructions:
+  - ディップステーションまたはキャプテンズチェアで、前腕をパッドに乗せる（または平行バーを握る）形で体重を支え、両脚をまっすぐ下に垂らす。
+  - 肩を耳から遠ざけるように押し下げ、バックレストがある場合は背中に体幹を密着させて安定させる。
+  - 膝を曲げながら胸の方へ巻き上げるように引き上げ、トップで骨盤を積極的に上へ丸め込む。
+  - 体が前後に揺れないようコントロールしながら、ゆっくりと両脚を開始位置まで下ろす。
+cues:
+  - 股関節だけで上げず腹筋がしっかり収縮するよう、トップで尾骨を前上方に巻き込む。
+  - 首がすくまないよう、肩は常に押し下げた状態を保つ。
+common_mistakes:
+  - 脚を前後に振って反動をつけてしまう。
+  - 骨盤を丸め込まず、股関節の高さで動作を止めてしまう。
+search_terms:
+  - キャプテンズチェア ニーレイズ
+  - ローマンチェア ニーレイズ
+  - パラレルバー ニーレイズ
+  - バーティカル ニーレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

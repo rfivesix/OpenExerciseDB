@@ -1,0 +1,57 @@
+exercise_id: x-25fa4899d27e
+language: ja
+status: ai_authored
+translated_from: en
+name: ヨガセッション
+description: 呼吸のコントロール、関節のモビリティ向上、静止ポーズ、全身ストレッチを組み合わせた、時間記録型の自由形式ヨガセッションです。
+instructions:
+  - 手足を四方に自由に伸ばせる静かなスペースにヨガマットを広げます。
+  - タイマーを開始し、数分間のゆっくりとした鼻呼吸と、背骨を優しくほぐすウォームアップの動きから始めます。
+  - 選んだポーズのシークエンスを滑らかに移りながら、各動作をゆったりとした吸気・呼気に合わせます。
+  - 立位・バランス・床のアクティブなポーズでは安定した筋肉の働きを保ちつつ、関節に詰まりや違和感があれば無理をせず緩めます。
+  - 最後は穏やかなリストラティブストレッチと数分間のリラックスした呼吸で締めくくり、タイマーを止めます。
+cues:
+  - ポーズ間を急ぐのではなく、滑らかで一定の呼吸でテンポを作りましょう。
+  - 手首や足首への負担を減らすため、手のひらや足裏全体に均等に荷重します。
+  - 深いストレッチでは、伸ばしきった膝や肘をほんの少し緩めて保ちます。
+  - すべてのポーズで鋭い痛みではなく、心地よく効いている適度な伸びを目指します。
+common_mistakes:
+  - 負荷の高いバランスや体幹のポーズで呼吸を止めてしまうこと。
+  - 腰を丸めたり肩をすくめたりして、可動域の限界を無理に押し込むこと。
+  - 深い前屈・後屈や逆転のポーズを行う前にウォームアップを省いてしまうこと。
+  - 最後のポーズから呼吸を整える間もなく急いで切り上げてしまうこと。
+search_terms:
+  - ヨガ
+  - ヨガフロー
+  - ヴィンヤサ
+  - ハタヨガ
+  - ヨガセッション
+  - モビリティフロー
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

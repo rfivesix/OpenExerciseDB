@@ -1,0 +1,61 @@
+exercise_id: x-47bd6d8e4406
+language: es
+status: ai_authored
+translated_from: en
+name: Curl de bíceps con disco
+description: |-
+  Curl de bíceps de pie realizado sujetando un solo disco por los bordes exteriores (o uno en cada mano), combinando la flexión de codo con un extra de trabajo de antebrazo y fuerza de agarre en pinza.
+instructions:
+  - |-
+    Ponte erguido con los pies al ancho de las caderas, el core firme y sujeta un disco con fuerza en las posiciones de las 3 y las 9 del reloj (o sostén un disco en cada mano).
+  - |-
+    Comienza con los brazos extendidos frente a los muslos y los codos pegados a las costillas.
+  - |-
+    Eleva el disco en un arco fluido flexionando solo los codos hasta acercarlo a la altura del pecho.
+  - |-
+    Haz una breve pausa arriba apretando los bíceps y manteniendo un agarre firme sobre el disco.
+  - |-
+    Baja lentamente el disco hasta la posición inicial sin dejar que los codos se vayan hacia atrás ni que los hombros se hundan hacia delante.
+cues:
+  - Mantén los brazos pegados a los costados durante todas las repeticiones.
+  - |-
+    Aprieta activamente los bordes del disco para mantener las muñecas neutras y los antebrazos activos.
+  - Controla la fase de bajada durante dos o tres segundos.
+common_mistakes:
+  - Balancear el torso o usar impulso de cadera para levantar el disco.
+  - Adelantar mucho los codos para ayudarse con el deltoides anterior.
+  - Dejar caer el disco demasiado rápido en la fase excéntrica.
+search_terms:
+  - curl con disco
+  - curl de bíceps con disco de pesas
+  - curl con disco olímpico
+  - curl de brazos con disco
+  - curl de agarre con disco
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,27 +1,56 @@
-# Localized text translated from the English catalog entry.
+# Repaired corrupted Barbell Calf Raise text to match recumbent-bike metadata and fr/it/ja entries.
 exercise_id: '1376'
 language: es
 status: ai_authored
 translated_from: en
-name: Elevación de pantorrillas con barra
-description: 'Beginpositie:
-
-  Coloca una barra sobre los trapecios superiores como para una sentadilla trasera. Ponte erguido con
-  los pies a la anchura de las caderas. Si quieres aumentar el estiramiento, puedes apoyar la parte delantera
-  de los pies en un bloque para pantorrillas o un disco.
-
-
-  Beweging:
-
-  Empuja con la parte delantera de los pies y eleva los talones todo lo posible, contrayendo las pantorrillas
-  al máximo. Haz una breve pausa arriba y baja los talones despacio y con control hasta sentir un estiramiento
-  suave.
-
-
-  Opmerkingen:
-
-  Mantén las rodillas ligeramente flexionadas y quietas. No rebotes abajo ni uses impulso de las caderas.'
+name: Bicicleta reclinada
+description: |-
+  Ejercicio cardiovascular de bajo impacto realizado sentado en una posición reclinada con apoyo lumbar completo. Trabaja principalmente cuádriceps y glúteos protegiendo la columna y las articulaciones.
+instructions:
+  - |-
+    Ajusta la distancia del asiento para que tus rodillas mantengan una ligera flexión en el punto más lejano del pedaleo.
+  - |-
+    Apoya firmemente la espalda en el respaldo, coloca los pies en las correas de los pedales y sujeta las asas laterales.
+  - |-
+    Selecciona el nivel de resistencia adecuado y pedalea a un ritmo constante y controlado.
+  - |-
+    Mantén la zona lumbar apoyada cómodamente contra el respaldo durante toda la sesión.
+cues:
+  - Aplica fuerza de forma fluida durante todo el recorrido del pedal.
+  - Mantén los hombros relajados y alejados de las orejas.
+common_mistakes:
+  - Alejar demasiado el asiento y bloquear las rodillas en la extensión.
+  - Acercar demasiado el asiento provocando una flexión excesiva de la rodilla.
+search_terms:
+  - Bicicleta reclinada
+  - Bicicleta estática reclinada
+  - Recumbent bike
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
 upstream:
-  license: "CC-BY-SA-4.0"
-  license_author: "pera_perkan"
-  source_id: "2342"
+  license: CC-BY-SA-4.0
+  license_author: pera_perkan
+  source_id: '2342'

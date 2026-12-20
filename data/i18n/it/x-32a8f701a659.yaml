@@ -1,0 +1,56 @@
+exercise_id: x-32a8f701a659
+language: it
+status: ai_authored
+translated_from: en
+name: Hollow rock
+description: |-
+  Un esercizio dinamico di ginnastica per il core che mantiene la rigida posizione a barchetta oscillando dolcemente avanti e indietro per allenare la forza in anti-estensione.
+instructions:
+  - |-
+    Sdraiati supino su un tappetino, premi saldamente la zona lombare a terra ed estendi le braccia oltre la testa con le gambe tese e unite.
+  - |-
+    Solleva le scapole e le gambe tese di alcuni centimetri dal pavimento formando una curva fluida a banana.
+  - |-
+    Mantenendo anche, ginocchia e gomiti bloccati allo stesso angolo, avvia un dondolio dolce dalla parte alta della schiena fino ai glutei.
+  - |-
+    Continua a oscillare in modo fluido per il tempo previsto senza lasciare che la zona lombare si stacchi dal tappetino o che gli arti si pieghino.
+cues:
+  - Stringi insieme cosce e glutei per muovere il corpo come un unico blocco rigido.
+  - Richiama le costole verso il bacino prima di iniziare la prima oscillazione.
+common_mistakes:
+  - |-
+    Perdere il contatto della zona lombare col pavimento facendo battere il busto anziché rotolare in modo fluido.
+  - Agitare le braccia o piegare le anche per creare slancio.
+search_terms:
+  - barchetta oscillante
+  - hollow body rock
+  - dondolio hollow
+  - hollow hold dinamico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

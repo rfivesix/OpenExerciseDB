@@ -1,0 +1,57 @@
+exercise_id: x-046adb60cea4
+language: sv
+status: ai_authored
+translated_from: en
+name: Bicepscurl 21:or med skivstång
+description: |-
+  Ett intensivt curlupplägg med lång tid under anspänning som kombinerar två halvrörelser på sju repetitioner med sju fulla repetitioner för att trötta ut biceps rejält.
+instructions:
+  - |-
+    Stå upprätt med en rak skivstång i axelbrett underhandsgrepp, raka armar framför låren och armbågarna nära revbenen.
+  - |-
+    Utför 7 nedre halvrepetitioner genom att curla stången från helt raka armar upp till 90 graders böjning och sänka mjukt tillbaka.
+  - |-
+    Fortsätt direkt med 7 övre halvrepetitioner genom att curla från 90 graders mittläge hela vägen upp mot axlarna och tillbaka till halvvägs.
+  - |-
+    Avsluta setet utan vila med 7 fulla curlrepetitioner från botten till toppen medan överkroppen hålls helt stilla.
+cues:
+  - Lås överarmarna intill sidorna och låt bara underarmarna röra sig.
+  - |-
+    Välj en lättare vikt än vid vanlig curl så att varje fas förblir ren och kontrollerad.
+common_mistakes:
+  - |-
+    Att svinga höfterna eller luta sig bakåt för att fuska genom de sju sista fulla repetitionerna.
+  - Att stressa övergångarna och sudda ut stoppet vid 90 grader.
+search_terms:
+  - biceps 21:or
+  - 21s skivstång
+  - sju-sju-sju bicepscurl
+  - skivstångscurl 21
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

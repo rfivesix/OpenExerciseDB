@@ -1,0 +1,61 @@
+exercise_id: x-9b1d005fc24d
+language: it
+status: ai_authored
+translated_from: en
+name: Shoulder Press Monobraccio con Kettlebell
+description: |-
+  Una spinta verticale stretta in piedi eseguita dalla posizione di rack con un kettlebell, per sviluppare forza di spalla, stabilità overhead e controllo anti-flessione laterale del tronco.
+instructions:
+  - |-
+    Porta un kettlebell in posizione di rack su un lato: polso dritto e neutro, maniglia diagonale nel palmo, peso appoggiato comodamente sull'avambraccio esterno e gomito vicino alle costole.
+  - |-
+    Stai eretto con piedi alla larghezza di anche o spalle, contraendo forte quadricipiti, glutei e addome.
+  - |-
+    Spingi il kettlebell dritto in alto e leggermente verso l'esterno vicino all'orecchio senza spinta di gambe, ruotando fluidamente finché il palmo guarda avanti in cima.
+  - |-
+    Fai una breve pausa in alto con il bicipite vicino all'orecchio e le costole chiuse.
+  - |-
+    Riporta con controllo il kettlebell nella posizione di rack; completa tutte le ripetizioni prima di cambiare braccio.
+cues:
+  - Stringi forte la maniglia e mantieni il polso perfettamente dritto.
+  - |-
+    Blocca ginocchia e glutei per non trasformare la spinta stretta in una push press.
+  - |-
+    Usa la mano libera leggermente aperta di lato per creare tensione e stabilità extra.
+common_mistakes:
+  - Lasciare piegare il polso all'indietro sotto il peso del kettlebell.
+  - Inclinarsi lateralmente o inarcare la zona lombare per forzare la chiusura.
+  - Usare una spinta di ginocchia anziché pura forza di spalla.
+search_terms:
+  - military press un braccio kettlebell
+  - shoulder press monobraccio kettlebell
+  - lento avanti kettlebell un braccio
+  - single arm kb press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

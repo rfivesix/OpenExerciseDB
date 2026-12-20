@@ -1,0 +1,61 @@
+exercise_id: x-8914fdbf3196
+language: nl
+status: ai_authored
+translated_from: en
+name: Single-Arm Cable Biceps Curl
+description: |-
+  Staande unilaterale curl aan een lage kabelkatrol met een D-handgreep, voor soepele en ononderbroken spanning op de biceps over het hele bereik van de elleboogflexie.
+instructions:
+  - Stel een kabelkatrol in op de laagste stand en bevestig een enkele D-handgreep.
+  - |-
+    Ga met je gezicht naar het gewichtsblok staan, pak de handgreep met een onderhandse (gesupineerde) greep en stap iets naar achteren zodat de kabel lichte spanning heeft met gestrekte arm.
+  - |-
+    Ga rechtop staan met je voeten op heupbreedte, je core aangespannen, je vrije hand in je zij of langs je lichaam en je werkende elleboog dicht bij je ribben.
+  - |-
+    Curl de handgreep in een gecontroleerde boog omhoog richting je schouder door alleen vanuit de elleboog te buigen, en knijp je biceps bovenin stevig aan.
+  - |-
+    Laat de handgreep langzaam zakken tot volledige gecontroleerde elleboogstrekking terwijl je spanning op de kabel houdt, en maak alle herhalingen af voordat je van arm wisselt.
+cues:
+  - Houd je bovenarm verticaal langs je zij zonder naar voren te schuiven.
+  - |-
+    Draai je pink bovenin licht naar binnen voor een sterkere piekcontractie van de biceps.
+  - Laat de gewichtsschijven onderaan nooit neerkomen of slap vallen.
+common_mistakes:
+  - Achterover leunen en je romp draaien om de handgreep omhoog te slingeren.
+  - Je schouder bovenin de herhaling naar voren laten rollen.
+  - |-
+    Te dicht bij de katrol staan waardoor de spanning bij volledige strekking wegvalt.
+search_terms:
+  - eenarmige cable curl
+  - unilaterale cable curl
+  - single-arm low pulley curl
+  - D-handgreep biceps curl
+  - kabel arm curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

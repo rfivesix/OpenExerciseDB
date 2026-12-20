@@ -1,0 +1,60 @@
+exercise_id: x-e9d1d06da11b
+language: sv
+status: ai_authored
+translated_from: en
+name: Enbenspress i maskin
+description: |-
+  En unilateral benpress utförd i en horisontell eller 45-graders benpressmaskin för att jämna ut sidoskillnader och belasta framsida lår och säte med ryggstöd.
+instructions:
+  - |-
+    Ställ in dig i en horisontell eller 45-graders benpressmaskin med den arbetande foten placerad lätt inåt mot fotplattans mittlinje.
+  - |-
+    Låt den andra foten vila bekvämt vid sidan på golvet eller lätt mot ramen utan att hjälpa till.
+  - |-
+    Håll ländrygg, säte och bäcken stadigt förankrade mot ryggstödet och greppa sidohandtagen.
+  - |-
+    Frigör spärren (om du använder en 45-graders släde) och sänk mjukt tills det arbetande knät når en djup, bekväm böjning utan att höften lyfter från dynan.
+  - |-
+    Tryck jämnt genom hela den arbetande foten tillbaka mot sträckning och stanna strax innan fullt utlåst knä. Gör klart alla repetitioner på ena benet innan du byter.
+cues:
+  - Håll det arbetande knät i linje rakt över din andra och tredje tå.
+  - Stanna sänkningen strax innan svanskotan rullar in eller lyfter från sitsen.
+  - |-
+    Börja med ditt svagare ben och matcha exakt samma antal repetitioner på den starkare sidan.
+common_mistakes:
+  - Att låta det arbetande knät falla inåt under pressen.
+  - Att låta bäckenet vridas eller lätta från dynan i bottenläget.
+  - Att ta hjälp av det vilande benet eller låsa ut knät hårt i toppen.
+search_terms:
+  - enbenspress maskin
+  - enbenig benpress
+  - unilateral benpress
+  - enbens 45-graders benpress
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

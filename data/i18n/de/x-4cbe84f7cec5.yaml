@@ -1,0 +1,60 @@
+exercise_id: x-4cbe84f7cec5
+language: de
+status: ai_authored
+translated_from: en
+name: Flachbankdrücken an der Multipresse
+description: |-
+  Flachbankdrücken auf der geführten Schiene einer Multipresse (Smith Machine). Durch die feste Führung entfällt die seitliche Stabilisierungsarbeit, sodass du dich voll auf Druckkraft und kontrollierte Brustspannung konzentrieren kannst – ideal auch mit einstellbaren Sicherheitsablagen.
+instructions:
+  - |-
+    Richte eine Flachbank mittig unter der Multipresse so aus, dass die Stange auf Höhe der mittleren bis unteren Brust auftrifft. Stelle die Sicherheitsstopper knapp unter Brusthöhe ein.
+  - |-
+    Setze die Füße fest auf den Boden, ziehe die Schulterblätter nach hinten-unten auf die Bank und greife die Stange etwas breiter als schulterbreit.
+  - |-
+    Drehe die Stange aus der Verriegelung heraus und stabilisiere sie mit gestreckten Armen über der Brust.
+  - |-
+    Senke die Stange kontrolliert entlang der Schiene bis kurz vor oder sanft auf die mittlere Brust ab; die Ellbogen bilden dabei etwa einen 45-Grad-Winkel zum Oberkörper.
+  - |-
+    Drücke das Gewicht kraftvoll wieder nach oben bis kurz vor die vollständige Ellbogenstreckung und hänge die Stange nach der letzten Wiederholung sicher wieder ein.
+cues:
+  - Teste die Bankposition vorab mit leerer Stange für den optimalen Auftreffpunkt.
+  - Drücke den oberen Rücken fest in das Polster und die Füße aktiv in den Boden.
+  - Arbeite kontrolliert in der Abwärtsbewegung statt die Stange fallen zu lassen.
+common_mistakes:
+  - |-
+    Die Bank zu weit vorn oder hinten zu platzieren, sodass die Stange Richtung Hals oder Bauch wandert.
+  - Die Ellbogen auf der starren Führung im 90-Grad-Winkel nach außen zu spreizen.
+  - Beim Training bis ans Muskelversagen ohne Sicherheitsstopper zu arbeiten.
+search_terms:
+  - Multipresse Bankdrücken
+  - Smith Machine Bench Press
+  - Geführtes Flachbankdrücken
+  - Smith Maschine Brustdrücken
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,56 @@
+exercise_id: x-7768ea898299
+language: sv
+status: ai_authored
+translated_from: en
+name: Liggande sned crunch med benet i kors
+description: |-
+  En unilateral golvcrunch med ena fotleden lagd över motsatt lår som kombinerar böjning och rotation i bålen för att isolera de sneda bukmusklerna.
+instructions:
+  - |-
+    Ligg på rygg med böjda knän och fötterna i mattan, och lägg sedan ena fotleden över motsatt lår i en fyrasiffreposition.
+  - |-
+    Placera motsatt hand lätt bakom huvudet med armbågen utåtriktad och låt den andra armen vila på golvet för balans.
+  - |-
+    Cruncha uppåt och rotera bröstkorgen mot det upplyfta knäet så att axel och armbåge förs över kroppens mittlinje.
+  - |-
+    Sänk tillbaka skulderbladet kontrollerat mot golvet; gör klart alla repetitioner på ena sidan innan du byter ben och hand.
+cues:
+  - Lyft motsatt skulderblad från mattan i stället för att bara dra armbågen inåt.
+  - |-
+    Håll ungefär en tennisbolls avstånd mellan haka och bröst för en avslappnad nacke.
+common_mistakes:
+  - Att dra i bakhuvudet med handen i stället för att rotera bålen.
+  - Att låta det korsade knäet falla inåt för att korta rörelseomfånget.
+search_terms:
+  - sned crunch med korsat ben
+  - figur 4 crunch
+  - ensidig sned magcrunch
+  - korsbenscrunch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

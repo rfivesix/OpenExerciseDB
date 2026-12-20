@@ -1,0 +1,64 @@
+exercise_id: x-88860af29a23
+language: es
+status: ai_authored
+translated_from: en
+name: Flexión de cuello tumbado con peso
+description: |-
+  Un ejercicio de aislamiento boca arriba para los flexores anteriores del cuello realizado con un disco ligero acolchado sobre la frente. Desarrolla fuerza y resistencia muscular cervical de forma segura cuando se ejecuta lentamente.
+instructions:
+  - |-
+    Túmbate boca arriba sobre un banco plano con los hombros cerca del borde y la cabeza y el cuello suspendidos fuera de él.
+  - |-
+    Coloca una toalla doblada sobre la frente y estabiliza suavemente un disco ligero con ambas manos.
+  - |-
+    Desciende lentamente la cabeza hacia atrás hasta una extensión leve y cómoda sin perder el control.
+  - |-
+    Lleva la barbilla con fluidez hacia el pecho superior hasta notar una contracción intensa en la parte frontal del cuello.
+  - |-
+    Haz una breve pausa arriba y luego desciende despacio manteniendo tensión constante.
+cues:
+  - Mantén los hombros fijos al banco para que solo flexione el cuello.
+  - Usa las manos únicamente para estabilizar el disco, nunca para levantarlo.
+  - Realiza cada repetición a un ritmo lento y deliberado.
+  - Usa discos ligeros y aumenta el volumen de forma progresiva.
+common_mistakes:
+  - Cargar demasiado peso y forzar la columna cervical.
+  - |-
+    Tirar ligeramente del disco hacia arriba con las manos en lugar de dejar trabajar al cuello.
+  - Sacudir la barbilla con impulso o despegar la espalda alta del banco.
+  - Dejar caer la cabeza demasiado atrás en una hiperextensión incómoda.
+search_terms:
+  - flexión de cuello con peso
+  - flexión cervical con disco
+  - flexión de cuello supina con disco
+  - flexión de cuello en banco con peso
+  - entrenamiento anterior de cuello
+  - disco en la frente cuello
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-8e6a48ef736e
+language: fr
+status: ai_authored
+translated_from: en
+name: Chien tête en bas
+description: |-
+  Une posture fondamentale de yoga en V inversé, paumes et pieds ancrés au sol et hanches repoussées haut et en arrière. Elle allonge activement ischio-jambiers, mollets, épaules et colonne tout en développant un maintien doux des épaules et une respiration calme.
+instructions:
+  - |-
+    Démarrez à quatre pattes sur un tapis, poignets sous les épaules, doigts bien écartés, genoux sous les hanches et orteils crochetés.
+  - |-
+    Poussez fermement dans les paumes et la base des index, décollez les genoux et repoussez les hanches haut et loin vers l'arrière en V inversé.
+  - |-
+    Allongez d'abord la colonne — en gardant les genoux légèrement fléchis si les ischio-jambiers ou le bas du dos sont raides — et relâchez la tête entre les bras.
+  - |-
+    Guidez doucement les talons vers le tapis pour approfondir l'étirement des mollets et ischio-jambiers sans arrondir le bas du dos.
+  - |-
+    Respirez profondément et régulièrement pendant le maintien, épaules larges et légèrement éloignées des oreilles.
+cues:
+  - Privilégiez un dos long et plat plutôt que de forcer les talons jusqu'au sol.
+  - Repoussez le sol avec les mains pour renvoyer le poids vers les jambes.
+  - Relâchez la nuque et posez le regard doucement vers les cuisses ou les tibias.
+common_mistakes:
+  - Arrondir le bas du dos pour forcer des jambes tendues et des talons à plat.
+  - Affaisser les omoplates ou basculer tout le poids sur les poignets.
+  - Retenir sa respiration ou crisper la nuque en regardant droit devant.
+search_terms:
+  - chien tête en bas
+  - downward dog
+  - Adho Mukha Svanasana
+  - étirement yoga chien tête en bas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

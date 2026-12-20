@@ -1,0 +1,53 @@
+exercise_id: x-6bc2784a6afe
+language: ja
+status: ai_authored
+translated_from: en
+name: マシン・シュラッグ
+description: 専用のシュラッグマシンを使い、固定された安定した軌道で高重量を扱いながら僧帽筋上部を集中的に鍛える肩挙上エクササイズです。
+instructions:
+  - 腕を真っ直ぐ垂らした状態でハンドルをしっかり握れるよう、シートまたは台の高さ調整を行います。
+  - 胸を張り、首をニュートラルに保ち、体幹を締めて直立または直座します。
+  - 肘を完全に伸ばしたまま、肩を耳の方へ真っ直ぐ真上（ハンドルの角度によってはやや上・後ろ）へ引き上げます。
+  - 顎を前へ突き出さずに、トップの収縮を1拍しっかり保持します。
+  - 次のレップの前に、コントロールしながらゆっくり肩を下ろしてストレッチさせます。
+cues:
+  - 腕は真っ直ぐなフックとしてだけ機能させ、肘を曲げないようにします。
+  - 再び挙上する前にボトムで僧帽筋をしっかりストレッチさせます。
+  - 僧帽筋より先に握力が限界にくる場合は、パワーグリップやリストストラップを活用しましょう。
+common_mistakes:
+  - 負荷のラインに沿って真っ直ぐ上げ下げせず、肩を円状に回してしまうこと。
+  - トップで頭を前へ突き出したり顎を強く引きすぎたりすること。
+  - 重すぎる負荷でバウンドさせ、浅いハーフレップになってしまうこと。
+search_terms:
+  - マシンシュラッグ
+  - プレートロードシュラッグ
+  - シュラッグマシン
+  - 僧帽筋マシン
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

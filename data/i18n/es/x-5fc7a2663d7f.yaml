@@ -1,0 +1,62 @@
+exercise_id: x-5fc7a2663d7f
+language: es
+status: ai_authored
+translated_from: en
+name: Press de banca declinado en máquina Smith
+description: |-
+  Un press de banca declinado guiado en el raíl fijo de una máquina Smith. El ángulo descendente enfatiza las fibras pectorales medias e inferiores (esternocostales) reduciendo el estrés en el hombro anterior y eliminando la necesidad de equilibrar la barra.
+instructions:
+  - |-
+    Coloca un banco declinado centrado dentro de la máquina Smith para que el recorrido coincida con la parte baja del pecho o alta del abdomen. Ajusta los topes de seguridad justo bajo tu punto inferior.
+  - |-
+    Engancha firmemente los tobillos bajo los rodillos, túmbate, retrae y deprime las escápulas y usa un agarre ligeramente más ancho que los hombros.
+  - |-
+    Gira la barra para desengancharla de los soportes y estabilízala sobre la parte baja del pecho.
+  - |-
+    Baja la barra despacio con los codos a unos 45 grados de los costados hasta tocar suavemente o quedar justo sobre la línea inferior pectoral.
+  - |-
+    Empuja con fuerza recto hacia arriba siguiendo el raíl hasta casi bloquear los codos apretando el pecho inferior, y vuelve a asegurar la barra al terminar.
+cues:
+  - Comprueba el punto de contacto con la barra vacía antes de cargar discos.
+  - |-
+    Mantén las escápulas pegadas al banco para que el pecho siga alto durante todo el press.
+  - |-
+    Controla la bajada con fluidez evitando rebotar contra la parte baja de las costillas.
+common_mistakes:
+  - |-
+    Colocar el banco de modo que la barra baje hacia la parte alta del cuello en vez del esternón inferior.
+  - No ajustar los seguros antes de entrenar pesado en banco declinado.
+  - Usar demasiado impulso o bajar demasiado rápido en la fase excéntrica.
+search_terms:
+  - press declinado en multipower
+  - press de banca declinado Smith
+  - pecho inferior en máquina Smith
+  - press declinado guiado
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

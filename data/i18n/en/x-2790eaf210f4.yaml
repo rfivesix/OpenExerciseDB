@@ -1,0 +1,62 @@
+exercise_id: x-2790eaf210f4
+language: en
+status: ai_authored
+name: Barbell Zercher Squat
+description: |-
+  A front-loaded bilateral squat performed with the barbell cradled in the crooks of the elbows. The anterior load forces an upright torso while heavily challenging the quadriceps, glutes, upper back, and core.
+instructions:
+  - |-
+    Set the barbell around waist or lower-chest height in a rack and step directly beneath it so the bar rests in the bend of both elbows.
+  - |-
+    Clasp your hands together or make tight fists in front of your chest, pull the bar firmly into your torso, and stand up to unrack it.
+  - |-
+    Step back into a shoulder-width or slightly wider stance with toes turned slightly outward.
+  - |-
+    Brace your core hard and squat deeply between your knees while keeping your chest lifted and elbows tucked close to the body.
+  - |-
+    Push firmly through the whole foot to stand back up, maintaining a rigid upper back until you lock out the hips and knees.
+cues:
+  - Pin the bar tight against your torso so it never drifts forward
+  - Drive your elbows up slightly to stay upright out of the bottom
+  - Keep your upper back locked and chest proud throughout
+  - Use sleeves or a bar pad if the crook of the elbow feels uncomfortable
+common_mistakes:
+  - Letting the arms sag forward, pulling the upper back into excessive rounding
+  - Cutting depth short because the elbows collide with the top of the thighs
+  - Collapsing the knees inward during the ascent
+  - Holding the hands loose instead of actively squeezing the bar close
+search_terms:
+  - zercher squat
+  - barbell zercher
+  - elbow crook squat
+  - front-cradled squat
+  - zercher back squat
+  - zercher
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

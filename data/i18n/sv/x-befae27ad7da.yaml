@@ -1,0 +1,63 @@
+exercise_id: x-befae27ad7da
+language: sv
+status: ai_authored
+translated_from: en
+name: Allmänt stretchpass
+description: |-
+  Ett öppet stretchpass för hela kroppen som loggas med total tid. Perfekt för nedvarvning efter träning, riktade återhämtningspass eller flexibel daglig rörlighetsträning.
+instructions:
+  - |-
+    Välj de stela eller hårt tränade muskelgrupper du vill arbeta med och använd gärna en matta för golvpositioner.
+  - |-
+    Gå mjukt in i varje statisk eller lätt dynamisk stretch tills du känner en mild, bekväm spänning – aldrig skarp smärta.
+  - |-
+    Håll statiska stretchövningar i 20 till 60 sekunder per sida medan du andas långsamt och djupt genom näsa och mun.
+  - |-
+    Håll vänster och höger sida balanserade innan du går vidare till nästa muskelgrupp.
+  - Stoppa timern när du har avslutat din planerade rutin.
+cues:
+  - Andas långsamt för att hjälpa musklerna att slappna av djupare in i stretchen.
+  - Sträva efter en mild dragkänsla, inte obehag eller klämning.
+  - Undvik att gunga kraftigt i ytterläget av en statisk stretch.
+  - Lägg extra tid på områden som kändes stela under träningspasset.
+common_mistakes:
+  - Att hålla andan och spänna just den muskel du försöker stretcha.
+  - Att pressa aggressivt in i skarp led- eller sensmärta.
+  - Att gunga upprepade gånger i djupa passiva stretchövningar.
+  - |-
+    Att skynda igenom positionerna på bara några sekunder utan att vävnaden hinner ge med sig.
+search_terms:
+  - stretch
+  - stretchpass
+  - helkroppsstretch
+  - nedvarvning
+  - rörlighetspass
+  - återhämtningsstretch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

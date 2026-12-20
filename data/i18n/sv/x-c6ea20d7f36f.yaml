@@ -1,0 +1,56 @@
+exercise_id: x-c6ea20d7f36f
+language: sv
+status: ai_authored
+translated_from: en
+name: Sittande lutande hammarcurl med hantlar
+description: |-
+  En bänkstödd curl med neutralt grepp på lutande bänk där armarna hänger bakom överkroppen, vilket ger ökad sträckning och belastning på brachialis, brachioradialis och biceps långa huvud.
+instructions:
+  - |-
+    Ställ in en lutande bänk på ungefär 45 till 60 grader och luta dig stadigt tillbaka med huvud och axlar mot dynan.
+  - |-
+    Håll ett par hantlar med handflatorna mot varandra (neutralt grepp) och låt armarna hänga lodrätt rakt ned bakom överkroppens linje.
+  - |-
+    Håll armbågarna stilla rakt under axlarna och curla båda hantlarna upp mot axlarnas framsida.
+  - |-
+    Sänk mjukt tillbaka till full armsträckning utan att låta armbågarna svinga framåt.
+cues:
+  - Håll axlarna nedtryckta mot bänken under hela setet.
+  - Peka tummarna upp mot axlarna med neutrala handleder.
+common_mistakes:
+  - Att låta armbågarna glida framåt på uppvägen, vilket tar bort sträckningen.
+  - |-
+    Att lyfta huvudet eller övre ryggen från bänken för att klara tunga repetitioner.
+search_terms:
+  - incline hammarcurl
+  - lutande bänk hammer curl
+  - sittande hammarcurl lutande
+  - neutral curl lutande bänk
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-5dc68ebcbbf3
+language: sv
+status: ai_authored
+translated_from: en
+name: Sidoknäböj med kroppsvikt
+description: |-
+  En knäböj i sidled från fast bred fotställning där du flyttar vikten från sida till sida. Den utvecklar enbensstyrka, höftstabilitet och rörlighet på insida lår utan kliv.
+instructions:
+  - |-
+    Ställ dig med fötterna brett isär – ungefär dubbelt axelbrett – med tårna pekande rakt fram eller lätt utåtvinklade.
+  - Håll båda fötterna plant och stadigt förankrade i golvet under hela setet.
+  - |-
+    Skjut höften bakåt och över till ena sidan, böj det knät medan motsatt ben hålls helt rakt.
+  - |-
+    Sträck armarna framåt som motvikt och håll överkroppen upprätt medan du sänker dig kontrollerat.
+  - |-
+    Tryck genom hela foten på det böjda benet för att glida tillbaka till mitten och upprepa mjukt på andra sidan.
+cues:
+  - |-
+    Sätt höften bakåt in i det arbetande benet i stället för att skjuta knät långt framåt.
+  - Håll det vilande benet rakt med hela foten i golvet.
+  - Rör dig mjukt på samma horisontella höjd utan att guppa upp och ner i onödan.
+  - Behåll ett öppet bröst och neutral ryggrad genom hela rörelsen.
+common_mistakes:
+  - Att lyfta hälen på det arbetande benet eller låta foten falla inåt.
+  - Att låta det raka benet böja sig i knät under övergången.
+  - Att runda ländryggen eller luta överkroppen för långt framåt.
+  - Att stå för smalt för att få en meningsfull stretch och höftförflyttning.
+search_terms:
+  - sidoknäböj
+  - lateral squat
+  - cossack-förberedelse
+  - knäböj sida till sida
+  - statiskt sidoutfall
+  - kroppsvikt sidoknäböj
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

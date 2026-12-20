@@ -1,0 +1,63 @@
+exercise_id: x-4e61262b700a
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Hang Clean
+description: |-
+  Een olympische clean die start vanuit de hangpositie — net boven de knieën of halverwege het bovenbeen — in plaats van vanaf de vloer. Door de eerste trek in te korten verscherp je explosieve heupstrekking, shrug-timing en snelle omkeer in een diepe front squat.
+instructions:
+  - |-
+    Deadlift de barbell omhoog naar stand met een clean-greep op schouderbreedte (hook grip aanbevolen) en voeten op heupbreedte.
+  - |-
+    Scharnier je heupen naar achteren met licht gebogen knieën en een strakke rechte rug om de stang soepel te laten zakken tot halverwege je bovenbenen of net boven je knieën, met je schouders boven de stang.
+  - |-
+    Druk explosief door de vloer tot volledige triple extension van enkels, knieën en heupen terwijl je krachtig shrugt en je armen ontspannen houdt tot de strekking piekt.
+  - |-
+    Begeleid de stang strak omhoog langs je romp, trek jezelf snel eronder en zwaai je ellebogen vliegensvlug naar voren en hoog om de barbell netjes op de voorste schouders op te vangen in een diepe front squat.
+  - |-
+    Vang de stang op met een rechte romp en hoge ellebogen, sta vloeiend op tot volledige strekking en laat de stang daarna zakken naar de hangpositie voor de volgende herhaling.
+cues:
+  - |-
+    Houd de stang strak tegen je bovenbenen wanneer je oplaadt en afzet vanuit de hang.
+  - Maak eerst je opwaartse beenstrekking af voordat je jezelf onder de stang trekt.
+  - |-
+    Klop je ellebogen razendsnel naar voren zodat de stang op je schouders landt, niet op je polsen.
+common_mistakes:
+  - |-
+    De stang naar voren weg van de bovenbenen zwaaien in plaats van verticaal omhoog te trekken.
+  - |-
+    De ellebogen te vroeg buigen om te curlen in plaats van op heupdrive te vertrouwen.
+  - De ellebogen bij het opvangen laten zakken waardoor je romp voorover valt.
+search_terms:
+  - hang clean
+  - hang squat clean
+  - barbell mid-thigh clean
+  - olympic hang clean
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

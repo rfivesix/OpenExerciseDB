@@ -1,0 +1,63 @@
+exercise_id: x-ee358cf512c5
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Floor Press
+description: |-
+  Horizontale barbell press plat liggend op de vloer waarbij de bovenarmen elke herhaling de grond raken. Dit verkort het onderste bereik om de schouders te ontzien en lockout, triceps en drukkracht in het middenbereik te overbelasten.
+instructions:
+  - |-
+    Zet de J-hooks laag in een power rack zodat je de barbell veilig kunt uitlichten terwijl je op de vloer ligt (of plaats veiligheidsstangen net boven borsthoogte).
+  - |-
+    Ga plat op de vloer liggen met je ogen onder de stang, benen gebogen met voeten plat of gestrekt, en trek je schouderbladen plat en strak onder je.
+  - |-
+    Pak de stang iets breder dan schouderbreedte met rechte polsen, til hem boven je borst en stabiliseer je romp.
+  - |-
+    Laat de stang gecontroleerd zakken tot de achterkant van je bovenarmen en ellebogen zacht de vloer raken zonder te bonzen.
+  - |-
+    Pauzeer kort met blijvende spanning en druk de barbell daarna krachtig recht omhoog tot lockout.
+cues:
+  - |-
+    Raak de vloer zacht aan — denk eerder aan licht aantikken dan laten vallen en terugveren.
+  - |-
+    Houd je polsen recht boven je onderarmen en je ellebogen onder een hoek van ongeveer 45 graden.
+  - Houd je hele bovenrug stevig verankerd tegen de vloer.
+common_mistakes:
+  - Met de ellebogen hard op de vloer terugveren om de omkeer makkelijker te maken.
+  - |-
+    Zonder goede rekafstelling te hoog of te laag uitlichten en daarmee de schouders belasten.
+  - De polsen onder zware belasting achterover laten knikken.
+search_terms:
+  - floor press
+  - BB floor press
+  - barbell press op de vloer
+  - dead-stop floor press
+  - triceps floor press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

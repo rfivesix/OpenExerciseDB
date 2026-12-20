@@ -1,0 +1,66 @@
+exercise_id: x-49f9b05de794
+language: es
+status: ai_authored
+translated_from: en
+name: Dominada en anillas
+description: |-
+  Una tracción vertical con peso corporal realizada en anillas de gimnasia suspendidas libremente que permiten la rotación natural de muñecas y hombros durante toda la repetición.
+instructions:
+  - |-
+    Cuélgate con los brazos totalmente estirados de unas anillas colocadas lo bastante altas para no tocar el suelo, con las palmas hacia delante o ligeramente inclinadas.
+  - |-
+    Aprieta abdomen y glúteos manteniendo una línea corporal firme para minimizar el balanceo de las correas.
+  - |-
+    Inicia el tirón bajando los omóplatos y luego lleva los codos hacia las costillas mientras las anillas giran naturalmente hacia un agarre neutro o ligeramente supino.
+  - |-
+    Sube con fluidez hasta que la barbilla o el pecho alto alcancen la altura de las anillas, manteniéndolas cerca de los hombros.
+  - |-
+    Desciende con control total hasta estirar los brazos permitiendo que las muñecas regresen suavemente a la posición inicial.
+cues:
+  - |-
+    Deja que las anillas sigan la rotación natural de tus codos en vez de bloquear las muñecas rígidas.
+  - Eleva ligeramente el pecho hacia el espacio entre las anillas arriba.
+  - |-
+    Mantén los hombros empaquetados abajo y lejos de las orejas durante toda la transición.
+  - Haz una breve pausa colgado abajo para empezar cada repetición sin rebote.
+common_mistakes:
+  - |-
+    Balancear piernas o caderas hacia delante para compensar la inestabilidad de las anillas.
+  - Encoger los hombros y estirar el cuello de forma forzada sobre las asas.
+  - Acortar el recorrido inferior sin llegar a extender por completo los codos.
+  - |-
+    Dejar que las anillas se abran demasiado fuera del pecho, añadiendo torsión innecesaria a los hombros.
+search_terms:
+  - dominada en anillas
+  - dominadas con anillas de gimnasia
+  - dominada rotatoria
+  - dominada supina en anillas
+  - dominada en suspensión
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

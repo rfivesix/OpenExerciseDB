@@ -1,0 +1,65 @@
+exercise_id: x-bcf6bb20197b
+language: en
+status: ai_authored
+name: Machine Vertical Traction
+description: |-
+  A guided seated vertical-pull machine with independent overhead lever arms and chest or thigh stabilization to train the lats through a fixed arc.
+instructions:
+  - |-
+    Adjust the seat height so the chest or thigh pads hold you solidly and you can grasp both overhead handles comfortably with nearly straight arms.
+  - |-
+    Sit upright with your chest lightly resting against the support pad if equipped, and set a neutral or pronated grip on the independent handles.
+  - |-
+    Begin by pulling the shoulder blades gently downward out of a full overhead stretch.
+  - |-
+    Draw both lever arms downward along the guided arc until your hands arrive beside your shoulders and upper chest, squeezing the lats firmly.
+  - |-
+    Control the return upward until your elbows straighten fully while keeping the weight stack just off the rest pins.
+cues:
+  - |-
+    Keep both arms moving symmetrically so the stronger side does not dominate the stack.
+  - |-
+    Think of driving the elbows downward toward the hips rather than pulling with the forearms.
+  - Keep the neck neutral and chest tall against the machine pad.
+  - Use a smooth, unhurried lowering phase to maximize lat tension.
+common_mistakes:
+  - |-
+    Setting the seat too high or low so shoulders pinch or arms never reach full stretch.
+  - |-
+    Leaning far back away from the pad to turn the vertical pull into a body-weight heave.
+  - Shrugging the shoulders upward toward the ears during the pull.
+  - Letting the weight stack bang loudly between repetitions.
+search_terms:
+  - vertical traction
+  - technogym vertical traction
+  - vertical pull machine
+  - lever pulldown machine
+  - seated vertical traction
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

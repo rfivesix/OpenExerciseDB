@@ -1,0 +1,64 @@
+exercise_id: x-f3e2f7d52728
+language: es
+status: ai_authored
+translated_from: en
+name: Zancada cruzada con mancuernas
+description: |-
+  Una zancada inversa diagonal alterna sosteniendo mancuernas a los lados o frente al pecho. Cruzar la pierna trasera diagonalmente por detrás aumenta la activación del glúteo medio y los aductores mientras exige control de cadera.
+instructions:
+  - |-
+    Ponte erguido con los pies al ancho de las caderas sosteniendo una mancuerna en cada mano a los lados (o una frente al pecho).
+  - |-
+    Mantén pecho y caderas orientados al frente mientras llevas un pie en diagonal hacia atrás y cruzándolo tras la pierna de apoyo.
+  - |-
+    Desciende suavemente la rodilla trasera hacia el suelo hasta que el muslo delantero se acerque a la horizontal con el talón delantero bien apoyado.
+  - |-
+    Conserva la rodilla delantera alineada sobre la parte media del pie sin permitir una torsión dolorosa hacia dentro.
+  - |-
+    Empuja con fuerza desde el pie delantero para volver erguido y alterna con el otro lado.
+cues:
+  - Mantén caderas y hombros cuadrados mirando al frente.
+  - |-
+    Cruza la pierna solo lo suficiente para que la rodilla delantera se sienta firme y cómoda.
+  - Empuja con el talón y la parte media del pie de la pierna delantera que trabaja.
+  - Baja con control sin golpear el suelo con la rodilla trasera.
+common_mistakes:
+  - Cruzar la pierna trasera tanto que la rodilla delantera sufra torsión forzada.
+  - Girar el torso y la pelvis hacia el lado del paso.
+  - Dejar que el talón delantero se eleve durante el descenso.
+  - Usar demasiado peso que desestabiliza la zancada diagonal.
+search_terms:
+  - zancada cruzada con mancuernas
+  - zancada reverencia con mancuernas
+  - zancada diagonal atrás
+  - estocada cruzada mancuernas
+  - zancada patinador mancuernas
+  - sentadilla reverencia
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

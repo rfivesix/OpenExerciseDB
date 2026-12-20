@@ -1,0 +1,50 @@
+exercise_id: x-ab263e15f587
+language: ja
+status: ai_authored
+translated_from: en
+name: マシン・プリーチャーカール
+description: 傾斜アームパッドを備えたマシンで行うガイド付き肘屈曲エクササイズ。上腕二頭筋短頭と上腕筋に滑らかで一貫した抵抗を与える。
+instructions:
+  - 脇の下が傾斜パッドの上端に心地よく収まり、肘がマシンの回転軸と一致するようにシートの高さを調整する。
+  - アンダーハンドグリップでハンドルを握り、両上腕の裏側をパッドにまっすぐ乗せる。
+  - 一定の軌道でハンドルを肩に向かってカールし、トップで上腕二頭筋を収縮させる。
+  - レップ間にウェイトスタックがぶつからないよう注意しながら、ハンドルがほぼ伸び切る位置までゆっくり下ろす。
+cues:
+  - きれいな抵抗感を得るため、肘関節をマシンの回転軸に一直線に合わせる。
+  - 手首はまっすぐに保ち、肩の力は抜いて耳から離しておく。
+common_mistakes:
+  - シートが高すぎるまたは低すぎて、動作中に肘がパッドから浮いてしまう。
+  - 重い負荷で肘が完全にロックアウトするまで勢いよく戻してしまう。
+search_terms:
+  - プリーチャーカール マシン
+  - マシン スコットカール
+  - セレクタライズド バイセップスカール
+  - ガイド付き プリーチャーカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

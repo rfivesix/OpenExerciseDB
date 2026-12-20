@@ -1,0 +1,61 @@
+exercise_id: x-220449881a95
+language: en
+status: ai_authored
+name: Weighted Lying Neck Extension
+description: |-
+  A prone neck strengthening isolation exercise using a light weight plate held against the back of the head. It directly builds endurance, strength, and stability in the posterior neck muscles.
+instructions:
+  - |-
+    Lie face down on a flat bench with your chest supported and your head and neck extending past the end of the pad.
+  - |-
+    Place a folded towel over the back of your head for comfort and hold a light weight plate securely against it with both hands.
+  - |-
+    Keep your shoulders relaxed and slowly lower your chin toward your chest through a comfortable range of motion.
+  - |-
+    Extend your neck smoothly upward against the plate until your head moves slightly past neutral, squeezing the posterior neck muscles briefly.
+  - Lower back down with slow, deliberate control and repeat without jerking.
+cues:
+  - Keep every repetition slow and strictly controlled
+  - Let only the neck move while the torso stays pinned to the bench
+  - Use a towel or pad so the plate rests comfortably and securely
+  - Start with a very light plate and prioritize high-rep control
+common_mistakes:
+  - Using excessive weight and forcing the cervical spine into painful end-range
+  - Yanking the head upward with momentum or lifting the chest off the bench
+  - Allowing the plate to slip off center and twist the neck unevenly
+  - Shrugging the shoulders up toward the ears during the lift
+search_terms:
+  - weighted neck extension
+  - plate neck extension
+  - prone weighted neck extension
+  - lying plate neck extension
+  - neck extensor exercise
+  - neck training plate
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

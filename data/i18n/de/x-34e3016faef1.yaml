@@ -1,0 +1,65 @@
+exercise_id: x-34e3016faef1
+language: de
+status: ai_authored
+translated_from: en
+name: Rumänisches Kreuzheben an der Multipresse
+description: |-
+  Eine geführte Hüftbeuge-Übung an der Multipresse, bei der die vertikale Schienenführung gezielt den Beinbeuger und das Gesäß belastet.
+instructions:
+  - |-
+    Stelle die Sicherheitsablagen knapp unterhalb deines tiefsten kontrollierten Punkts ein und tritt hüftbreit dicht an die Stange.
+  - |-
+    Greife die Stange schulterbreit im Obergriff, spanne den Rumpf an und drehe sie in Hüfthöhe aus der Verriegelung.
+  - |-
+    Halte die Knie leicht gebeugt und schiebe die Hüfte gerade nach hinten, während die Stange eng an Oberschenkeln und Schienbeinen abgleitet.
+  - |-
+    Senke kontrolliert bis zu einer deutlichen Dehnung im Beinbeuger ab – meist etwa auf Mitte des Schienbeins – ohne den Rücken einzurunden.
+  - |-
+    Drücke die Hüfte aktiv nach vorn bis in den aufrechten Stand mit angespanntem Gesäß und hänge die Stange am Satzende sicher ein.
+cues:
+  - |-
+    Wähle den Fußabstand so, dass die Stange eng am Körper läuft, ohne an den Knien zu schleifen.
+  - Halte Latissimus und oberen Rücken über den gesamten Weg fest gespannt.
+  - |-
+    Behalte den leichten Kniewinkel konstant bei, damit die Spannung im Beinbeuger bleibt.
+  - Schiebe die Hüfte gedanklich gegen eine Wand hinter dir.
+common_mistakes:
+  - |-
+    Zu weiter oder zu enger Stand zur Führungsschiene, was den unteren Rücken unnötig belastet.
+  - Einrunden der Wirbelsäule, um die Stange weiter nach unten zu bringen.
+  - Zunehmendes Beugen der Knie, wodurch die Bewegung zu einer Kniebeuge wird.
+  - Überstrecken der Hüfte durch Zurücklehnen in der obersten Position.
+search_terms:
+  - Smith Machine RDL
+  - Multipresse RDL
+  - Rumänisches Kreuzheben Smith
+  - gefuehrtes RDL
+  - Beinbeuger Multipresse
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

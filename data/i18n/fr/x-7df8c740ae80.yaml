@@ -1,0 +1,63 @@
+exercise_id: x-7df8c740ae80
+language: fr
+status: ai_authored
+translated_from: en
+name: Press under à la barre
+description: |-
+  Un exercice technique d'haltérophilie centré sur l'action de pousser agressivement votre corps sous une barre jusqu'à un verrouillage solide en squat complet ou partiel au-dessus de la tête. Exécuté depuis les épaules ou derrière la nuque en prise d'arraché, il améliore la vitesse de passage et la stabilité overhead.
+instructions:
+  - |-
+    Tenez une barre légère à modérée sur le haut du dos (prise d'arraché) ou en front rack (prise de jeté), debout, pieds en position de réception et sangle abdominale gainée.
+  - |-
+    Sans compter sur un grand fléchissement de jambes, poussez avec fluidité contre la barre tout en faisant chuter vos hanches droit vers le bas en dessous.
+  - |-
+    Gardez le buste vertical et repoussez activement la barre jusqu'à ce que les coudes se verrouillent nettement au-dessus du milieu du pied.
+  - |-
+    Maintenez brièvement la position basse de réception (quart, demi ou squat complet selon votre objectif) pour valider l'équilibre et la stabilité scapulaire.
+  - |-
+    Remontez proprement jusqu'à l'extension complète barre verrouillée, puis ramenez-la en sécurité sur la position de départ.
+cues:
+  - |-
+    Pensez à vous pousser vers le bas sous la barre plutôt qu'à forcer la barre vers le haut.
+  - |-
+    Gardez le regard droit devant et le haut du dos gainé pour que la barre reste alignée derrière les oreilles.
+  - |-
+    Verrouillez les coudes franchement à l'instant exact où vos pieds se posent en bas.
+common_mistakes:
+  - Pousser la barre trop loin devant au lieu de l'empiler au-dessus du médio-pied.
+  - Charger trop lourd et perdre la vitesse nette ou s'affaisser des épaules.
+  - |-
+    Garder les coudes fléchis ou cambrer excessivement les lombaires à la réception overhead.
+search_terms:
+  - press under
+  - chute sous la barre
+  - snatch press under
+  - snatch balance pressé
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

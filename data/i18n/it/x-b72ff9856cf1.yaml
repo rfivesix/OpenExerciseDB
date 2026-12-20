@@ -1,0 +1,57 @@
+exercise_id: x-b72ff9856cf1
+language: it
+status: ai_authored
+translated_from: en
+name: Curl inverso con manubri
+description: |-
+  Un curl in piedi con manubri in presa prona che sollecita brachioradiale, brachiale ed estensori del polso per aumentare lo spessore dell'avambraccio e la stabilità del gomito.
+instructions:
+  - |-
+    Stai dritto impugnando una coppia di manubri lungo i fianchi con presa prona (palmi rivolti indietro o verso il basso).
+  - |-
+    Mantieni i gomiti vicini alle costole e tieni i polsi fermi e in posizione neutra.
+  - |-
+    Solleva entrambi i manubri verso le spalle mantenendo il dorso delle mani rivolto verso l'alto.
+  - |-
+    Riabbassa i manubri in modo fluido fino alla completa estensione senza oscillare il busto.
+cues:
+  - |-
+    Stringi forte le impugnature con polsi dritti in modo che le nocche non cedano mai verso il basso.
+  - |-
+    Usa un tempo controllato in discesa per massimizzare la tensione sull'avambraccio.
+common_mistakes:
+  - Slanciare le anche o spingere le spalle in avanti per avviare il movimento.
+  - Ruotare le mani in presa neutra a martello a metà salita.
+search_terms:
+  - curl presa prona manubri
+  - reverse curl manubri
+  - curl inverso avambracci
+  - bicipiti presa inversa manubri
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

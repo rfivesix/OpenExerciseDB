@@ -1,0 +1,65 @@
+exercise_id: x-879bdcc50e13
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel Jump Shrug
+description: |-
+  Eine explosive Kraftübung aus dem Hang auf Oberschenkelmitte, die einen kleinen vertikalen Sprung aus voller Dreifachstreckung mit einem kraftvollen Schulterheben (Shrug) bei gestreckten Armen kombiniert. Ideal zum Trainieren von Hüftexplosivität und Sprungkraft für das olympische Gewichtheben und andere Sportarten.
+instructions:
+  - |-
+    Stehe hüftbreit und aufrecht mit der Langhantel im schulterbreiten Obergriff vor den oberen Oberschenkeln (Zughilfen bei schwereren Lasten optional).
+  - |-
+    Schiebe die Hüfte mit leicht gebeugten Knien und geradem, festem Rücken leicht zurück, bis die Stange auf Oberschenkelmitte liegt.
+  - |-
+    Springe so explosiv wie möglich gerade nach oben, indem du Sprunggelenke, Knie und Hüfte vollständig streckst.
+  - |-
+    Ziehe am Höhepunkt der Streckung die Schultern kraftvoll Richtung Ohren hoch; die Arme bleiben dabei vollständig gestreckt und ziehen nicht mit.
+  - |-
+    Lande weich und abfedernd mit gebeugten Knien, bringe die Stange sofort wieder an die Oberschenkel und starte kontrolliert in die nächste Wiederholung.
+cues:
+  - |-
+    Stelle dir vor, du springst mit der Langhantel in der Hand so hoch wie möglich zur Decke.
+  - |-
+    Halte die Arme wie Seile lang und gestreckt, damit die gesamte Kraft aus Beinen, Hüfte und Trapez kommt.
+  - |-
+    Lande leise auf dem Mittelfuß und baue vor jeder Wiederholung kurz neu Spannung auf.
+common_mistakes:
+  - |-
+    Die Ellbogen zu beugen und die Stange vorzeitig aus den Armen nach oben zu ziehen.
+  - |-
+    Den Oberkörper zu weit nach vorne zu beugen statt sauber aus der Power-Position abzuspringen.
+  - |-
+    Mit durchgestreckten Beinen hart zu landen oder die Hüfte nicht ganz durchzustrecken.
+search_terms:
+  - Jump Shrug
+  - Sprung-Shrug
+  - Explosiver Langhantel Shrug
+  - Power Shrug Hang
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

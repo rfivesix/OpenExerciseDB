@@ -1,0 +1,57 @@
+exercise_id: x-d880fa4451b2
+language: fr
+status: ai_authored
+translated_from: en
+name: Crunch oblique allongé sur le côté
+description: |-
+  Un crunch unilatéral simple réalisé allongé sur le côté pour isoler les obliques par une flexion latérale contrôlée du tronc.
+instructions:
+  - |-
+    Allongez-vous sur le côté sur un tapis, genoux fléchis et confortablement empilés, le bras inférieur tendu au sol pour l'équilibre.
+  - |-
+    Placez la main supérieure légèrement derrière la tête avec le coude pointé vers le plafond.
+  - |-
+    Contractez l'oblique supérieur pour enrouler latéralement le buste vers le haut, en rapprochant la cage thoracique de la hanche.
+  - |-
+    Redescendez en douceur avec contrôle ; terminez toutes les répétitions d'un côté avant de vous retourner pour changer de côté.
+cues:
+  - |-
+    Réduisez l'espace entre votre dernière côte et la hanche supérieure plutôt que de pousser avec la main au sol.
+  - |-
+    Gardez les hanches superposées et bien tournées vers l'avant pendant toute la série.
+common_mistakes:
+  - Tirer brusquement la tête sur le côté avec la main supérieure.
+  - Rouler sur le dos ou sur le ventre pour faciliter l'exercice.
+search_terms:
+  - crunch latéral au sol
+  - crunch oblique côté
+  - flexion latérale allongé
+  - relevé latéral obliques
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,54 @@
+exercise_id: x-3b17294b391e
+language: ja
+status: ai_authored
+translated_from: en
+name: ワイドグリップ・バーベルベンチプレス
+description: |-
+  通常より明らかに広い手幅で行うフラットバーベルベンチプレス。グリップを広げることでプレス距離が短くなり上腕三頭筋の関与が下がる一方、大胸筋にはより大きな水平内転負荷とストレッチがかかる。
+instructions:
+  - フラットベンチにバーの下に目が来る位置で仰向けになり、足を床にしっかり踏ん張り、肩甲骨を寄せて下げて背中上部のアーチを固める。
+  - パワーリフティング用の外側ライン付近に中指や人差し指を置くなど広めのオーバーハンドグリップで、左右均等かつ手首を真っ直ぐにして握る。
+  - 肩関節の真上へアンラックし、腹圧をかけて息を吸い込み、下ろす前に姿勢を安定させる。
+  - ボトムで前腕がバーの真下に垂直に来るように保ちながら、下〜中胸骨に向かってコントロールして下ろす。
+  - バウンドさせずに胸へ軽く触れ、滑らかに上・やや肩方向へロックアウトまで押し上げる。
+cues:
+  - セット全体を通して肩甲骨をベンチに強く固定し続ける。
+  - 胸に触れたボトム位置で、手首の真下に前腕を垂直に積み上げる。
+  - 肋骨で弾ませず、コントロールしたタッチアンドゴーで緊張を維持する。
+common_mistakes:
+  - 肩の前部を詰まらせるほど極端に広く握ってしまう。
+  - ボトムのストレッチを切り返すために胸骨でバーを強くバウンドさせる。
+  - 外側に広がった重い負荷の下で手首が大きく後ろに折れてしまう。
+search_terms:
+  - ワイド ベンチプレス
+  - ワイドグリップ ベンチ
+  - 広幅 バーベル ベンチプレス
+  - ワイド バーベル チェストプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

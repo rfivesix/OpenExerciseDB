@@ -1,0 +1,58 @@
+exercise_id: x-2790eaf210f4
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・ザーチャースクワット
+description: |-
+  肘の内側のくぼみでバーベルを抱え込んで行うフロントロード型スクワットです。前方荷重によって上体を起こした姿勢を促し、大腿四頭筋・大臀筋・背中上部・体幹を強烈に鍛えます。
+instructions:
+  - ラックの腰〜みぞおちの高さにバーをセットし、両肘の曲げ部分にバーが乗るよう真下へ入ります。
+  - 胸の前で両手を組むか拳を強く握り、バーを体幹へ密着させながら立ち上がってラックアウトします。
+  - 肩幅かわずかに広いスタンスにステップバックし、つま先を少し外向きにします。
+  - 体幹を強く固め、胸を高く保ち肘を体に寄せたまま、膝の間へ深くしゃがみ込みます。
+  - 背中上部を真っ直ぐ固めたまま足裏全体で力強く押し、股関節と膝が伸びるまで立ち上がります。
+cues:
+  - 前方へずれないよう、バーを体幹にピタッと密着させて固定します。
+  - ボトムから上体を立てて上がるため、肘をわずかに上へ押し上げます。
+  - 動作中は背中上部をロックし、胸を誇らしく張り続けます。
+  - 肘の内側が痛む場合は、エルボースリーブやバーパッドを使用しましょう。
+common_mistakes:
+  - 腕が前へ垂れ下がり、背中上部が過剰に丸まってしまうこと。
+  - 肘が太ももの上部に当たって深さを切り上げてしまうこと。
+  - 上昇中に膝が内側へ崩れてしまうこと。
+  - 手を緩く握ってしまい、バーを体へ引き寄せる力が抜けること。
+search_terms:
+  - ザーチャースクワット
+  - バーベルザーチャー
+  - エルボークロックスクワット
+  - フロント抱えスクワット
+  - ザーチャー
+  - 体幹強化スクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

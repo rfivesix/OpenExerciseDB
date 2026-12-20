@@ -1,0 +1,58 @@
+exercise_id: x-07b3b67d10b8
+language: en
+status: ai_authored
+name: Single-Arm Cable Crossover
+description: |-
+  A unilateral cable fly performed with a single D-handle that takes one arm across the body's midline. Training one side at a time lets you achieve fuller pectoral shortening than bilateral setups allow while demanding anti-rotation stability from your trunk.
+instructions:
+  - |-
+    Set a cable pulley around shoulder height (or higher/lower to bias specific pectoral fibers) and attach a D-handle.
+  - |-
+    Stand sideways or slightly angled away from the tower with a staggered stance, gripping the handle with the near hand and extending your arm slightly behind your torso to create tension.
+  - |-
+    Brace your core and keep a gentle, fixed bend in the elbow as you sweep your arm in a wide arc forward and across your midline.
+  - |-
+    Pause briefly at peak contraction when your hand crosses in front of the opposite side of your chest, squeezing the pec hard.
+  - |-
+    Control the return path along the same arc until you feel a comfortable stretch across the working pectoral, then repeat before switching sides.
+cues:
+  - Drive the elbow across your sternum rather than pulling just with the hand.
+  - Keep your torso squared and resist twisting toward the cable.
+  - Maintain the same slight elbow angle throughout the entire rep.
+common_mistakes:
+  - Turning the fly into a press by bending and extending the elbow.
+  - Rotating the ribcage and shoulders to heave heavier weight across the midline.
+  - Letting the working shoulder shrug upward or drift forward into the stretch.
+search_terms:
+  - Single-Arm Cable Fly
+  - One-Arm Cable Crossover
+  - Unilateral Cable Chest Fly
+  - Standing Single-Arm Pec Fly
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

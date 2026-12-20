@@ -1,0 +1,55 @@
+exercise_id: x-84383a6760aa
+language: ja
+status: ai_authored
+translated_from: en
+name: ハイキング
+description: トレイルや丘陵、高低差のある不整地を長時間歩く屋外有酸素運動。平地ウォーキングに比べて関節への衝撃を抑えつつ、臀筋・大腿四頭筋・ふくらはぎへの負荷が高い。
+instructions:
+  - グリップ力の信頼できるシューズを選び、ルートに応じた水、防寒・雨具、基本的なナビゲーション装備を準備する。
+  - 急な登りに入る前の最初の10分間は無理のないペースで歩き、足首・膝・股関節を温める。
+  - 登り区間では歩幅を短くし、足首からわずかに前傾してお尻と足裏全体で着実に押し進む。
+  - 下り区間では膝をわずかに曲げ、短くコントロールされた歩幅で浮き石や木の根に気をつけて足裏を置く。
+  - 標高差や路面状況に合わせてペースを調整し、終始リズミカルな呼吸を維持する。
+cues:
+  - 急登ではリズムを保ちふくらはぎを守るために歩幅を短くする。
+  - 不整地では数歩先の足場を意識しながら丁寧に足を運ぶ。
+  - 日帰りザックを背負っている時でも肩の力を抜いてリラックスする。
+common_mistakes:
+  - 登りで大股になりすぎて序盤で疲労困憊してしまう。
+  - 急な下りで膝をロックし、関節ストレスや転倒リスクを高める。
+  - 最初からハイペースで歩き出し、長時間の行程で水分補給を怠る。
+search_terms:
+  - ハイク
+  - トレッキング
+  - トレイルウォーク
+  - 登山
+  - 低山ハイク
+  - 日帰りハイク
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

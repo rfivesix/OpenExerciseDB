@@ -1,0 +1,56 @@
+exercise_id: x-41800a59c7d3
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación de rodillas en estación de fondos
+description: |-
+  Una elevación vertical de rodillas con apoyo realizada en una estación de fondos o silla del capitán para fortalecer el recto abdominal y los flexores de la cadera sin fatigar el agarre.
+instructions:
+  - |-
+    Apoya tu peso corporal en una estación de fondos o silla del capitán con los antebrazos sobre las almohadillas (o sujetando las barras paralelas con las manos) y las piernas colgando rectas hacia abajo.
+  - |-
+    Empuja los hombros hacia abajo, lejos de las orejas, y mantén el tronco firme contra el respaldo si lo hay.
+  - |-
+    Flexiona las rodillas y llévalas hacia arriba en dirección al pecho, basculando activamente la pelvis hacia arriba en la parte alta.
+  - |-
+    Baja las piernas lentamente hasta la posición inicial de suspensión evitando que el cuerpo se balancee.
+cues:
+  - |-
+    Lleva el coxis hacia delante arriba para que trabajen los abdominales y no solo las caderas.
+  - Mantén los hombros descendidos activamente en lugar de hundirte entre ellos.
+common_mistakes:
+  - Balancear las piernas hacia delante y hacia atrás para ganar impulso.
+  - Detener el movimiento a la altura de la cadera sin elevar ni bascular la pelvis.
+search_terms:
+  - elevación de rodillas silla del capitán
+  - elevación de rodillas en silla romana
+  - elevación de rodillas en paralelas
+  - elevación vertical de rodillas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

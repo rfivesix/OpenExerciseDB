@@ -1,0 +1,60 @@
+exercise_id: x-fc6662956a2b
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension mollets debout à la machine Smith
+description: |-
+  Une extension bilatérale des mollets debout réalisée avec la barre guidée d'une machine Smith sur les trapèzes supérieurs, offrant une charge lourde et stable sans contraintes d'équilibre.
+instructions:
+  - |-
+    Placez une cale à mollets stable ou des disques plats sous la barre de la machine Smith si vous souhaitez plus d'étirement, en vérifiant qu'elle ne risque pas de basculer.
+  - |-
+    Positionnez la barre juste en dessous des épaules, passez dessous pour la poser sur les trapèzes supérieurs, décrochez les sécurités et alignez l'avant des pieds sur la cale ou le sol.
+  - |-
+    Tenez-vous droit, genoux souplement tendus, pieds largeur des hanches et abdominaux gainés.
+  - |-
+    Abaissez régulièrement les talons jusqu'à un étirement complet et contrôlé, marquez une courte pause, puis poussez verticalement sur l'avant des pieds au maximum.
+  - |-
+    Contractez fortement au sommet, redescendez lentement, puis pivotez la barre en sécurité sur les crochets en fin de série.
+cues:
+  - |-
+    Gardez le buste vertical dans l'axe des rails sans vous pencher en avant ni en arrière.
+  - Marquez une brève pause en bas pour éviter les rebonds.
+  - Poussez uniformément par l'avant du pied en privilégiant l'axe du gros orteil.
+common_mistakes:
+  - Poser un disque fin trop en porte-à-faux pour qu'il bascule sous la charge.
+  - Fléchir les genoux pour faire rebondir la barre au lieu d'isoler les chevilles.
+  - S'arrêter bien avant l'extension complète ou l'étirement profond.
+search_terms:
+  - mollets machine Smith
+  - mollets barre guidée
+  - extension mollets Smith
+  - calf raise Smith
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

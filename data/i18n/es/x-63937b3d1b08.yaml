@@ -1,0 +1,57 @@
+exercise_id: x-63937b3d1b08
+language: es
+status: ai_authored
+translated_from: en
+name: Curl araña con barra (spider curl)
+description: |-
+  Un curl con barra con apoyo pectoral realizado boca abajo en un banco inclinado que elimina el impulso corporal y enfatiza fuertemente la cabeza corta del bíceps.
+instructions:
+  - |-
+    Coloca un banco inclinado a unos 45 grados y túmbate boca abajo con los hombros sobre el borde superior y las puntas de los pies firmes en el suelo.
+  - |-
+    Sujeta una barra recta con agarre supino al ancho de los hombros dejando que los brazos cuelguen verticalmente.
+  - |-
+    Flexiona los codos para subir la barra hacia la barbilla manteniendo los brazos perpendiculares al suelo.
+  - |-
+    Haz una breve pausa en la contracción máxima y baja lentamente la barra hasta la extensión completa de los codos.
+cues:
+  - Mantén el pecho pegado con firmeza a la almohadilla durante toda la serie.
+  - |-
+    Piensa en llevar los antebrazos directamente hacia arriba en vez de balancear los codos hacia atrás.
+common_mistakes:
+  - Levantar el pecho del banco para impulsar el peso hacia arriba.
+  - |-
+    Acortar el recorrido inferior antes de que los brazos cuelguen totalmente verticales.
+search_terms:
+  - spider curl con barra
+  - curl araña
+  - curl inclinado boca abajo
+  - curl con pecho apoyado
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

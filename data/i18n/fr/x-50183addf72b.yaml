@@ -1,0 +1,58 @@
+exercise_id: x-50183addf72b
+language: fr
+status: ai_authored
+translated_from: en
+name: Rowing buste penché aux haltères
+description: |-
+  Un rowing horizontal bilatéral aux poids libres effectué en charnière de hanche gainée avec un haltère dans chaque main, offrant une position naturelle des poignets et un travail indépendant de chaque bras.
+instructions:
+  - |-
+    Tenez-vous debout, pieds largeur de hanches à épaules, un haltère dans chaque main.
+  - |-
+    Poussez les hanches en arrière, assouplissez les genoux et inclinez le dos plat vers l'avant à environ 30 à 45 degrés au-dessus de l'horizontale, haltères sous les épaules.
+  - |-
+    Gainez le tronc et tirez simultanément les deux haltères vers le bas des côtes et les hanches en prise neutre ou pronation.
+  - Marquez un court arrêt en rapprochant fortement les omoplates en haut.
+  - |-
+    Redescendez les haltères sous contrôle jusqu'à extension complète des bras tout en gardant l'angle du buste fixe.
+cues:
+  - Pensez à tirer vos coudes en arrière vers vos poches.
+  - Gardez la nuque neutre en fixant un point au sol devant vous.
+  - Contractez abdos et fessiers comme pour tenir une charnière de hanche solide.
+common_mistakes:
+  - Arrondir le bas du dos au lieu de maintenir une charnière rigide.
+  - Se redresser progressivement à mesure que la série devient difficile.
+  - Hausser les épaules vers les oreilles au lieu de resserrer le milieu du dos.
+search_terms:
+  - rowing buste penché haltères
+  - rowing deux haltères
+  - dumbbell bent-over row
+  - tirage horizontal haltères
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

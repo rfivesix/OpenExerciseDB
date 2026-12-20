@@ -1,0 +1,59 @@
+exercise_id: x-fb2976be7eed
+language: sv
+status: ai_authored
+translated_from: en
+name: Enbens stående vadpress i maskin
+description: |-
+  Ensidig stående vadpress ett ben i taget i en stående vadpressmaskin, vilket ger tung guidad belastning med full sträckning samtidigt som asymmetrier mellan sidorna motverkas.
+instructions:
+  - |-
+    Välj en lättare vikt än din tvåbensvikt och justera axeldynorna så att de sitter bekvämt när du står lätt böjd.
+  - |-
+    Kliv in under dynorna, spänn bålen, res dig rakt upp för att lyfta vikten och placera trampdynan på den arbetande foten stadigt på fotblocket medan den fria foten vilar bakom fotleden.
+  - |-
+    Håll överkroppen lodrät och det arbetande knäet nästan helt sträckt med lätt mjukhet.
+  - |-
+    Sänk hälen långsamt förbi blocket ned i en djup, kontrollerad sträckning, pausa kort och pressa mjukt upp till full höjd.
+  - |-
+    Spänn ordentligt i toppläget, sänk kontrollerat, avsluta alla repetitioner på första benet och sätt ned båda fötterna innan du byter sida.
+cues:
+  - Pausa en hel sekund i bottensträckningen för att ta bort fart.
+  - Pressa rakt genom trampdynan och stortån.
+  - Håll höfterna raka och parallella under axeldynorna.
+common_mistakes:
+  - Att använda för tung vikt och studsa snabbt i ett kort halvt rörelseomfång.
+  - Att låta ländryggen svanka för mycket under dynorna.
+  - Att böja det arbetande knäet under pressen för att få hävstång.
+search_terms:
+  - enbens vadpressmaskin
+  - unilateral stående vadpress maskin
+  - ett ben vadpress maskin
+  - stående enbens tåhävning maskin
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

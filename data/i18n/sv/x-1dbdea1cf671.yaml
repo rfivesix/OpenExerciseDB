@@ -1,0 +1,67 @@
+exercise_id: x-1dbdea1cf671
+language: sv
+status: ai_authored
+translated_from: en
+name: Kissande hunden med kroppsvikt
+description: |-
+  En höftabduktionsövning på alla fyra som isolerar de yttre sätesmusklerna samtidigt som den bygger bäckenstabilitet.
+instructions:
+  - |-
+    Ställ dig på alla fyra på en matta med händerna rakt under axlarna och knäna rakt under höfterna.
+  - |-
+    Spänn bålen lätt så att ryggraden förblir neutral och huvudet ligger i linje med överkroppen.
+  - |-
+    Behåll knät böjt i ungefär 90 grader och lyft ena låret rakt ut åt sidan tills det närmar sig höfthöjd.
+  - |-
+    Pausa kort i toppläget och kläm ihop utsidan av den arbetande sätesmuskeln utan att vrida bäckenet.
+  - |-
+    Sänk knät mjukt tillbaka mot golvet, vänd strax innan det vilar mot mattan och upprepa innan du byter sida.
+cues:
+  - |-
+    Håll båda armbågarna raka och tryck lätt ifrån golvet för att inte sjunka ihop mellan skulderbladen.
+  - Rör dig enbart i höftleden och håll höftbenen riktade rakt ner mot mattan.
+  - |-
+    Led lyftet med utsidan av knät och smalbenet i stället för att svinga foten uppåt.
+  - |-
+    Andas ut när du lyfter benet ut åt sidan och andas in på den kontrollerade återgången.
+common_mistakes:
+  - |-
+    Att lägga över kroppsvikten kraftigt på stödbenet och luta åt sidan för att nå högre.
+  - Att svanka eller vrida ländryggen när det arbetande benet lyfts.
+  - Att sträcka ut det arbetande knät eller sparka foten högre än knät.
+  - |-
+    Att hasta igenom repetitionerna med fart i stället för att hålla spänning i gluteus medius.
+search_terms:
+  - kissande hunden
+  - fire hydrant
+  - höftabduktion på alla fyra
+  - gluteus medius aktivering
+  - kroppsvikt höftlyft sida
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

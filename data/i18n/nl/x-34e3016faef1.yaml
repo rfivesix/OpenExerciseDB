@@ -1,0 +1,64 @@
+exercise_id: x-34e3016faef1
+language: nl
+status: ai_authored
+translated_from: en
+name: Smith Machine Roemeense Deadlift
+description: |-
+  Een geleide heupbuigende deadlift op een Smith machine waarbij de stang langs een vaste verticale rail beweegt om de hamstrings en bilspieren doelgericht te trainen.
+instructions:
+  - |-
+    Stel de veiligheidsstops net onder je diepste gecontroleerde buigpunt in en ga dicht bij de stang staan met voeten op heupbreedte.
+  - |-
+    Pak de stang net buiten je dijen bovenhands vast, span je romp aan en draai de stang op heuphoogte uit de haken.
+  - |-
+    Houd een lichte, vaste buiging in je knieën en duw je heupen recht naar achteren terwijl de stang langs de voorkant van je dijen en scheenbenen glijdt.
+  - |-
+    Laat gecontroleerd zakken tot je een diepe rek in de hamstrings voelt — meestal rond halverwege het scheenbeen — zonder je onderrug te bollen.
+  - |-
+    Duw je heupen naar voren om rechtop te komen en span je bilspieren aan zonder achterover te leunen; haak de stang na de set weer vast.
+cues:
+  - |-
+    Zet je voeten zo neer dat de geleide stang vlak langs je dijen scheert zonder je knieën te raken.
+  - Houd je lats actief en je schouders naar achteren tijdens de hele zakfase.
+  - |-
+    Behoud van boven tot onder dezelfde lichte kniehoek zodat de spanning in de hamstrings blijft.
+  - Stel je voor dat je je heupen naar de muur achter je schuift.
+common_mistakes:
+  - Te ver voor of achter de rails staan waardoor de onderrug extra belast wordt.
+  - De rug bollen om de stang voorbij je actieve heupbuigbereik te laten zakken.
+  - De knieën onderin steeds verder buigen waardoor het een squat wordt.
+  - Bovenaan overstrekken in plaats van te eindigen in een neutrale rechte houding.
+search_terms:
+  - smith RDL
+  - smith machine roemeense deadlift
+  - geleide RDL
+  - multipress RDL
+  - smith stiff leg deadlift
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

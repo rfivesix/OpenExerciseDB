@@ -1,0 +1,61 @@
+exercise_id: x-d3d03228f467
+language: it
+status: ai_authored
+translated_from: en
+name: Alzate Frontali con Elastico
+description: |-
+  Un'alzata frontale delicata sulle articolazioni eseguita in piedi su una banda elastica, offrendo ai deltoidi anteriori una resistenza crescente che raggiunge il picco all'altezza delle spalle.
+instructions:
+  - |-
+    Posizionati in piedi al centro di un elastico con piedi alla larghezza delle anche e impugna le estremità o maniglie davanti alle cosce con i palmi rivolti verso il basso.
+  - |-
+    Imposta una leggera tensione iniziale, attiva core e glutei e tieni una leggera flessione dei gomiti.
+  - |-
+    Solleva fluidamente entrambe le braccia avanti e in alto finché raggiungono l'altezza delle spalle.
+  - |-
+    Fai una breve pausa in massima tensione mantenendo le spalle rilassate e lontane dalle orecchie.
+  - |-
+    Riabbassa lentamente le braccia alla posizione iniziale senza lasciarti strattonare dall'elastico.
+cues:
+  - |-
+    Sali sull'elastico con un solo piede per alleggerire la tensione o allarga entrambi i piedi per aumentarla.
+  - Mantieni il busto ben allineato senza inclinarti indietro in cima.
+  - Controlla la fase di discesa con la stessa precisione della salita.
+common_mistakes:
+  - |-
+    Inclinarsi indietro inarcando la zona lombare nel punto di massima tensione elastica.
+  - Sollevare le spalle verso le orecchie.
+  - Far cadere velocemente le braccia anziché frenare la banda elastica.
+search_terms:
+  - alzate frontali elastico
+  - alzate frontali banda elastica
+  - band front raise
+  - deltoidi anteriori elastico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

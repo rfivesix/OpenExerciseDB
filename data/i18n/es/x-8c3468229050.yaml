@@ -1,0 +1,63 @@
+exercise_id: x-8c3468229050
+language: es
+status: ai_authored
+translated_from: en
+name: Arrancada con pesa rusa (kettlebell snatch)
+description: |-
+  Levantamiento balístico unilateral con pesa rusa que impulsa una sola pesa desde el balanceo entre las piernas hasta el bloqueo firme sobre la cabeza en un solo movimiento continuo. Exige potencia rápida de cadera, inserción limpia de mano, agarre y estabilidad aérea del core.
+instructions:
+  - |-
+    Colócate un poco más ancho que los hombros detrás de una pesa rusa en el suelo. Haz bisagra de cadera con columna neutra, agarra con firmeza el asa con una mano y activa el core.
+  - |-
+    Lanza la pesa con fuerza bien alta entre las piernas cargando glúteos e isquiotibiales.
+  - |-
+    Extiende con explosividad las caderas hasta erguirte para que la pesa acelere en vertical muy pegada al cuerpo, sin dejarla salir lejos como un swing amplio.
+  - |-
+    Cuando pase la altura del pecho y se sienta ligera, empuja la mano recta hacia el techo a través del asa para que la pesa gire con suavidad sobre la muñeca hasta bloquearse sobre el hombro con el bíceps junto a la oreja.
+  - |-
+    Estabiliza brevemente con hombro encajado y costillas abajo, vuelca un poco la pesa sobre el antebrazo para un descenso vertical cercano y guíala entre los muslos para encadenar la siguiente repetición antes de cambiar de brazo.
+cues:
+  - |-
+    Empuja los dedos rectos hacia el techo cuando la pesa pase frente a tu cara para evitar que golpee el antebrazo.
+  - Haz que suba pegada como en un tirón alto antes de bloquearla sobre la cabeza.
+  - Encaja el hombro hacia abajo y bloquea el codo con firmeza arriba.
+common_mistakes:
+  - |-
+    Lanzar la pesa muy hacia delante haciendo que caiga con dolor sobre el dorso de la muñeca.
+  - |-
+    Tirar principalmente con el brazo y el hombro en vez de generar potencia con la bisagra de cadera.
+  - |-
+    Hiperextender la zona lumbar al bloquear arriba en vez de mantener las costillas sobre la pelvis.
+search_terms:
+  - kettlebell snatch
+  - arrancada con pesa rusa
+  - snatch unilateral kettlebell
+  - arrancada aérea pesa rusa
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

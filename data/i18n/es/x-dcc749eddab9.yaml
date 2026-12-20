@@ -1,0 +1,65 @@
+exercise_id: x-dcc749eddab9
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla en máquina de palanca
+description: |-
+  Una sentadilla bilateral guiada realizada en una máquina de sentadilla de palanca, sentadilla en V o pivote con apoyo en hombros. El arco de resistencia fijo elimina la exigencia de equilibrio permitiendo llevar cuádriceps y glúteos con seguridad cerca del fallo.
+instructions:
+  - |-
+    Carga la máquina, súbete a la plataforma con los pies al ancho de los hombros y coloca firmemente los hombros bajo las almohadillas.
+  - |-
+    Agarra las asas, activa el abdomen, extiende ligeramente para despegar la carga y desbloquea la palanca de seguridad.
+  - |-
+    Desciende con fluidez siguiendo la trayectoria de la máquina hasta que los muslos queden paralelos o ligeramente por debajo con los talones planos.
+  - |-
+    Mantén la alineación constante de rodillas y el contacto de la espalda con el respaldo si el equipo lo incluye.
+  - |-
+    Empuja con firmeza con toda la planta del pie hasta casi extender sin bloquear de golpe las rodillas y vuelve a accionar la seguridad al terminar.
+cues:
+  - Mantén ambos talones bien pegados a la plataforma durante toda la repetición.
+  - Controla la bajada en lugar de dejarte caer sobre los topes inferiores.
+  - |-
+    Ajusta la posición de los pies ligeramente adelante o atrás para adaptarla con comodidad a tus palancas.
+  - |-
+    Detente justo antes del bloqueo brusco de rodillas para mantener tensión continua en los cuádriceps.
+common_mistakes:
+  - Dejar que los talones se despeguen de la plataforma al llegar abajo.
+  - Rebotar en el amortiguador o tope inferior de la máquina.
+  - Permitir que las rodillas se hundan hacia dentro en repeticiones pesadas.
+  - Olvidar bloquear con seguridad la palanca antes de salir de la máquina.
+search_terms:
+  - sentadilla de palanca
+  - máquina sentadilla V
+  - sentadilla de poder en máquina
+  - sentadilla péndulo
+  - sentadilla de pie en máquina
+  - máquina sentadilla con discos
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

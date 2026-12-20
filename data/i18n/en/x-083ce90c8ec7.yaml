@@ -1,0 +1,57 @@
+exercise_id: x-083ce90c8ec7
+language: en
+status: ai_authored
+name: Barbell Front Raise
+description: |-
+  A standing shoulder isolation exercise that raises a barbell straight out in front of the body to target the anterior deltoids with even bilateral loading.
+instructions:
+  - |-
+    Stand upright with feet roughly hip-width apart and hold a barbell across the front of your thighs using a shoulder-width overhand grip.
+  - Brace your core, glutes, and quads, and keep a slight, soft bend in your elbows.
+  - |-
+    Keeping your torso still and shoulders drawn down, lift the bar smoothly forward and upward in an arc until your arms reach shoulder height.
+  - Pause briefly at the top without arching your lower back.
+  - |-
+    Lower the barbell slowly along the same path back toward your thighs, stopping just before resting it completely to maintain tension.
+cues:
+  - Keep your ribs stacked over your pelvis to avoid leaning back.
+  - Lead the lift with your anterior delts rather than shrugging your traps.
+  - Control the lowering phase for two to three seconds.
+common_mistakes:
+  - Using hip thrust or torso sway to swing the bar upward.
+  - |-
+    Lifting well above eye level, which shifts work toward the upper traps and increases shoulder impingement risk.
+  - Selecting a load too heavy to control the eccentric descent.
+search_terms:
+  - barbell front raise
+  - BB front raise
+  - anterior deltoid raise
+  - standing barbell shoulder raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

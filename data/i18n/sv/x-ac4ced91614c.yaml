@@ -1,0 +1,58 @@
+exercise_id: x-ac4ced91614c
+language: sv
+status: ai_authored
+translated_from: en
+name: Stående axelpress med hantlar
+description: |-
+  En grundläggande bilateral stående axelpress med hantlar som bygger pressstyrka över huvudet, skulderkontroll och helkroppsstabilitet.
+instructions:
+  - |-
+    Stå rak med fötterna höft- till axelbrett isär och håll ett par hantlar i axelhöjd med handflatorna framåt (eller lätt inåtvinklade i skulderbladsplanet).
+  - |-
+    Placera underarmarna lodrätt under hantlarna med armbågarna lätt framför överkroppen.
+  - Spänn framsida lår, säte och mage stadigt så att ländryggen förblir neutral.
+  - |-
+    Pressa båda hantlarna mjukt upp över huvudet tills armarna är helt sträckta rakt ovanför axlar och mellanfot.
+  - Sänk hantlarna med kontroll tillbaka till axelhöjd utan studs eller knäböj.
+cues:
+  - Håll bröstkorgen neddragen över höfterna – skjut inte upp bröstet.
+  - |-
+    Vinkla armbågarna lätt framåt (cirka 30 grader) i stället för rakt ut åt sidorna.
+  - Avsluta pressen med överarmarna längs öronen.
+common_mistakes:
+  - Att översträcka ländryggen och göra om övningen till en stående snedpress.
+  - Att låta handlederna böjas bakåt under tunga hantlar.
+  - Att gunga med knäna i stället för att använda strikt axelstyrka.
+search_terms:
+  - stående axelpress hantlar
+  - axelpress hantlar
+  - militärpress hantlar
+  - overhead press hantlar
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

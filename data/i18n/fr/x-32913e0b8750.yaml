@@ -1,0 +1,63 @@
+exercise_id: x-32913e0b8750
+language: fr
+status: ai_authored
+translated_from: en
+name: Pompes aux anneaux
+description: |-
+  Une pompe horizontale exigeante réalisée mains suspendues sur des anneaux de gymnastique. L'instabilité des sangles impose un gainage continu de la ceinture scapulaire et du tronc tout en permettant un étirement plus profond en bas et une rotation externe naturelle en haut.
+instructions:
+  - |-
+    Réglez une paire d'anneaux de gymnastique juste au-dessus du sol (remontez-les pour réduire la difficulté). Saisissez-les fermement et reculez les pieds en planche droite en position creuse.
+  - |-
+    Gardez les fessiers et les abdominaux verrouillés pour former une ligne nette de la tête aux talons, poignets empilés directement sous les épaules.
+  - |-
+    Descendez la poitrine avec fluidité entre les anneaux, coudes à environ 30 à 45 degrés du buste, jusqu'à un étirement marqué et contrôlé des pectoraux.
+  - |-
+    Poussez dans les paumes pour remonter en gardant les anneaux stables près des épaules et des avant-bras.
+  - |-
+    En extension complète des coudes, arrondissez légèrement le haut du dos (protraction) et tournez éventuellement les anneaux vers l'extérieur (pouces écartés) pour un pic de contraction des pectoraux.
+cues:
+  - |-
+    Serrez les fessiers et rentrez les côtes vers le bas pour que les hanches ne s'affaissent jamais.
+  - |-
+    Gardez les anneaux proches du buste et empêchez-les de s'écarter sous la fatigue.
+  - |-
+    Descendez nettement sous le niveau des anneaux en gardant les épaules loin des oreilles.
+common_mistakes:
+  - Laisser le bas du dos se cambrer et les hanches tomber vers le sol.
+  - |-
+    Écarter les coudes à 90 degrés et laisser les sangles frotter maladroitement contre les bras.
+  - Écourter l'amplitude ou perdre la tension vers l'intérieur en haut du mouvement.
+search_terms:
+  - pompes anneaux gymnastique
+  - ring push-up
+  - pompes suspendues anneaux
+  - pompes RTO
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

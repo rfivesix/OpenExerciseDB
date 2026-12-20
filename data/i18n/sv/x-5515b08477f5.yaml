@@ -1,0 +1,65 @@
+exercise_id: x-5515b08477f5
+language: sv
+status: ai_authored
+translated_from: en
+name: Sidgång med gummiband
+description: |-
+  En sido-stegövning med miniband som utförs i en grund atletisk knäböjsposition för att aktivera och stärka de yttre höftabduktorerna.
+instructions:
+  - |-
+    Trä ett kort gummiband säkert runt båda benen strax ovanför knäna, runt smalbenen eller vid fotlederna för större motstånd.
+  - |-
+    Sänk dig ner i en kontrollerad kvarts knäböj med höften bakåt, stolt bröstkorg och fötterna så brett isär att bandet har lätt spänning.
+  - |-
+    Ta ett steg åt sidan med främre foten medan tårna pekar rakt framåt och knäna spårar utåt över mellanfoten.
+  - |-
+    För in det bakre benet halvvägs med kontroll – aldrig så nära att bandet blir slappt – och håll konstant höfthöjd.
+  - Gör alla planerade steg i en riktning innan du går tillbaka till startpunkten.
+cues:
+  - Håll huvudet på samma höjd genom hela setet utan att guppa upp och ner.
+  - |-
+    Driv varje sidosteg från yttre höft och säte i stället för att luta överkroppen i sidled.
+  - |-
+    Håll båda fötterna pekande rakt framåt för att hindra höftböjarna från att ta över.
+  - Behåll ett jämnt tryck med knäna utåt mot bandet i varje enskilt steg.
+common_mistakes:
+  - Att låta bandet dra in knäna eller bli helt slappt mellan stegen.
+  - Att gunga överkroppen från sida till sida för att svinga ut benet.
+  - Att vinkla tårna kraftigt utåt och koppla in framsida lår i stället för sätet.
+  - |-
+    Att dra det efterföljande benet längs golvet i stället för att lyfta och sätta ner det rent.
+search_terms:
+  - sidgång gummiband
+  - monster walk
+  - miniband sidosteg
+  - krabbgång gummiband
+  - lateral band walk
+  - sätesaktivering gummiband
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

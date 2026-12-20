@@ -1,0 +1,50 @@
+exercise_id: x-63e1a745ca93
+language: ja
+status: ai_authored
+translated_from: en
+name: リバースグリップ・ダンベルコンセントレーションカール
+description: 手のひらを下に向けたグリップで厳格に腕を固定して行う片側性ダンベルカール。腕橈骨筋、上腕筋、前腕伸筋群を集中的に鍛える。
+instructions:
+  - フラットベンチに座り、足を肩幅より広めに開いて上体をわずかに前傾させる。
+  - 片手でダンベルを回内グリップ（手のひら下向き）で握り、その上腕の裏側を内ももにしっかり押し当てて固定する。
+  - 手首をまっすぐ保ち、前腕をひねらずにダンベルを肩の方へカールする。
+  - 腕が完全に伸びる位置までゆっくり下ろし、片側の目標回数を終えてから左右を入れ替える。
+cues:
+  - 手首がニュートラルで安定するよう、ナックルを前上に向けた状態を保つ。
+  - 肩の動きを抑えるため、上腕三頭筋の裏側を内ももに軽く押し当てておく。
+common_mistakes:
+  - 動作の途中で手のひらを内側へ回し、ハンマーカールや通常カールに変わってしまう。
+  - 負荷に負けて手首が後ろへぐらっと折れてしまう。
+search_terms:
+  - プロネーテッド コンセントレーションカール
+  - オーバーハンド コンセントレーションカール
+  - リバース コンセントレーションカール
+  - ダンベル リバース ワンハンドカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-d2f2eda08085
+language: nl
+status: ai_authored
+translated_from: en
+name: Burpee Over the Bar
+description: |-
+  Een intensieve burpee-variant naast of recht voor een barbell op de vloer. Na een volledige borst-op-de-vloer burpee spring je zijwaarts of voorwaarts met beide voeten tegelijk over de stang en herhaal je direct aan de andere kant.
+instructions:
+  - |-
+    Leg een beladen of lege barbell op een vrije vloerstrook met genoeg ruimte aan beide kanten. Ga ernaast staan (zijwaartse stijl) of ervoor (bar-facing stijl).
+  - |-
+    Zet je handen op de vloer, spring je voeten soepel naar achteren in een plank en laat borst en bovenbenen helemaal op de grond zakken.
+  - |-
+    Druk krachtig op terwijl je je voeten dicht bij je handen terugtrekt zonder tijd te verliezen door helemaal rechtop te gaan staan.
+  - |-
+    Zet met beide voeten tegelijk af en spring netjes over de barbell om veilig en zacht aan de andere kant te landen.
+  - |-
+    Zak aan de nieuwe kant direct in de volgende burpee met een vol te houden ademritme.
+cues:
+  - |-
+    Blijf laag bij de sprong over de stang — net hoog genoeg om hem schoon te passeren.
+  - Bewaar een strakke tweebenige afzet en land zacht met licht gebogen knieën.
+  - Doseer je ademhaling om consistent te blijven over langere conditiesets.
+common_mistakes:
+  - |-
+    Met één voet na de ander over de stang stappen/springen wanneer een tweebenige sprong bedoeld is.
+  - |-
+    Met een teen achter de stang blijven haken door gehaastheid bij zware vermoeidheid.
+  - Sterk door de onderrug slangend omhoog komen bij het opdrukken.
+search_terms:
+  - bar-facing burpee
+  - lateral burpee over bar
+  - burpee over de stang
+  - burpees over barbell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

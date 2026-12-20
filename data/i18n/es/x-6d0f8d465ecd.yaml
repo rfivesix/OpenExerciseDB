@@ -1,0 +1,64 @@
+exercise_id: x-6d0f8d465ecd
+language: es
+status: ai_authored
+translated_from: en
+name: Sesión de HIIT
+description: |-
+  Entrenamiento interválico de alta intensidad que alterna bloques breves de esfuerzo casi máximo con recuperaciones estructuradas de baja intensidad para mejorar la capacidad cardiovascular y metabólica.
+instructions:
+  - |-
+    Empieza con 5 minutos de movimiento dinámico suave para elevar la frecuencia cardiaca y movilizar las articulaciones implicadas.
+  - |-
+    Elige una relación trabajo-descanso acorde a tu nivel, como 20 segundos de trabajo / 40 de descanso o 30 segundos / 30 segundos.
+  - |-
+    Ejecuta cada intervalo de trabajo con un esfuerzo alto y decidido manteniendo una técnica segura.
+  - |-
+    Aprovecha los intervalos de recuperación para caminar suave, respirar de forma controlada por la nariz y recolocar la postura antes de la siguiente ronda.
+  - |-
+    Termina con 3 a 5 minutos de enfriamiento de baja intensidad para bajar progresivamente la respiración y el pulso.
+cues:
+  - |-
+    Los intervalos de trabajo deben resultar exigentes; si todas las rondas parecen fáciles, reduce el descanso o aumenta el ritmo.
+  - |-
+    Prioriza una buena técnica frente a la velocidad descontrolada cuando suba la fatiga.
+  - Concéntrate en alargar la exhalación durante las recuperaciones.
+common_mistakes:
+  - Saltarse el calentamiento y pasar directo a intervalos de alto impacto.
+  - |-
+    Trabajar demasiado suave en los bloques intensos convirtiendo la sesión en cardio moderado continuo.
+  - Acortar tanto la recuperación que la técnica se deteriora muy pronto.
+search_terms:
+  - HIIT
+  - entrenamiento por intervalos de alta intensidad
+  - acondicionamiento por intervalos
+  - tabata
+  - metcon
+  - intervalos cardio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

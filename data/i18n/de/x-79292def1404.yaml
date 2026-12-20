@@ -1,0 +1,61 @@
+exercise_id: x-79292def1404
+language: de
+status: ai_authored
+translated_from: en
+name: Aufrechtes Rudern mit Langhantel
+description: |-
+  Eine vertikale Zugübung mit der Langhantel, die seitliche Schultern und den oberen Trapezmuskel gleichzeitig kräftig beansprucht.
+instructions:
+  - |-
+    Stelle dich aufrecht und hüftbreit hin und halte die Langhantel vor den Oberschenkeln im Obergriff – etwas enger als schulterbreit oder schulterbreit für mehr Schulterkomfort.
+  - Spanne den Rumpf an, halte den Brustkorb aufgerichtet und den Blick geradeaus.
+  - |-
+    Ziehe die Stange dicht am Körper senkrecht nach oben, indem du die Ellbogen nach außen oben führst, bis die Oberarme etwa waagerecht stehen.
+  - |-
+    Halte am oberen Punkt auf Höhe der oberen Brust kurz inne, ohne die Handgelenke stark abzuknicken.
+  - |-
+    Senke die Langhantel langsam und kontrolliert eng am Körper wieder nach unten ab.
+cues:
+  - |-
+    Greife etwas breiter in Richtung Schulterbreite, falls ein enger Griff in der Schulter zwickt.
+  - |-
+    Führe die Bewegung gedanklich über die Ellbogen nach außen oben, nicht über die Hände.
+  - Stoppe die Aufwärtsbewegung, sobald die Ellbogen etwa Schulterhöhe erreichen.
+common_mistakes:
+  - |-
+    Sehr eng greifen und die Stange bis unters Kinn ziehen, was das Schultergelenk einengen kann.
+  - Mit Hüft- oder Oberkörperschwung nachhelfen.
+  - Die Langhantel zu weit vom Körper weg führen.
+search_terms:
+  - Aufrechtes Rudern Langhantel
+  - Langhantel Aufrechtes Rudern
+  - Barbell Upright Row
+  - Upright Row LH
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

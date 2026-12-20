@@ -1,0 +1,62 @@
+exercise_id: x-053b2356c0f4
+language: sv
+status: ai_authored
+translated_from: en
+name: Löpsprintar
+description: |-
+  Korta, högintensiva löpintervaller i maximal eller nära maximal fart över uppmätta sträckor för att bygga anaerob effekt, toppfart och löpekonomi.
+instructions:
+  - |-
+    Värm upp noggrant med lätt jogg, dynamiska bensving, höga knän och två till tre stegringslopp.
+  - |-
+    Ställ upp vid startlinjen på en plan löparbana, konstgräs eller raksträcka med en målsträcka på mellan 40 och 400 meter.
+  - |-
+    Accelerera mjukt med lätt framåtlutad överkropp, driv knäna framåt och pendla armarna kraftfullt från höft till kind.
+  - |-
+    Gå över till en upprätt hållning i toppfart, landa lätt rakt under kroppens tyngdpunkt och tryck kraftfullt ifrån mot marken.
+  - |-
+    Sakta ned gradvis under flera steg efter mållinjen i stället för att tvärstanna, och vila ordentligt före nästa sprint.
+cues:
+  - Förbli avslappnad i ansikte, nacke och axlar även vid maximal ansträngning.
+  - Driv armbågarna rakt bakåt och låt händerna pendla mellan höft och kind.
+  - Sätt ned foten under höften med en spänstig och stabil fotled.
+common_mistakes:
+  - |-
+    Att starta maxsprintar utan progressiv uppvärmning, vilket ökar risken för bristning i baksida lår.
+  - Att ta för långa steg så att foten landar långt framför tyngdpunkten.
+  - Att tvärnita vid mållinjen i stället för att springa ut säkert.
+search_terms:
+  - sprintar
+  - sprintintervaller
+  - löpning sprint
+  - snabbhetsintervaller
+  - ruscher
+  - intervalllöpning
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

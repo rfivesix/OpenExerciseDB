@@ -1,0 +1,67 @@
+exercise_id: x-5adc8d1de713
+language: fr
+status: ai_authored
+translated_from: en
+name: Hip Thrust unilatéral au poids du corps
+description: |-
+  Un hip thrust unilatéral avec le haut du dos appuyé sur un banc, exécuté sur une seule jambe pour renforcer les fessiers, corriger les déséquilibres droite-gauche et travailler le contrôle du bassin.
+instructions:
+  - |-
+    Asseyez-vous au sol devant un banc stable et calez la partie inférieure des omoplates contre son rebord rembourré.
+  - |-
+    Posez un pied à plat pour que le tibia soit à peu près vertical en haut, et ramenez le genou opposé confortablement vers la poitrine ou maintenez le pied décollé du sol.
+  - |-
+    Gardez le menton légèrement rentré et les côtes abaissées tout en poussant directement dans le talon et le milieu du pied d'appui.
+  - |-
+    Levez les hanches jusqu'à aligner le buste et la cuisse porteuse parallèlement au sol, avec une forte contraction fessière sans faire basculer le bassin.
+  - |-
+    Redescendez les hanches avec contrôle juste avant de toucher le sol, terminez toutes les répétitions d'un côté puis changez de jambe.
+cues:
+  - |-
+    Gardez les deux crêtes iliaques au même niveau en haut au lieu de laisser s'affaisser le côté libre.
+  - |-
+    Pivotez fluidement sur le bord du banc avec le regard vers l'avant plutôt que vers le plafond.
+  - |-
+    Avancez légèrement le pied porteur si la pression se concentre sur le genou, ou rapprochez-le si l'ischio-jambier crampe.
+  - |-
+    Rentrez légèrement le coccyx en haut pour maximiser la contraction des fessiers sans cambrer les lombaires.
+common_mistakes:
+  - Laisser le bassin vriller ou s'affaisser vers la jambe libre pendant la montée.
+  - |-
+    Cambrer le bas du dos au verrouillage au lieu de terminer par une pure extension de hanche.
+  - Pousser sur les orteils en décollant le talon du sol.
+  - Laisser tomber les hanches trop rapidement entre les répétitions.
+search_terms:
+  - hip thrust une jambe
+  - hip thrust unilatéral
+  - single leg hip thrust
+  - pont fessier une jambe banc
+  - hip thrust poids du corps unilatéral
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,56 @@
+exercise_id: x-4340f96ca6e7
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルレッグ・バーベル・ルーマニアンデッドリフト
+description: バーベルを保持したまま片脚でバランスを取る上級者向けのヒップヒンジ種目で、背面チェーンの筋力・股関節安定性・バランスを総合的に鍛えます。
+instructions:
+  - オーバーハンドグリップで股関節のすぐ外側にバーベルを握って直立し、働く側の足裏へ安定して重心を乗せます。
+  - 軸足の膝を柔らかく安定させて体幹を締め、反対側の足を床から少し浮かせます。
+  - バーを前もも・スネに近づけたまま、後ろ脚をカウンターバランスとして真っ直ぐ後方へ伸ばしつつ、軸足の股関節から滑らかに前傾します。
+  - 上体と後ろ脚がほぼ水平になるか、骨盤を水平に保ったまま軸足のハムストリングスに十分な張力を感じるまで下げます。
+  - 軸足のかかとと足裏中央で床を強く踏み込み、股関節を戻して直立へ復帰し、規定回数終えたら脚を切り替えます。
+cues:
+  - 軸足のつま先・母趾球・かかとで床を掴むようにしてバランスを固定します。
+  - 骨盤を水平に保つため、浮かせた脚のつま先は真下の床へ向けます。
+  - バーがスネから前方へ離れないよう、肩の真下を通って滑らせます。
+  - 数メートル先の床の1点へ視線を固定します。
+common_mistakes:
+  - 浮かした脚側の骨盤が外向きに開いてねじれてしまうこと。
+  - 深さを求めすぎて背中上部や腰が丸まってしまうこと。
+  - バーベルが軸足から離れて揺れ、重心が崩れること。
+  - 股関節を後ろに引かず、膝だけ曲げ伸ばしした立ち方になってしまうこと。
+search_terms:
+  - シングルレッグバーベルRDL
+  - 片脚バーベルデッドリフト
+  - ワンレッグRDLバーベル
+  - ユニラテラルRDL
+  - 片脚ルーマニアンデッドリフト
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

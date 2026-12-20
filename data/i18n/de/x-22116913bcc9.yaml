@@ -1,0 +1,66 @@
+exercise_id: x-22116913bcc9
+language: de
+status: ai_authored
+translated_from: en
+name: Good Mornings mit der Langhantel
+description: |-
+  Eine Hüftbeuge-Übung mit der Langhantel auf dem oberen Rücken zur gezielten Kräftigung von Beinbeuger, Gesäß und Rückenstrecker.
+instructions:
+  - |-
+    Hebe die Langhantel aus dem Kniebeugenständer sicher auf den oberen Rücken bzw. die hintere Schulter und fixiere sie mit festem Griff.
+  - |-
+    Tritt hüftbreit zurück, halte den Brustkorb stabil über dem Becken und lass die Knie minimal gebeugt.
+  - |-
+    Leite die Bewegung ein, indem du die Hüfte gerade nach hinten schiebst, während der Rücken flach bleibt und die Stange eng aufliegt.
+  - |-
+    Neige den Oberkörper so weit nach vorn, bis du eine deutliche Dehnung im Beinbeuger spürst, ohne die neutrale Lendenwirbelsäule zu verlieren.
+  - |-
+    Drücke die Hüfte aktiv nach vorn, um den Oberkörper wieder aufzurichten, und spanne oben das Gesäß an.
+cues:
+  - Halte den leichten Kniewinkel während der gesamten Bewegung unverändert.
+  - |-
+    Atme vor jeder Wiederholung tief in den Bauch ein und baue festen Rumpfdruck auf.
+  - |-
+    Ziehe die Stange aktiv in den oberen Rücken, damit sie beim Vorbeugen nicht Richtung Nacken rollt.
+  - |-
+    Beende die Abwärtsbewegung, sobald die Hüfte nicht weiter nach hinten ausweichen kann.
+common_mistakes:
+  - Zu starkes Beugen der Knie, sodass die Übung eher einer Kniebeuge ähnelt.
+  - |-
+    Zu hohe Ablage direkt auf der Halswirbelsäule statt auf der Trapez- oder hinteren Schultermuskulatur.
+  - Zu schweres Gewicht mit einrundendem unterem Rücken.
+  - Erzwungene Tiefe über die eigene Beweglichkeit der Beinrückseite hinaus.
+search_terms:
+  - Good Mornings
+  - Langhantel Good Morning
+  - Hüftbeuge Langhantel
+  - Goodmorning
+  - Rückenstrecker Langhantel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

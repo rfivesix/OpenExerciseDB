@@ -1,0 +1,67 @@
+exercise_id: x-7fb41619de66
+language: es
+status: ai_authored
+translated_from: en
+name: Peso muerto en máquina Smith
+description: |-
+  Un peso muerto bilateral realizado en la trayectoria vertical guiada de una máquina Smith para trabajar glúteos, isquiotibiales, cuádriceps y espalda con mayor estabilidad.
+instructions:
+  - |-
+    Coloca la barra Smith y los topes de seguridad a media espinilla, o súbete a una plataforma baja si el ajuste más bajo queda demasiado alto.
+  - |-
+    Sitúate con las espinillas cerca de la barra y los pies al ancho de las caderas; luego lleva las caderas atrás y flexiona las rodillas para agarrar justo por fuera de los muslos.
+  - |-
+    Gira la barra para desengancharla, aplana la espalda, activa los dorsales y realiza una respiración firme para estabilizar el tronco.
+  - |-
+    Empuja con toda la planta del pie para ponerte de pie con firmeza, permitiendo que caderas y rodillas se extiendan de manera coordinada a lo largo de los rieles.
+  - |-
+    Termina erguido con los glúteos activados y luego realiza la bisagra atrás para bajar la barra con limpieza hasta la altura inicial.
+cues:
+  - |-
+    Coloca los pies ligeramente por detrás o justo debajo de la línea vertical de la barra para que las espinillas pasen sin chocar.
+  - |-
+    Mantén los hombros hacia abajo y atrás para conservar el pecho erguido desde el despegue.
+  - Extiende rodillas y caderas al mismo tiempo en lugar de elevar solo las caderas.
+  - |-
+    Controla la bajada suavemente sin dejar caer la barra sobre los topes de seguridad.
+common_mistakes:
+  - |-
+    Ponerse tan cerca que las rodillas golpean la trayectoria vertical fija de la barra.
+  - Redondear la zona lumbar al intentar alcanzar el punto más bajo.
+  - |-
+    Empezar con la barra demasiado alta o baja sin ajustar la altura de apoyo, alterando los ángulos iniciales.
+  - Inclinarse hacia atrás más allá de la vertical al bloquear arriba.
+search_terms:
+  - peso muerto en smith
+  - peso muerto multipower
+  - peso muerto guiado
+  - peso muerto barra guiada
+  - peso muerto máquina smith
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

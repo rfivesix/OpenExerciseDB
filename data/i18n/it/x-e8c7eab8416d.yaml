@@ -1,0 +1,67 @@
+exercise_id: x-e8c7eab8416d
+language: it
+status: ai_authored
+translated_from: en
+name: Lat Machine a Leva
+description: |-
+  Una macchina seduta per lat pulldown a bracci a leva con fermi per le cosce che guida le mani lungo un arco verticale convergente verso la parte alta del petto.
+instructions:
+  - |-
+    Regola l'altezza del sedile e i rulli blocca-cosce in modo che le gambe siano ben ancorate e tu possa afferrare le maniglie superiori con braccia quasi tese.
+  - |-
+    Siedi dritto con il petto aperto e impugna saldamente le maniglie fisse o convergenti.
+  - |-
+    Avvia ogni ripetizione deprimendo dolcemente le scapole da un allungamento controllato.
+  - |-
+    Tira le maniglie verso il basso in direzione della parte alta del petto spingendo i gomiti lungo i fianchi, fermandoti per contrarre i dorsali.
+  - |-
+    Riporta le braccia fluidamente verso l'alto in pieno allungamento evitando che i pesi sbattano o le spalle salgano di scatto.
+cues:
+  - Spingi i gomiti dritti lungo i fianchi anziché tirare indietro con i polsi.
+  - |-
+    Mantieni una leggera e stabile inclinazione del busto senza dondolare indietro per muovere più carico.
+  - |-
+    Tira in modo uniforme con entrambe le maniglie per sviluppare i dorsali in maniera simmetrica.
+  - Mantieni lo sguardo dritto davanti a te con il collo neutro per tutta la serie.
+common_mistakes:
+  - |-
+    Oscillare molto indietro sfruttando lo slancio del busto nelle ripetizioni pesanti.
+  - |-
+    Lasciare i fermi coscia troppo larghi permettendo al bacino di sollevarsi dal sedile.
+  - Sollevare le spalle verso le orecchie nella massima contrazione.
+  - |-
+    Rilasciare bruscamente il ritorno verso l'alto anziché controllare la fase eccentrica.
+search_terms:
+  - lat machine a leva
+  - machine lat pulldown
+  - lat pulldown convergente
+  - lat machine a dischi
+  - pulldown seduto macchina
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,57 @@
+exercise_id: x-ab263e15f587
+language: it
+status: ai_authored
+translated_from: en
+name: Curl alla panca Scott alla macchina
+description: |-
+  Un esercizio guidato di flessione del gomito alla macchina con cuscino inclinato per offrire una resistenza fluida e uniforme sul capo breve del bicipite e sul brachiale.
+instructions:
+  - |-
+    Regola l'altezza del sedile in modo che le ascelle poggino comodamente sul bordo superiore del cuscino inclinato e i gomiti siano allineati al perno della macchina.
+  - |-
+    Afferra le maniglie con presa supina e appoggia saldamente la parte posteriore delle braccia sul cuscino.
+  - |-
+    Solleva la leva verso le spalle con un arco costante, contraendo i bicipiti nel punto alto.
+  - |-
+    Riabbassa lentamente le maniglie verso la completa estensione senza far sbattere il pacco pesi tra una ripetizione e l'altra.
+cues:
+  - |-
+    Allinea direttamente l'articolazione dei gomiti con l'asse della macchina per una curva di resistenza pulita.
+  - Tieni i polsi dritti e le spalle rilassate lontane dalle orecchie.
+common_mistakes:
+  - |-
+    Sedersi troppo in alto o troppo in basso facendo sollevare i gomiti dal cuscino a metà ripetizione.
+  - Estendere bruscamente i gomiti fino al blocco articolare sotto carico elevato.
+search_terms:
+  - macchina panca Scott
+  - preacher curl machine
+  - bicipiti alla macchina guidata
+  - curl Scott isotonico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

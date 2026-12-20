@@ -1,0 +1,60 @@
+exercise_id: x-d3d03228f467
+language: fr
+status: ai_authored
+translated_from: en
+name: Élévations frontales à l'élastique
+description: |-
+  Une élévation frontale respectueuse des articulations effectuée debout sur un élastique, offrant aux deltoïdes antérieurs une résistance progressive qui atteint son pic à hauteur d'épaules.
+instructions:
+  - |-
+    Placez-vous debout au centre d'un élastique, pieds largeur de hanches, et saisissez les deux extrémités ou poignées devant les cuisses, paumes vers le bas.
+  - |-
+    Créez une légère tension initiale, gainez abdos et fessiers et gardez les coudes légèrement fléchis.
+  - Levez les deux bras fluidement devant vous jusqu'à hauteur d'épaules.
+  - |-
+    Marquez un court arrêt au pic de tension en gardant les épaules basses et détendues loin des oreilles.
+  - |-
+    Redescendez lentement au départ sans laisser l'élastique ramener brusquement les bras vers le bas.
+cues:
+  - |-
+    Marchez sur l'élastique d'un seul pied pour alléger ou écartez les deux pieds pour augmenter la résistance.
+  - Gardez le buste droit sans partir en arrière en haut.
+  - Contrôlez la descente avec la même rigueur que la montée.
+common_mistakes:
+  - |-
+    Se pencher en arrière et cambrer les lombaires lorsque la tension élastique est maximale.
+  - Hausser les épaules vers les oreilles.
+  - Laisser tomber les bras rapidement au lieu de freiner l'élastique.
+search_terms:
+  - élévations frontales élastique
+  - front raise bande élastique
+  - épaules avant élastique
+  - resistance band front raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

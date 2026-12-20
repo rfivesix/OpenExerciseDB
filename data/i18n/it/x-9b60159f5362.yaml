@@ -1,0 +1,65 @@
+exercise_id: x-9b60159f5362
+language: it
+status: ai_authored
+translated_from: en
+name: Box Jump Laterale
+description: |-
+  Un salto pliometrico laterale su un box stabile eseguito staccando e atterrando con entrambi i piedi insieme. Sviluppa potenza laterale, stabilità d'anca e meccanica atletica di atterraggio.
+instructions:
+  - |-
+    Posizionati di lato accanto a un plyo box stabile a una distanza confortevole, con i piedi circa alla larghezza delle anche.
+  - |-
+    Fletti leggermente in un quarto di squat portando le braccia indietro per caricare anche e gambe.
+  - |-
+    Slancia le braccia verso l'alto e salta in modo esplosivo in alto e di lato verso il centro del box.
+  - |-
+    Atterra dolcemente con entrambi i piedi ben piatti in cima, piegando anche e ginocchia per assorbire l'impatto.
+  - |-
+    Distenditi brevemente in piedi per chiudere la ripetizione, poi scendi in sicurezza un piede alla volta bilanciando entrambi i lati.
+cues:
+  - Mira a un atterraggio silenzioso a piena pianta esattamente al centro del box.
+  - Mantieni entrambi i piedi paralleli durante lo stacco e l'atterraggio.
+  - |-
+    Scendi sempre camminando un piede dopo l'altro anziché rimbalzare lateralmente all'indietro.
+  - Allena lato sinistro e destro con lo stesso numero di ripetizioni.
+common_mistakes:
+  - |-
+    Scegliere un box troppo alto atterrando in uno squat troppo profondo e scomposto.
+  - Sfiorare o urtare il bordo del box saltando da troppo lontano o di fretta.
+  - Lasciare che le ginocchia si tocchino in stacco o in atterraggio.
+  - |-
+    Saltare giù lateralmente sotto fatica aumentando il rischio di distorsione alla caviglia.
+search_terms:
+  - box jump laterale
+  - salto laterale sul box
+  - lateral box jump
+  - plyo box laterale
+  - salti laterali pliometrici
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-4fe7aa514d62
+language: fr
+status: ai_authored
+translated_from: en
+name: Échauffement général
+description: |-
+  Une séance d'échauffement général libre et suivie au chronomètre associant une activation cardio douce, de la mobilité articulaire dynamique et une préparation progressive aux mouvements avant les séries de travail.
+instructions:
+  - |-
+    Commencez par 2 à 4 minutes de mouvement rythmique léger — marche rapide, footing doux, vélo ou jumping jacks — pour élever la température corporelle et le rythme cardiaque.
+  - |-
+    Enchaînez des rotations articulaires dynamiques contrôlées pour chevilles, genoux, hanches, rachis thoracique, épaules et poignets.
+  - |-
+    Réalisez des exercices de mobilité dynamique adaptés à la séance à venir : balanciers de jambes, « world's greatest stretch », pompes scapulaires ou squats au poids du corps.
+  - |-
+    Terminez par quelques répétitions légères et précises des principaux schémas moteurs prévus avant d'attaquer vos séries effectives.
+cues:
+  - |-
+    Terminez en vous sentant chaud, mobile et énergisé — jamais fatigué ni essoufflé.
+  - |-
+    Bougez avec fluidité dans des amplitudes sans douleur en respirant régulièrement.
+  - Adaptez la durée et les exercices aux mouvements principaux qui suivent.
+common_mistakes:
+  - |-
+    Passer directement aux charges lourdes sans avoir élevé la température corporelle.
+  - Transformer l'échauffement en circuit épuisant de conditionnement.
+  - |-
+    Se contenter uniquement de longs étirements statiques passifs juste avant un travail explosif.
+search_terms:
+  - échauffement
+  - échauffement général
+  - échauffement dynamique
+  - préparation séance
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

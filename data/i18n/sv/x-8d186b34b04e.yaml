@@ -1,0 +1,55 @@
+exercise_id: x-8d186b34b04e
+language: sv
+status: ai_authored
+translated_from: en
+name: Sit-up på golv
+description: |-
+  Den klassiska magövningen med fullt rörelseomfång som utförs på golvet, där hela överkroppen lyfts mot låren genom böjning i ryggraden och höften.
+instructions:
+  - |-
+    Ligg på rygg på en matta med böjda knän och fötterna plant i golvet (du kan även förankra dem under ett stöd).
+  - |-
+    Korsa armarna över bröstet eller placera fingertopparna lätt vid tinningarna utan att dra i huvudet.
+  - |-
+    Andas ut och rulla mjukt upp huvudet, axlarna och hela överkroppen tills bröstet närmar sig låren.
+  - Andas in medan du rullar ned igen kota för kota mot mattan under full kontroll.
+cues:
+  - |-
+    Håll fötterna stadigt i golvet och undvik att kasta armarna framåt för att fuska.
+  - Rulla ned långsamt på tillbakavägen i stället för att falla ned med axlarna.
+common_mistakes:
+  - Att knäppa händerna bakom huvudet och dra hårt i nacken.
+  - Att rycka upp överkroppen med fart i varje repetition.
+search_terms:
+  - vanlig sit-up
+  - klassisk sit-up
+  - situps
+  - magövning golv
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

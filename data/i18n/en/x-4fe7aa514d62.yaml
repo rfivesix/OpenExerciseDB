@@ -1,0 +1,56 @@
+exercise_id: x-4fe7aa514d62
+language: en
+status: ai_authored
+name: General Warm-up Session
+description: |-
+  An open-ended, duration-tracked general warm-up combining light pulse-raising activity, dynamic joint mobility, and gradual movement preparation before main training sets.
+instructions:
+  - |-
+    Start with 2 to 4 minutes of easy rhythmic movement—such as brisk walking, light jogging, cycling, or jumping jacks—to raise core temperature and heart rate.
+  - |-
+    Progress through controlled dynamic joint circles covering ankles, knees, hips, thoracic spine, shoulders, and wrists.
+  - |-
+    Perform dynamic mobility drills suited to your upcoming session, such as leg swings, world's greatest stretches, scapular push-ups, or bodyweight squats.
+  - |-
+    Finish with a few light, crisp activation reps of the main movement patterns you plan to train before starting your working sets.
+cues:
+  - Finish feeling warm, loose, and energized—never fatigued or winded.
+  - Move smoothly through pain-free ranges and breathe evenly throughout.
+  - Adjust duration and drills to match the primary lifts ahead.
+common_mistakes:
+  - Skipping straight into heavy working weights without raising body temperature.
+  - Turning the warm-up into an exhausting conditioning circuit.
+  - Relying only on long passive static holds immediately before explosive lifting.
+search_terms:
+  - Warm-up
+  - General Warmup
+  - Dynamic Warm-up Session
+  - Training Prep
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

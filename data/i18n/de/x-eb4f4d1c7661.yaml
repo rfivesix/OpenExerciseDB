@@ -1,0 +1,61 @@
+exercise_id: x-eb4f4d1c7661
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel Clean Pull
+description: |-
+  Eine olympische Kraft- und Technikübung, die den ersten und zweiten Zug des Umsetzens vom Boden abbildet – jedoch ohne das Fangen der Hantel. Dadurch lassen sich höhere Lasten nutzen, um die explosive Dreifachstreckung, die Rückenstärke und den vertikalen Shrug gezielt zu überladen.
+instructions:
+  - |-
+    Stelle dich hüftbreit mit leicht nach außen gedrehten Fußspitzen an die Hantel und greife schulterbreit (Daumenklemmen-Griff oder Zughilfen bei schweren Sätzen).
+  - |-
+    Spanne den Rücken gerade und fest an, halte die Brust hoch, die Schultern leicht vor der Stange und aktiviere den Latissimus, um die Vorspannung aus der Hantel zu nehmen.
+  - |-
+    Drücke die Stange kontrolliert mit den Beinen vom Boden weg und halte deinen Oberkörperwinkel konstant, bis sie die Knie passiert hat.
+  - |-
+    Führe die Hantel eng an den Oberschenkeln nach oben und strecke Sprunggelenke, Knie und Hüfte explosiv vertikal durch.
+  - |-
+    Beende die Streckung mit einem kräftigen Schulterheben (Shrug) bei vollständig gestreckten Armen und führe die Langhantel anschließend kontrolliert zurück zum Boden.
+cues:
+  - |-
+    Drücke vom Boden weg geduldig aus den Beinen – die maximale Explosion folgt erst am oberen Oberschenkel.
+  - Arbeite strikt vertikal nach oben statt dich stark nach hinten zu lehnen.
+  - Die Arme bleiben bis zum obersten Punkt der Streckung komplett gestreckt.
+common_mistakes:
+  - Die Ellbogen zu früh anzuwinkeln und die Übung mit den Armen zu ziehen.
+  - Die Hüfte zu schnell hochzuschießen, während der Oberkörper tief kleben bleibt.
+  - |-
+    Die Hantel nach vorne wegzustoßen statt sie senkrecht eng am Körper zu beschleunigen.
+search_terms:
+  - Clean Pull
+  - Zug breit/eng Umsetzen
+  - Zug eng Langhantel
+  - Umsetz-Zug
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

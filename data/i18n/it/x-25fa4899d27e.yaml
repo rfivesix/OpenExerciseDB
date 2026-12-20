@@ -1,0 +1,72 @@
+exercise_id: x-25fa4899d27e
+language: it
+status: ai_authored
+translated_from: en
+name: Sessione di Yoga
+description: |-
+  Una pratica di yoga libera tracciata a durata che unisce respirazione controllata, mobilità articolare, posizioni statiche e stretching per tutto il corpo.
+instructions:
+  - |-
+    Srotola un tappetino in uno spazio tranquillo dove puoi estendere liberamente braccia e gambe in ogni direzione.
+  - |-
+    Avvia il timer e inizia con qualche minuto di respirazione nasale lenta e dolci transizioni per riscaldare la colonna.
+  - |-
+    Passa in modo fluido attraverso la sequenza di posizioni scelta, sincronizzando ogni transizione con un'inspirazione o un'espirazione rilassata.
+  - |-
+    Mantieni le posizioni attive in piedi, in equilibrio o a terra con impegno costante, riducendo l'ampiezza se avverti fastidio o pizzicore in qualche articolazione.
+  - |-
+    Concludi con allungamenti rigeneranti calmi e diversi minuti di respirazione rilassata prima di fermare il timer.
+cues:
+  - |-
+    Lascia che sia una respirazione fluida e regolare a dettare il ritmo, invece di avere fretta tra una posizione e l'altra.
+  - |-
+    Distribuisci la pressione in modo uniforme su palmi e piedi per proteggere polsi e caviglie.
+  - |-
+    Mantieni una leggera micro-flessione nelle ginocchia o nei gomiti durante gli allungamenti profondi.
+  - |-
+    Cerca una tensione leggera e produttiva in ogni posizione, evitando sempre il dolore acuto.
+common_mistakes:
+  - |-
+    Trattenere il respiro durante le posizioni di equilibrio o di lavoro per il core più impegnative.
+  - |-
+    Forzare la flessibilità a fine corsa curvando la zona lombare o sollevando le spalle verso le orecchie.
+  - |-
+    Saltare il riscaldamento iniziale prima di tentare piegamenti profondi o inversioni.
+  - |-
+    Uscire di fretta dalla posizione finale senza prendersi il tempo di stabilizzare il respiro.
+search_terms:
+  - yoga
+  - sessione yoga
+  - yoga flow
+  - vinyasa
+  - hatha yoga
+  - pratica yoga
+  - mobilità yoga
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

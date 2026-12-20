@@ -1,0 +1,53 @@
+exercise_id: x-c347b10e781a
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・スタンディングカーフレイズ
+description: 両手にダンベルを持って立位で行うシンプルで手軽な両足カーフレイズ。専用マシンなしで足関節底屈の筋力と腓腹筋のサイズを鍛えられる。
+instructions:
+  - ダンベルを両手に持ち、体の横に自然に垂らす（または好みで肩の高さに安定して構える）。
+  - 足を腰幅に開いて平らな床に立つか、安定したステップの縁に母趾球を乗せて背筋を伸ばす。
+  - 膝を軽く伸ばし、肩を後ろへ引いて体幹を軽く固める。
+  - ふくらはぎに心地よいストレッチを感じるまでかかとを安定して下ろし、母趾球で真上へできるだけ高く押し上げる。
+  - トップで一瞬静止してふくらはぎを収縮させてから、ゆっくり開始位置へ下ろす。
+cues:
+  - 両足の母趾球の親指側で滑らかに押し上げる。
+  - ダンベルは体の横で動かさず、上へ振り上げない。
+  - より明確な刺激を得るため、トップとボトムの両方で一瞬静止する。
+common_mistakes:
+  - 弾性的な反動を使ってボトムから素早く跳ね返してしまう。
+  - 挙上を助けるために肩をすくめてしまう。
+  - レップのトップで足が外側に倒れてしまう。
+search_terms:
+  - DB スタンディング カーフレイズ
+  - ダンベル カーフレイズ
+  - 立位 カーフレイズ ダンベル
+  - ウェイト スタンディング カーフレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

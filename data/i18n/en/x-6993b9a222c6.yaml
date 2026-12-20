@@ -1,0 +1,59 @@
+exercise_id: x-6993b9a222c6
+language: en
+status: ai_authored
+name: Barbell Standing Calf Raise
+description: |-
+  Heavy bilateral standing calf raise performed with a barbell resting securely across the upper traps, targeting the gastrocnemius through full ankle plantar flexion.
+instructions:
+  - |-
+    Set a barbell in a squat rack just below shoulder height and position a sturdy low block or plate beneath your feet if you want extra stretch range.
+  - |-
+    Duck under the bar so it rests evenly across your upper traps (just like a high-bar back squat), grip securely, stand up, and step back into position.
+  - |-
+    Stand tall with feet hip-width apart, toes pointing straight ahead or slightly out, knees softly extended, and core braced.
+  - |-
+    Lower your heels smoothly until you feel a controlled stretch in the calves, pause briefly, and then drive vertically through the balls of your feet as high as possible.
+  - |-
+    Hold the peak squeeze momentarily before lowering slowly back down, then carefully step forward to re-rack the bar when finished.
+cues:
+  - |-
+    Keep your ribcage stacked over your hips and knees straight so you don't turn this into a mini-squat.
+  - Pause briefly at the bottom to remove Achilles tendon bounce.
+  - Rise straight up through the big-toe and second-toe line.
+common_mistakes:
+  - Bending the knees and hips to bounce the barbell upward.
+  - Stepping onto an unstable or slippery elevated surface while heavily loaded.
+  - Rolling onto the outer edges of the feet at peak height.
+search_terms:
+  - standing barbell calf raise
+  - barbell calf raise
+  - back-loaded calf raise
+  - BB calf raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

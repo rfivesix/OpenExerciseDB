@@ -1,0 +1,68 @@
+exercise_id: x-5adc8d1de713
+language: it
+status: ai_authored
+translated_from: en
+name: Hip Thrust Monopodalico a Corpo Libero
+description: |-
+  Un hip thrust unilaterale con supporto su panca eseguito su una sola gamba per sviluppare la forza dei glutei, correggere asimmetrie tra destra e sinistra e allenare il controllo del bacino.
+instructions:
+  - |-
+    Siediti a terra davanti a una panca stabile e appoggia saldamente la parte inferiore delle scapole contro il bordo imbottito.
+  - |-
+    Pianta un piede piatto a terra in modo che la tibia sia quasi verticale in chiusura e porta l'altro ginocchio comodamente verso il petto oppure solleva il piede da terra.
+  - |-
+    Mantieni il mento leggermente retratto e abbassa le costole mentre spingi con decisione attraverso il tallone e la pianta del piede in appoggio.
+  - |-
+    Solleva il bacino finché busto e coscia lavoratrice non si allineano paralleli al pavimento, fermandoti per una contrazione intensa del gluteo senza inclinare il bacino.
+  - |-
+    Riabbassa le anche con controllo fin quasi a toccare terra, completa tutte le ripetizioni su un lato e poi cambia gamba.
+cues:
+  - |-
+    Mantieni entrambe le ossa del bacino sullo stesso piano in cima, evitando che il lato libero ceda verso il basso.
+  - |-
+    Ruota fluidamente sul bordo della panca con lo sguardo in avanti anziché fissare il soffitto.
+  - |-
+    Sposta leggermente il piede in avanti se senti pressione sul ginocchio, o più vicino se avverti crampi ai femorali.
+  - |-
+    Ruota leggermente il coccige in avanti in cima per massimizzare la contrazione del gluteo evitando l'inarcamento lombare.
+common_mistakes:
+  - |-
+    Lasciare che il bacino si torca o ceda verso il lato della gamba sollevata durante la salita.
+  - |-
+    Iperestendere la bassa schiena in cima anziché chiudere con pura estensione d'anca.
+  - Spingere sulle punte lasciando sollevare il tallone da terra.
+  - Far cadere le anche troppo velocemente tra una ripetizione e l'altra.
+search_terms:
+  - hip thrust una gamba
+  - hip thrust monopodalico
+  - single leg hip thrust corpo libero
+  - hip thrust unilaterale
+  - spinte anca su una gamba
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

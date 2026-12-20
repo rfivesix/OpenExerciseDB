@@ -1,0 +1,57 @@
+exercise_id: x-41800a59c7d3
+language: nl
+status: ai_authored
+translated_from: en
+name: Dipstation Knee Raise
+description: |-
+  Een ondersteunde verticale knee raise op een dipstation of captain's chair om de rechte buikspier en heupbuigers te versterken zonder je grip te belasten.
+instructions:
+  - |-
+    Ondersteun je lichaamsgewicht op een dipstation of captain's chair met je onderarmen op de kussens (of je handen aan de parallelle grepen) en laat je benen recht naar beneden hangen.
+  - |-
+    Druk je schouders actief omlaag, weg van je oren, en span je romp stevig aan tegen de rugleuning als die aanwezig is.
+  - |-
+    Buig je knieën en trek ze omhoog richting je borst, terwijl je bovenin je bekken actief omhoog kantelt.
+  - |-
+    Laat je benen langzaam terugzakken naar de hangende uitgangspositie en voorkom dat je lichaam gaat slingeren.
+cues:
+  - |-
+    Rol je staartbeen bovenin naar voren zodat je buikspieren het werk doen en niet alleen je heupen.
+  - Houd je schouders actief laag in plaats van in je nek te zakken.
+common_mistakes:
+  - Met de benen heen en weer slingeren om momentum te pakken.
+  - Stoppen op heuphoogte zonder het bekken omhoog te kantelen.
+search_terms:
+  - captain's chair knee raise
+  - roman chair knee raise
+  - parallel bar knee raise
+  - verticale knee raise
+  - knieën optrekken dipstation
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

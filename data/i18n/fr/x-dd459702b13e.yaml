@@ -1,0 +1,63 @@
+exercise_id: x-dd459702b13e
+language: fr
+status: ai_authored
+translated_from: en
+name: Développé couché à la poulie
+description: |-
+  Un développé couché bilatéral sur banc plat réalisé entre deux poulies basses munies de poignées simples, combinant la trajectoire convergente naturelle des haltères et la tension constante vers l'intérieur des câbles.
+instructions:
+  - |-
+    Centrez un banc plat de façon symétrique entre un vis-à-vis et réglez les deux poulies au cran le plus bas avec des poignées simples.
+  - |-
+    Saisissez les poignées une à une, allongez-vous prudemment sur le banc, pieds à plat, omoplates serrées et abaissées, poignées de chaque côté de la poitrine.
+  - Gardez les poignets neutres et les coudes inclinés à environ 45 degrés du buste.
+  - |-
+    Poussez les deux poignées vers le haut et légèrement vers l'intérieur en arc fluide jusqu'à l'extension des bras au-dessus du milieu de la poitrine, en contractant fort les pectoraux.
+  - |-
+    Redescendez les poignées avec contrôle sous le niveau de la poitrine jusqu'à un étirement confortable en conservant la tension sur les deux câbles.
+cues:
+  - Gardez les omoplates plaquées sur le banc du début à la fin.
+  - |-
+    Rapprochez légèrement les mains en haut pour profiter de l'axe convergent des poulies.
+  - |-
+    Vérifiez que les charges et les hauteurs de poulies sont identiques des deux côtés avant de commencer.
+common_mistakes:
+  - |-
+    Placer le banc décentré, créant une résistance inégale entre la gauche et la droite.
+  - Écarter les coudes à 90 degrés au lieu de garder un angle confortable.
+  - |-
+    Perdre la tension du haut du dos et laisser les épaules partir vers l'avant en verrouillage.
+search_terms:
+  - développé couché poulie
+  - développé pectoraux poulie plat
+  - développé double poulie
+  - cable bench press
+  - développé couché câbles
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

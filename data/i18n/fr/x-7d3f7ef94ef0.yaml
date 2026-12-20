@@ -1,0 +1,64 @@
+exercise_id: x-7d3f7ef94ef0
+language: fr
+status: ai_authored
+translated_from: en
+name: Fentes sautées (Jumping Lunges)
+description: |-
+  Une fente pliométrique alternée dynamique où l'on explose verticalement pour inverser les jambes en plein vol. Elle développe la puissance explosive du bas du corps, la coordination, l'équilibre et le conditionnement.
+instructions:
+  - |-
+    Placez-vous en position de fente équilibrée, deux genoux fléchis à environ 90 degrés, genou arrière juste au-dessus du sol.
+  - |-
+    Gardez le buste droit, le tronc gainé et les bras fléchis prêts à accompagner le saut.
+  - |-
+    Poussez fort avec les deux jambes pour sauter droit vers le haut et croisez fluidement les jambes en l'air pour inverser leur position.
+  - |-
+    Réceptionnez en douceur dans la fente opposée en absorbant l'impact avec l'avant-pied, les quadriceps et les fessiers.
+  - Gardez le contrôle des hanches et du buste et enchaînez à un rythme régulier.
+cues:
+  - Sautez verticalement pour gagner de la hauteur avant d'inverser les pieds.
+  - |-
+    Réceptionnez silencieusement et en douceur en gardant le genou avant bien aligné.
+  - Coordonnez le balancement opposé des bras pour faciliter l'équilibre.
+  - Gardez la poitrine haute et évitez de cogner le genou arrière au sol.
+common_mistakes:
+  - Frapper durement le genou arrière au sol à l'atterrissage.
+  - |-
+    Laisser le genou avant rentrer vers l'intérieur ou partir trop loin devant les orteils.
+  - Se pencher fortement en avant au lieu de sauter droit vers le haut.
+  - Continuer avec des réceptions bâclées malgré la fatigue.
+search_terms:
+  - fentes sautées
+  - jumping lunges
+  - fente pliométrique
+  - fentes alternées sautées
+  - split squat sauté
+  - sauts en fente
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

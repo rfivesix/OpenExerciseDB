@@ -1,0 +1,61 @@
+exercise_id: x-10b7dfb315fb
+language: it
+status: ai_authored
+translated_from: en
+name: Seal Row con Manubri
+description: |-
+  Un rematore orizzontale rigorosamente supportato al petto eseguito prono su una panca piana rialzata per caricare dorso alto e medio senza affaticamento lombare né slanci.
+instructions:
+  - |-
+    Solleva in sicurezza una panca piana su box o dischi stabili abbastanza in alto da poter distendere completamente le braccia con i manubri senza toccare terra.
+  - |-
+    Sdraiati prono lungo la panca con il petto supportato, gambe distese dietro di te e testa neutra in linea con la colonna.
+  - |-
+    Afferra i manubri sotto la panca in presa neutra o prona e lascia aprire leggermente le scapole in allungamento.
+  - |-
+    Tira entrambi i manubri verso costole inferiori e addome spingendo indietro i gomiti e avvicinando saldamente le scapole.
+  - |-
+    Fai una breve pausa in cima, poi riporta i manubri con pieno controllo fino alla distensione completa.
+cues:
+  - Tieni lo sterno incollato alla panca dall'inizio alla fine.
+  - Inizia ogni ripetizione retraendo le scapole prima di piegare i gomiti.
+  - |-
+    Verifica che i rialzi della panca siano perfettamente stabili prima di usare carichi pesanti.
+common_mistakes:
+  - Sollevare il petto dalla panca per chiudere con slancio gli ultimi centimetri.
+  - Estendere il collo verso l'alto anziché guardare dritto verso il pavimento.
+  - |-
+    Usare una panca troppo bassa facendo toccare terra ai manubri prima della piena estensione.
+search_terms:
+  - seal row manubri
+  - rematore prono panca rialzata manubri
+  - dumbbell seal row
+  - rematore petto appoggiato manubri
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

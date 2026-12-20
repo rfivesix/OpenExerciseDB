@@ -1,0 +1,58 @@
+exercise_id: x-9c1e33ed977e
+language: es
+status: ai_authored
+translated_from: en
+name: Curl martillo con banda elástica
+description: |-
+  Un curl de agarre neutro amigable para las articulaciones realizado contra la resistencia progresiva de una banda elástica para trabajar el braquial, el braquiorradial y el bíceps.
+instructions:
+  - |-
+    Ponte erguido pisando con firmeza el centro de una banda elástica con ambos pies y sujeta los extremos con agarre neutro (palmas enfrentadas).
+  - |-
+    Fija los codos junto a los costados y elimina cualquier holgura en la banda antes de empezar.
+  - |-
+    Lleva las manos hacia los hombros manteniendo los pulgares apuntando hacia arriba durante todo el recorrido.
+  - |-
+    Baja suavemente resistiendo el tirón de la banda hasta estirar los brazos sin perder por completo la tensión.
+cues:
+  - |-
+    Mantén los brazos pegados firmemente a las costillas para que la tensión recaiga en los codos.
+  - Haz una pausa breve arriba, donde la resistencia elástica es máxima.
+common_mistakes:
+  - |-
+    Dejar que la banda tire de los brazos hacia abajo demasiado rápido en el retorno.
+  - |-
+    Colocar los pies demasiado juntos dejando la banda floja y sin tensión en la mitad inferior.
+search_terms:
+  - curl martillo con goma
+  - curl neutro con banda elástica
+  - curl martillo banda de resistencia
+  - curl con banda elástica
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-e7d78f5fbd50
+language: fr
+status: ai_authored
+translated_from: en
+name: Rowing T-Bar avec appui thoracique
+description: |-
+  Un rowing horizontal lourd sur machine à charges libres avec buste solidement appuyé sur un coussin incliné, permettant de cibler totalement le dos sans fatigue lombaire.
+instructions:
+  - |-
+    Réglez la hauteur du repose-pieds pour que le haut de la poitrine repose confortablement en haut du coussin sans gêner la respiration ni comprimer la gorge.
+  - |-
+    Tenez-vous fermement sur la plateforme inclinée, plaquez la poitrine contre le coussin et saisissez les poignées larges en pronation ou neutres (large pour le haut du dos ; neutre serré pour les dorsaux).
+  - |-
+    Décrochez le levier et laissez les bras se tendre complètement pour étirer légèrement les omoplates en avant.
+  - |-
+    Tirez fortement les poignées vers le haut et l'arrière vers le bas de la poitrine ou le haut de l'abdomen en serrant fort les omoplates en haut.
+  - |-
+    Redescendez lentement le long de l'arc articulé jusqu'à extension complète sans laisser retomber le levier sur la butée.
+cues:
+  - Gardez la poitrine pressée contre le coussin au lieu de décoller en tirant.
+  - |-
+    Choisissez la prise selon l'objectif : coudes près du corps pour les dorsaux, ouverts pour les rhomboïdes et trapèzes moyens.
+  - Contrôlez l'étirement complet en bas de chaque répétition.
+common_mistakes:
+  - |-
+    Décoller la poitrine du coussin et donner un à-coup du buste pour soulever les disques.
+  - |-
+    Régler le repose-pieds trop haut ou trop bas, laissant la cage thoracique dans le vide.
+  - Écourter le bas du mouvement avant l'ouverture complète des omoplates.
+search_terms:
+  - rowing T-bar appui thoracique
+  - T-bar row machine buste appuyé
+  - chest-supported T-bar row
+  - rowing levier incliné poitrine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

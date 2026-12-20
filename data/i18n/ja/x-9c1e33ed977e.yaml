@@ -1,0 +1,50 @@
+exercise_id: x-9c1e33ed977e
+language: ja
+status: ai_authored
+translated_from: en
+name: レジスタンスバンド・ハンマーカール
+description: 伸縮性バンドの漸増する張力に対して行う関節に優しいニュートラルグリップカール。上腕筋、腕橈骨筋、上腕二頭筋を鍛える。
+instructions:
+  - レジスタンスバンドの中央を両足でしっかり踏み、ニュートラルグリップ（手のひらが向かい合う向き）で両端を握って背筋を伸ばす。
+  - 肘を体側に固定し、レップを始める前にバンドのたるみをなくしておく。
+  - 親指を上へ向けたまま、両手を肩の方へ向かってカールする。
+  - 張力を完全に抜かないようにしながら、バンドの引きに逆らって腕が伸びるまで滑らかに下ろす。
+cues:
+  - 肘周辺にしっかり負荷が乗るよう、上腕を肋骨の横に固定しておく。
+  - バンドの抵抗が最も強くなるトップで一瞬静止する。
+common_mistakes:
+  - バンドの戻る勢いに任せて素早く下ろしすぎてしまう。
+  - バンドがたるんだまま構え、可動域の下半分で張力がゼロになっている。
+search_terms:
+  - バンド ハンマーカール
+  - バンド ニュートラルグリップ カール
+  - トレーニングバンド ハンマーカール
+  - チューブ ハンマーカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

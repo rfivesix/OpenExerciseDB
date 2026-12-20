@@ -1,0 +1,62 @@
+exercise_id: x-fb4d5c98c789
+language: it
+status: ai_authored
+translated_from: en
+name: Sessione di Pilates
+description: |-
+  Pratica di Pilates a durata libera incentrata su controllo profondo del core, articolazione spinale, stabilità dell'anca e respirazione laterale sincronizzata. Indicata per condizionamento a basso impatto, recupero attivo o prevenzione posturale.
+instructions:
+  - |-
+    Prepara un tappetino confortevole con spazio sufficiente per distenderti completamente supino, sul fianco e prono.
+  - |-
+    Inizia con esercizi dolci di respirazione e allineamento pelvico per attivare la muscolatura profonda addominale (trasverso dell'addome) e allungare la colonna.
+  - |-
+    Procedi con calma attraverso una sequenza equilibrata di esercizi controllati per core, glutei e mobilità vertebrale come hundred, roll-up, ponti, lavori laterali per le gambe e torsioni spinali.
+  - |-
+    Sincronizza ogni fase di sforzo con un'espirazione costante mantenendo movimenti fluidi, precisi e privi di slancio.
+  - |-
+    Concludi con un breve scarico della colonna o stretching dolce lasciando rallentare frequenza cardiaca e respiro.
+cues:
+  - |-
+    Dai priorità a controllo e precisione rispetto alla velocità o al numero di ripetizioni.
+  - Mantieni un dolce allungamento dalla sommità della testa e spalle rilassate.
+  - |-
+    Coordina fluidamente il respiro con ogni transizione per non accumulare tensione nel collo.
+common_mistakes:
+  - Affrettare gli esercizi usando slancio anziché attivazione profonda del core.
+  - Trattenere il respiro durante le tenute addominali più intense.
+  - |-
+    Irrigidire il collo o alzare le spalle verso le orecchie negli esercizi supini di flessione.
+search_terms:
+  - pilates
+  - mat pilates
+  - pilates a corpo libero
+  - allenamento pilates
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

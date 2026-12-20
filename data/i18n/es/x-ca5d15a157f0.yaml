@@ -1,0 +1,67 @@
+exercise_id: x-ca5d15a157f0
+language: es
+status: ai_authored
+translated_from: en
+name: Empuje de cadera con peso corporal
+description: |-
+  Un ejercicio bilateral de glúteos con la parte superior de la espalda apoyada en un banco, elevando las caderas hasta la extensión completa únicamente con el peso corporal.
+instructions:
+  - |-
+    Siéntate en el suelo de espaldas a un banco estable de modo que el borde quede justo debajo de los omóplatos.
+  - |-
+    Apoya ambos pies planos ligeramente más anchos que las caderas, colocados para que las espinillas queden verticales cuando las caderas lleguen arriba.
+  - |-
+    Coloca las manos suavemente sobre los muslos o detrás de la cabeza, recoge ligeramente la barbilla y activa el abdomen.
+  - |-
+    Empuja de forma uniforme con ambos talones y la parte media del pie para elevar las caderas hasta que torso y muslos formen una línea horizontal recta.
+  - |-
+    Haz una pausa apretando con firmeza los glúteos sin arquear la zona lumbar y luego baja de forma fluida y controlada hacia el suelo.
+cues:
+  - |-
+    Gira con limpieza sobre el borde del banco manteniendo la mirada dirigida al frente.
+  - |-
+    Lleva ligeramente el coxis hacia dentro arriba para concentrar la tensión directamente en los glúteos.
+  - |-
+    Empuja las rodillas un poco hacia fuera en línea con las puntas de los pies durante toda la repetición.
+  - |-
+    Adelanta los pies si notas predominio de cuádriceps o acércalos ligeramente si trabajan demasiado los isquiotibiales.
+common_mistakes:
+  - |-
+    Hiperextender la zona lumbar arriba en lugar de detenerse en una extensión neutra de cadera.
+  - Llevar la cabeza hacia atrás sobre el banco y elevar la caja torácica.
+  - Dejar que las rodillas se hundan hacia dentro al subir las caderas.
+  - Subir y bajar deprisa sin mantener la contracción máxima de los glúteos.
+search_terms:
+  - empuje de cadera sin peso
+  - empuje de cadera peso corporal
+  - empuje de cadera en banco
+  - extensión de cadera en banco
+  - glúteos sin carga
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

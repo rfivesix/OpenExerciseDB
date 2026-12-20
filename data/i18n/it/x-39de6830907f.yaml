@@ -1,0 +1,65 @@
+exercise_id: x-39de6830907f
+language: it
+status: ai_authored
+translated_from: en
+name: Pattinaggio
+description: |-
+  Pattinaggio ricreativo o di resistenza — su ghiaccio, pattini in linea, a rotelle o skateboard — che sviluppa resistenza nella spinta degli arti inferiori, stabilità laterale dell'anca, equilibrio e capacità cardiovascolare.
+instructions:
+  - |-
+    Indossa pattini o calzature ben aderenti e le protezioni adeguate alla superficie.
+  - |-
+    Assumi una postura atletica con ginocchia piegate, anche leggermente arretrate, peso centrato e sguardo avanti lungo la traiettoria.
+  - |-
+    Spingi lateralmente e leggermente indietro attraverso l'intera lama o le ruote di un piede mentre scivoli in avanti sull'altra gamba.
+  - |-
+    Richiama fluidamente la gamba di spinta sotto le anche alternando i lati con cadenza ritmica e braccia rilassate.
+  - |-
+    Gestisci la velocità con curve controllate o frenate adatte all'attrezzatura, concludendo con una scivolata leggera di defaticamento.
+cues:
+  - |-
+    Rimani basso con anche e ginocchia per migliorare controllo degli spigoli e potenza di spinta.
+  - Tieni il petto alto e lo sguardo lontano davanti a te anziché verso i piedi.
+  - |-
+    Completa pulitamente ogni spinta laterale prima di spostare il peso sulla gamba in scivolata.
+common_mistakes:
+  - |-
+    Stare troppo dritti con ginocchia rigide riducendo stabilità e lunghezza della falcata.
+  - Sbilanciarsi troppo indietro sui talloni rischiando cadute posteriori.
+  - |-
+    Fare passi corti e spezzati invece di scivolare efficacemente tra una spinta e l'altra.
+search_terms:
+  - pattinaggio su ghiaccio
+  - pattini in linea
+  - rollerblade
+  - pattinaggio a rotelle
+  - skateboard
+  - skating cardio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

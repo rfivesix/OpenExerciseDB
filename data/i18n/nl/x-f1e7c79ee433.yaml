@@ -1,0 +1,56 @@
+exercise_id: x-f1e7c79ee433
+language: nl
+status: ai_authored
+translated_from: en
+name: Spiderman Plank
+description: |-
+  Een dynamische, afwisselende plankvariant waarbij je elke knie zijwaarts naar de elleboog aan dezelfde kant brengt. Zo combineer je anti-extensiestabiliteit met activatie van de schuine buikspieren en heupmobiliteit.
+instructions:
+  - |-
+    Begin in een hoge plank of onderarmplank met je lichaam in een rechte lijn van hoofd tot hielen en je core stevig aangespannen.
+  - |-
+    Til je rechtervoet iets van de vloer, open je heup zijwaarts en breng je rechterknie naar voren richting je rechterelleboog of triceps.
+  - |-
+    Houd de samentrekking kort vast zonder je heupen te laten doorzakken of omhoog te steken.
+  - |-
+    Strek je rechterbeen vloeiend terug naar de plankhouding en wissel daarna af met de linkerkant.
+cues:
+  - |-
+    Houd je schouders stevig boven je polsen of ellebogen terwijl je been naar voren beweegt.
+  - Beweeg beheerst zodat je romp waterpas blijft en niet meedraait.
+common_mistakes:
+  - Je onderrug naar de vloer laten doorzakken zodra je de heup opent.
+  - Je billen hoog in de lucht duwen om ruimte te maken voor de knie.
+search_terms:
+  - knee-to-elbow plank
+  - spider plank
+  - lizard plank
+  - plank met knie naar elleboog
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

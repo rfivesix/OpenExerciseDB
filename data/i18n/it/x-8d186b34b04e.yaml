@@ -1,0 +1,57 @@
+exercise_id: x-8d186b34b04e
+language: it
+status: ai_authored
+translated_from: en
+name: Sit-up a terra
+description: |-
+  Il classico esercizio addominale completo eseguito a terra, in cui si solleva l'intero busto verso le cosce tramite la flessione della colonna e delle anche.
+instructions:
+  - |-
+    Sdraiati supino su un tappetino con le ginocchia piegate e i piedi ben appoggiati a terra (facoltativamente fissati sotto un supporto).
+  - |-
+    Incrocia le braccia sul petto oppure appoggia leggermente la punta delle dita ai lati delle tempie senza tirare la testa.
+  - |-
+    Espira e solleva testa, spalle e tutto il busto in modo fluido finché il petto si avvicina alle cosce.
+  - |-
+    Inspira mentre srotoli la schiena a terra una vertebra alla volta, mantenendo sempre il pieno controllo.
+cues:
+  - |-
+    Tieni i piedi ben saldi a terra ed evita di lanciare le braccia in avanti per barare.
+  - |-
+    Scendi lentamente riappoggiando la schiena con controllo invece di lasciar cadere le spalle.
+common_mistakes:
+  - Intrecciare le dita dietro la nuca e tirare aggressivamente il collo.
+  - Usare uno slancio brusco per staccarsi dal tappetino a ogni ripetizione.
+search_terms:
+  - sit-up classico
+  - sit-up standard
+  - sit-up a corpo libero
+  - addominali sit-up a terra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

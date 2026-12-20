@@ -1,0 +1,62 @@
+exercise_id: x-3b17294b391e
+language: it
+status: ai_authored
+translated_from: en
+name: Panca piana con bilanciere a presa larga
+description: |-
+  Distensione su panca piana con bilanciere eseguita con una spaziatura delle mani visibilmente più ampia del normale. Allargare la presa accorcia la corsa di spinta e riduce il contributo dei tricipiti, aumentando la richiesta di adduzione orizzontale e l'allungamento diretto sui pettorali.
+instructions:
+  - |-
+    Sdraiati su una panca piana con gli occhi sotto il bilanciere, piedi ben piantati a terra e solido arco dorsale con scapole addotte e depresse.
+  - |-
+    Assumi un'impugnatura prona larga — generalmente con medi o indici vicini agli anelli esterni da powerlifting — verificando la simmetria di entrambe le mani e polsi dritti.
+  - |-
+    Stacca il bilanciere dritto sopra le spalle, prendi fiato per compattare il core e stabilizzati prima della discesa.
+  - |-
+    Abbassa la barra con controllo verso la parte medio-inferiore dello sterno mantenendo gli avambracci verticali sotto il bilanciere in basso.
+  - |-
+    Sfiora leggermente il petto senza rimbalzare, poi spingi il bilanciere fluidamente verso l'alto e leggermente verso le spalle fino alla chiusura.
+cues:
+  - Mantieni le scapole inchiodate alla panca per l'intera durata della serie.
+  - Allinea gli avambracci esattamente sotto i polsi al contatto con il petto.
+  - |-
+    Resta compatto in basso: usa un tocco controllato anziché rimbalzare sulle costole.
+common_mistakes:
+  - |-
+    Impugnare esageratamente largo arrivando a pizzicare la parte anteriore delle spalle.
+  - |-
+    Far rimbalzare pesantemente il bilanciere sullo sterno per uscire dall'allungamento.
+  - Lasciare piegare bruscamente i polsi all'indietro sotto il carico esterno.
+search_terms:
+  - panca piana presa larga
+  - wide-grip bench press
+  - distensioni bilanciere presa ampia
+  - panca petto presa larga
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

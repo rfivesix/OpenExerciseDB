@@ -1,0 +1,53 @@
+exercise_id: x-9b1d005fc24d
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルアーム・ケトルベル・ショルダープレス
+description: ケトルベルのラックポジションから片腕で行う厳格な立位オーバーヘッドプレスです。肩の筋力・頭上の安定性・体幹の側屈防止能力を同時に強化します。
+instructions:
+  - 片側のラックポジションへクリーンします（手首を真っ直ぐニュートラルに保ち、ハンドルを掌に斜めに当て、ベルを前腕外側に預け、肘を肋骨の近くへ収めます）。
+  - 腰幅〜肩幅で直立し、大腿四頭筋・大臀筋・腹筋を強く固めます。
+  - 脚の反動を使わず、耳に沿って真っ直ぐ上・わずかに外へプレスし、ロックアウトで手のひらが前を向くまで滑らかに回旋させます。
+  - 肋骨を下に引き込み、上腕二頭筋が耳の近くにある状態で頭上に静止させます。
+  - コントロールしながら再びラックポジションへ引き戻し、規定回数を終えたら左右を切り替えます。
+cues:
+  - ハンドルを強く握り、手首を完全に真っ直ぐ保ちます。
+  - プッシュプレスにならないよう、膝と大臀筋を強くロックします。
+  - 安定性を高めるため、空いた手を横へ軽く張って全身に緊張を作ります。
+common_mistakes:
+  - ケトルベルの重みで手首が後方へ折れ曲がってしまうこと。
+  - ロックアウトを押し込むために横へ傾いたり腰を反らせたりすること。
+  - ストリクトに押さず、膝の曲げ伸ばし（反動）を使ってしまうこと。
+search_terms:
+  - シングルアームケトルベルプレス
+  - 片腕ケトルベルショルダープレス
+  - ワンアームKBミリタリープレス
+  - 片手KBオーバーヘッドプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

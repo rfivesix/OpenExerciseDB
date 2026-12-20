@@ -1,0 +1,62 @@
+exercise_id: x-083ce90c8ec7
+language: de
+status: ai_authored
+translated_from: en
+name: Frontheben mit Langhantel
+description: |-
+  Eine stehende Isolationsübung für die vordere Schultermuskulatur, bei der eine Langhantel mit gleichmäßiger beidseitiger Last kontrolliert nach vorne angehoben wird.
+instructions:
+  - |-
+    Stelle dich aufrecht und hüftbreit hin und halte die Langhantel im schulterbreiten Obergriff vor deinen Oberschenkeln.
+  - Spanne Rumpf, Gesäß und Oberschenkel an und halte die Ellbogen leicht gebeugt.
+  - |-
+    Führe die Stange bei ruhigem Oberkörper und tief gehaltenen Schultern in einem sauberen Bogen nach vorne oben bis etwa auf Schulterhöhe.
+  - Halte am oberen Punkt kurz inne, ohne ins Hohlkreuz zu fallen.
+  - |-
+    Senke die Langhantel langsam und kontrolliert auf demselben Weg zurück bis knapp vor die Oberschenkel, um die Spannung zu halten.
+cues:
+  - |-
+    Halte Rippenbogen und Becken stabil übereinander, damit du dich nicht zurücklehnst.
+  - |-
+    Starte die Bewegung aus der vorderen Schulter und ziehe die Schultern nicht zu den Ohren.
+  - Lasse dir beim Absenken zwei bis drei Sekunden Zeit.
+common_mistakes:
+  - |-
+    Schwung aus der Hüfte oder dem unteren Rücken holen, um die Stange nach oben zu schleudern.
+  - |-
+    Zu weit über Augenhöhe heben, wodurch vermehrt der obere Trapez übernimmt und das Schultergelenk eingeengt wird.
+  - |-
+    Ein zu hohes Gewicht wählen, das sich in der Abwärtsbewegung nicht kontrollieren lässt.
+search_terms:
+  - Frontheben mit Langhantel
+  - Langhantel Frontheben
+  - Barbell Front Raise
+  - vordere Schulter Langhantel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

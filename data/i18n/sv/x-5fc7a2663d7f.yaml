@@ -1,0 +1,60 @@
+exercise_id: x-5fc7a2663d7f
+language: sv
+status: ai_authored
+translated_from: en
+name: Negativt lutande bänkpress i smithmaskin
+description: |-
+  En guidad declinad bänkpress i smithmaskin längs dess fasta skena. Den nedåtlutande vinkeln betonar mellersta och nedre bröstmusklerna samtidigt som främre axlarna avlastas och balanskravet försvinner.
+instructions:
+  - |-
+    Ställ en negativt lutande bänk centrerad i smithmaskinen så att stångbanan hamnar över nedre bröstet eller övre delen av magen. Lås säkerhetsstoppen strax under ditt bottenläge.
+  - |-
+    Haka fast fotlederna säkert under rullkuddarna, lägg dig bakåt, dra skulderbladen ihop och nedåt och ta ett något bredare grepp än axelbrett.
+  - |-
+    Vrid stången för att haka av den från fångsterna och stabilisera den över nedre bröstet.
+  - |-
+    Sänk skivstången långsamt med armbågarna i cirka 45 graders vinkel från sidorna tills den nuddar lätt eller stannar strax ovanför nedre bröstlinjen.
+  - |-
+    Pressa starkt rakt uppåt längs skenan till strax innan full utlåsning, spänn nedre bröstet och haka fast stången säkert när setet är slut.
+cues:
+  - Kontrollera träffpunkten med tom stång innan du lägger på viktskivor.
+  - Håll skulderbladen nedtryckta så att bröstet förblir högt genom hela pressen.
+  - Bromsa nedgången mjukt och undvik att studsa mot nedre bröstkorgen.
+common_mistakes:
+  - |-
+    Att placera bänken så att stången går över halsen i stället för nedre bröstbenet.
+  - Att glömma att låsa säkerhetsstoppen vid tung träning i nedåtlutning.
+  - Att använda för mycket fart eller slarva i den excentriska fasen.
+search_terms:
+  - decline bänkpress smith
+  - declinad bänkpress smithmaskin
+  - nedåtlutande bröstpress smith
+  - nedre bröst smithmaskin
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

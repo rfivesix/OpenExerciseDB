@@ -1,0 +1,58 @@
+exercise_id: x-d869c431c6d6
+language: nl
+status: ai_authored
+translated_from: en
+name: Dumbbell Waiter Curl
+description: |-
+  Een dumbbell curl met twee handen aan één dumbbell, waarbij open handpalmen omhoog wijzen onder de bovenste schijf. Dit benadrukt strikte supinatie en piekcontractie van de biceps.
+instructions:
+  - |-
+    Ga rechtop staan met je voeten op heupbreedte en houd één dumbbell verticaal vast door je open handpalmen plat onder de binnenkant van de bovenste gewichtsschijf te plaatsen.
+  - |-
+    Houd je ellebogen netjes tegen je zij met het onderste deel van de dumbbell recht naar beneden hangend.
+  - |-
+    Curl de dumbbell omhoog voor je romp terwijl je handpalmen volledig vlak en naar het plafond gericht blijven.
+  - |-
+    Span krachtig aan ter hoogte van je bovenborst en laat het gewicht daarna langzaam zakken naar gestrekte armen zonder je vingers strak om de stang te klemmen.
+cues:
+  - |-
+    Stel je voor dat je de hele herhaling een zwaar dienblad vlak op je handpalmen balanceert.
+  - |-
+    Houd je schouders omlaag en naar achteren zodat je voorste schouderkoppen het niet overnemen.
+common_mistakes:
+  - |-
+    De dumbbell schuin houden of los vastpakken waardoor je polsen naar binnen rollen.
+  - Bovenin je schouders optrekken of je ellebogen recht naar voren duwen.
+search_terms:
+  - waiter curl
+  - dienblad curl
+  - tray curl
+  - dumbbell curl met twee handen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

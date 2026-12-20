@@ -1,0 +1,53 @@
+exercise_id: x-569263915c94
+language: ja
+status: ai_authored
+translated_from: en
+name: レジスタンスバンド・ベントオーバーロウ
+description: レジスタンスバンドの上に立って行うヒップヒンジ式の両手ロウイングで、肩甲骨の最大収縮に向けて張力がクリーンにピークへ達します。
+instructions:
+  - 肩幅で両足の裏にバンドの中央を平らに踏み、端またはハンドルをしっかりと握ります。
+  - 膝を緩め平らな背中で前傾した際、すでに軽い張力がバンドにかかるよう握る位置を調整します。
+  - 体幹を締め、上体を水平から約45度ほどの角度に安定して保ちます。
+  - 肘を後ろへ駆動させながら両手を下部肋骨・腰へ引き、張力が最大になるトップで肩甲骨を寄せ合います。
+  - 一瞬止め、バンドを緩ませないように抵抗しながら腕をゆっくり伸ばし戻します。
+cues:
+  - 負荷を強めたい場合はバンドの低い位置を握るかスタンスを広げます。
+  - 張力が最も高いトップの1秒キープを丁寧に味わいましょう。
+  - 肩は耳から離して下げたまま保ちます。
+common_mistakes:
+  - 戻し動作でバンドに弾かれて腕が素早く前方へ戻ってしまうこと。
+  - 開始時の張力がゼロになり、可動域の下半分で負荷が抜けてしまうこと。
+  - 背中が丸まったり上体が上下に揺れたりすること。
+search_terms:
+  - レジスタンスバンドベントオーバーロウ
+  - バンドベントオーバーロウ
+  - チューブベントオーバーロウ
+  - 自宅バンド背中ロウ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

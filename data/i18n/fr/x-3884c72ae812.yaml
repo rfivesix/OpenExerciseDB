@@ -1,0 +1,56 @@
+exercise_id: x-3884c72ae812
+language: fr
+status: ai_authored
+translated_from: en
+name: Sit-up jackknife
+description: |-
+  Un exercice abdominal synchronisé au poids du corps où le buste et les jambes tendues se replient simultanément pour se rejoindre au-dessus du bassin.
+instructions:
+  - |-
+    Allongez-vous à plat sur le dos avec les jambes tendues et serrées et les bras étirés derrière la tête.
+  - |-
+    Gainez les abdominaux et soulevez en même temps le haut du corps et les jambes tendues du sol.
+  - |-
+    Tendez les mains vers l'avant pour toucher les tibias ou les chevilles au sommet du mouvement tout en gardant la poitrine haute.
+  - |-
+    Redescendez le buste et les jambes de manière fluide et contrôlée, en vous arrêtant juste avant de reposer au sol entre les répétitions.
+cues:
+  - |-
+    Déplacez les épaules et les talons au même rythme pour vous plier bien dans l'axe.
+  - Expirez avec force lorsque vous vous repliez au sommet.
+common_mistakes:
+  - Donner un à-coup avec la nuque en rentrant le menton dans la poitrine.
+  - Laisser tomber lourdement les talons sur le tapis entre les répétitions.
+search_terms:
+  - jackknife crunch
+  - portefeuille abdominaux
+  - jackknife poids du corps
+  - sit-up portefeuille
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

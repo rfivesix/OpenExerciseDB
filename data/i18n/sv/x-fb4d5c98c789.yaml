@@ -1,0 +1,60 @@
+exercise_id: x-fb4d5c98c789
+language: sv
+status: ai_authored
+translated_from: en
+name: Pilatespass
+description: |-
+  Ett öppet, tidsloggat pilatespass med fokus på djup bålkontroll, ryggradens rörlighet, höftstabilitet och synkroniserad andning. Passar utmärkt för skonsam träning, återhämtning eller hållningsarbete.
+instructions:
+  - |-
+    Lägg fram en bekväm träningsmatta med plats att sträcka ut kroppen helt på rygg, sida och mage.
+  - |-
+    Inled med lugn andning och bäckenjustering för att aktivera de djupa magmusklerna (transversus abdominis) och förlänga ryggraden.
+  - |-
+    Rör dig medvetet genom en balanserad serie kontrollerade bål-, sätes- och rörlighetsövningar – som hundred, roll-up, höftlyft, sidoliggande benlyft och ryggrotationer.
+  - |-
+    Synkronisera varje ansträngningsfas med en jämn utandning och håll rörelserna mjuka, exakta och fria från fart.
+  - |-
+    Avsluta med en kort ryggradsrelease eller mild stretch medan puls och andning lugnar ned sig.
+cues:
+  - Prioritera kontroll och precision framför tempo eller antal repetitioner.
+  - Håll lätt längd genom hjässan och avslappnade axlar.
+  - Följ andningen mjukt i varje övergång så att du inte spänner nacken.
+common_mistakes:
+  - Att stressa igenom övningarna med fart i stället för djup bålaktivering.
+  - Att hålla andan under utmanande magövningar.
+  - |-
+    Att spänna nacken eller dra upp axlarna mot öronen vid rullningar från ryggliggande.
+search_terms:
+  - pilates
+  - mattpilates
+  - pilatesträning
+  - core pilates
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

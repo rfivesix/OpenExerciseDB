@@ -1,0 +1,55 @@
+exercise_id: x-7768ea898299
+language: de
+status: ai_authored
+translated_from: en
+name: Schräger Crunch in Figur-4-Position
+description: |-
+  Einseitiger Bauchcrunch auf der Matte mit übergeschlagenem Knöchel, der Beugung und Rotation kombiniert, um die schrägen Bauchmuskeln gezielt anzusteuern.
+instructions:
+  - |-
+    Lege dich rücklings auf eine Matte, stelle die Füße auf und lege den Außenknöchel eines Beins über den gegenüberliegenden Oberschenkel (Figur-4-Form).
+  - |-
+    Lege die gegenüberliegende Hand locker hinter den Kopf; der andere Arm ruht stabilisierend seitlich am Boden.
+  - |-
+    Rolle den Oberkörper nach oben auf und drehe den Brustkorb diagonal zum angehobenen Knie ein.
+  - |-
+    Senke das Schulterblatt kontrolliert zurück auf die Matte und wechsle die Seite erst nach Abschluss aller Wiederholungen.
+cues:
+  - Hebe aktiv die Schulter vom Boden, statt nur den Ellbogen nach innen zu ziehen.
+  - Halte etwas Platz zwischen Kinn und Brust für einen entspannten Nacken.
+common_mistakes:
+  - Ziehen am Hinterkopf statt echter Rotation aus dem Rumpf.
+  - Heranziehen des oberen Knies, um den Weg abzukürzen.
+search_terms:
+  - Figur-4 Crunch
+  - schräger Crunch überkreuz
+  - Oblique Crunch Matte
+  - einseitiger Bauchcrunch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

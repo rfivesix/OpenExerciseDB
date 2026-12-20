@@ -1,0 +1,66 @@
+exercise_id: x-1970a3e6be27
+language: es
+status: ai_authored
+translated_from: en
+name: Arrancada de potencia con barra (power snatch)
+description: |-
+  Una variante de halterofilia tirada desde el suelo con agarre ancho de arrancada y recibida con los brazos bloqueados sobre la cabeza en un cuarto de sentadilla por encima del paralelo. Desarrolla la tasa máxima de producción de fuerza, velocidad de barra y estabilidad sobre la cabeza.
+instructions:
+  - |-
+    Acércate a la barra con los pies al ancho de las caderas y las puntas algo abiertas. Usa un agarre ancho de arrancada (normalmente gancho) para que la barra quede en el pliegue de la cadera estando erguido.
+  - |-
+    Coloca la espalda plana con pecho alto, hombros algo adelantados respecto a la barra y dorsales activos para mantenerla pegada.
+  - |-
+    Empuja con fluidez contra el suelo conservando el ángulo del torso hasta pasar las rodillas, y luego deslízala pegada a los muslos hacia el pliegue de la cadera.
+  - |-
+    Explota hacia arriba a través de tobillos, rodillas y caderas a la vez, encogiendo fuerte los hombros y subiendo los codos altos mientras la barra asciende verticalmente.
+  - |-
+    Separa ligeramente los pies hacia fuera y métete rápido bajo la barra bloqueando con firmeza los codos sobre la cabeza mientras absorbes la recepción en cuarto de sentadilla sobre el paralelo.
+  - |-
+    Estabiliza arriba y termina de ponerte erguido antes de bajar la barra con seguridad.
+cues:
+  - |-
+    Sé paciente al despegar del suelo y explota solo cuando la barra llegue a la parte alta del muslo.
+  - |-
+    Mantén la barra pasando muy cerca del cuerpo para no tener que perseguirla hacia delante.
+  - |-
+    Empuja con decisión hacia arriba contra la barra para bloquear los codos al recibir.
+common_mistakes:
+  - |-
+    Doblar los brazos pronto antes de acabar la triple extensión restando potencia de piernas.
+  - Describir un arco hacia delante desde la cadera en vez de impulsar en vertical.
+  - |-
+    Recibir por debajo del paralelo (convirtiéndolo en arrancada completa) o completar los últimos centímetros con press.
+search_terms:
+  - power snatch
+  - arrancada de potencia
+  - arrancada sobre el paralelo
+  - snatch de potencia desde suelo
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

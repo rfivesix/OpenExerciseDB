@@ -1,0 +1,61 @@
+exercise_id: x-b466c7418565
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension mollets unilatérale debout à la barre
+description: |-
+  Une extension unilatérale exigeante debout avec une barre sur les trapèzes supérieurs, associant une forte tension sur le mollet à des exigences élevées d'équilibre de la cheville et de gainage.
+instructions:
+  - |-
+    Placez une barre à hauteur du haut de la poitrine dans un rack à squat, avec une charge modérée que vous pouvez équilibrer en sécurité sur une jambe.
+  - |-
+    Posez la barre sur les trapèzes supérieurs, saisissez-la fermement, décrochez avec fluidité et transférez votre poids sur un pied en repliant l'autre pied légèrement derrière la cheville.
+  - |-
+    Gardez le buste droit, les hanches alignées et le genou d'appui presque tendu avec une légère souplesse.
+  - |-
+    Abaissez doucement le talon actif jusqu'à un étirement contrôlé, marquez une brève pause, puis poussez vers le haut sur l'avant du pied jusqu'au maximum.
+  - |-
+    Redescendez lentement, terminez toutes les répétitions de ce côté, posez les deux pieds à plat avant de changer de jambe, puis reposez la barre avec prudence.
+cues:
+  - |-
+    Gardez les deux hanches au même niveau et orientées vers l'avant pendant toute la série.
+  - |-
+    Restez sur sol plat tant que votre équilibre n'est pas parfait avant d'envisager une cale basse.
+  - Contrôlez la pause en bas pour éliminer tout rebond.
+common_mistakes:
+  - Charger trop lourd et perdre l'équilibre en cours de répétition.
+  - Fléchir et tendre le genou pour propulser la barre vers le haut.
+  - Tordre le bassin ou laisser tomber la hanche de la jambe libre.
+search_terms:
+  - mollets une jambe barre
+  - extension mollets unilatérale barre
+  - calf raise une jambe barre
+  - mollet debout unilatéral barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

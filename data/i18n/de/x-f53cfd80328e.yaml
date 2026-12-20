@@ -1,0 +1,63 @@
+exercise_id: x-f53cfd80328e
+language: de
+status: ai_authored
+translated_from: en
+name: Kniebeuge mit Widerstandsband
+description: |-
+  Eine beidseitige Kniebeuge, bei der ein geschlossenes Widerstandsband unter den Füßen fixiert und über die Schultern gelegt oder auf Schulterhöhe gehalten wird. Der elastische Widerstand nimmt beim Aufstehen zu und eignet sich ideal fürs Home-Training oder Aufwärmen.
+instructions:
+  - |-
+    Stelle dich schulterbreit mittig auf ein geschlossenes Widerstandsband; die Fußspitzen zeigen leicht nach außen.
+  - |-
+    Führe das obere Bandende sicher über den oberen Rücken hinter den Nacken oder halte es mit beiden Händen auf Schulterhöhe.
+  - |-
+    Spanne den Rumpf an, hebe den Brustkorb und senke dich kontrolliert ab, bis die Oberschenkel mindestens parallel zum Boden stehen.
+  - |-
+    Halte beim Absenken bewusst gegen den Zug des Bandes, statt nach unten gezogen zu werden.
+  - |-
+    Drücke dich kraftvoll über den ganzen Fuß gegen den steigenden Widerstand zurück in den Stand.
+cues:
+  - Den Bandzug sowohl abwärts als auch aufwärts aktiv kontrollieren
+  - Den Brustkorb hoch halten, damit das Band den Rücken nicht rund zieht
+  - Die Knie sauber über den Fußspitzen führen
+  - Für mehr Widerstand ein stärkeres Band oder etwas breiteren Stand nutzen
+common_mistakes:
+  - Sich vom Band zu schnell nach unten ziehen lassen
+  - Unter der Spannung des Bandes Schultern oder unteren Rücken einrunden
+  - Ungleichmäßig auf dem Band stehen, sodass eine Seite stärker zieht
+  - Zu flach beugen statt kontrolliert bis zur Parallelen zu gehen
+search_terms:
+  - Banded Squat
+  - Kniebeuge mit Gummiband
+  - Band Kniebeuge
+  - Fitnessband Squat
+  - Resistance Band Squat
+  - Widerstandsband Kniebeugen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,67 @@
+exercise_id: x-22116913bcc9
+language: fr
+status: ai_authored
+translated_from: en
+name: Good Morning à la barre
+description: |-
+  Un exercice de charnière de hanche chargé avec une barre reposant sur le haut du dos pour renforcer les ischio-jambiers, les fessiers et les muscles érecteurs du rachis.
+instructions:
+  - |-
+    Décrochez la barre d'un rack à squat en la plaçant solidement sur le haut du dos ou les deltoïdes postérieurs, mains fermement serrées pour la verrouiller.
+  - |-
+    Reculez d'un pas en posture largeur de hanches, abaissez les côtes au-dessus du bassin et gardez une légère flexion souple des genoux.
+  - |-
+    Initiez le mouvement en poussant les hanches droit vers l'arrière tout en gardant le dos plat et la barre plaquée contre vous.
+  - |-
+    Inclinez le buste jusqu'à sentir un étirement franc des ischio-jambiers ou juste avant que le bas du dos ne perde sa courbure neutre.
+  - |-
+    Poussez vigoureusement les hanches vers l'avant pour revenir debout, en terminant par une contraction ferme des fessiers.
+cues:
+  - |-
+    Conservez exactement la même légère flexion des genoux du début à la fin au lieu de descendre en squat.
+  - |-
+    Prenez une grande inspiration de gainage avant de basculer et maintenez la pression abdominale en bas.
+  - |-
+    Tirez doucement la barre vers le bas dans le haut du dos pour qu'elle ne roule jamais vers la nuque.
+  - Stoppez la descente dès que les hanches cessent de reculer.
+common_mistakes:
+  - Fléchir trop fortement les genoux et transformer la charnière en quart de squat.
+  - |-
+    Placer la barre trop haut sur les cervicales, ce qui la fait glisser en avant en bas du mouvement.
+  - Utiliser une charge excessive et laisser le bas du dos s'arrondir.
+  - |-
+    Chercher à descendre trop bas au-delà de la souplesse active des ischio-jambiers.
+search_terms:
+  - good morning barre
+  - good morning debout
+  - charnière de hanche barre
+  - extension hanche barre dos
+  - exercice chaîne postérieure barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,58 @@
+exercise_id: x-ff86652b61ec
+language: fr
+status: ai_authored
+translated_from: en
+name: Jackknife aux sangles de suspension
+description: |-
+  Un ramené de genoux en planche haute suspendue à l'aide des sangles aux pieds, sollicitant fortement le gainage profond, le grand droit et la stabilité des épaules.
+instructions:
+  - |-
+    Réglez les sangles de suspension pour que les étriers pendent à hauteur des mollets, puis placez les deux pieds à l'intérieur en tournant le dos au point d'ancrage.
+  - |-
+    Repoussez le sol pour vous placer en planche haute solide, mains sous les épaules, corps droit, abdominaux et fessiers contractés.
+  - |-
+    Ramenez les deux genoux vers la poitrine en un mouvement fluide tout en gardant les épaules immobiles au-dessus des mains.
+  - |-
+    Tendez progressivement les jambes pour revenir en position de planche en vous arrêtant avant que le bas du dos ne se creuse.
+cues:
+  - |-
+    Poussez fermement dans le sol pour écarter les omoplates et garder la posture stable.
+  - |-
+    Expirez en ramenant les genoux et gardez les deux pieds parallèles au même rythme.
+common_mistakes:
+  - Laisser le bas du dos s'affaisser en fin d'extension de planche.
+  - |-
+    Reculer les épaules en balançant le corps au lieu de fléchir proprement grâce au gainage et aux hanches.
+search_terms:
+  - TRX jackknife
+  - ramené de genoux TRX
+  - crunch suspendu
+  - tuck de genoux aux sangles
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

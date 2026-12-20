@@ -1,0 +1,65 @@
+exercise_id: x-1dbdea1cf671
+language: en
+status: ai_authored
+name: Bodyweight Fire Hydrant
+description: |-
+  A quadruped hip abduction exercise performed on hands and knees that isolates the outer glutes while building pelvic stability.
+instructions:
+  - |-
+    Set up on a mat on all fours with your hands directly beneath your shoulders and knees directly beneath your hips.
+  - |-
+    Brace your core gently so your spine stays neutral and your head remains aligned with your torso.
+  - |-
+    Keeping your knee bent at roughly 90 degrees, lift one thigh straight out to the side until it approaches hip height.
+  - |-
+    Pause for a beat at the top while squeezing the side of the working glute without twisting your pelvis.
+  - |-
+    Lower the knee smoothly back toward the floor, stopping just short of resting before starting the next repetition, then switch sides.
+cues:
+  - |-
+    Keep both elbows straight and push the floor away softly to avoid sagging between the shoulder blades.
+  - |-
+    Move purely from the hip joint while keeping your belt buckle pointed down at the mat.
+  - Lead the lift with the outer knee and shin rather than swinging the foot upward.
+  - Exhale as you abduct the leg and inhale on the controlled return.
+common_mistakes:
+  - |-
+    Shifting body weight heavily onto the supporting hip and leaning sideways to fake extra height.
+  - Arching or twisting the lower back as the working leg rises.
+  - Straightening the working knee or kicking the foot higher than the knee.
+  - |-
+    Rushing repetitions with momentum instead of holding tension in the gluteus medius.
+search_terms:
+  - fire hydrant
+  - quadruped hip abduction
+  - bent knee hip raise
+  - doggy hydrant
+  - glute medius activation
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

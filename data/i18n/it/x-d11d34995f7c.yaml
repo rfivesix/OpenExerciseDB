@@ -1,0 +1,66 @@
+exercise_id: x-d11d34995f7c
+language: it
+status: ai_authored
+translated_from: en
+name: Squat Sumo con Bilanciere
+description: |-
+  Un back squat a stance largo con le punte ruotate verso l'esterno per aumentare il reclutamento di adduttori e glutei insieme ai quadricipiti. Permette carichi elevati sugli arti inferiori mantenendo un busto relativamente eretto.
+instructions:
+  - |-
+    Posiziona il bilanciere nel rack, incastrati sotto appoggiandolo saldamente sulla parte alta della schiena, staccalo e fai un passo indietro.
+  - |-
+    Adotta una posizione larga ben oltre la larghezza delle spalle e ruota le punte verso l'esterno di circa 35-45 gradi.
+  - |-
+    Attiva con forza l'addome, spingi attivamente le ginocchia verso l'esterno in linea con le punte e scendi sotto controllo.
+  - |-
+    Scendi finché le cosce sono al parallelo o leggermente sotto senza perdere la neutralità lombare.
+  - |-
+    Spingi con tutta la pianta del piede per risalire, chiudendo dritto estendendo anche e ginocchia.
+cues:
+  - Spingi attivamente le ginocchia verso l'esterno sia in discesa sia in salita.
+  - |-
+    Mantieni la traiettoria del bilanciere dritta verticale sopra il centro dei piedi.
+  - Tieni ben compatta la parte alta della schiena contro il bilanciere.
+  - |-
+    Trova una larghezza dei piedi ampia ma che ti permetta comunque una buona profondità.
+common_mistakes:
+  - Lasciare che le ginocchia collassino verso l'interno durante la risalita.
+  - |-
+    Allargare lo stance oltre la propria mobilità d'anca causando fastidio all'inguine o sollevamento del tallone.
+  - Incurvare bruscamente la zona lombare nel punto basso della ripetizione.
+  - Spostare il peso in avanti sulle punte anziché spingere su tutto il piede.
+search_terms:
+  - squat sumo bilanciere
+  - back squat stance largo
+  - sumo back squat
+  - squat plie bilanciere
+  - squat adduttori bilanciere
+  - barbell sumo squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

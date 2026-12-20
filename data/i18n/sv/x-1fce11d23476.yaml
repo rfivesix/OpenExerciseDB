@@ -1,0 +1,64 @@
+exercise_id: x-1fce11d23476
+language: sv
+status: ai_authored
+translated_from: en
+name: Marklyft med trap bar
+description: |-
+  Ett bilateralt marklyft där du står inuti en sexkantig trap bar med neutrala sidohandtag, vilket fördelar belastningen jämnt mellan höfter och ben.
+instructions:
+  - |-
+    Kliv in i mitten av trap baren med fötterna ungefär höftbrett isär och tårna lätt utåtvinklade.
+  - |-
+    Fäll i höfterna och böj knäna för att greppa stadigt mitt på respektive neutralt sidohandtag.
+  - |-
+    Dra ut glappet ur stången genom att lyfta bröstet, sänka axlarna och spänna bålen hårt.
+  - |-
+    Tryck rakt genom hela foten för att resa dig smidigt och håll samma ryggvinkel tills stången passerar knähöjd.
+  - |-
+    Avsluta raklång genom att spänna sätet utan att luta bakåt, och vänd sedan höftfällningen och knäböjningen för att sätta ner vikterna tyst.
+cues:
+  - Placera smalben och hälar rakt i linje med mitten av handtagen innan du drar.
+  - |-
+    Tänk på att trycka golvet ifrån dig med benen i stället för att rycka uppåt med armarna.
+  - Packa ner latsen som om du skulle stoppa skulderbladen i bakfickorna.
+  - Håll en neutral blick några meter framåt i stället för att böja nacken uppåt.
+common_mistakes:
+  - Att greppa för långt fram eller bak på handtagen så att stången lutar i luften.
+  - |-
+    Att runda ländryggen i starten för att bålen inte spändes innan lyftet påbörjades.
+  - Att skjuta upp höften först och göra om lyftet till ett rakare marklyft.
+  - Att översträcka ryggen i toppläget genom att luta bakåt förbi lodlinjen.
+search_terms:
+  - trap bar marklyft
+  - hexbar marklyft
+  - hexstång marklyft
+  - neutralt grepp marklyft
+  - trap bar DL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

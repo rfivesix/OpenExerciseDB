@@ -1,0 +1,63 @@
+exercise_id: x-fd202d3479f9
+language: es
+status: ai_authored
+translated_from: en
+name: Zancadas caminando con saco de arena
+description: |-
+  Zancadas alternas continuas avanzando mientras cargas un saco de arena en la espalda alta, en un hombro o abrazado al pecho. La carga inestable desarrolla fuerza robusta a una pierna, firmeza abdominal y acondicionamiento funcional.
+instructions:
+  - |-
+    Levanta con seguridad el saco de arena sobre la espalda alta, sobre un hombro o bien pegado al pecho en abrazo.
+  - |-
+    Ponte erguido con el abdomen bien tenso y mira al frente a lo largo de un carril despejado.
+  - |-
+    Da un paso controlado hacia delante aterrizando suave con todo el pie y baja suavemente la rodilla trasera hacia el suelo.
+  - |-
+    Empuja con fuerza con el pie delantero para elevarte y llevar directamente la pierna trasera hacia el siguiente paso alterno.
+  - |-
+    Mantén una respiración rítmica y completa el mismo número de repeticiones en ambas piernas.
+cues:
+  - Mantén el torso erguido frente al desplazamiento interno de la arena.
+  - Da pasos al ancho de las caderas en vez de caminar en cuerda floja.
+  - Roza suavemente el suelo con la rodilla trasera en lugar de golpearla.
+  - Si llevas el saco en un hombro, cambia de lado a mitad o en la siguiente serie.
+common_mistakes:
+  - Golpear con fuerza la rodilla trasera contra el suelo en cada paso.
+  - Hundir el pecho y redondear la espalda bajo el peso del saco.
+  - Dejar que la rodilla delantera se meta hacia dentro al empujar.
+  - Caminar demasiado estrecho perdiendo el equilibrio lateral.
+search_terms:
+  - zancadas con saco de arena
+  - zancadas caminando saco
+  - estocadas con saco lastrado
+  - zancada frontal bolsa arena
+  - transporte zancadas saco
+  - zancada funcional saco
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

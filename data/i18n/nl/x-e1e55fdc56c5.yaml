@@ -1,0 +1,59 @@
+exercise_id: x-e1e55fdc56c5
+language: nl
+status: ai_authored
+translated_from: en
+name: Cable Hip Abduction
+description: |-
+  Een staande unilaterale kabeloefening met een enkelband om de gluteus medius en heupabductoren met constante zijwaartse weerstand te trainen.
+instructions:
+  - |-
+    Bevestig een enkelband aan een lage kabelkatrol en maak hem vast om je buitenste enkel terwijl je zijwaarts naast de toren staat.
+  - |-
+    Houd het frame licht vast met je binnenste hand voor balans en sta rechtop op je binnenste been met een zachte buiging in de knie.
+  - |-
+    Beweeg het been met de enkelband recht zijwaarts omhoog tegen de kabelweerstand in, met je tenen recht naar voren gericht.
+  - |-
+    Pauzeer kort bovenin en breng het been langzaam en gecontroleerd terug voorlangs je standbeen; wissel van kant na de set.
+cues:
+  - |-
+    Houd je romp volledig rechtop en voorkom dat je zijwaarts weg leunt van de beweging.
+  - |-
+    Leid de beweging met je buitenste hiel licht vooruit gericht zodat de gluteus medius optimaal werkt.
+common_mistakes:
+  - |-
+    Je bovenlichaam zijwaarts laten kantelen om het been kunstmatig hoger op te tillen.
+  - |-
+    Je tenen naar buiten draaien waardoor de heupbuigers het werk van de bilspieren overnemen.
+search_terms:
+  - staande cable hip abduction
+  - enkelband zijwaartse leg raise
+  - kabel glute medius raise
+  - zijwaarts beenheffen kabel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

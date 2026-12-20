@@ -1,0 +1,63 @@
+exercise_id: x-de550f49a177
+language: es
+status: ai_authored
+translated_from: en
+name: Extensión de cuello tumbado
+description: |-
+  Un ejercicio de aislamiento boca abajo con peso corporal que fortalece la musculatura posterior del cuello contra la gravedad. Es un punto de partida accesible para desarrollar resistencia cervical, soporte postural y robustez en el cuello.
+instructions:
+  - |-
+    Túmbate boca abajo sobre un banco plano con el pecho apoyado cómodamente en la almohadilla y la cabeza y el cuello fuera del borde.
+  - |-
+    Deja las manos apoyadas a los lados del banco o suavemente detrás de la espalda y relaja los hombros hacia abajo.
+  - |-
+    Baja suavemente la barbilla hacia el pecho hasta sentir un estiramiento ligero en la nuca.
+  - |-
+    Eleva la cabeza con suavidad contra la gravedad hasta superar ligeramente la posición neutra, apretando brevemente la parte posterior del cuello.
+  - Vuelve a bajar despacio con control total y repite sin impulso.
+cues:
+  - Mantén el pecho y los hombros completamente inmóviles sobre el banco.
+  - Usa un ritmo fluido y controlado, nunca lances la cabeza.
+  - Trabaja siempre dentro de un recorrido libre de dolor.
+  - Mantén la mandíbula relajada y respira con regularidad.
+common_mistakes:
+  - Lanzar la cabeza bruscamente hacia atrás provocando una hiperextensión molesta.
+  - Encoger los hombros hacia las orejas durante la elevación.
+  - Arquear la espalda alta y despegar el pecho del banco.
+  - |-
+    Apresurar las repeticiones sin sentir el trabajo de la parte posterior del cuello.
+search_terms:
+  - extensión de cuello sin peso
+  - extensión cervical boca abajo
+  - elevación de cabeza boca abajo
+  - extensores de cuello peso corporal
+  - nuca sin peso
+  - fortalecimiento cuello prono
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

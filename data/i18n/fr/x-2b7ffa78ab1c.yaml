@@ -1,0 +1,61 @@
+exercise_id: x-2b7ffa78ab1c
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension triceps overhead unilatérale à l'haltère
+description: |-
+  Une extension verticale des triceps à un bras isolant chaque côté séparément et plaçant le chef long du triceps dans un profond étirement au-dessus de la tête.
+instructions:
+  - |-
+    Tenez-vous debout ou assis droit sur un banc avec un haltère tendu verticalement au-dessus de la tête d'une main.
+  - |-
+    Gardez le bras supérieur près de l'oreille et gainez le tronc pour garder les côtes alignées au-dessus des hanches.
+  - |-
+    Pliez uniquement le coude de façon contrôlée pour descendre l'haltère derrière la tête jusqu'à ressentir un étirement profond et confortable.
+  - |-
+    Tendez fluidement le coude pour remonter l'haltère jusqu'au verrouillage complet en gardant le bras supérieur immobile.
+  - Terminez toutes vos répétitions d'un bras avant de passer à l'autre côté.
+cues:
+  - Gardez le coude pointé vers le plafond pendant tout le mouvement.
+  - |-
+    Posez l'autre main sur vos côtes — ou soutenez doucement le coude si le confort de l'épaule le demande.
+  - Évitez de laisser le menton avancer vers l'avant-bras.
+common_mistakes:
+  - |-
+    Écarter fortement le coude sur le côté, ce qui réduit l'étirement et stresse l'épaule.
+  - |-
+    Cambrer fortement le bas du dos pour compenser un manque de souplesse des dorsaux ou épaules.
+  - Écourter l'étirement bas à cause d'un haltère trop lourd.
+search_terms:
+  - extension triceps unilatérale haltère
+  - extension triceps overhead un bras
+  - barre au front unilatérale haltère
+  - french press un bras haltère
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

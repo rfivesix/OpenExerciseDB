@@ -1,0 +1,57 @@
+exercise_id: x-b72ff9856cf1
+language: nl
+status: ai_authored
+translated_from: en
+name: Dumbbell Reverse Curl
+description: |-
+  Een staande bovenhandse dumbbell curl gericht op de brachioradialis, brachialis en polsstrekkers om dikkere onderarmen en extra elleboogstabiliteit op te bouwen.
+instructions:
+  - |-
+    Ga rechtop staan met een paar dumbbells langs je zij in een geproneerde greep (handpalmen naar achteren of omlaag gericht).
+  - Houd je ellebogen rustig langs je ribben en bewaar stevige, neutrale polsen.
+  - |-
+    Curl beide dumbbells omhoog richting je schouders terwijl de bovenkant van je handen omhoog blijft wijzen.
+  - |-
+    Laat de dumbbells vloeiend terugzakken tot volledige armstrekking zonder met je romp te zwaaien.
+cues:
+  - |-
+    Knijp stevig in de handvatten met rechte polsen zodat je knokkels niet naar beneden zakken.
+  - |-
+    Gebruik een gecontroleerd tempo op de weg naar beneden voor maximale spanning in de onderarmen.
+common_mistakes:
+  - |-
+    Met je heupen zwaaien of je schouders naar voren trekken om de beweging op gang te brengen.
+  - Je handen halverwege laten doordraaien naar een neutrale hammer grip.
+search_terms:
+  - bovenhandse dumbbell curl
+  - geproneerde dumbbell curl
+  - onderarm reverse curl
+  - reverse biceps curl dumbbell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

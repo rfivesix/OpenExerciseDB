@@ -1,0 +1,59 @@
+exercise_id: x-fb2976be7eed
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension mollets unilatérale à la machine debout
+description: |-
+  Une extension unilatérale réalisée une jambe après l'autre sur une machine à mollets debout, offrant une résistance guidée lourde avec étirement complet pour corriger les asymétries.
+instructions:
+  - |-
+    Sélectionnez une charge plus légère que votre poids bilatéral et réglez les coussins d'épaules pour qu'ils reposent confortablement en position légèrement fléchie.
+  - |-
+    Placez-vous sous les coussins, gainez, redressez-vous pour soulever la charge et positionnez l'avant du pied actif sur la cale en repliant l'autre pied derrière la cheville.
+  - |-
+    Gardez le buste vertical et le genou actif presque tendu avec une légère souplesse.
+  - |-
+    Abaissez lentement le talon actif sous le niveau de la cale pour un étirement profond et contrôlé, marquez une pause, puis montez en flexion plantaire maximale.
+  - |-
+    Contractez fermement en haut, redescendez avec contrôle, terminez les répétitions sur la première jambe et posez les deux pieds à plat avant de changer.
+cues:
+  - Marquez une seconde complète d'arrêt en bas pour supprimer tout élan.
+  - Poussez directement par l'avant du pied et le gros orteil.
+  - Gardez les hanches bien alignées sous les coussins d'épaules.
+common_mistakes:
+  - Utiliser une charge trop lourde et rebondir sur une minuscule amplitude.
+  - Laisser le bas du dos se cambrer excessivement sous les coussins.
+  - Plier le genou actif pendant la poussée pour gagner en levier.
+search_terms:
+  - machine mollets une jambe
+  - mollets debout unilatéral machine
+  - calf raise unilatéral machine
+  - extension mollet machine guidée
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

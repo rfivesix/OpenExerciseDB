@@ -1,0 +1,63 @@
+exercise_id: x-e7d78f5fbd50
+language: nl
+status: ai_authored
+translated_from: en
+name: Chest-Supported T-Bar Row Machine
+description: |-
+  Een zware horizontale roeimachine met schijvenbelasting en schuin borstkussen, waardoor je de rug maximaal kunt belasten met minimale onderrugvermoeidheid.
+instructions:
+  - |-
+    Stel de hoogte van de voetplaat zo in dat je bovenborst stevig tegen de bovenkant van het kussen rust zonder je ademhaling of keel te beknellen.
+  - |-
+    Ga stevig op het schuine platform staan, druk je borst in het kussen en pak de brede bovenhandse of neutrale grepen vast (breed legt nadruk op bovenrug, smal neutraal op lats).
+  - |-
+    Til de hefboom van de steun en laat je armen volledig strekken zodat je schouderbladen licht uit elkaar schuiven voor een rek.
+  - |-
+    Trek de handgrepen krachtig omhoog en naar achteren richting je onderborst of bovenbuik en knijp je schouderbladen bovenaan stevig samen.
+  - |-
+    Laat langzaam langs de scharnierende boog zakken tot volledige strekking zonder de hefboom op de stop te laten vallen.
+cues:
+  - |-
+    Houd je borst stevig tegen het kussen in plaats van ervan los te komen tijdens het trekken.
+  - |-
+    Kies de greep die past bij je doel: ellebogen dichtbij voor lats, breder uit voor ruitspieren en midden-traps.
+  - Beheers de volledige rek onderaan elke herhaling.
+common_mistakes:
+  - De borst van het kussen optillen en met een rompruk de schijven omhoog gooien.
+  - |-
+    De voetplaat te hoog of te laag zetten waardoor je ribbenkast over de rand hangt.
+  - |-
+    Het onderste stuk afkappen voordat je schouderbladen volledig uit elkaar glijden.
+search_terms:
+  - chest-supported T-bar row
+  - T-bar row borststeun
+  - incline lever T-bar row
+  - plate-loaded T-bar row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

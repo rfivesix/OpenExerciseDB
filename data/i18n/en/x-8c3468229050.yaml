@@ -1,0 +1,61 @@
+exercise_id: x-8c3468229050
+language: en
+status: ai_authored
+name: Kettlebell Snatch
+description: |-
+  A ballistic unilateral kettlebell lift that drives a single bell from the backswing between the legs cleanly overhead into a firm arm lockout in one continuous motion. It demands rapid hip power, clean hand insertion, grip stamina, and overhead core stability.
+instructions:
+  - |-
+    Stand slightly wider than shoulder width behind a kettlebell on the floor. Hinge back with a neutral spine, grip the handle firmly with one hand, and brace your core.
+  - |-
+    Hike the bell aggressively high between your legs, loading your glutes and hamstrings.
+  - |-
+    Drive your hips violently to tall extension so the kettlebell accelerates upward along a tight vertical path close to your body—never letting it drift far out like a wide swing.
+  - |-
+    As the bell passes chest height and feels weightless, punch your hand straight up through the handle toward the ceiling so the bell rotates smoothly over the wrist into a stacked overhead lockout with bicep by your ear.
+  - |-
+    Stabilize briefly with shoulder packed and ribs down, then tip the bell slightly over the forearm into a close vertical drop, guiding it back between your thighs to chain the next repetition before switching arms.
+cues:
+  - |-
+    Punch your fingers straight to the ceiling as the bell rises past your face to stop forearm flop.
+  - Keep the bell tracking tight like a high pull before locking out overhead.
+  - Pack the shoulder down and lock the elbow firmly at the top finish.
+common_mistakes:
+  - |-
+    Casting the bell far outward so it slams painfully onto the back of the wrist at the top.
+  - Pulling primarily with the arm/shoulder instead of driving off the hip hinge.
+  - |-
+    Hyperextending the lower back at lockout instead of keeping ribs braced over the pelvis.
+search_terms:
+  - KB Snatch
+  - One-Arm Kettlebell Snatch
+  - Single-Arm KB Snatch
+  - Kettlebell Overhead Snatch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

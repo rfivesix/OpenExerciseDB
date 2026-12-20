@@ -1,0 +1,50 @@
+exercise_id: x-8c9ed364e333
+language: ja
+status: ai_authored
+translated_from: en
+name: ハイ・トゥ・ロウ・ケーブルウッドチョッパー
+description: 上から下への斜め方向の回旋を伴うケーブルエクササイズ。胸椎と股関節のコントロールされた回旋で腹斜筋と体幹深部の安定筋を鍛える。
+instructions:
+  - ケーブルプーリーを頭より高い位置に設定してシングルハンドルを取り付け、足幅を腰幅よりやや広めにしてマシンに対し横向きに立つ。
+  - 両手でハンドルをマシン側の肩より上で握り、腕はほぼ伸ばしたまま体幹に力を入れて安定させる。
+  - 胸郭と股関節を斜め下へ回旋させ、ハンドルを体の前を通して反対側の腰の横まで引き下ろす。
+  - ウェイトに体幹のバランスを崩されないようコントロールして開始位置へ戻し、規定回数終えたら左右を入れ替える。
+cues:
+  - 腕は胸の前で伸ばしたまま保ち、体幹の回旋でハンドルを動かす。
+  - 後ろ足を軽く軸に回して、股関節からもスムーズに回旋する。
+common_mistakes:
+  - 体幹を回さず、腕や広背筋でハンドルを真下に引き込んでしまう。
+  - トップの開始位置で腰を反らしすぎてしまう。
+search_terms:
+  - ハイトゥロウ ケーブルチョップ
+  - ケーブルウッドチョッパー 下向き
+  - ケーブルツイスト ダウン
+  - 斜めケーブルチョップ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

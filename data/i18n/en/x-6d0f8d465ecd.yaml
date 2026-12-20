@@ -1,0 +1,62 @@
+exercise_id: x-6d0f8d465ecd
+language: en
+status: ai_authored
+name: HIIT Session
+description: |-
+  General high-intensity interval training session alternating brief, near-maximal work bouts with structured low-intensity recovery periods to boost cardiovascular fitness and metabolic conditioning.
+instructions:
+  - |-
+    Begin with 5 minutes of easy dynamic movement to elevate your heart rate and mobilize the joints you will use.
+  - |-
+    Choose a work-to-rest ratio suited to your fitness level, such as 20 seconds on / 40 seconds off or 30 seconds on / 30 seconds off.
+  - |-
+    Execute each work interval at hard, crisp effort while preserving safe movement mechanics.
+  - |-
+    Use recovery intervals for light walking, controlled nasal breathing, and resetting posture before the next round.
+  - |-
+    Finish with 3 to 5 minutes of low-intensity cool-down movement to bring your breathing and heart rate gradually down.
+cues:
+  - |-
+    Work intervals should feel genuinely challenging—if every round feels easy, shorten rest or increase output.
+  - Prioritize clean form over frantic speed as fatigue rises.
+  - Focus on slowing your exhale during recovery intervals.
+common_mistakes:
+  - Skipping the warm-up and jumping straight into high-impact intervals.
+  - |-
+    Going too lightly during work intervals so the session turns into moderate steady-state cardio.
+  - Cutting recovery so short that technique breaks down early.
+search_terms:
+  - HIIT
+  - high intensity interval training
+  - interval conditioning
+  - tabata
+  - metcon
+  - cardio intervals
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

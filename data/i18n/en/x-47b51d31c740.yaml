@@ -1,0 +1,60 @@
+exercise_id: x-47b51d31c740
+language: en
+status: ai_authored
+name: Frog Jumps
+description: |-
+  An explosive bodyweight plyometric drill performed from a deep wide squat with forward and upward hops. It builds lower-body power, athletic landing control, and cardiovascular conditioning.
+instructions:
+  - |-
+    Set your feet slightly wider than shoulder width with toes turned gently outward and squat down until your fingertips lightly touch the floor between your feet.
+  - Keep your chest up and spine neutral as you load your hips, quads, and calves.
+  - |-
+    Drive explosively through your feet and swing your arms forward and up to leap diagonally upward and forward.
+  - |-
+    Land softly on the balls of your feet and roll immediately to your heels, absorbing the impact smoothly back into a deep squat.
+  - |-
+    Touch the floor briefly, stay balanced, and transition cleanly into the next jump.
+cues:
+  - Land quietly like a spring by bending hips and knees together
+  - Keep the chest facing forward rather than bowing toward the floor
+  - Push the knees outward on both takeoff and landing
+  - Prioritize crisp landings over maximum jump distance
+common_mistakes:
+  - Landing with stiff legs and slamming heels loudly onto the floor
+  - Rounding the back to reach fingertips down instead of dropping the hips
+  - Allowing the knees to collapse inward on landing
+  - Rushing repetitions as fatigue sets in and losing landing posture
+search_terms:
+  - frog jump
+  - frog hops
+  - plyometric frog squat
+  - broad squat jump
+  - bodyweight frog jump
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

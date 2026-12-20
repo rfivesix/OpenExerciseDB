@@ -1,0 +1,56 @@
+exercise_id: x-29a69851cae5
+language: es
+status: ai_authored
+translated_from: en
+name: Leñador en polea de abajo arriba
+description: |-
+  Un ejercicio rotacional diagonal ascendente realizado desde una polea baja para desarrollar potencia y estabilidad en los oblicuos y las caderas.
+instructions:
+  - |-
+    Ajusta la polea en su posición más baja con un agarre individual y colócate de lado frente a la torre con los pies al ancho de los hombros.
+  - |-
+    Sujeta el asa con ambas manos cerca de la cadera más próxima a la torre, manteniendo los brazos rectos y las rodillas ligeramente flexionadas.
+  - |-
+    Empuja con las caderas y rota el torso en diagonal hacia arriba, llevando el asa por delante del cuerpo hasta superar el hombro contrario.
+  - |-
+    Haz una breve pausa arriba y revierte el arco con control de vuelta hacia la cadera inicial; termina todas las repeticiones antes de cambiar de lado.
+cues:
+  - |-
+    Mantén los brazos largos y deja que la caja torácica y las caderas impulsen la rotación.
+  - Pivota ligeramente sobre el antepié de atrás para proteger las rodillas.
+common_mistakes:
+  - Tirar del asa flexionando los codos como si fuera un remo al mentón forzado.
+  - Dejar que la polea arrastre el torso hacia atrás en el regreso excéntrico.
+search_terms:
+  - leñador inverso en polea
+  - woodchopper de abajo arriba
+  - giro ascendente en polea
+  - elevación diagonal en polea
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

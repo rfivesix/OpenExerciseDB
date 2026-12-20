@@ -1,0 +1,60 @@
+exercise_id: x-849c5e7c8812
+language: de
+status: ai_authored
+translated_from: en
+name: Trizepsdrücken am Kabelzug im Untergriff
+description: |-
+  Eine Variante des Trizepsdrückens am hohen Kabelzug mit nach oben gedrehten Handflächen, die eine besonders saubere Ellbogenführung erzwingt und die Unterarme leicht mitfordert.
+instructions:
+  - |-
+    Befestige eine gerade Stange oder SZ-Stange am oberen Kabelzug und stelle dich mit leichtem Ausfallschritt oder hüftbreit davor.
+  - |-
+    Greife die Stange schulterbreit im Untergriff (Handflächen zeigen nach oben) und lege die Ellbogen eng an deine Rippen.
+  - |-
+    Neige den Oberkörper leicht nach vorne, spanne den Rumpf an und halte die Handgelenke gerade und stabil.
+  - |-
+    Strecke die Ellbogen kontrolliert nach unten, bis die Arme vollständig gestreckt sind, und spanne den Trizeps bewusst an.
+  - |-
+    Führe die Stange langsam wieder nach oben, indem sich ausschließlich die Ellbogen beugen, während die Oberarme ruhig am Körper bleiben.
+cues:
+  - Halte die Oberarme wie festgeklebt neben dem Oberkörper.
+  - |-
+    Wähle etwas weniger Gewicht als im Obergriff, damit die Handgelenke stabil bleiben.
+  - Drücke gleichmäßig durch bis in die komplette Armstreckung.
+common_mistakes:
+  - Die Ellbogen nach vorne wandern lassen und mit den Schultern nachdrücken.
+  - Die Handgelenke unter der Kabelspannung nach hinten abknicken.
+  - Zu viel Gewicht auflegen und mit vorgezogenen Schultern abfälschen.
+search_terms:
+  - Trizepsdrücken Untergriff Kabelzug
+  - Trizepsdrücken invers
+  - Reverse-Grip Triceps Pushdown
+  - Kabelzug Trizeps Untergriff
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

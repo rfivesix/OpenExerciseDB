@@ -1,0 +1,63 @@
+exercise_id: x-fb4d5c98c789
+language: fr
+status: ai_authored
+translated_from: en
+name: Séance de Pilates
+description: |-
+  Une pratique libre de Pilates suivie au chronomètre mettant l'accent sur le contrôle du gainage profond, l'articulation de la colonne, la stabilité des hanches et la respiration latérale synchronisée. Adaptée au conditionnement doux, à la récupération active ou à la prévention posturale.
+instructions:
+  - |-
+    Préparez un tapis confortable avec assez d'espace pour vous étendre entièrement sur le dos, le côté et le ventre.
+  - |-
+    Ouvrez la séance par des exercices doux de respiration et d'alignement du bassin pour engager la sangle profonde (transverse) et allonger la colonne.
+  - |-
+    Enchaînez de façon posée une séquence équilibrée de gainage contrôlé, fessiers et mobilité vertébrale : hundred, roll-up, ponts, élévations latérales de jambes et rotations de colonne.
+  - |-
+    Synchronisez chaque phase d'effort sur une expiration régulière et conservez des mouvements fluides, précis et sans élan.
+  - |-
+    Terminez par un léger relâchement vertébral ou un étirement doux en laissant la respiration et le rythme cardiaque s'apaiser.
+cues:
+  - |-
+    Privilégiez toujours le contrôle et la précision plutôt que la vitesse ou le nombre de répétitions.
+  - |-
+    Maintenez un doux autograndissement par le sommet du crâne et des épaules relâchées.
+  - |-
+    Accordez votre souffle à chaque transition pour éviter les tensions dans la nuque.
+common_mistakes:
+  - Précipiter les exercices avec de l'élan au lieu d'engager les muscles profonds.
+  - Bloquer la respiration pendant les maintiens abdominaux exigeants.
+  - |-
+    Tendre la nuque ou hausser les épaules vers les oreilles lors des enroulements sur le dos.
+search_terms:
+  - Pilates
+  - Pilates au sol
+  - cours Pilates
+  - pratique Pilates
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

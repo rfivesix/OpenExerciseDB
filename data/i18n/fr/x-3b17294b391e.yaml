@@ -1,0 +1,60 @@
+exercise_id: x-3b17294b391e
+language: fr
+status: ai_authored
+translated_from: en
+name: Développé couché prise large à la barre
+description: |-
+  Un développé couché plat à la barre réalisé avec un écartement des mains nettement supérieur à la normale. Élargir la prise raccourcit l'amplitude, réduit la contribution des triceps et augmente la demande d'adduction horizontale et d'étirement directement sur les pectoraux.
+instructions:
+  - |-
+    Allongez-vous sur un banc plat, yeux sous la barre, pieds solidement plantés au sol, cambrure thoracique maîtrisée et omoplates serrées et abaissées.
+  - |-
+    Adoptez une prise large en pronation — généralement les majeurs ou index près des anneaux extérieurs de force athlétique — mains symétriques et poignets droits.
+  - |-
+    Décrochez la barre juste au-dessus des épaules, prenez une inspiration de gainage et stabilisez avant de descendre.
+  - |-
+    Abaissez la barre avec contrôle vers le milieu/bas du sternum en gardant les avant-bras verticaux sous la barre en bas.
+  - |-
+    Touchez légèrement la poitrine sans rebondir, puis poussez la barre avec fluidité vers le haut et légèrement vers les épaules jusqu'au verrouillage.
+cues:
+  - Gardez les omoplates fortement ancrées dans le banc pendant toute la série.
+  - Empilez les avant-bras droit sous les poignets au contact de la poitrine.
+  - Restez gainé en bas avec un contact maîtrisé au lieu de rebondir sur les côtes.
+common_mistakes:
+  - Saisir excessivement large au point de pincer l'avant des épaules.
+  - Faire rebondir fortement la barre sur le sternum pour franchir l'étirement bas.
+  - |-
+    Laisser les poignets casser vers l'arrière sous une charge externe plus exigeante.
+search_terms:
+  - développé couché large
+  - bench prise large
+  - développé barre large pectoraux
+  - wide-grip bench press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

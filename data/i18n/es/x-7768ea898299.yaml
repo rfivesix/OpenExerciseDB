@@ -1,0 +1,57 @@
+exercise_id: x-7768ea898299
+language: es
+status: ai_authored
+translated_from: en
+name: Crunch de oblicuos en figura 4 tumbado
+description: |-
+  Un crunch unilateral en el suelo realizado con un tobillo cruzado sobre el muslo contrario, combinando flexión espinal y rotación del torso para aislar los oblicuos.
+instructions:
+  - |-
+    Túmbate boca arriba con las rodillas flexionadas y los pies planos sobre una esterilla; cruza el tobillo exterior de una pierna sobre el muslo contrario formando un 4.
+  - |-
+    Coloca la mano contraria suavemente detrás de la cabeza con el codo abierto y deja el otro brazo apoyado en el suelo para estabilizarte.
+  - |-
+    Flexiona el tronco hacia arriba y gira la caja torácica hacia la rodilla elevada, acercando el hombro y el codo por delante de tu línea media.
+  - |-
+    Baja el omóplato hasta el suelo bajo control; completa todas las repeticiones de un lado antes de cambiar de pierna y de mano.
+cues:
+  - |-
+    Despega el omóplato contrario de la esterilla en lugar de limitarte a meter el codo hacia dentro.
+  - |-
+    Deja espacio como el tamaño de una pelota de tenis entre la barbilla y el pecho para relajar el cuello.
+common_mistakes:
+  - Tirar de la parte trasera de la cabeza con la mano en vez de rotar el tronco.
+  - Dejar que la rodilla cruzada caiga hacia dentro para acortar el recorrido.
+search_terms:
+  - crunch figura 4
+  - crunch de oblicuos pierna cruzada
+  - abdominal oblicuo tobillo sobre rodilla
+  - crunch oblicuo unilateral
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

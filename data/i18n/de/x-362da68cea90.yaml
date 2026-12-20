@@ -1,0 +1,65 @@
+exercise_id: x-362da68cea90
+language: de
+status: ai_authored
+translated_from: en
+name: Negative Klimmzüge
+description: |-
+  Eine rein exzentrische Klimmzug-Variante, bei der du mit dem Kinn über der Stange startest und dich kontrolliert in den vollen Hang ablässt.
+instructions:
+  - |-
+    Stelle bei Bedarf eine stabile Box oder Bank unter die Klimmzugstange und greife etwas weiter als schulterbreit im Obergriff.
+  - |-
+    Steige oder springe sauber nach oben, bis das Kinn über der Stange und die Brust nah daran ist, und spanne Latissimus sowie Bizeps fest an.
+  - |-
+    Löse die Füße von der Unterlage und halte die obere Position kurz, ohne die Schultern zu den Ohren zu ziehen.
+  - |-
+    Senke deinen Körper so gleichmäßig und langsam wie möglich ab – idealerweise über 3 bis 5 Sekunden – bei stabilem Rumpf.
+  - |-
+    Lass die Arme unten vollständig in einen kontrollierten Hang durchstrecken, bevor du für die nächste Wiederholung erneut startest.
+cues:
+  - |-
+    Halte die Schulterblätter tief unten und führe die Ellbogen während des Absenkens leicht nach vorn.
+  - |-
+    Bremse das Tempo besonders im unteren Drittel bewusst ab, statt dich fallen zu lassen.
+  - Spanne Bauch und Gesäß leicht an, damit der Körper ruhig und gestreckt bleibt.
+  - Atme während der gesamten Abwärtsbewegung ruhig und gleichmäßig aus.
+common_mistakes:
+  - |-
+    Unkontrolliertes Durchsacken nach unten, sobald das Kinn die Stange unterschritten hat.
+  - Hochgezogene oder nach vorn eingerundete Schultern am oberen Startpunkt.
+  - Unruhiges Schwingen durch einen zu hektischen Sprung nach oben.
+  - Abbrechen vor der vollen Armstreckung im unteren Hang.
+search_terms:
+  - Negative Pull-up
+  - exzentrische Klimmzüge
+  - Klimmzug absenken
+  - Klimmzug lernen
+  - Eccentric Pull-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

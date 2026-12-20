@@ -1,0 +1,53 @@
+exercise_id: x-0987b335a0fa
+language: ja
+status: ai_authored
+translated_from: en
+name: ケトルベル・ゴリラロウ
+description: ワイドなヒップヒンジ姿勢から、片側のケトルベルを床へ押し込んで安定させながら反対側を腰へ引き上げる交互ロウイング種目です。
+instructions:
+  - 2つの同じ重さのケトルベルを並べて床に置き、その間に足を置いたワイドスタンスを取ります。
+  - 膝を柔らかく保ち平らに固めた背骨で股関節を深く引き、両方のハンドルを強く握ります。
+  - 肩と体幹の安定をロックするため、引かない側のケトルベルを床へ真っ直ぐ力強く押し込みます。
+  - 反対側のケトルベルを下部肋骨・腰へ向かって後ろ上に引き上げ、肩甲骨を背骨側へギュッと寄せます。
+  - ベルを床へ丁寧に下ろし、押し込み側を左右入れ替えて反対の腕で繰り返します。
+cues:
+  - セット中は胸を張り、お尻を後ろに引き続けます。
+  - 体幹がねじれないよう、床に置いたベルを強く押し込みます。
+  - 肘を真上に開くのではなく、後ろポケットへ向かって引き上げます。
+common_mistakes:
+  - お尻が高すぎるかハムストリングスが硬いため腰が丸まってしまうこと。
+  - 回旋に抵抗せず、引く際に肩を開いて体をねじってしまうこと。
+  - 上体が起きすぎてしまい、僧帽筋上部で肩をすくめて引き上げること。
+search_terms:
+  - ケトルベルゴリラロウ
+  - ゴリラロウ
+  - 交互ケトルベルロウ
+  - ダブルケトルベルフロアロウ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-2790eaf210f4
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Zercher Squat
+description: |-
+  Een voorwaarts belaste bilaterale squat waarbij de barbell in de elleboogholtes ligt. De voorwaartse belasting dwingt een rechte romp af en daagt quadriceps, bilspieren, bovenrug en core zwaar uit.
+instructions:
+  - |-
+    Stel de barbell in op heup- of onderborsthoogte in een rek en stap er recht onder zodat de stang in beide elleboogholtes rust.
+  - |-
+    Vouw je handen in elkaar of maak stevige vuisten voor je borst, trek de stang dicht tegen je romp en sta op om hem uit het rek te tillen.
+  - |-
+    Stap terug in een schouderbrede of iets bredere stand met de tenen licht naar buiten gedraaid.
+  - |-
+    Span je core keihard aan en squat diep tussen je knieën met opgeheven borst en ellebogen dicht bij het lichaam.
+  - |-
+    Duw stevig door je hele voeten terug omhoog terwijl je bovenrug stijf blijft tot heupen en knieën volledig gestrekt zijn.
+cues:
+  - Klem de stang strak tegen je romp zodat hij nooit naar voren wegdrijft.
+  - Duw je ellebogen iets omhoog om vanuit onderin mooi rechtop te blijven.
+  - Houd je bovenrug op slot en je borst trots tijdens de hele herhaling.
+  - |-
+    Gebruik mouwen of een stangkussen als de druk in de elleboogplooi oncomfortabel is.
+common_mistakes:
+  - De armen naar voren laten zakken waardoor de bovenrug flink bol trekt.
+  - Diepte afkappen omdat de ellebogen op de bovenbenen botsen.
+  - De knieën tijdens het opstaan naar binnen laten zakken.
+  - De handen slap houden in plaats van de stang actief dichtbij te knijpen.
+search_terms:
+  - zercher squat
+  - barbell zercher squat
+  - elleboog squat
+  - voorbelaste squat stang
+  - zercher
+  - zercher back squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

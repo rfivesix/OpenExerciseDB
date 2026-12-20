@@ -1,0 +1,57 @@
+exercise_id: x-aca83166956b
+language: sv
+status: ai_authored
+translated_from: en
+name: Upprätt rodd i kabel
+description: |-
+  En vertikal upprätt rodd i låg kabeltrissa för jämnt, oavbrutet motstånd som tränar mellersta axelmuskeln och övre trapezius.
+instructions:
+  - |-
+    Fäst en rak stång, EZ-stång eller ett rep i en låg kabeltrissa och ställ dig vänd mot maskinen.
+  - |-
+    Ta ett litet steg bakåt så att du får lätt spänning med raka armar, och greppa något smalare än axelbrett (eller axelbrett / repändarna för bättre komfort).
+  - |-
+    Spänn bålen, håll bröstet lyft och dra handtaget lodrätt nära kroppen genom att föra armbågarna utåt och uppåt.
+  - Stanna när armbågarna når ungefär axelhöjd och håll anspänningen kort.
+  - Sänk långsamt tillbaka till startläget utan att låta viktmagasinet slå i botten.
+cues:
+  - Ett rep låter händerna glida isär naturligt för mer axelvänlig mekanik.
+  - Led rörelsen med armbågarna och håll handlederna neutrala.
+  - Behåll stadig hållning utan att luta bakåt för att fuska i toppen.
+common_mistakes:
+  - Att greppa för smalt och dra rakt upp mot hakan så att axelleden irriteras.
+  - Att kliva för långt bakåt så att övningen blir en hög face pull.
+  - Att rycka kroppen bakåt för att starta tunga repetitioner.
+search_terms:
+  - upprätt rodd kabel
+  - drag till hakan kabel
+  - upprätt rodd rep
+  - kabel upright row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

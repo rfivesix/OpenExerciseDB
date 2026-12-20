@@ -1,0 +1,58 @@
+exercise_id: x-20a6a0922395
+language: sv
+status: ai_authored
+translated_from: en
+name: Framåtlyft i suspensionsband
+description: |-
+  En kroppsviktsövning för främre axlarna i suspensionsband där du håller en stel planka medan du lyfter raka armar framåt för att dra upp kroppen.
+instructions:
+  - |-
+    Justera suspensionsbanden till medellängd, vänd dig mot fästpunkten och greppa båda handtagen med överhandsgrepp.
+  - |-
+    Gå lätt mot fästet med fötterna och luta dig bakåt tills kroppen bildar en rak linje med raka armar framåt och spända band.
+  - Spänn mage och säte och behåll en mycket lätt böjning i armbågarna.
+  - |-
+    Lyft båda armarna framåt och uppåt i en båge mot axelhöjd så att hela kroppen glider upp och lätt framåt.
+  - |-
+    Pausa med spända band och sänk dig sedan långsamt tillbaka till lutande planka utan att höften sjunker eller banden blir slappa.
+cues:
+  - Kliv längre från fästet för lättare motstånd, eller närmare för tyngre.
+  - Rör hela kroppen som en enda rak planka från huvud till hälar.
+  - Dra mjukt utan att böja armbågarna till en rodd.
+common_mistakes:
+  - Att böja armbågarna och förvandla övningen till en rodd i banden.
+  - Att leda med höften eller svanka i ländryggen för att ta fart.
+  - Att stå så nära fästet att banden helt tappar spänning i toppläget.
+search_terms:
+  - framåtlyft suspensionsband
+  - TRX framåtlyft
+  - front raise remmar
+  - främre axel kroppsvikt
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

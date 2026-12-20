@@ -1,0 +1,60 @@
+exercise_id: x-8e6a48ef736e
+language: es
+status: ai_authored
+translated_from: en
+name: Perro boca abajo
+description: |-
+  Postura fundamental de yoga en forma de V invertida con palmas y pies anclados al suelo y caderas altas y hacia atrás. Alarga activamente isquiotibiales, gemelos, hombros y columna mientras trabaja una suave fuerza aérea de hombros y respiración tranquila.
+instructions:
+  - |-
+    Empieza en cuadrupedia sobre una esterilla con muñecas bajo hombros, dedos bien abiertos, rodillas bajo caderas y puntas apoyadas.
+  - |-
+    Empuja con firmeza con las palmas y los nudillos del índice, despega las rodillas del suelo y proyecta las caderas arriba y atrás formando una V invertida.
+  - |-
+    Alarga primero la columna —manteniendo una ligera flexión en rodillas si los isquiotibiales o lumbares tiran— y relaja naturalmente la cabeza entre los brazos.
+  - |-
+    Acerca suavemente los talones hacia la esterilla para profundizar el estiramiento de gemelos e isquiotibiales sin redondear la zona lumbar.
+  - |-
+    Respira profundo y regular mientras sostienes la postura, manteniendo los hombros anchos y rotados lejos de las orejas.
+cues:
+  - Prioriza una espalda larga y plana antes que forzar los talones hasta el suelo.
+  - Empuja el suelo lejos con las manos para trasladar el peso hacia las piernas.
+  - Relaja el cuello y dirige una mirada suave hacia los muslos o espinillas.
+common_mistakes:
+  - |-
+    Redondear la zona lumbar por intentar estirar del todo las piernas y apoyar los talones.
+  - Colapsar los omóplatos o volcar demasiado peso sobre las muñecas.
+  - Aguantar la respiración o tensar el cuello mirando hacia el frente.
+search_terms:
+  - perro boca abajo
+  - adho mukha svanasana
+  - estiramiento perro abajo
+  - postura yoga V invertida
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

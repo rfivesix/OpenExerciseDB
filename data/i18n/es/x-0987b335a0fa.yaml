@@ -1,0 +1,61 @@
+exercise_id: x-0987b335a0fa
+language: es
+status: ai_authored
+translated_from: en
+name: Remo gorila con pesas rusas
+description: |-
+  Un remo alterno inclinado con pesas rusas realizado desde una bisagra amplia en la que una pesa permanece presionando el suelo para dar estabilidad mientras la otra rema hacia la cadera.
+instructions:
+  - |-
+    Coloca dos pesas rusas iguales juntas en el suelo y adopta una postura amplia situándolas entre los pies.
+  - |-
+    Realiza una bisagra profunda con rodillas suaves y espalda plana y firme, y sujeta ambas asas con seguridad.
+  - |-
+    Empuja activamente hacia abajo la pesa rusa fija contra el suelo para bloquear la estabilidad de hombro y tronco.
+  - |-
+    Rema la pesa rusa contraria atrás y arriba hacia costillas bajas y cadera apretando el omóplato hacia la columna.
+  - |-
+    Baja la pesa limpiamente al suelo, traslada la presión descendente a ese lado y repite con el brazo opuesto.
+cues:
+  - Mantén el pecho erguido y las caderas atrás durante toda la serie.
+  - Empuja con fuerza contra la pesa apoyada para que el torso no gire.
+  - Lleva el codo hacia el bolsillo trasero en vez de abrirlo recto hacia arriba.
+common_mistakes:
+  - |-
+    Redondear la zona lumbar por dejar las caderas demasiado altas o falta de movilidad en isquiotibiales.
+  - Abrir y rotar los hombros durante el tirón en vez de resistir la rotación.
+  - |-
+    Quedarse demasiado erguido y encoger el peso arriba con los trapecios superiores.
+search_terms:
+  - remo gorila con pesas rusas
+  - remo gorila
+  - remo alterno pesa rusa
+  - remo doble pesa rusa suelo
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

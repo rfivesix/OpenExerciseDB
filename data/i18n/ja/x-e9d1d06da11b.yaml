@@ -1,0 +1,53 @@
+exercise_id: x-e9d1d06da11b
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルレッグ・プレスマシン
+description: ホリゾンタルまたは45度レッグプレスマシンで片脚ずつ行うユニラテラル種目で、背中を支えつつ左右差を改善し大腿四頭筋と大臀筋を鍛えます。
+instructions:
+  - ホリゾンタルまたは45度レッグプレスマシンで、働く側の足をフットプレート中央よりわずかに内寄りにセットします。
+  - 休ませる側の足は床の横へ置くか、補助しないようフレームへ軽く預けておきます。
+  - 腰・臀部・骨盤を背もたれパッドにしっかりと固定し、サイドハンドルを握ります。
+  - 45度タイプの場合はセーフティを外し、骨盤がパッドから浮かない範囲で働く膝が深く快適に曲がるまで滑らかに下ろします。
+  - 膝のロックアウト直前まで足裏全体で均等に押し返し、片脚の全レップを終えてから脚を切り替えます。
+cues:
+  - 働く側の膝を常に第2・第3趾の真上に揃えて保ちます。
+  - 尾骨が丸まり込んだりシートから浮いたりする直前で下降を止めます。
+  - 弱い方の脚から始め、強い方でも同じレップ数に揃えます。
+common_mistakes:
+  - 押し上げる際に働く側の膝が内側へ崩れてしまうこと。
+  - ボトムで骨盤がねじれたりパッドから浮き上がったりすること。
+  - 休ませている脚で補助したり、働く膝を強くロックアウトしたりすること。
+search_terms:
+  - シングルレッグプレス
+  - 片脚レッグプレス
+  - ユニラテラルレッグプレス
+  - ワンレッグ45度レッグプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

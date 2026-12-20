@@ -1,0 +1,60 @@
+exercise_id: x-ed179379d18c
+language: es
+status: ai_authored
+translated_from: en
+name: Máquina de fondos sentado
+description: |-
+  Una máquina guiada de empuje sentado que imita los fondos en paralelas con resistencia regulable para tríceps, pectoral inferior y deltoides anterior.
+instructions:
+  - |-
+    Ajusta el asiento para que las manos agarren cómodamente las asas laterales cerca del pecho bajo o axilas en la parte superior del recorrido.
+  - |-
+    Siéntate erguido contra el respaldo (asegurando el cinturón o apoyo de muslos si incluye para que el peso no te levante).
+  - Mantén los hombros descendidos lejos de las orejas y activa el abdomen.
+  - |-
+    Empuja suavemente las asas hacia abajo extendiendo los codos y deprimiendo los hombros hasta una extensión completa controlada.
+  - |-
+    Pausa brevemente apretando fuerte los tríceps y vuelve hacia arriba con control hasta un estiramiento cómodo sin encoger hombros.
+cues:
+  - |-
+    Mantén el torso más recto y codos pegados para enfatizar tríceps; inclínate ligeramente adelante para implicar más el pecho.
+  - Conserva los omóplatos abajo y atrás cuando las asas suben.
+  - Usa el cinturón o soporte de muslos para fijarte bien cuando cargues pesado.
+common_mistakes:
+  - Dejar subir los hombros hacia las orejas en la parte alta de cada repetición.
+  - Bajar demasiado superando la extensión cómoda del hombro.
+  - |-
+    Permitir que las caderas se levanten del asiento cuando la carga supera el peso corporal.
+search_terms:
+  - máquina de fondos sentado
+  - fondos tríceps en máquina
+  - fondos pecho en máquina
+  - máquina fondos palanca
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

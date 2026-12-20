@@ -1,0 +1,63 @@
+exercise_id: x-d2f2eda08085
+language: it
+status: ai_authored
+translated_from: en
+name: Burpee over the bar (burpee con salto oltre il bilanciere)
+description: |-
+  Variante ad alta intensità di burpee eseguita di lato o di fronte a un bilanciere appoggiato a terra. Dopo il burpee completo con petto al pavimento si salta lateralmente o frontalmente a piedi pari oltre la barra ripetendo immediatamente sul lato opposto.
+instructions:
+  - |-
+    Posiziona un bilanciere carico o scarico su una zona libera con ampio spazio su entrambi i lati. Mettiti di lato (stile laterale) o di fronte alla barra (bar-facing).
+  - |-
+    Appoggia le mani a terra, slancia fluidamente i piedi indietro in plank e scendi con petto e cosce completamente a terra.
+  - |-
+    Spingi su con decisione richiamando velocemente i piedi vicino alle mani senza perdere tempo a estenderti completamente in piedi.
+  - |-
+    Staccati con entrambi i piedi insieme e salta pulitamente oltre il bilanciere atterrando morbidamente sul lato opposto.
+  - |-
+    Scendi subito nel burpee successivo dal nuovo lato mantenendo un ritmo respiratorio sostenibile.
+cues:
+  - |-
+    Resta basso sopra la barra nel salto: superala in sicurezza senza saltare inutilmente troppo alto.
+  - |-
+    Mantieni uno stacco nitido a piedi pari e un atterraggio morbido a ginocchia leggermente piegate.
+  - Gestisci il respiro per restare regolare nelle serie lunghe di condizionamento.
+common_mistakes:
+  - |-
+    Saltare un piede alla volta quando l'obiettivo è un salto pliometrico a piedi pari.
+  - |-
+    Sfiorare il bilanciere con la punta del piede andando troppo di fretta sotto fatica.
+  - Inarcare pesantemente la schiena nella spinta dal pavimento.
+search_terms:
+  - bar-facing burpee
+  - lateral burpee over bar
+  - burpee salto bilanciere
+  - burpee oltre la barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

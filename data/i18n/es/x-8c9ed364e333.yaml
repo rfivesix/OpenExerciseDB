@@ -1,0 +1,58 @@
+exercise_id: x-8c9ed364e333
+language: es
+status: ai_authored
+translated_from: en
+name: Leñador en polea de arriba abajo
+description: |-
+  Un ejercicio rotacional diagonal descendente en polea dirigido a los oblicuos y los estabilizadores profundos del tronco mediante una rotación controlada de la columna torácica y la cadera.
+instructions:
+  - |-
+    Coloca la polea por encima de la cabeza con un agarre individual y sitúate de lado respecto a la torre, con los pies ligeramente más separados que el ancho de las caderas.
+  - |-
+    Sujeta el asa con ambas manos por encima del hombro más cercano, manteniendo los brazos casi extendidos y el core activo.
+  - |-
+    Rota la caja torácica y las caderas en diagonal hacia abajo, tirando del asa por delante del cuerpo hasta más allá de la cadera contraria.
+  - |-
+    Controla el regreso hasta la posición inicial sin dejar que el peso te desequilibre; completa todas las repeticiones antes de cambiar de lado.
+cues:
+  - |-
+    Mueve el agarre mediante la rotación del torso manteniendo los brazos rectos frente al pecho.
+  - |-
+    Pivota suavemente sobre el pie atrasado para que la rotación fluya también desde las caderas.
+common_mistakes:
+  - |-
+    Tirar del agarre hacia abajo con los brazos y los dorsales en lugar de rotar el tronco.
+  - Arquear en exceso la zona lumbar en la posición alta inicial.
+search_terms:
+  - leñador en polea alta
+  - woodchopper de arriba abajo
+  - giro en polea descendente
+  - corte diagonal en polea
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

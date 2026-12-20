@@ -1,0 +1,78 @@
+id: x-7fb41619de66
+slug: smith-machine-deadlift
+status: active
+modality: strength
+mechanic: compound
+movement_pattern: hinge
+laterality: bilateral
+difficulty: beginner
+usage_tags:
+  - main_lift
+tracking_type: weight_reps
+load_mode: external
+supports_added_weight: false
+primary_equipment: smith_machine
+setup: []
+muscles:
+  - {id: gluteus_maximus, role: primary}
+  - {id: hamstring_complex, role: primary}
+  - {id: erector_spinae, role: secondary}
+  - {id: quadriceps, role: secondary}
+  - {id: trapezius, role: secondary}
+  - {id: wrist_flexors, role: secondary}
+provenance:
+  id:
+    source: derived
+    at: '2026-12-20'
+  slug:
+    source: derived
+    at: '2026-12-20'
+  modality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  mechanic:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  movement_pattern:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  laterality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  difficulty:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  usage_tags:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  tracking_type:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  load_mode:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  supports_added_weight:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  primary_equipment:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  setup:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  muscles:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream: null

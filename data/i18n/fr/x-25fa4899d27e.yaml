@@ -1,0 +1,70 @@
+exercise_id: x-25fa4899d27e
+language: fr
+status: ai_authored
+translated_from: en
+name: Séance de yoga
+description: |-
+  Une séance de yoga libre suivie au chronomètre, mêlant respiration contrôlée, mobilité articulaire, postures maintenues et étirements complets du corps.
+instructions:
+  - |-
+    Déroulez un tapis dans un endroit calme où vous pouvez tendre librement les bras et les jambes dans toutes les directions.
+  - |-
+    Lancez le chronomètre et commencez par quelques minutes de respiration nasale lente ainsi que des transitions douces pour échauffer la colonne vertébrale.
+  - |-
+    Enchaînez fluidement les postures choisies en synchronisant chaque transition sur une inspiration ou une expiration posée.
+  - |-
+    Maintenez les postures actives debout, en équilibre ou au sol avec un engagement régulier, tout en relâchant immédiatement en cas de pincement articulaire.
+  - |-
+    Terminez par des étirements calmes et récupérateurs puis quelques minutes de respiration détendue avant d'arrêter le chronomètre.
+cues:
+  - |-
+    Laissez une respiration fluide et régulière dicter le rythme au lieu d'enchaîner trop vite les postures.
+  - |-
+    Répartissez la pression uniformément sur les paumes et les pieds pour préserver les poignets et les chevilles.
+  - |-
+    Gardez une légère micro-flexion des genoux ou des coudes lors des étirements profonds.
+  - |-
+    Recherchez une tension douce et bénéfique plutôt qu'une douleur vive dans chaque posture.
+common_mistakes:
+  - |-
+    Bloquer la respiration pendant les postures exigeantes d'équilibre ou de gainage.
+  - Forcer l'amplitude en arrondissant le bas du dos ou en haussant les épaules.
+  - |-
+    Sauter l'échauffement initial avant de tenter des flexions profondes ou des inversions.
+  - |-
+    Sortir brusquement de la dernière posture sans prendre le temps de calmer la respiration.
+search_terms:
+  - yoga
+  - séance de yoga
+  - vinyasa
+  - hatha yoga
+  - yoga flow
+  - mobilité yoga
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

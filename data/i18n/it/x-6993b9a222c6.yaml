@@ -1,0 +1,60 @@
+exercise_id: x-6993b9a222c6
+language: it
+status: ai_authored
+translated_from: en
+name: Calf raise in piedi con bilanciere
+description: |-
+  Sollevamento polpacci bilaterale pesante eseguito in piedi con un bilanciere saldamente appoggiato sui trapezi superiori, per allenare il gastrocnemio su tutta l'escursione di flessione plantare della caviglia.
+instructions:
+  - |-
+    Posiziona un bilanciere in un rack appena sotto l'altezza delle spalle e sistema uno step basso e stabile o un disco sotto i piedi se desideri maggiore allungamento.
+  - |-
+    Entra sotto l'asta appoggiandola in modo uniforme sui trapezi superiori (come in un back squat high-bar), impugnala saldamente, sollevala e fai un passo indietro in posizione.
+  - |-
+    Stai dritto con piedi alla larghezza delle anche, punte dritte o leggermente extraruotate, ginocchia distese senza iperestensione e core contratto.
+  - |-
+    Abbassa fluidamente i talloni fino a sentire un allungamento controllato dei polpacci, fai una breve pausa e poi spingi verticalmente sugli avampiedi più in alto possibile.
+  - |-
+    Mantieni un istante la contrazione di picco prima di scendere lentamente, poi fai attenzione avanzando per riporre il bilanciere nel rack.
+cues:
+  - |-
+    Mantieni la gabbia toracica allineata sulle anche e le ginocchia distese per non trasformarlo in un mini-squat.
+  - Fermati brevemente in basso per eliminare il rimbalzo del tendine d'Achille.
+  - Sali dritto lungo la linea dell'alluce e del secondo dito.
+common_mistakes:
+  - Piegare ginocchia e anche per far rimbalzare il bilanciere verso l'alto.
+  - Salire su una superficie rialzata instabile o scivolosa con un carico pesante.
+  - Scaricare il peso sui bordi esterni dei piedi nel punto più alto.
+search_terms:
+  - polpacci in piedi bilanciere
+  - standing calf raise bilanciere
+  - calf bilanciere sulle spalle
+  - BB calf raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

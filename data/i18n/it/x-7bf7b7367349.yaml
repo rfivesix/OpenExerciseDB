@@ -1,0 +1,64 @@
+exercise_id: x-7bf7b7367349
+language: it
+status: ai_authored
+translated_from: en
+name: High Row alla Macchina Iso-Laterale
+description: |-
+  Una macchina di tirata a caricamento a dischi con supporto pettorale, in cui bracci indipendenti sopra la testa si muovono verso il basso e indietro lungo un arco diagonale per allenare dorsali e centro schiena.
+instructions:
+  - |-
+    Regola l'altezza del sedile in modo che il cuscino poggi comodamente sullo sterno e tu possa raggiungere entrambe le maniglie superiori con le braccia quasi distese.
+  - |-
+    Blocca saldamente le cosce sotto i cuscinetti o punta i piedi piatti a terra, siedi dritto e afferra con decisione le maniglie indipendenti.
+  - |-
+    Lascia salire leggermente le scapole in un allungamento controllato prima di iniziare a tirare.
+  - |-
+    Porta i gomiti verso il basso e indietro lungo l'arco della macchina verso i lati delle costole inferiori, contraendo dorsali e centro schiena a fine corsa.
+  - |-
+    Accompagna fluidamente il ritorno delle braccia lungo la stessa traiettoria fino alla distensione, evitando che i dischi sbattano.
+cues:
+  - |-
+    Pensa di guidare i gomiti verso le anche anziché chiudere le maniglie con i bicipiti.
+  - Mantieni il petto appoggiato stabilmente al supporto per tutta l'escursione.
+  - |-
+    Tira in modo uniforme con entrambi i bracci indipendenti evitando che il lato dominante prevalga.
+  - Fai una pausa decisa in basso per enfatizzare la contrazione del dorsale.
+common_mistakes:
+  - Staccare il petto dal cuscino e sporgersi indietro per sollevare più peso.
+  - Sollevare le spalle verso le orecchie a fine tirata invece di tenerle depresse.
+  - Accorciare l'allungamento in alto rinunciando alla completa apertura scapolare.
+  - Lasciare scattare indietro velocemente i bracci durante la fase eccentrica.
+search_terms:
+  - high row macchina
+  - iso-lateral high row
+  - rematore alto macchina
+  - hammer high row
+  - high row a dischi
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

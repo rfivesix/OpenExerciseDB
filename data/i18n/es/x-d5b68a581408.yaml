@@ -1,0 +1,62 @@
+exercise_id: x-d5b68a581408
+language: es
+status: ai_authored
+translated_from: en
+name: Vueltas al mundo con mancuernas
+description: |-
+  Ejercicio de aislamiento tumbado en banco plano usando mancuernas ligeras para trazar un amplio semicírculo desde las caderas hasta por encima de la cabeza, desafiando la movilidad del hombro junto con el pecho y el deltoides anterior.
+instructions:
+  - |-
+    Túmbate en un banco plano sujetando dos mancuernas ligeras con las palmas hacia arriba junto a las caderas y los pies firmes en el suelo.
+  - |-
+    Mantén una flexión suave y fija en los codos, retrae ligeramente los hombros y activa el core para proteger la zona lumbar.
+  - |-
+    Abre ambos brazos ampliamente en paralelo al suelo trazando un semicírculo fluido hasta que las mancuernas se junten suavemente detrás de la cabeza.
+  - |-
+    Haz una breve pausa en el estiramiento superior sin abrir las costillas hacia arriba.
+  - |-
+    Revierte exactamente el mismo arco amplio de vuelta pasando por los lados hasta llevar las mancuernas junto a las caderas.
+cues:
+  - 'Usa poco peso: la palanca larga genera bastante tensión en los hombros.'
+  - |-
+    Lleva las manos justo por encima de la altura del banco en un círculo suave y controlado.
+  - Mantén las costillas abajo cuando los brazos suban sobre la cabeza.
+common_mistakes:
+  - Elegir mancuernas demasiado pesadas forzando la articulación del hombro.
+  - |-
+    Arquear en exceso la zona lumbar separándola del banco al extender detrás de la cabeza.
+  - Acelerar el recorrido o flexionar y extender en exceso los codos.
+search_terms:
+  - around the world mancuernas
+  - vueltas al mundo pecho
+  - aperturas circulares con mancuernas
+  - pullover circular en banco plano
+  - barrido de pecho y hombro
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

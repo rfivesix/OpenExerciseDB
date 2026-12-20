@@ -1,0 +1,59 @@
+exercise_id: x-6bc2784a6afe
+language: nl
+status: ai_authored
+translated_from: en
+name: Machine Shrug
+description: |-
+  Een geleide schouderhef-oefening op een speciale shrugmachine om de bovenste trapezius zwaar te belasten langs een vaste, gebalanceerde baan.
+instructions:
+  - |-
+    Stel zit- of platformhoogte van de shrugmachine zo in dat je de handgrepen stevig kunt vastpakken met recht hangende armen.
+  - Sta of zit rechtop met opgerichte borst, neutrale nek en aangespannen core.
+  - |-
+    Houd je ellebogen volledig gestrekt en trek je schouders recht omhoog richting je oren (of licht omhoog en naar achteren, afhankelijk van de hoek van de grepen).
+  - |-
+    Houd de samentrekking bovenaan een volle tel vast zonder je kin naar voren te steken.
+  - |-
+    Laat je schouders langzaam zakken in een gecontroleerde rek voor de volgende herhaling.
+cues:
+  - Laat je armen puur als rechte haken functioneren — buig je ellebogen niet.
+  - Laat de traps onderaan volledig op rek komen voordat je opnieuw omhoog trekt.
+  - Gebruik straps als je grip eerder opgeeft dan je bovenste trapezius.
+common_mistakes:
+  - |-
+    Met de schouders cirkels draaien in plaats van zuiver langs de treklijn omhoog te bewegen.
+  - Het hoofd naar voren duwen of de kin overmatig intrekken bovenaan.
+  - Met veel te veel gewicht korte halve herhalingen en stuiters maken.
+search_terms:
+  - machine shrug
+  - shrug machine
+  - schouderophalen apparaat
+  - trapezius shrug machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

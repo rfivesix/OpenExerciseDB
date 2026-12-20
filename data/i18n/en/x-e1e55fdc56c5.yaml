@@ -1,0 +1,56 @@
+exercise_id: x-e1e55fdc56c5
+language: en
+status: ai_authored
+name: Cable Hip Abduction
+description: |-
+  A standing unilateral cable exercise using an ankle strap to target the gluteus medius and hip abductors with constant lateral resistance.
+instructions:
+  - |-
+    Attach an ankle strap to a low cable pulley and fasten it around your outer ankle while standing sideways to the tower.
+  - |-
+    Hold the cable frame lightly with your inside hand for balance, standing tall on the inside leg with a soft knee bend.
+  - |-
+    Sweep the strapped leg straight out to the side against the cable resistance, keeping your toes pointed straight ahead.
+  - |-
+    Pause briefly at the top, then return the leg slowly past your standing leg under control; switch sides after the set.
+cues:
+  - |-
+    Keep your torso completely upright and resist leaning sideways away from the lift.
+  - |-
+    Lead the motion with your outer heel slightly angled ahead to keep the glute medius engaged.
+common_mistakes:
+  - Tipping the upper body sideways to artificially lift the leg higher.
+  - Turning the toes outward so the hip flexors take over from the glutes.
+search_terms:
+  - standing cable hip abduction
+  - ankle-strap lateral leg raise
+  - cable glute medius raise
+  - cable side leg lift
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

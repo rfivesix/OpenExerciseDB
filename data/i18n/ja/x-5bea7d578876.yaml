@@ -1,0 +1,53 @@
+exercise_id: x-5bea7d578876
+language: ja
+status: ai_authored
+translated_from: en
+name: レジスタンスバンド・サイドレイズ
+description: ゴムバンドの上に立って行う肩のアイソレーション種目で、肩の高さに向かって徐々に高まる負荷で三角筋中部を刺激します。
+instructions:
+  - 腰幅〜肩幅でバンドの中央に立ち、手のひらを内側に向けて体の横でハンドルまたは端を握ります。
+  - 軽い初期張力を設定して体幹を締め、肘をわずかに柔らかく曲げます。
+  - 両手がほぼ肩の高さに届くまで、やや前方（肩甲骨面）を意識して両腕を横へ持ち上げます。
+  - 肩を耳から離して下げたまま、トップで一瞬止めます。
+  - 戻る間ずっとゴムの引張力に抵抗しながら、両腕を体側へゆっくり下ろします。
+cues:
+  - 軽くするなら片足、重くするなら両足を広めに開いてバンドを踏みます。
+  - 真上へ持ち上げるだけでなく、両手を左右の壁へ向けて押し出します。
+  - 僧帽筋が主導しないよう、ほぼ肩の高さで止めましょう。
+common_mistakes:
+  - バンドが伸びてきつくなるにつれて肩を耳へ強くすくめること。
+  - 前傾したり膝の反動を使って無理にトップへ持っていくこと。
+  - エキセントリックを制御せず腕を素早く弾き戻してしまうこと。
+search_terms:
+  - レジスタンスバンドサイドレイズ
+  - バンドサイドレイズ
+  - チューブサイドレイズ
+  - バンドラテラルレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

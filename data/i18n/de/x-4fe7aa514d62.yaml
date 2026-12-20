@@ -1,0 +1,59 @@
+exercise_id: x-4fe7aa514d62
+language: de
+status: ai_authored
+translated_from: en
+name: Allgemeines Aufwärmen
+description: |-
+  Eine zeitgesteuerte, frei gestaltbare Aufwärmeinheit aus leichtem Kreislauf-Aufwärmen, dynamischer Gelenkmobilisation und gezielter Bewegungsvorbereitung vor dem eigentlichen Haupttraining.
+instructions:
+  - |-
+    Beginne mit 2 bis 4 Minuten lockerer, rhythmischer Bewegung – etwa zügigem Gehen, leichtem Traben, Radfahren oder Hampelmännern – um Körpertemperatur und Puls sanft anzuheben.
+  - |-
+    Mobilisiere anschließend dynamisch alle großen Gelenke: Sprunggelenke, Knie, Hüfte, Brustwirbelsäule, Schultern und Handgelenke.
+  - |-
+    Ergänze einige dynamische Mobilitätsübungen passend zum geplanten Training, z. B. Beinschwingen, Ausfallschritte mit Brustwirbelsäulen-Rotation, Scapula Push-ups oder Kniebeugen ohne Gewicht.
+  - |-
+    Schließe mit wenigen sauberen Aktivierungs-Wiederholungen der bevorstehenden Grundmuster ab, bevor du in die Arbeitssätze startest.
+cues:
+  - Du solltest dich am Ende warm, geschmeidig und wach fühlen – nicht erschöpft.
+  - Bewege dich gleichmäßig in schmerzfreien Bereichen und atme ruhig weiter.
+  - Passe Dauer und Übungsauswahl an deine folgenden Hauptübungen an.
+common_mistakes:
+  - Kalt und ohne Temperaturerhöhung direkt in schwere Arbeitssätze zu springen.
+  - |-
+    Das Aufwärmen so intensiv zu gestalten, dass es bereits Kraft für das Haupttraining kostet.
+  - |-
+    Unmittelbar vor explosiven Übungen ausschließlich lange statische Dehnungen einzubauen.
+search_terms:
+  - Warm-up
+  - Aufwärmprogramm
+  - Allgemeines Warmup
+  - Dynamisches Aufwärmen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

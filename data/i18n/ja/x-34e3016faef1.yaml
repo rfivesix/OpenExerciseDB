@@ -1,0 +1,56 @@
+exercise_id: x-34e3016faef1
+language: ja
+status: ai_authored
+translated_from: en
+name: スミスマシン・ルーマニアンデッドリフト
+description: スミスマシンの固定された垂直軌道に沿ってバーを下ろすヒップヒンジ種目で、ハムストリングスと大臀筋を狙い撃ちします。
+instructions:
+  - コントロール可能な最下点のすぐ下にセーフティストッパーを設定し、腰幅でバーに近づいて立ちます。
+  - 太もものすぐ外側をオーバーハンドで握り、体幹を締めて股関節の高さでバーを回して外します。
+  - 膝のわずかな角度を固定したまま、バーが太もも前とスネに沿って滑るように股関節を真っ直ぐ後ろへ引きます。
+  - 腰を丸めずにハムストリングスへ深いストレッチを感じる位置（通常スネ中央付近）までコントロールして下ろします。
+  - 後ろへ反らずに股関節を前方へ押し出して直立し大臀筋を締め、セット終了時にバーをフックへ戻します。
+cues:
+  - 膝に当たらず太ももに近く沿ってバーが動くよう、足位置を調整します。
+  - 下降局面全体を通じて広背筋を締め、肩を後ろに引き続けます。
+  - ハムストリングスの緊張を保つため、最初から最後まで同じ浅い膝角度を維持します。
+  - お尻を背後の壁へスライドさせるイメージで動作します。
+common_mistakes:
+  - バー軌道から前後へ離れすぎて立ち、腰へ余計な負担がかかること。
+  - アクティブなヒップヒンジの可動域を超えて背骨を丸めてしまうこと。
+  - ボトムで膝を次第に深く曲げてスクワット化してしまうこと。
+  - ニュートラルな直立姿勢で止めず、トップで腰を反らせてしまうこと。
+search_terms:
+  - スミスRDL
+  - スミスマシンRDL
+  - ガイド付きルーマニアンデッドリフト
+  - スミススティッフレッグデッドリフト
+  - マルチプレスRDL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

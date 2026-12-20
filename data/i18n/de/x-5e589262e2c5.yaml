@@ -1,0 +1,63 @@
+exercise_id: x-5e589262e2c5
+language: de
+status: ai_authored
+translated_from: en
+name: Kurzhantel-Step-up
+description: |-
+  Eine einbeinige Aufstiegsübung auf eine stabile Box, Bank oder Stufe mit Kurzhanteln in den Händen. Sie stärkt Quadrizeps und Gesäß gezielt pro Seite und hilft, muskuläre Dysbalancen auszugleichen.
+instructions:
+  - |-
+    Stelle dich aufrecht vor eine stabile Box oder Bank etwa auf Kniehöhe und halte in jeder Hand eine Kurzhantel seitlich am Körper.
+  - |-
+    Setze den gesamten vorderen Fuß mittig und sicher auf die Erhöhung, sodass die Ferse vollständig aufliegt.
+  - |-
+    Neige den Oberkörper leicht nach vorne, spanne den Rumpf an und drücke dich kraftvoll über das obere Bein nach oben, ohne dich stark mit dem hinteren Fuß abzustoßen.
+  - |-
+    Strecke oben Hüfte und Knie vollständig durch und stelle den zweiten Fuß kurz locker dazu.
+  - |-
+    Lasse dich anschließend langsam und kontrolliert mit demselben Bein wieder ab und wechsle danach die Seite.
+cues:
+  - Die gesamte Arbeit aus dem vorderen, aufgesetzten Bein leisten
+  - Das Knie sauber in Linie über dem Mittelfuß halten
+  - Die Abwärtsbewegung bewusst langsam abbremsen
+  - Schultern ruhig nach hinten-unten ziehen und Hanteln ruhig führen
+common_mistakes:
+  - Sich schwungvoll mit dem unteren Fuß abstoßen
+  - Das Knie des Standbeins beim Hochdrücken nach innen fallen lassen
+  - Nach dem Erreichen der Höhe unkontrolliert nach unten fallen
+  - Eine zu hohe Bank wählen, sodass Becken oder Lendenwirbelsäule ausweichen
+search_terms:
+  - Step-up Kurzhantel
+  - Dumbbell Step-up
+  - Step Up auf Bank
+  - Box Step-up mit Gewicht
+  - Aufsteiger Kurzhantel
+  - Einbeinige Stufe
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-6e70c95014e2
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel Sumo Deadlift High Pull
+description: |-
+  Eine dynamische Ganzkörper- und Konditionsübung, die das breite Sumo-Kreuzheben direkt mit einem explosiven Schulterheben und hohen Zug verbindet. Der Kraftimpuls aus Hüfte und Beinen katapultiert die Stange dicht am Körper aufwärts, bis die Ellbogen hoch und außen auf Schlüsselbeinhöhe ankommen.
+instructions:
+  - |-
+    Stelle dich im breiten Sumo-Stand mit 30 bis 45 Grad nach außen gedrehten Fußspitzen über die Mitte der Hantelstange. Gehe mit den Knien über den Zehen in die Beuge und greife die Stange eng innerhalb der Knie.
+  - |-
+    Halte den Rücken gerade, hebe die Brust an, spanne den Rumpf fest an und lasse die Arme gestreckt, während die Schultern über der Stange liegen.
+  - |-
+    Drücke die Beine kraftvoll in den Boden und führe die Langhantel dicht an den Schienbeinen nach oben.
+  - |-
+    Sobald die Stange die Knie passiert hat, streckst du Hüfte und Beine explosiv durch, ziehst die Schultern kräftig hoch und reißt erst dann die Ellbogen hoch und weit Richtung Schlüsselbein- oder Kinnhöhe.
+  - |-
+    Am obersten Punkt stehen die Ellbogen über den Händen. Senke zuerst die Ellbogen ab, um die Stange eng an den Oberschenkeln wieder abwärts zu führen, und setze sie kontrolliert am Boden ab.
+cues:
+  - |-
+    Erst strecken Beine und Hüfte vollständig – die Arme übernehmen erst ganz am Ende.
+  - Führe die Stange nah am Körper aufwärts, niemals in einem Bogen nach vorne.
+  - Achte oben darauf, dass die Ellbogen höher als die Handgelenke zeigen.
+common_mistakes:
+  - Die Arme zu früh anzuwinkeln und den Hüftimpuls zu verschenken.
+  - Bei höheren Wiederholungszahlen den unteren Rücken einzurunden.
+  - |-
+    Die Knie im breiten Sumo-Stand beim Wegdrücken vom Boden nach innen kollabieren zu lassen.
+search_terms:
+  - SDHP
+  - Sumo Deadlift High Pull
+  - Sumo-Kreuzheben High Pull
+  - Langhantel High Pull
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

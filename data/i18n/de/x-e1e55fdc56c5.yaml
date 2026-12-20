@@ -1,0 +1,56 @@
+exercise_id: x-e1e55fdc56c5
+language: de
+status: ai_authored
+translated_from: en
+name: Hüftabduktion am Kabelzug
+description: |-
+  Einseitige Übung im Stand mit Fußschlaufe am tiefen Kabelzug zur gezielten Kräftigung des mittleren Gesäßmuskels und der Hüftabduktoren.
+instructions:
+  - |-
+    Befestige eine Fußschlaufe am tiefen Kabelzug und lege sie um das äußere Fußgelenk, während du seitlich zum Turm stehst.
+  - |-
+    Halte dich mit der inneren Hand leicht am Rahmen fest und stehe aufrecht mit minimal gebeugtem Standbein.
+  - |-
+    Führe das befestigte Bein gestreckt seitlich nach außen weg, die Fußspitze zeigt dabei gerade nach vorn.
+  - |-
+    Halte außen kurz inne und führe das Bein langsam und kontrolliert vor dem Standbein zurück; wechsle die Seite nach dem Satz.
+cues:
+  - Halte den Oberkörper kerzengerade und vermeide seitliches Wegkippen.
+  - |-
+    Führe die Bewegung leicht über die äußere Ferse an für maximale Spannung im mittleren Gesäßmuskel.
+common_mistakes:
+  - Starkes Zur-Seite-Lehnen des Rumpfs, um das Bein höher zu bekommen.
+  - Auswärtsdrehen der Fußspitze, wodurch der Hüftbeuger zu viel Arbeit übernimmt.
+search_terms:
+  - Abduktoren Kabelzug
+  - Seitliches Beinheben Kabelzug
+  - Gluteus Medius Kabel
+  - Hüftabduktion Fußschlaufe
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

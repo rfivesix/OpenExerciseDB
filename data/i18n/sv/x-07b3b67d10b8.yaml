@@ -1,0 +1,59 @@
+exercise_id: x-07b3b67d10b8
+language: sv
+status: ai_authored
+translated_from: en
+name: Enarms cable crossover
+description: |-
+  En ensidig kabelfly med enhandshandtag som för armen över kroppens mittlinje. Att träna en sida i taget ger fullare bröstförkortning och ställer samtidigt krav på rotationsmotstånd i bålen.
+instructions:
+  - |-
+    Ställ en kabeltrissa ungefär i axelhöjd (eller högre/lägre för att betona olika delar av bröstet) och fäst ett enhandshandtag.
+  - |-
+    Stå med sidan mot eller lätt vänd från tornet i gångstående position, greppa handtaget med närmaste hand och för armen något bakom kroppen för att skapa spänning.
+  - |-
+    Spänn bålen och behåll en mjuk, låst böjning i armbågen medan du sveper armen i en vid båge framåt och förbi kroppens mittlinje.
+  - |-
+    Pausa kort i toppläget när handen korsar framför motsatt brösthalva och spänn bröstmuskeln hårt.
+  - |-
+    Bromsa tillbaka längs samma båge tills du känner en behaglig sträckning i bröstet och upprepa innan du byter sida.
+cues:
+  - För armbågen över bröstbenet i stället för att bara dra med handen.
+  - Håll överkroppen rak framåt och motstå att vrida dig mot kabeln.
+  - Behåll samma lätta böjning i armbågen genom hela repetitionen.
+common_mistakes:
+  - Att förvandla flyen till en press genom att böja och sträcka armbågen.
+  - Att rotera bröstkorgen och axlarna för att få över tyngre vikt över mittlinjen.
+  - Att låta den arbetande axeln åka upp eller falla framåt i sträckläget.
+search_terms:
+  - enarms kabelfly
+  - single-arm cable fly
+  - unilateral crossover bröst
+  - stående enarms pec fly
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,60 @@
+exercise_id: x-6e70c95014e2
+language: en
+status: ai_authored
+name: Barbell Sumo Deadlift High Pull
+description: |-
+  A dynamic full-body conditioning lift linking a wide-stance sumo deadlift directly into an explosive shrug and high pull. Power generated from the hips and legs carries the barbell vertically close to the torso until elbows drive high above the wrists near collarbone height.
+instructions:
+  - |-
+    Set up in a wide sumo stance with toes angled out around 30 to 45 degrees and the barbell centered over mid-foot. Hinge down with knees tracking over toes and grip the bar narrow (about thumb-distance apart inside the knees).
+  - |-
+    Flatten your back, lift your chest, brace your core, and lock your arms straight with shoulders stacked over the bar.
+  - |-
+    Push forcefully through the floor with your legs while keeping the bar gliding tightly up your shins.
+  - |-
+    As the bar passes the knees and your hips approach full extension, pop the hips open violently, shrug hard, and only then pull your elbows high and wide toward collarbone/chin height.
+  - |-
+    Pause instantaneously at the top with elbows higher than hands and bar close to the chest, then drop your elbows first to guide the bar straight back down to the thighs and hinge cleanly to the floor.
+cues:
+  - |-
+    Hips and legs finish the job first; the arms only follow through once the body is tall.
+  - Keep the barbell grazing your torso upward—never swing it out in front.
+  - Keep elbows pointed higher than your wrists at the top finish.
+common_mistakes:
+  - |-
+    Bending the arms too early before the hips open, turning the pull into a weak upright row.
+  - Rounding the lower back during setup or returning from high-rep sets.
+  - Allowing knees to collapse inward when driving off the floor in the wide stance.
+search_terms:
+  - SDHP
+  - Sumo Deadlift High Pull
+  - Barbell High Pull Sumo
+  - Sumo High Pull
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

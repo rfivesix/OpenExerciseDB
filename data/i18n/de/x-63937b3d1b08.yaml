@@ -1,0 +1,55 @@
+exercise_id: x-63937b3d1b08
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Spider-Curl
+description: |-
+  Brustgestützter Langhantelcurl in Bauchlage auf der Schrägbank, der Schwung komplett ausschaltet und besonders den kurzen Bizepskopf fordert.
+instructions:
+  - |-
+    Stelle eine Schrägbank auf etwa 45 Grad ein und lege dich mit der Brust auf das Polster, sodass die Schultern leicht über die obere Kante ragen.
+  - |-
+    Halte eine gerade Langhantel schulterbreit im Untergriff und lass die Arme senkrecht nach unten hängen.
+  - |-
+    Beuge die Arme und führe die Stange nach oben Richtung Kinn, während die Oberarme möglichst senkrecht bleiben.
+  - |-
+    Halte die Spannung oben kurz und senke die Hantel langsam bis in die volle Streckung ab.
+cues:
+  - Drücke das Brustbein über den gesamten Satz fest gegen die Bank.
+  - Führe die Bewegung ruhig aus, ohne die Ellbogen nach hinten wegzuziehen.
+common_mistakes:
+  - Abheben der Brust vom Polster, um Schwung zu holen.
+  - Verkürzen der unteren Bewegungshälfte vor der vollen Streckung.
+search_terms:
+  - Spider Curl Langhantel
+  - brustgestützter Curl
+  - Bizepscurl Bauchlage
+  - Schrägbank Spider Curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

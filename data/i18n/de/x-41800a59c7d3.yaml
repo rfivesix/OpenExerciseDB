@@ -1,0 +1,56 @@
+exercise_id: x-41800a59c7d3
+language: de
+status: ai_authored
+translated_from: en
+name: Knieheben am Dip-Barren
+description: |-
+  Geführte Bauchübung am Dip-Barren oder Captain’s Chair, die geraden Bauchmuskel und Hüftbeuger ohne Griffkraftlimitierung kräftigt.
+instructions:
+  - |-
+    Stütze dich auf dem Dip-Barren oder Captain’s Chair mit den Unterarmen auf den Polstern (bzw. mit gestreckten Armen an den Griffen) ab und lass die Beine frei hängen.
+  - |-
+    Drücke die Schultern aktiv nach unten weg von den Ohren und stabilisiere den Rücken am Rückenpolster, falls vorhanden.
+  - |-
+    Ziehe die angewinkelten Knie kontrolliert zur Brust und rolle das Becken am oberen Punkt leicht nach oben ein.
+  - |-
+    Senke die Beine langsam in die Ausgangslage zurück und vermeide jedes Pendeln des Körpers.
+cues:
+  - |-
+    Rolle das Steißbein oben aktiv nach vorn ein, damit wirklich die Bauchmuskulatur verkürzt.
+  - Halte die Schultern tief und stabil, statt zwischen ihnen einzusinken.
+common_mistakes:
+  - Schwungholen und Pendeln der Beine zwischen den Wiederholungen.
+  - Nur bis zur Hüfthöhe anheben, ohne das Becken mit einzurollen.
+search_terms:
+  - Knieheben Captain's Chair
+  - Dip-Station Knee Raise
+  - Knieheben im Stütz
+  - vertikales Knieheben
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

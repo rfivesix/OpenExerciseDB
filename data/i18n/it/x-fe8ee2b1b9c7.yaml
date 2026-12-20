@@ -1,0 +1,66 @@
+exercise_id: x-fe8ee2b1b9c7
+language: it
+status: ai_authored
+translated_from: en
+name: Reverse Hyperextension alla Macchina
+description: |-
+  Un esercizio prono per la catena posteriore alla macchina che stabilizza il busto su un supporto mentre spinge entrambe le gambe indietro e verso l'alto contro un braccio a pendolo zavorrato.
+instructions:
+  - |-
+    Carica il braccio a pendolo con un peso moderato, fissa le caviglie nella cinghia o dietro il rullo e sdraiati prono con la piega delle anche proprio al bordo del cuscino.
+  - |-
+    Afferra saldamente le maniglie anteriori per ancorare il busto e mantieni la colonna neutra con lo sguardo rivolto in basso.
+  - |-
+    Parti con il pendolo appeso verticalmente sotto il bacino e inspira profondamente per compattare il core.
+  - |-
+    Contrai glutei e femorali per spingere entrambe le gambe indietro e verso l'alto finché non si allineano parallele al busto.
+  - |-
+    Fai una breve pausa alla massima estensione d'anca senza iperestendere la zona lombare, poi accompagna il ritorno del pendolo con controllo.
+cues:
+  - |-
+    Controlla l'oscillazione in basso anziché sfruttare lo slancio per rilanciare il peso verso l'alto.
+  - Mantieni il busto completamente ancorato al supporto tenendo salde le maniglie.
+  - Ferma la salita quando le gambe sono in linea con anche e spalle.
+  - |-
+    Mantieni una leggera flessione delle ginocchia se necessario per mantenere la tensione sui glutei.
+common_mistakes:
+  - |-
+    Oscillare le gambe molto avanti sotto il cuscino creando uno slancio incontrollato.
+  - Inarcare aggressivamente la colonna lombare oltre l'orizzontale in cima.
+  - |-
+    Appoggiare le anche troppo avanti sul supporto, ostacolando una flesso-estensione pulita.
+  - Eseguire ripetizioni frettolose senza controllare la fase eccentrica.
+search_terms:
+  - reverse hyper
+  - reverse hyperextension
+  - iperestensioni inverse macchina
+  - machine reverse hyper
+  - estensione anca prona macchina
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

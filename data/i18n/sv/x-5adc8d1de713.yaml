@@ -1,0 +1,67 @@
+exercise_id: x-5adc8d1de713
+language: sv
+status: ai_authored
+translated_from: en
+name: Enbens hip thrust med kroppsvikt
+description: |-
+  En unilateral höftlyftsövning med bänkstöd utförd på ett ben för att bygga styrka i sätet, jämna ut sidoskillnader och träna bäckenkontroll.
+instructions:
+  - |-
+    Sätt dig på golvet framför en stabil bänk och vila de nedre skulderbladen stadigt mot bänkens vadderade kant.
+  - |-
+    Placera ena foten plant så att smalbenet står ungefär lodrätt i toppläget, och dra det andra knät bekvämt mot bröstet eller håll foten svävande över golvet.
+  - |-
+    Håll hakan lätt indragen och revbenen neddragna medan du trycker rakt genom det arbetande benets häl och mellanfot.
+  - |-
+    Lyft höften tills överkropp och arbetande lår ligger parallellt med golvet, pausa med en stark sätesanspänning utan att tippa bäckenet.
+  - |-
+    Sänk höften mjukt och kontrollerat tills strax innan du nuddar golvet, gör klart alla repetitioner på ena sidan och byt sedan ben.
+cues:
+  - |-
+    Håll båda höftbenen i jämnhöjd i toppläget i stället för att låta den obelastade sidan sjunka.
+  - |-
+    Rulla mjukt över bänkkanten med blicken snett framåt i stället för rakt upp i taket.
+  - |-
+    Justera den arbetande foten något framåt vid tryck i knät, eller närmare om baksida lår krampar.
+  - |-
+    Rulla in svanskotan lätt i toppläget för maximal säteskontakt utan att svanka i ländryggen.
+common_mistakes:
+  - Att låta bäckenet vridas eller sjunka ner mot det fria benet under uppgången.
+  - |-
+    Att översträcka ländryggen i toppläget i stället för att avsluta med ren höftsträckning.
+  - Att trycka från tårna och låta hälen lyfta från golvet.
+  - Att släppa ner höften för snabbt mellan repetitionerna.
+search_terms:
+  - enbens hip thrust
+  - enbenigt höftlyft
+  - single leg hip thrust
+  - unilateral hip thrust
+  - enbens säteslyft bänk
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

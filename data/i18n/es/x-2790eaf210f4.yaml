@@ -1,0 +1,66 @@
+exercise_id: x-2790eaf210f4
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla Zercher con barra
+description: |-
+  Una sentadilla bilateral de carga frontal sosteniendo la barra en el pliegue de los codos. El peso anterior obliga a mantener el torso erguido y desafía intensamente cuádriceps, glúteos, espalda alta y zona media.
+instructions:
+  - |-
+    Coloca la barra en la jaula a la altura de la cintura o pecho bajo y sitúate justo debajo para apoyarla en el pliegue de ambos codos.
+  - |-
+    Entrelaza las manos o cierra fuerte los puños frente al pecho, pega la barra firmemente al torso y ponte de pie para desengancharla.
+  - |-
+    Retrocede a una postura al ancho de los hombros o algo más ancha con las puntas ligeramente hacia fuera.
+  - |-
+    Activa fuerte el abdomen y baja profundamente entre las rodillas manteniendo el pecho erguido y los codos pegados al cuerpo.
+  - |-
+    Empuja con firmeza con toda la planta del pie para incorporarte, conservando rígida la espalda alta hasta extender caderas y rodillas.
+cues:
+  - Pega la barra firme contra el torso para que nunca se adelante.
+  - Eleva ligeramente los codos para mantenerte erguido al salir de abajo.
+  - Conserva la espalda alta bloqueada y el pecho proyectado durante toda la serie.
+  - |-
+    Usa coderas o una almohadilla si resulta incómodo el apoyo en el pliegue del codo.
+common_mistakes:
+  - Dejar caer los brazos hacia delante, redondeando demasiado la espalda alta.
+  - |-
+    Acortar la profundidad porque los codos chocan con la parte superior de los muslos.
+  - Colapsar las rodillas hacia dentro al subir.
+  - |-
+    Sujetar las manos sueltas en lugar de apretar activamente la barra cerca del cuerpo.
+search_terms:
+  - sentadilla Zercher
+  - sentadilla Zercher con barra
+  - sentadilla en pliegue de codos
+  - sentadilla frontal en codos
+  - sentadilla barra delante
+  - Zercher
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

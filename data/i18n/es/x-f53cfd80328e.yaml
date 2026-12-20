@@ -1,0 +1,64 @@
+exercise_id: x-f53cfd80328e
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla con banda elástica
+description: |-
+  Una sentadilla bilateral pisando una banda elástica cerrada colocada sobre los hombros o sujeta a esa altura. La tensión elástica aumenta progresivamente al subir, siendo una variante amigable para las articulaciones, ideal para viajar o como accesorio.
+instructions:
+  - |-
+    Pisa con firmeza una banda elástica cerrada con los pies al ancho de los hombros y las puntas ligeramente hacia fuera.
+  - |-
+    Lleva con cuidado la parte superior de la banda detrás de los hombros o sostenla con seguridad al frente a la altura de los hombros.
+  - |-
+    Activa el abdomen, mantén el pecho erguido y baja suavemente hasta que los muslos queden paralelos o ligeramente por debajo.
+  - |-
+    Controla el tirón de la banda al descender en lugar de dejar que te arrastre hacia abajo.
+  - |-
+    Empuja con fuerza con toda la planta de ambos pies contra la tensión creciente y aprieta los glúteos arriba.
+cues:
+  - Resiste la banda con fluidez tanto al bajar como al subir.
+  - |-
+    Conserva el pecho alto: no permitas que la banda doble la espalda alta hacia delante.
+  - Empuja las rodillas hacia fuera alineadas con las puntas.
+  - Usa una banda más gruesa o separa más los pies para incrementar la tensión.
+common_mistakes:
+  - Apresurar la bajada y dejar que la banda te empuje de golpe al fondo.
+  - Redondear los hombros o la zona lumbar bajo la tracción hacia abajo.
+  - Pisar de forma desigual la banda provocando tensión asimétrica.
+  - Acortar la profundidad en vez de bajar controlado hasta la paralela.
+search_terms:
+  - sentadilla con banda
+  - sentadilla con goma elástica
+  - sentadilla banda cerrada
+  - sentadilla resistencia elástica
+  - sentadilla en casa banda
+  - sentadilla con elástico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

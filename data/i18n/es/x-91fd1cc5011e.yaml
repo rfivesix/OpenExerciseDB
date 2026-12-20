@@ -1,0 +1,63 @@
+exercise_id: x-91fd1cc5011e
+language: es
+status: ai_authored
+translated_from: en
+name: Sesión de aeróbic
+description: |-
+  Ejercicio cardiovascular rítmico y continuo de impacto bajo a moderado que combina patrones de pasos, coreografía de brazos y coordinación de cuerpo completo para elevar el pulso y la resistencia.
+instructions:
+  - |-
+    Despeja un espacio abierto en el suelo a tu alrededor y utiliza zapatillas deportivas con buen soporte para desplazamientos laterales.
+  - |-
+    Calienta entre 3 y 5 minutos con marcha suave, giros de hombros y pasos fáciles de lado a lado.
+  - |-
+    Muévete de manera continua encadenando pasos rítmicos, elevaciones de rodillas, desplazamientos laterales y movimientos coordinados de brazos a un ritmo constante y sostenible.
+  - |-
+    Aterriza con suavidad desde el mediopié hasta el talón con las rodillas relajadas para absorber el impacto.
+  - |-
+    Vuelve a la calma en los últimos minutos con pasos más lentos, respiración profunda controlada y movilidad suave.
+cues:
+  - |-
+    Mantente ligero sobre los pies y deja que las rodillas sigan la línea de las puntas.
+  - |-
+    Reduce la altura del movimiento o elimina los saltos cuando quieras menos impacto.
+  - Mantén una respiración constante en sintonía con el ritmo de la sesión.
+common_mistakes:
+  - Aterrizar fuerte con las piernas rígidas y bloqueadas en los pasos o saltos.
+  - Olvidar mover los brazos activamente o acumular tensión en el cuello.
+  - Arrancar a un ritmo insostenible en vez de subir la intensidad poco a poco.
+search_terms:
+  - aeróbic
+  - clase de aeróbic
+  - cardio aeróbico
+  - fitness grupal cardio
+  - step aeróbic
+  - cardio de bajo impacto
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

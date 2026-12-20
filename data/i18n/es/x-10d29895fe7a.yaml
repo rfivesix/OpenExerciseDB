@@ -1,0 +1,64 @@
+exercise_id: x-10d29895fe7a
+language: es
+status: ai_authored
+translated_from: en
+name: Cargada con pesa rusa (kettlebell clean)
+description: |-
+  Levantamiento balístico de bisagra de cadera que lleva una pesa rusa desde el balanceo entre las piernas hasta la posición frontal de rack contra el torso y el antebrazo. Desarrolla potencia explosiva de cadena posterior, resistencia de agarre y estabilidad en rack sin press aéreo.
+instructions:
+  - |-
+    Colócate algo más ancho que los hombros con la pesa rusa en el suelo a un pie por delante. Haz bisagra de cadera con espalda plana y agarra el asa con una mano, con el pulgar ligeramente hacia dentro.
+  - |-
+    Lanza la pesa atrás bien alta entre los muslos cargando isquiotibiales y glúteos.
+  - |-
+    Extiende con explosividad caderas y rodillas manteniendo el brazo pegado a las costillas para guiar la pesa por una trayectoria vertical cerrada.
+  - |-
+    Cuando la pesa flote a la altura del pecho, introduce con suavidad la mano a través del asa para que rodee el antebrazo y descanse sin golpe en el hueco del hombro y el bíceps con muñeca recta.
+  - |-
+    Estabiliza un momento en rack con core firme y hombro encajado, inclina un poco la pesa al frente fuera del antebrazo y guíala al siguiente balanceo.
+cues:
+  - |-
+    Sube la pesa pegada al torso como una cremallera en vez de lanzarla en arco amplio.
+  - |-
+    Piensa en deslizar la mano alrededor del asa para que aterrice en silencio sobre el antebrazo.
+  - |-
+    Ponte totalmente erguido con rodillas bloqueadas y glúteos apretados al llegar al rack.
+common_mistakes:
+  - |-
+    Dejar que la pesa se aleje hacia delante y golpee con fuerza el dorso del antebrazo o la muñeca.
+  - Tirar sobre todo con el bíceps y el hombro en vez de impulsar con la cadera.
+  - |-
+    Inclinar el torso hacia atrás en rack en lugar de apilar costillas sobre caderas.
+search_terms:
+  - kettlebell clean
+  - cargada con pesa rusa
+  - cargada unilateral kettlebell
+  - clean a una mano pesa rusa
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

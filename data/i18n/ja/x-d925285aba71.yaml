@@ -1,0 +1,53 @@
+exercise_id: x-d925285aba71
+language: ja
+status: ai_authored
+translated_from: en
+name: ケトルベル・アラウンド・ザ・ワールド
+description: 腰と体幹の周囲でケトルベルを滑らかに周回させる立位のウォームアップ・体幹安定ドリルで、肩・握力・回旋抵抗コアを活性化します。
+instructions:
+  - 肩幅程度で膝を柔らかく保ち、体幹と大臀筋を締めて、股関節の前でケトルベルのハンドルを持って直立します。
+  - 腕をリラックスさせ体の近くに保ちながら、腰の周りへ片側へ滑らかにケトルベルを回し始めます。
+  - 腰の後ろ側でハンドルを反対側の手へクリーンに受け渡します。
+  - もう一方の腰の周りを回して正面へ戻し、再び滑らかに持ち替えて1周を完了します。
+  - 一方向で規定回数を終えたら、逆回転へ切り替えます。
+cues:
+  - 傾きや揺れに抗い、体幹を高く静かに保ち続けます。
+  - 勢いが滑らかで予測しやすくなるよう、体の近くで受け渡しを行います。
+  - 後ろ側での持ち替えがスムーズにできるまで、軽いケトルベルを使いましょう。
+common_mistakes:
+  - 回旋に抵抗せず、お尻を円を描くように振ってしまうこと。
+  - 重すぎるベルを選んで後ろ側での受け渡しを落としたり乱したりすること。
+  - 腕をリラックスさせて垂らさず、肩をすくめて緊張させてしまうこと。
+search_terms:
+  - ケトルベルアラウンドザワールド
+  - KBスリングショット
+  - ケトルベルスリングショット
+  - 体周りケトルベルパス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

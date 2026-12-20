@@ -1,0 +1,63 @@
+exercise_id: x-413e1048cbaa
+language: nl
+status: ai_authored
+translated_from: en
+name: Indoor Cycling (Spinning)
+description: |-
+  Tijdgebonden cardiotraining op een indoor fiets met verzwaard vliegwiel, waarin wisselende weerstandsniveaus, zittende cadansen, versnellingen en staande klimmen worden gecombineerd.
+instructions:
+  - |-
+    Stel het zadel ongeveer op heupkamhoogte in zodat je knie onderaan de slag licht gebogen blijft, en zet stuurhoogte en afstand comfortabel.
+  - |-
+    Klik in of maak de teenriempjes goed vast, draai voor de veiligheid al een lichte weerstand aan en warm 5 minuten rustig op.
+  - |-
+    Werk je geplande training af met gelijkmatig tempo, snellere zittende blokken of zwaardere klimmen uit het zadel.
+  - |-
+    Zet bij staand klimmen voldoende weerstand op het vliegwiel, kantel licht boven de pedalen en houd je handen ontspannen aan het stuur.
+  - |-
+    Bouw de weerstand geleidelijk af en trap nog enkele minuten rustig uit om je hartslag te laten dalen voordat je het vliegwiel stopt.
+cues:
+  - |-
+    Houd je schouders ontspannen en je ellebogen licht gebogen in plaats van op je stuur te steunen.
+  - Trap vloeiend rond, zowel bij het omlaag duwen als bij het omhoog trekken.
+  - Voeg altijd genoeg weerstand toe voordat je uit het zadel komt.
+common_mistakes:
+  - |-
+    Met nauwelijks weerstand op een ongecontroleerd hoog tempo trappen waardoor je stuitert in het zadel.
+  - Te veel lichaamsgewicht op polsen en opgetrokken schouders laten rusten.
+  - Het zadel te hoog of te laag afstellen, wat knie- of heupklachten geeft.
+search_terms:
+  - spinning
+  - spinles
+  - spinningfiets
+  - indoor cycling
+  - vliegwielfiets
+  - fietstraining binnen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

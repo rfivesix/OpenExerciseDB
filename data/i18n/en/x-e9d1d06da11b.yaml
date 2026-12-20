@@ -1,0 +1,58 @@
+exercise_id: x-e9d1d06da11b
+language: en
+status: ai_authored
+name: Single-Leg Press Machine
+description: |-
+  A unilateral leg press performed on a horizontal or 45-degree leg press machine to address left-to-right strength imbalances and load the quads and glutes with back support.
+instructions:
+  - |-
+    Set up on a horizontal or 45-degree leg press machine with your working foot centered slightly inward toward the midline of the footplate.
+  - |-
+    Keep the non-working foot comfortably parked off to the side on the floor or resting lightly on the frame without assisting.
+  - |-
+    Keep your lower back, glutes, and pelvis firmly anchored against the backrest and hold the side handles.
+  - |-
+    Release the safety (if using a 45-degree sled) and lower smoothly until your working knee reaches deep, comfortable flexion without your hip peeling off the pad.
+  - |-
+    Press evenly through your entire working foot back toward extension, stopping just shy of knee lockout. Finish all reps on one leg before switching.
+cues:
+  - Keep your working knee aligned directly over your second and third toes.
+  - Stop lowering just before your tailbone tucks or lifts off the seat.
+  - Start with your weaker leg and match those exact reps on the stronger side.
+common_mistakes:
+  - Letting the working knee collapse inward during the drive.
+  - Allowing the pelvis to twist or peel upward off the pad at depth.
+  - Pushing off the non-working leg or locking out the working knee harshly.
+search_terms:
+  - single-leg press machine
+  - one-leg leg press
+  - unilateral leg press
+  - single leg 45-degree press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,81 @@
+id: x-10d29895fe7a
+slug: kettlebell-clean
+status: active
+modality: strength
+mechanic: compound
+movement_pattern: hinge
+laterality: unilateral
+difficulty: intermediate
+usage_tags:
+  - main_lift
+  - conditioning
+tracking_type: weight_reps
+load_mode: external
+supports_added_weight: false
+primary_equipment: kettlebell
+setup: []
+muscles:
+  - {id: gluteus_maximus, role: primary}
+  - {id: hamstring_complex, role: primary}
+  - {id: erector_spinae, role: secondary}
+  - {id: traps_upper, role: secondary}
+  - {id: deltoid, role: secondary}
+  - {id: biceps_brachii, role: secondary}
+  - {id: wrist_flexors, role: secondary}
+  - {id: rectus_abdominis, role: secondary}
+provenance:
+  id:
+    source: derived
+    at: '2026-12-20'
+  slug:
+    source: derived
+    at: '2026-12-20'
+  modality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  mechanic:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  movement_pattern:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  laterality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  difficulty:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  usage_tags:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  tracking_type:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  load_mode:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  supports_added_weight:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  primary_equipment:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  setup:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  muscles:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream: null

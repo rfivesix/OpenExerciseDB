@@ -1,0 +1,66 @@
+exercise_id: x-f3f98b27a6f2
+language: es
+status: ai_authored
+translated_from: en
+name: Escalada
+description: |-
+  Escalada en interior o al aire libre —incluyendo búlder, cuerda superior y escalada de primero— que desarrolla resistencia de agarre en antebrazos, fuerza de tracción en espalda alta, tensión del core y resolución de movimientos.
+instructions:
+  - |-
+    Calienta bien con movilidad de hombros, suspensiones suaves o travesías fáciles, y progresa gradualmente en dificultad antes de intentar vías duras.
+  - |-
+    Realiza las comprobaciones de seguridad adecuadas: arnés, nudo, sistema de aseguramiento o colocación de colchonetas según la modalidad.
+  - |-
+    Mantén las caderas cerca de la pared e inicia el avance empujando sobre todo con un trabajo de pies preciso mientras conservas los brazos lo más estirados posible.
+  - |-
+    Muévete con control entre presas manteniendo tensión en el core y aprovecha posiciones de reposo para sacudir los antebrazos y respirar con calma.
+  - |-
+    Termina con estiramientos suaves o movilidad para antebrazos, hombros y flexores de cadera.
+cues:
+  - |-
+    Confía en tus pies y empuja con las piernas en vez de tirar en exceso con los brazos flexionados.
+  - |-
+    Mantén los brazos rectos entre movimientos para ahorrar fuerza en el agarre y los bíceps.
+  - Exhala con calma en los pasos difíciles en lugar de aguantar la respiración.
+common_mistakes:
+  - |-
+    Saltarse las vías de calentamiento y exigir demasiado a los tendones de los dedos en regletas pequeñas.
+  - |-
+    Apretar cada presa con máxima fuerza provocando congestión temprana en los antebrazos.
+  - |-
+    Dejar que las caderas se alejen de la pared multiplicando la carga sobre los brazos.
+search_terms:
+  - escalada
+  - búlder
+  - escalada en rocódromo
+  - escalada en cuerda
+  - escalada de primero
+  - escalada en pared
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

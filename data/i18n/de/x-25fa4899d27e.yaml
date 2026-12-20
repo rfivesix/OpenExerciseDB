@@ -1,0 +1,65 @@
+exercise_id: x-25fa4899d27e
+language: de
+status: ai_authored
+translated_from: en
+name: Yoga-Einheit
+description: |-
+  Eine zeitbasierte Yoga-Praxis, die bewusste Atmung, Gelenkmobilität, statische Halteübungen und ganzkörperliches Dehnen miteinander verbindet.
+instructions:
+  - |-
+    Rolle eine Matte an einem ruhigen Ort aus, an dem du Arme und Beine in alle Richtungen frei bewegen kannst.
+  - |-
+    Starte den Timer und beginne mit ruhiger Nasenatmung sowie sanften Mobilisationsübungen für die Wirbelsäule.
+  - |-
+    Wechsle fließend durch deine gewählte Abfolge von Positionen und kopple jeden Übergang an einen ruhigen Atemzug.
+  - |-
+    Halte Stand-, Balance- und Bodenpositionen mit stabiler Körperspannung und nimm die Tiefe zurück, falls ein Gelenk zwickt.
+  - |-
+    Beende die Einheit mit entspannten Dehnpositionen und einigen ruhigen Atemzügen, bevor du den Timer stoppst.
+cues:
+  - Lass eine gleichmäßige, tiefe Atmung das Tempo vorgeben.
+  - |-
+    Verteile dein Gewicht bewusst über Hände und Füße, um Handgelenke und Sprunggelenke zu entlasten.
+  - Lass Knie und Ellbogen bei tiefen Dehnungen leicht entriegelt.
+  - Suche ein angenehmes Dehnungsgefühl statt stechendem Schmerz.
+common_mistakes:
+  - Anhalten des Atems während anstrengender Balance- oder Haltepositionen.
+  - |-
+    Erzwingen tiefer Positionen durch einrundenden unteren Rücken oder hochgezogene Schultern.
+  - Überspringen des Aufwärmens vor intensiven Beugen oder Umkehrhaltungen.
+  - Hektisches Beenden ohne kurze Ruhe- und Atemphase zum Abschluss.
+search_terms:
+  - Yoga
+  - Yoga Flow
+  - Vinyasa
+  - Hatha Yoga
+  - Yoga Training
+  - Mobility Flow
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

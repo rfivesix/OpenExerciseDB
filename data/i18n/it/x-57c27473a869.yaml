@@ -1,0 +1,61 @@
+exercise_id: x-57c27473a869
+language: it
+status: ai_authored
+translated_from: en
+name: Calf raise in piedi su una gamba con manubrio
+description: |-
+  Sollevamento polpacci unilaterale in piedi tenendo un manubrio sul lato che lavora e appoggiandosi eventualmente con la mano libera, ideale per correggere asimmetrie di forza tra i due polpacci.
+instructions:
+  - |-
+    Impugna un manubrio nella mano dello stesso lato della gamba che lavora, appoggiando facoltativamente la mano libera leggermente a una parete, un rack o una panca per equilibrio.
+  - |-
+    Stai dritto sul piede che lavora a terra oppure con l'avampiede sul bordo di uno step stabile, portando l'altro piede dietro la caviglia.
+  - |-
+    Abbassa lentamente il tallone fino a raggiungere un allungamento completo sul polpaccio senza lasciar cedere il ginocchio.
+  - |-
+    Spingi fluidamente tramite avampiede e alluce sollevando il tallone il più possibile e fermandoti brevemente in contrazione.
+  - |-
+    Scendi con controllo fino al massimo allungamento, completa tutte le ripetizioni su una gamba e ripeti sull'altra.
+cues:
+  - 'Usa la mano libera solo per un leggero equilibrio: evita di tirarti su.'
+  - Mantieni il ginocchio che lavora quasi disteso con una leggera tenuta stabile.
+  - Fai una breve pausa sia in alto che in basso a ogni ripetizione.
+common_mistakes:
+  - |-
+    Affrettare le ripetizioni rimbalzando sulla caviglia invece di fare pause controllate.
+  - |-
+    Spostare il peso sul bordo esterno del piede invece di spingere in modo uniforme sull'alluce.
+  - Lasciare che le anche si ruotino o scendano durante la salita.
+search_terms:
+  - calf una gamba manubrio
+  - polpaccio singolo in piedi
+  - single-leg dumbbell calf raise
+  - calf raise unilaterale manubrio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-192262dfff01
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla con pausa y barra
+description: |-
+  Una sentadilla trasera bilateral con barra realizada con una pausa estricta e inmóvil en la parte baja antes de subir. Al eliminar el reflejo de estiramiento desarrolla fuerza de arranque, estabilidad postural e hipertrofia del tren inferior.
+instructions:
+  - |-
+    Coloca la barra a la altura del pecho alto en la jaula, desengánchala firme sobre la espalda alta y retrocede a tu postura habitual.
+  - |-
+    Inspira profundo hacia el abdomen, activa con firmeza el torso y desciende bajo control flexionando caderas y rodillas a la vez.
+  - |-
+    Alcanza la profundidad completa con los muslos paralelos o por debajo y quédate completamente quieto de 1 a 3 segundos sin relajar tensión ni descansar gemelos contra isquiotibiales.
+  - |-
+    Empuja explosivamente hacia arriba con la parte media del pie manteniendo el pecho erguido y las rodillas alineadas con las puntas.
+  - |-
+    Exhala cerca de arriba, vuelve a activar el tronco y repite las repeticiones indicadas.
+cues:
+  - 'Domina la parte baja: quédate tenso e inmóvil durante el conteo.'
+  - Separa el suelo con los pies al empujar desde la pausa.
+  - Conserva la trayectoria de la barra en línea recta sobre el mediopié.
+  - Evita hundirte o rebotar en la transición.
+common_mistakes:
+  - |-
+    Acortar la pausa o seguir bajando despacio en lugar de mantenerse completamente inmóvil.
+  - Perder tensión abdominal abajo permitiendo que se redondee la zona lumbar.
+  - Desplazar el peso hacia las puntas o subir las caderas antes que el pecho.
+  - Usar demasiado peso impidiendo mantener profundidad y firmeza limpias.
+search_terms:
+  - sentadilla con pausa
+  - sentadilla trasera con pausa
+  - sentadilla pausada con barra
+  - sentadilla con parada abajo
+  - isométrica abajo sentadilla
+  - sentadilla fuerza salida
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,58 @@
+exercise_id: x-7bbd2da4d658
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Preacher Curl
+description: |-
+  Een strikte zittende barbell curl op een preacher bench-kussen die schouderzwaai voorkomt en de korte kop van de biceps en de brachialis isoleert.
+instructions:
+  - |-
+    Stel het zitje van de preacher bench zo af dat je oksels stevig over de bovenrand van het schuine kussen rusten en je borst ondersteund wordt.
+  - |-
+    Pak een rechte barbell met een onderhandse greep op schouderbreedte en leg de achterkant van beide bovenarmen plat op het kussen.
+  - |-
+    Curl de stang vloeiend omhoog richting schouderhoogte terwijl je ellebogen op het kussen gedrukt blijven.
+  - |-
+    Laat de stang langzaam en gecontroleerd zakken tot je armen bijna gestrekt zijn, maar stop net voor een harde lockout.
+cues:
+  - |-
+    Houd beide oksels stevig tegen de bovenrand van het kussen zodat je romp stil blijft.
+  - |-
+    Beheers het onderste rekgedeelte goed om je ellebogen en bicepspezen te beschermen.
+common_mistakes:
+  - |-
+    Met je bovenlichaam achterover van het kussen trekken om zwaarder gewicht omhoog te krijgen.
+  - Onderaan bij elke herhaling snel in overstrekking laten vallen.
+search_terms:
+  - Scott bench barbell curl
+  - preacher curl rechte stang
+  - preacher bench curl
+  - barbell Scott curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

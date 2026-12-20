@@ -1,0 +1,53 @@
+exercise_id: x-2f8a99cf0b66
+language: ja
+status: ai_authored
+translated_from: en
+name: ウェイトプレート・ルーレイズ
+description: 両手にウェイトプレートを持ち、横から頭上まで一気に振り上げるフルレンジレイズです。連続した弧の中で三角筋・僧帽筋・肩甲骨の上方回旋を鍛えます。
+instructions:
+  - 腰幅で直立し、両手に軽いウェイトプレートを持ち、手のひらを内側に向けて外ももの横に構えます。
+  - 体幹を締め、肘をほぼ伸ばした状態（非常にわずかで快適な曲がり）を保ちます。
+  - わずかに前方（真横から約15〜20度前の肩甲骨面）を意識して、両腕を滑らかに横へ上げます。
+  - 肩の高さで止めずにそのまま上昇させ、頭上でプレート同士が触れそうになるまで親指を上へ自然に向けながら回旋させます。
+  - 同じ広い弧を描きながら、太ももの横までゆっくりプレートを下ろします。
+cues:
+  - 腕が水平を通過するにつれて、肩甲骨が自然に上へ滑るのを許します。
+  - 頭上までの長いレバーになるため、2.5kg程度の非常に軽いプレートから始めましょう。
+  - トップで腰を過伸展させず、肋骨を引き込んで保ちます。
+common_mistakes:
+  - 頭上までのフルレンジを使わず肩の高さで止めてしまうこと。
+  - 肩の高さより上でも無理に手のひらを下向きに保ち、肩の可動域を詰まらせること。
+  - 腰の反動や重すぎるプレートを使い、荒いシュラッグのようになってしまうこと。
+search_terms:
+  - ルーレイズ
+  - プレートルーレイズ
+  - フルレンジサイドレイズ
+  - オーバーヘッドプレートレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

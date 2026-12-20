@@ -1,0 +1,64 @@
+exercise_id: x-84383a6760aa
+language: fr
+status: ai_authored
+translated_from: en
+name: Randonnée
+description: |-
+  Une marche soutenue en extérieur sur sentiers, collines et terrains variés avec dénivelé, offrant un conditionnement aérobie à faible impact tout en sollicitant davantage fessiers, quadriceps et mollets qu'une marche à plat.
+instructions:
+  - |-
+    Choisissez des chaussures offrant une bonne accroche et emportez de l'eau, des vêtements adaptés à la météo et de quoi vous orienter.
+  - |-
+    Partez à un rythme confortable pendant les 10 premières minutes pour échauffer chevilles, genoux et hanches avant les montées.
+  - |-
+    En montée, raccourcissez la foulée, penchez-vous légèrement vers l'avant depuis les chevilles et poussez régulièrement avec les fessiers et tout le pied.
+  - |-
+    En descente, gardez une légère flexion des genoux, faites des pas plus courts et contrôlés, et posez les pieds attentivement sur les pierres ou racines.
+  - |-
+    Adaptez votre allure au dénivelé et au terrain en conservant une respiration rythmée tout au long de la sortie.
+cues:
+  - |-
+    Raccourcissez le pas dans les pentes raides pour garder un rythme stable et ménager les mollets.
+  - |-
+    Observez le placement de vos appuis plusieurs pas à l'avance sur terrain accidenté.
+  - Gardez les épaules relâchées même avec un sac à dos.
+common_mistakes:
+  - Faire de trop grandes enjambées en montée et se fatiguer prématurément.
+  - |-
+    Verrouiller les genoux dans les descentes raides, augmentant les contraintes articulaires et le risque de glissade.
+  - Partir trop vite et négliger l'hydratation sur les longues sorties.
+search_terms:
+  - rando
+  - trekking
+  - marche en montagne
+  - marche sentier
+  - randonnée pédestre
+  - sortie trail marche
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

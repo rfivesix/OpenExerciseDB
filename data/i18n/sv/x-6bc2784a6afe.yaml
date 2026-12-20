@@ -1,0 +1,56 @@
+exercise_id: x-6bc2784a6afe
+language: sv
+status: ai_authored
+translated_from: en
+name: Axelshrugs i maskin
+description: |-
+  En styrd axelhöjningsövning i en särskild shrugsmaskin för att belasta övre trapezius tungt med en fast och balanserad bana.
+instructions:
+  - |-
+    Justera sits- eller plattformshöjden i maskinen så att du kan greppa handtagen stadigt med raka armar.
+  - Stå rak eller sitt upprätt med lyft bröst, neutral nacke och spänd bål.
+  - |-
+    Håll armbågarna helt raka och dra axlarna rakt uppåt mot öronen (eller lätt uppåt och bakåt beroende på handtagens vinkel).
+  - Håll topplägets anspänning en full sekund utan att skjuta fram hakan.
+  - Sänk axlarna långsamt in i en kontrollerad stretch innan nästa repetition.
+cues:
+  - Låt armarna fungera enbart som raka krokar – böj inte armbågarna.
+  - Låt trapezius sträckas ut helt i botten innan du lyfter igen.
+  - Använd dragremmar om greppet ger upp före övre trapezius.
+common_mistakes:
+  - Att rulla axlarna i cirklar i stället för att höja dem rent längs draglinjen.
+  - Att skjuta fram huvudet eller trycka in hakan överdrivet i toppen.
+  - Att studsa och göra halva repetitioner med alldeles för tung vikt.
+search_terms:
+  - axelshrugs maskin
+  - shrugs maskin
+  - trapezius maskin
+  - plate-loaded shrugs
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

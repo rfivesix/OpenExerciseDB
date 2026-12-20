@@ -1,0 +1,64 @@
+exercise_id: x-a800d3bba37f
+language: it
+status: ai_authored
+translated_from: en
+name: Squat e rematore al cavo
+description: |-
+  Esercizio multiarticolare fluido total body che fonde uno squat assistito con un rematore in piedi al cavo. Scendere in squat mentre le braccia si estendono consente un caricamento profondo delle gambe, e la risalita energica confluisce senza soluzione di continuità in una forte tirata per l'alto dorso.
+instructions:
+  - |-
+    Imposta una puleggia tra l'altezza di anca e vita agganciando una corda o una maniglia a V. Impugna con entrambe le mani e arretra finché il pacco pesi si solleva con leggera tensione.
+  - |-
+    Stai con i piedi alla larghezza delle spalle e punte leggermente aperte, braccia distese avanti, petto alto e core contratto.
+  - |-
+    Porta le anche indietro e piega le ginocchia in uno squat profondo e controllato lasciando le braccia estese verso il cavo (evita di incurvarti in avanti).
+  - |-
+    Spingi con tutta la pianta del piede per risalire; mentre anche e ginocchia si avvicinano all'estensione tira fluidamente la maniglia verso le costole inferiori stringendo insieme le scapole.
+  - |-
+    Fai una breve pausa con spalle indietro e glutei contratti in alto, poi estendi di nuovo le braccia avanti mentre scendi nello squat successivo.
+cues:
+  - |-
+    Sfrutta la trazione frontale del cavo per sederti comodamente in uno squat eretto.
+  - |-
+    Sincronizza fluidamente la tirata del rematore con la parte finale della risalita.
+  - |-
+    Mantieni le spalle basse lontano dalle orecchie per tutta la durata della tirata.
+common_mistakes:
+  - |-
+    Lasciare che il cavo tiri il busto in avanti arrotondando colonna dorsale o lombare.
+  - Tirare con le braccia mentre si è ancora fermi in fondo allo squat.
+  - |-
+    Affrettare le ripetizioni di slancio invece di raggiungere una buona profondità e contrazione dorsale.
+search_terms:
+  - squat row
+  - cable squat row
+  - squat e remata ai cavi
+  - squat to row con corda
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

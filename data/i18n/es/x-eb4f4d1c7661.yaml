@@ -1,0 +1,62 @@
+exercise_id: x-eb4f4d1c7661
+language: es
+status: ai_authored
+translated_from: en
+name: Tirón de cargada con barra (clean pull)
+description: |-
+  Un accesorio de halterofilia que reproduce el primer y segundo tirón de la cargada desde el suelo sin recibir la barra. Permite cargas más altas que la cargada completa para sobrecargar la triple extensión explosiva, la fuerza de espalda y el encogimiento vertical de trapecios.
+instructions:
+  - |-
+    Colócate sobre la barra con los pies al ancho de las caderas, las puntas algo abiertas y agarre de cargada al ancho de los hombros (agarre gancho o correas en series pesadas).
+  - |-
+    Mantén la espalda plana y firme, pecho alto, hombros algo adelantados respecto a la barra y dorsales activos para eliminar la holgura.
+  - |-
+    Empuja con fluidez con las piernas desde el suelo manteniendo constante el ángulo de la espalda hasta que la barra supere las rodillas.
+  - |-
+    Desliza la barra pegada a la parte alta de los muslos y explota con fuerza vertical a través de tobillos, rodillas y caderas en una triple extensión completa.
+  - |-
+    Termina con un encogimiento agresivo de hombros hacia las orejas manteniendo los brazos rectos, sin tirar doblando los codos, y baja la barra con control al suelo.
+cues:
+  - |-
+    Empuja con paciencia con las piernas al despegar; guarda la máxima velocidad para la parte alta del muslo.
+  - |-
+    Impulsa en vertical hacia arriba; nunca te inclines bruscamente hacia atrás sobre los talones.
+  - Mantén los brazos largos y rectos incluso durante el encogimiento máximo.
+common_mistakes:
+  - |-
+    Doblar los codos antes de tiempo convirtiendo el tirón en un remo al mentón descuidado.
+  - Subir primero las caderas desde el suelo dejando el pecho bajo.
+  - Golpear la barra hacia delante con los muslos en lugar de acelerar en vertical.
+search_terms:
+  - clean pull
+  - tirón de cargada olímpica
+  - tirón alto de cargada
+  - extensión de cargada con barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

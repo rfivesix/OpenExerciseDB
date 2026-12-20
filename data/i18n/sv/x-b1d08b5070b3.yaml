@@ -1,0 +1,66 @@
+exercise_id: x-b1d08b5070b3
+language: sv
+status: ai_authored
+translated_from: en
+name: Gironda-pull-up till bröstbenet
+description: |-
+  En krävande strikt pull-up-variant där du lutar överkroppen bakåt och bågar övre ryggen så att nedre delen av bröstet dras hela vägen upp till stången.
+instructions:
+  - |-
+    Häng i en pull-up-stång med ett säkert överhandsgrepp eller smalt till medelbrett underhandsgrepp beroende på axelkomfort.
+  - |-
+    Håll benen lätt framåt, luta huvudet lätt bakåt för att se upp mot taket och starta med en kraftig sänkning av skulderbladen.
+  - |-
+    Medan du drar dig uppåt lutar du överkroppen gradvis bakåt och bågar övre ryggen så att kroppen närmar sig 45 graders vinkel.
+  - |-
+    Driv armbågarna nedåt och bakom revbenen tills nedre bröstbenet nuddar stången lätt och kläm ihop hela övre ryggen och latsen.
+  - |-
+    Sänk dig tillbaka med strikt kontroll längs samma böjda bana tills armarna sträcks ut mjukt till fullt häng.
+cues:
+  - |-
+    Tänk på att ro nedre delen av bröstet upp mot stången i stället för att dra hakan rakt över den.
+  - Kläm ihop skulderbladen hårt när bröstbenet närmar sig stången.
+  - Håll draget helt strikt utan höftkipp eller benspark.
+  - |-
+    Bygg höjden gradvis – att nudda övre bröstet först är normalt medan du utvecklar styrkan.
+common_mistakes:
+  - |-
+    Att runda övre ryggen framåt och avsluta som en vanlig pull-up med hakan över stången.
+  - Att svinga benen uppåt för att kasta bröstet mot stången.
+  - |-
+    Att hålla för brett grepp vilket begränsar rörelseomfånget och skulderindragningen.
+  - Att släppa ner kroppen snabbt ur det bågade toppläget.
+search_terms:
+  - sternum pull-up
+  - gironda pull-up
+  - bröstbens pull-up
+  - chins till bröstet
+  - sternum chins
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

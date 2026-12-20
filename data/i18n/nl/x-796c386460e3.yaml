@@ -1,0 +1,63 @@
+exercise_id: x-796c386460e3
+language: nl
+status: ai_authored
+translated_from: en
+name: Overhead Dumbbell Lunge
+description: |-
+  Een afwisselende lunge met één of twee dumbbells gestrekt boven het hoofd. Het gewicht boven het hoofd vraagt veel extra rompspanning, schouderstabiliteit en mobiliteit van de bovenrug.
+instructions:
+  - |-
+    Druk één of beide dumbbells recht omhoog tot je ellebogen volledig gestrekt zijn en je biceps naast je oren zitten.
+  - |-
+    Zet polsen, schouders en heupen recht boven elkaar, trek je ribben omlaag en span je core stevig aan.
+  - |-
+    Zet een gecontroleerde stap naar voren of achteren in een uitvalstand en laat je achterste knie vloeiend richting de vloer zakken.
+  - |-
+    Houd de dumbbells volledig stil recht boven je schouders tot je voorste bovenbeen parallel staat.
+  - |-
+    Duw door je voorste voet terug naar stand en wissel van been terwijl je de strekking boven je hoofd vasthoudt.
+cues:
+  - Duw de dumbbells tijdens de hele stap actief richting het plafond.
+  - Houd je ribbenkast boven je bekken zodat je onderrug neutraal blijft.
+  - Beweeg beheerst en kies balans boven snelheid.
+  - Let erop dat de voorste knie recht in lijn met je tenen blijft.
+common_mistakes:
+  - De ellebogen buigen of de dumbbells voor de oren laten wegzakken.
+  - De onderrug overstrekken en de ribben opduwen zodra je vermoeid raakt.
+  - Te smal stappen als over een koord waardoor je zijwaartse balans verliest.
+  - Gewichten kiezen die te zwaar zijn om veilig boven het hoofd te houden.
+search_terms:
+  - overhead dumbbell lunge
+  - db overhead lunge
+  - bovenhandse lunge dumbbell
+  - waiter lunge
+  - lunge boven hoofd
+  - overhead uitvalpas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

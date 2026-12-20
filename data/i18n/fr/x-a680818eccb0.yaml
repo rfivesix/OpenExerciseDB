@@ -1,0 +1,56 @@
+exercise_id: x-a680818eccb0
+language: fr
+status: ai_authored
+translated_from: en
+name: Drag curl à la barre
+description: |-
+  Un curl à la barre droite où les coudes reculent droit vers l'arrière pendant que la barre glisse contre le buste, limitant l'intervention des deltoïdes antérieurs et accentuant le pic de contraction du biceps.
+instructions:
+  - |-
+    Tenez-vous droit avec une barre droite en prise supination largeur d'épaules contre l'avant des cuisses.
+  - |-
+    Au lieu de projeter la barre devant vous, tirez les coudes droit vers l'arrière tout en faisant glisser la barre près du ventre et du bas de la poitrine.
+  - |-
+    Montez la barre jusqu'à ce que les avant-bras soient à peu près à l'horizontale et contractez fortement les biceps.
+  - |-
+    Redescendez en suivant exactement la même trajectoire verticale contre le buste jusqu'à l'extension complète des bras.
+cues:
+  - Laissez la barre effleurer votre t-shirt pendant les deux phases du mouvement.
+  - Tirez les coudes droit derrière les côtes au lieu de les laisser avancer.
+common_mistakes:
+  - Hausser les épaules vers les oreilles lorsque la barre passe devant les côtes.
+  - |-
+    Pousser les coudes vers l'avant et transformer la répétition en curl barre classique.
+search_terms:
+  - drag curl
+  - curl glissé à la barre
+  - curl coudes en arrière
+  - drag curl strict
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

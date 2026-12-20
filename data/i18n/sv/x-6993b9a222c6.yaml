@@ -1,0 +1,60 @@
+exercise_id: x-6993b9a222c6
+language: sv
+status: ai_authored
+translated_from: en
+name: Stående vadpress med skivstång
+description: |-
+  Tung stående vadpress med skivstång vilande säkert över övre trapezius som tränar yttre vadmuskeln (gastrocnemius) genom full sträckning i fotleden.
+instructions:
+  - |-
+    Placera en skivstång i en knäböjsställning strax under axelhöjd och lägg ett stadigt lågt block eller en viktskiva under fötterna om du vill ha extra sträckning.
+  - |-
+    Gå in under stången så att den vilar jämnt över övre trapezius (som vid en high-bar knäböj), greppa stadigt, res dig upp och ta ett steg bakåt.
+  - |-
+    Stå rakt med höftbrett mellan fötterna, tårna pekande rakt framåt eller lätt utåt, lätt sträckta knän och spänd bål.
+  - |-
+    Sänk hälarna mjukt tills du känner en kontrollerad sträckning i vaderna, pausa kort och pressa sedan rakt uppåt genom främre trampdynorna så högt du kan.
+  - |-
+    Håll toppkontraktionen ett ögonblick innan du sänker långsamt ned igen, och kliv sedan försiktigt framåt för att lägga tillbaka stången när setet är klart.
+cues:
+  - |-
+    Håll bröstkorgen staplad över höfterna och knäna raka så att övningen inte blir en mini-knäböj.
+  - Pausa kort i bottenläget för att ta bort studsen i hälsenan.
+  - Res dig rakt upp över stortå- och andratålinjen.
+common_mistakes:
+  - Att böja knän och höfter för att studsa upp skivstången.
+  - Att stå på ett ostadigt eller halt underlag med tung belastning.
+  - Att rulla ut på fötternas ytterkanter i toppläget.
+search_terms:
+  - stående tåhävningar skivstång
+  - vadpress skivstång
+  - tåhävningar med stång
+  - vadträning skivstång
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

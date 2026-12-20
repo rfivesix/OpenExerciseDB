@@ -1,0 +1,61 @@
+exercise_id: x-1f6c4d676ab3
+language: en
+status: ai_authored
+name: Air Bike
+description: |-
+  Full-body aerobic and anaerobic conditioning on a fan-resistance bike with linked upright handles, where pushing and pulling with the arms combines with continuous pedaling against speed-dependent air drag.
+instructions:
+  - |-
+    Adjust the seat height so your knee retains a slight bend at the bottom of the pedal stroke and set the fore-aft position for comfortable reach to the handles.
+  - |-
+    Step onto the pedals, grip the upright handles with neutral wrists, and sit tall with a lightly braced torso.
+  - |-
+    Begin pedaling smoothly while alternating active pushes and pulls on the handles in sync with the opposite leg.
+  - |-
+    Modulate intensity purely by effort—faster cadence creates exponentially greater air resistance from the fan wheel.
+  - |-
+    Maintain steady, rhythmic breathing through steady-state blocks or hard intervals, then spin lightly to cool down.
+cues:
+  - |-
+    Share the workload evenly between your legs and upper body instead of letting arms coast.
+  - Keep your torso upright and avoid excessive side-to-side rocking.
+  - Drive through the entire pedal circle, not just the downward stomp.
+common_mistakes:
+  - Setting the seat too low, which overloads the knees and reduces power output.
+  - Gripping the handles tightly and shrugging the shoulders toward the ears.
+  - Starting intervals at an unsustainable pace and stalling halfway through.
+search_terms:
+  - assault bike
+  - echo bike
+  - fan bike
+  - airdyne
+  - dual action bike
+  - air bike cardio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

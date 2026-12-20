@@ -1,0 +1,58 @@
+exercise_id: x-e1e55fdc56c5
+language: it
+status: ai_authored
+translated_from: en
+name: Abduzione d'anca al cavo
+description: |-
+  Un esercizio unilaterale in piedi al cavo con cavigliera per allenare il gluteo medio e gli abduttori dell'anca con una resistenza laterale costante.
+instructions:
+  - |-
+    Aggancia una cavigliera a una puleggia bassa e fissala alla caviglia esterna stando di lato rispetto alla torre.
+  - |-
+    Appoggia leggermente la mano interna alla struttura del cavo per equilibrio, rimanendo dritto sulla gamba di appoggio con ginocchio leggermente sbloccato.
+  - |-
+    Apri la gamba con la cavigliera lateralmente contro la resistenza del cavo mantenendo la punta del piede rivolta in avanti.
+  - |-
+    Fai una breve pausa nel punto più alto, poi riporta la gamba lentamente oltre quella d'appoggio con controllo; cambia lato al termine della serie.
+cues:
+  - |-
+    Mantieni il busto perfettamente eretto ed evita di inclinarti lateralmente lontano dal lato che lavora.
+  - |-
+    Guida il movimento con il tallone esterno leggermente avanti per mantenere attivo il gluteo medio.
+common_mistakes:
+  - Inclinare il busto di lato per sollevare artificialmente di più la gamba.
+  - |-
+    Extraruotare le punte dei piedi lasciando che i flessori dell'anca rubino lavoro ai glutei.
+search_terms:
+  - abduzione anca ai cavi in piedi
+  - slancio laterale con cavigliera
+  - gluteo medio al cavo
+  - abduzione gamba cavo basso
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,60 @@
+exercise_id: x-aaf461a453df
+language: sv
+status: ai_authored
+translated_from: en
+name: Sidolyft i dubbelkabel
+description: |-
+  Ett korsat bilateralt sidolyft mellan två låga kabeltrissor som belastar utsidan av axlarna med stark, kontinuerlig spänning redan från det utsträckta bottenläget.
+instructions:
+  - |-
+    Ställ dig mitt i en dubbel kabelställning med båda trissorna i lägsta läget (eller något högre, runt mitten av smalbenet, för maximal spänning i botten).
+  - |-
+    Korsa armarna framför låren för att greppa motsatt handtag i varje hand (vänster hand i höger kabel, höger hand i vänster kabel).
+  - |-
+    Ta ett litet steg framåt eller bakåt så att kablarna går fritt från låren, spänn bålen och håll en mjuk böjning i armbågarna.
+  - |-
+    Lyft båda armarna mjukt ut åt sidorna (lätt framåtvinklade i skulderbladsplanet) tills händerna når ungefär axelhöjd.
+  - |-
+    Pausa kort i toppläget och sänk sedan långsamt tillbaka framför kroppen utan att låta viktmagasinen slå i.
+cues:
+  - |-
+    Justera trissorna till handleds- eller knähöjd om du vill ha störst spänning i det utsträckta läget.
+  - Svep händerna långt ut mot motsatta väggar i stället för att dra upp axlarna.
+  - Håll bröstet lyft och undvik att gunga bakåt under tyngre repetitioner.
+common_mistakes:
+  - Att stå rakt mellan kablarna så att de skaver mot benen under hela setet.
+  - Att böja armbågarna kraftigt och curla vikten ut åt sidorna.
+  - Att använda överkroppsfart för att kasta upp kablarna.
+search_terms:
+  - sidolyft dubbelkabel
+  - korsat sidolyft kabel
+  - dubbla kabel sidolyft
+  - lateral raise kabel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

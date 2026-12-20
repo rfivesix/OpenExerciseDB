@@ -1,0 +1,53 @@
+exercise_id: x-083ce90c8ec7
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・フロントレイズ
+description: 両手でバーベルを体の前方へ真っ直ぐ持ち上げ、均等な両側負荷で三角筋前部を集中して鍛える立位アイソレーション種目です。
+instructions:
+  - 腰幅程度で直立し、肩幅のオーバーハンドグリップで前ももの前にバーベルを保持します。
+  - 体幹・大臀筋・大腿四頭筋を固め、肘をわずかに柔らかく曲げておきます。
+  - 体幹を静止させ肩を下げたまま、腕が肩の高さに届くまで弧を描いて滑らかに前方・上方へ持ち上げます。
+  - 腰を反らさずトップで一瞬止めます。
+  - 緊張を保つため完全に休み切らず、同じ軌道を通って太もも付近までゆっくりとバーベルを下ろします。
+cues:
+  - 後ろへ反らないよう、肋骨を骨盤の真上に重ねてキープします。
+  - 僧帽筋をすくめるのではなく、三角筋前部から動作をリードします。
+  - 下ろす局面は2〜3秒かけて丁寧にコントロールしましょう。
+common_mistakes:
+  - 股関節の反動や上体の揺れを使ってバーを振り上げてしまうこと。
+  - 目線より大きく上へ上げてしまい、僧帽筋上部へ逃げて肩インピンジメントのリスクを高めること。
+  - エキセントリックを制御できない重すぎる重量を選ぶこと。
+search_terms:
+  - バーベルフロントレイズ
+  - BBフロントレイズ
+  - 三角筋前部レイズ
+  - スタンディングバーベルフロントレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

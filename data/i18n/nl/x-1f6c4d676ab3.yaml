@@ -1,0 +1,62 @@
+exercise_id: x-1f6c4d676ab3
+language: nl
+status: ai_authored
+translated_from: en
+name: Air Bike
+description: |-
+  Aerobe en anaerobe full-body conditietraining op een fiets met luchtweerstand en gekoppelde armhendels, waarbij duwen en trekken met de armen samengaat met trappen tegen snelheidsafhankelijke luchtweerstand.
+instructions:
+  - |-
+    Stel de zadelhoogte zo in dat je knie onderaan de pedaalslag licht gebogen blijft en schuif het zadel zo dat je de handgrepen comfortabel kunt bereiken.
+  - |-
+    Zet je voeten op de pedalen, pak de verticale handgrepen met neutrale polsen vast en zit rechtop met een licht aangespannen romp.
+  - |-
+    Begin soepel te trappen terwijl je afwisselend actief tegen de handgrepen duwt en trekt, synchroon met het tegenoverliggende been.
+  - |-
+    Stuur de intensiteit puur op inspanning — een hogere trapfrequentie levert exponentieel meer luchtweerstand via het ventilatorwiel.
+  - |-
+    Houd een gelijkmatige, ritmische ademhaling aan tijdens duurblokken of stevige intervallen en fiets daarna rustig uit.
+cues:
+  - |-
+    Verdeel het werk gelijkmatig tussen benen en bovenlichaam in plaats van je armen te laten rusten.
+  - Houd je romp rechtop en voorkom overmatig zijwaarts schommelen.
+  - Duw door de hele pedaalcirkel, niet alleen bij de neerwaartse trap.
+common_mistakes:
+  - Het zadel te laag zetten, wat de knieën overbelast en krachtverlies geeft.
+  - Te hard in de handgrepen knijpen en je schouders optrekken richting je oren.
+  - Intervallen onhoudbaar hard starten en halverwege stilvallen.
+search_terms:
+  - assault bike
+  - echo bike
+  - fan bike
+  - airdyne
+  - air bike cardio
+  - luchtweerstand fiets
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

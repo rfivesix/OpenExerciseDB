@@ -1,0 +1,58 @@
+exercise_id: x-84ae5d82fac7
+language: it
+status: ai_authored
+translated_from: en
+name: V-up
+description: |-
+  Un impegnativo esercizio a corpo libero per il core che piega insieme gambe tese e busto dritto in una nitida forma a V in breve equilibrio sugli ischi.
+instructions:
+  - |-
+    Sdraiati supino su un tappetino con le gambe distese e unite e le braccia tese oltre la testa.
+  - |-
+    Contrai il core e solleva contemporaneamente da terra il busto dritto e le gambe tese.
+  - |-
+    Porta le dita verso le punte dei piedi in cima mantenendo per un breve istante una V alta ed equilibrata sugli ischi.
+  - |-
+    Riabbassati fluidamente e con controllo senza far cadere talloni o spalle sul pavimento.
+cues:
+  - Mantieni entrambe le ginocchia bloccate e tese e il petto aperto mentre sali.
+  - |-
+    Fermati una frazione di secondo nella forma a V così che sia il controllo, non lo slancio, a guidare la ripetizione.
+common_mistakes:
+  - |-
+    Piegare molto le ginocchia per ridurre la leva invece di mantenere il corpo lungo.
+  - |-
+    Incurvare la parte alta della schiena e far scendere le gambe in modo asimmetrico.
+search_terms:
+  - V-sit up
+  - chiusura a V addominali
+  - V-up a corpo libero
+  - pike crunch a terra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

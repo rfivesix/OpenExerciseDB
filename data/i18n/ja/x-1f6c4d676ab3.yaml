@@ -1,0 +1,56 @@
+exercise_id: x-1f6c4d676ab3
+language: ja
+status: ai_authored
+translated_from: en
+name: エアバイク
+description: |-
+  連動するアップライトハンドルを備えたファン抵抗式バイクで行う全身の有酸素・無酸素コンディショニング。腕の押し引きとペダリングを組み合わせ、速度に応じた空気抵抗に対して負荷をかける。
+instructions:
+  - ペダルの最下点で膝にわずかな曲がりが残るようシート高さを調整し、ハンドルへ無理なく届くよう前後位置を設定する。
+  - ペダルに足を乗せてニュートラルな手首でハンドルを握り、背筋を伸ばして体幹を軽く固める。
+  - 滑らかにペダルを漕ぎ始め、反対側の脚の動きに合わせてハンドルを交互に力強く押したり引いたりする。
+  - 強度は純粋に努力量で調整する。ケイデンスが上がるほどファンホイールによる空気抵抗が飛躍的に大きくなる。
+  - 定常状態のワークでも高強度インターバルでもリズミカルな呼吸を保ち、終了後は軽く漕いでクールダウンする。
+cues:
+  - 腕を休ませず、脚と上半身で均等に負荷を分担する。
+  - 胴体を垂直に保ち、左右への過度な揺れを抑える。
+  - 踏み下ろす局面だけでなく、ペダル回転の円全体を意識して駆動する。
+common_mistakes:
+  - シートを低く設定しすぎて膝に過度な負担をかけ、出力が低下する。
+  - ハンドルを強く握りしめすぎて肩が耳の方へすくんでしまう。
+  - インターバルを最初から飛ばしすぎて途中で失速する。
+search_terms:
+  - アサルトバイク
+  - エコーバイク
+  - ファンバイク
+  - エアダイン
+  - デュアルアクションバイク
+  - エアバイク 有酸素
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

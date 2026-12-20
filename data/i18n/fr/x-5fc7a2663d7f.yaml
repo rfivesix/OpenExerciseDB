@@ -1,0 +1,62 @@
+exercise_id: x-5fc7a2663d7f
+language: fr
+status: ai_authored
+translated_from: en
+name: Développé décliné à la machine Smith
+description: |-
+  Un développé décliné guidé réalisé dans une machine Smith le long de ses rails fixes. L'inclinaison vers le bas met l'accent sur les fibres sterno-costales (bas des pectoraux) tout en réduisant le stress sur l'avant des épaules et l'effort d'équilibre.
+instructions:
+  - |-
+    Positionnez un banc décliné centré dans la machine Smith afin que la trajectoire s'aligne sur le bas de la poitrine / haut de l'abdomen. Verrouillez les butées de sécurité juste sous le point bas.
+  - |-
+    Calez fermement les chevilles sous les manchons, allongez-vous, rétractez et abaissez les omoplates et adoptez une prise un peu plus large que les épaules.
+  - |-
+    Pivotez la barre pour la décrocher des crans et stabilisez-la au-dessus du bas de la poitrine.
+  - |-
+    Abaissez lentement la barre, coudes à environ 45 degrés du corps, jusqu'à ce qu'elle effleure ou s'arrête juste au-dessus du bas des pectoraux.
+  - |-
+    Poussez fermement droit vers le haut jusqu'à quelques millimètres du verrouillage en serrant le bas des pectoraux, puis raccrochez la barre en sécurité.
+cues:
+  - Vérifiez le point de contact à vide avant d'ajouter des disques.
+  - |-
+    Gardez les omoplates plaquées pour conserver la poitrine sortie pendant toute la poussée.
+  - |-
+    Contrôlez la descente avec fluidité et évitez de rebondir sur le bas de la cage thoracique.
+common_mistakes:
+  - |-
+    Placer le banc de façon à ce que la barre descende vers le cou au lieu du bas du sternum.
+  - Oublier de régler les butées de sécurité avant de charger lourd en décliné.
+  - Utiliser trop d'élan ou précipiter la descente.
+search_terms:
+  - développé décliné Smith
+  - décliné barre guidée
+  - bas des pectoraux Smith
+  - Smith machine decline bench
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,65 @@
+exercise_id: x-ea6bf7db2e68
+language: it
+status: ai_authored
+translated_from: en
+name: Pistol Squat Assistito
+description: |-
+  Uno squat completo su una gamba eseguito reggendosi leggermente a un supporto stabile come il montante di un rack, uno stipite o un palo per equilibrio e assistenza modulabile. È la progressione ideale verso il pistol squat libero mentre sviluppa forza unilaterale e mobilità di caviglia.
+instructions:
+  - |-
+    Posizionati di fronte a un montante stabile, un rack o uno stipite e tienilo leggermente con una o entrambe le mani all'altezza del petto.
+  - |-
+    Estendi la gamba libera dritta davanti a te sollevandola da terra con la punta del piede leggermente richiamata.
+  - |-
+    Tieni il tallone della gamba d'appoggio ben incollato a terra, spingi le anche indietro e piega il ginocchio scendendo fluidamente in uno squat monopodalico profondo.
+  - |-
+    Usa solo la minima assistenza delle mani necessaria per restare in equilibrio e superare pulitamente il punto critico.
+  - |-
+    Spingi con forza attraverso il piede d'appoggio fino alla completa estensione, completa le ripetizioni su un lato e poi cambia gamba.
+cues:
+  - |-
+    Usa il supporto principalmente per l'equilibrio: lascia che sia la gamba a fare il lavoro vero.
+  - |-
+    Mantieni l'intera pianta del piede d'appoggio, soprattutto il tallone, ben piatta a terra.
+  - Tieni la gamba estesa attiva e sollevata dal pavimento.
+  - Scendi lentamente evitando di collassare verso il basso.
+common_mistakes:
+  - Tirarsi su con forza usando le braccia anziché spingere con la gamba.
+  - Lasciare alzare da terra il tallone della gamba d'appoggio.
+  - Permettere al ginocchio d'appoggio di collassare bruscamente verso l'interno.
+  - Cadere velocemente nel punto più basso senza controllo.
+search_terms:
+  - pistol squat assistito
+  - squat una gamba assistito
+  - pistol squat al rack
+  - progressione pistol squat
+  - single leg squat assistito
+  - assisted pistol squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

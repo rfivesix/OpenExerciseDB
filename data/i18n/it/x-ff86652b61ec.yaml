@@ -1,0 +1,59 @@
+exercise_id: x-ff86652b61ec
+language: it
+status: ai_authored
+translated_from: en
+name: Jackknife al TRX (suspension trainer)
+description: |-
+  Un richiamo delle ginocchia in plank alto sospeso con i piedi nelle staffe per sfidare la stabilità profonda del core, la forza del retto dell'addome e il controllo delle spalle.
+instructions:
+  - |-
+    Regola le cinghie del suspension trainer in modo che le staffe si trovino circa all'altezza dei polpacci, poi inserisci entrambi i piedi dando la schiena al punto di ancoraggio.
+  - |-
+    Spingi in posizione di plank alto con le mani sotto le spalle, corpo in linea retta, addominali e glutei contratti.
+  - |-
+    Porta entrambe le ginocchia dritte verso il petto con un movimento fluido, mantenendo le spalle ferme sopra le mani.
+  - |-
+    Estendi le gambe con controllo fino alla posizione di plank, fermandoti prima che la zona lombare ceda.
+cues:
+  - |-
+    Spingi con decisione contro il pavimento per protrarre le scapole e rimanere stabile.
+  - |-
+    Espira mentre richiami le ginocchia e muovi entrambi i piedi insieme in modo simmetrico.
+common_mistakes:
+  - |-
+    Lasciare che la zona lombare scenda verso il pavimento tornando in plank completo.
+  - |-
+    Oscillare indietro con le spalle invece di richiamare in modo pulito da core e anche.
+search_terms:
+  - TRX jackknife
+  - TRX knee tuck
+  - chiusura ginocchia in sospensione
+  - crunch al TRX
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

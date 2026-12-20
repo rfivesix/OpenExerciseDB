@@ -1,0 +1,62 @@
+exercise_id: x-ac4ced91614c
+language: fr
+status: ai_authored
+translated_from: en
+name: Développé militaire debout aux haltères
+description: |-
+  Un développé épaule bilatéral fondamental debout avec haltères qui développe la force de poussée verticale, le contrôle scapulaire et la stabilité globale du tronc.
+instructions:
+  - |-
+    Tenez-vous droit, pieds largeur de hanches à épaules, une paire d'haltères à hauteur d'épaules, paumes face à l'avant (ou légèrement inclinées vers l'intérieur dans le plan scapulaire).
+  - |-
+    Alignez les avant-bras verticalement sous les haltères avec les coudes légèrement en avant du buste.
+  - |-
+    Serrez fermement quadriceps, fessiers et abdominaux pour garder les lombaires neutres.
+  - |-
+    Développez les deux haltères de façon fluide au-dessus de la tête jusqu'à extension complète directement au-dessus des épaules et du milieu des pieds.
+  - |-
+    Redescendez sous contrôle jusqu'à hauteur d'épaules sans rebond ni flexion des genoux.
+cues:
+  - |-
+    Gardez les côtes rentrées au-dessus des hanches sans ouvrir excessivement la cage thoracique.
+  - |-
+    Placez les coudes légèrement en avant (~30 degrés) plutôt qu'écartés à 90 degrés.
+  - Terminez le développé avec les biceps près des oreilles.
+common_mistakes:
+  - |-
+    Cambrer fortement les lombaires et transformer le mouvement en développé incliné debout.
+  - Laisser les poignets plier vers l'arrière sous la charge.
+  - Donner une impulsion des genoux au lieu de pousser strictement avec les épaules.
+search_terms:
+  - développé militaire haltères debout
+  - développé épaules debout haltères
+  - standing dumbbell overhead press
+  - overhead press haltères
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

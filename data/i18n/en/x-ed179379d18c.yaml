@@ -1,0 +1,59 @@
+exercise_id: x-ed179379d18c
+language: en
+status: ai_authored
+name: Seated Dip Machine
+description: |-
+  A guided seated pushing machine that replicates parallel-bar dips under scalable external resistance, targeting the triceps, lower chest, and front delts.
+instructions:
+  - |-
+    Adjust the seat height so your hands grip the side handles comfortably near lower-chest or armpit level at the top of the range.
+  - |-
+    Sit upright against the backrest (securing any thigh pad or lap belt if fitted so heavy loads do not lift you off the seat).
+  - Keep your shoulders pulled down away from your ears and brace your core.
+  - |-
+    Press the handles smoothly downward by extending your elbows and depressing your shoulders until your arms reach full controlled extension.
+  - |-
+    Pause briefly with a strong triceps squeeze, then return steadily upward until you feel a comfortable stretch without letting your shoulders shrug into your ears.
+cues:
+  - |-
+    Use a more upright torso and tucked elbows to emphasize the triceps; lean slightly forward for more chest involvement.
+  - Keep your shoulder blades down and back as the handles travel upward.
+  - Let the seat belt or thigh pad hold you down securely when lifting heavy.
+common_mistakes:
+  - Letting the shoulders shrug high toward the ears at the top of each rep.
+  - Dropping too deep beyond comfortable shoulder extension.
+  - |-
+    Allowing the hips to float up off the seat because the load exceeds bodyweight without proper bracing.
+search_terms:
+  - seated dip machine
+  - triceps dip machine
+  - chest dip machine
+  - lever seated dip
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

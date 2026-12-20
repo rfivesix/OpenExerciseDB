@@ -1,0 +1,64 @@
+exercise_id: x-7d3f7ef94ef0
+language: es
+status: ai_authored
+translated_from: en
+name: Zancadas con salto
+description: |-
+  Una zancada pliométrica alterna y dinámica en la que saltas recto hacia arriba cambiando la posición de las piernas en el aire. Desarrolla potencia explosiva de piernas, coordinación, equilibrio y resistencia.
+instructions:
+  - |-
+    Empieza en una postura de zancada equilibrada con ambas rodillas flexionadas cerca de 90 grados y la rodilla trasera suspendida justo sobre el suelo.
+  - |-
+    Mantén el torso erguido, el abdomen firme y los brazos flexionados a los lados listos para impulsar el salto.
+  - |-
+    Empuja con fuerza con ambas piernas para saltar verticalmente y alterna suavemente las piernas en tijera durante el vuelo.
+  - |-
+    Aterriza suave en la zancada contraria absorbiendo el impacto con la parte delantera de los pies, cuádriceps y glúteos.
+  - |-
+    Conserva el control de caderas y torso y repite de forma continua con ritmo parejo.
+cues:
+  - Salta verticalmente para ganar tiempo en el aire antes de cambiar los pies.
+  - Aterriza suave y en silencio manteniendo alineada la rodilla delantera.
+  - Usa el balanceo coordinado de brazos opuestos para ayudarte con el equilibrio.
+  - Conserva el pecho elevado y evita golpear la rodilla trasera contra el suelo.
+common_mistakes:
+  - Golpear fuerte la rodilla trasera contra el suelo al aterrizar.
+  - |-
+    Dejar que la rodilla delantera se hunda hacia dentro o sobrepase en exceso la punta del pie.
+  - Inclinarse demasiado hacia delante en lugar de saltar recto hacia arriba.
+  - Seguir saltando con aterrizajes descuidados cuando llega la fatiga.
+search_terms:
+  - zancadas con salto
+  - zancada pliométrica
+  - salto en zancada
+  - estocadas con salto
+  - zancada alterna con salto
+  - saltos en tijera
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

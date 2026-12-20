@@ -1,0 +1,58 @@
+exercise_id: x-7768ea898299
+language: fr
+status: ai_authored
+translated_from: en
+name: Crunch oblique allongé en chiffre 4
+description: |-
+  Un crunch unilatéral au sol réalisé avec une cheville croisée sur la cuisse opposée, combinant flexion du rachis et rotation du buste pour isoler les obliques.
+instructions:
+  - |-
+    Allongez-vous sur le dos, genoux fléchis et pieds à plat sur un tapis, puis croisez une cheville externe sur la cuisse opposée en forme de chiffre 4.
+  - |-
+    Placez la main opposée légèrement derrière la tête avec le coude ouvert, et reposez l'autre bras au sol pour garder l'équilibre.
+  - |-
+    Enroulez le buste vers le haut en pivotant la cage thoracique vers le genou levé, en amenant l'épaule et le coude en travers de la ligne médiane.
+  - |-
+    Redescendez l'omoplate au sol avec contrôle ; terminez toutes les répétitions d'un côté avant de changer de jambe et de main.
+cues:
+  - |-
+    Décollez l'omoplate opposée du tapis plutôt que de simplement ramener le coude vers l'intérieur.
+  - |-
+    Gardez l'équivalent d'une balle de tennis entre le menton et la poitrine pour détendre la nuque.
+common_mistakes:
+  - Tirer sur l'arrière de la tête avec la main au lieu de faire pivoter le tronc.
+  - |-
+    Laisser le genou croisé s'affaisser vers l'intérieur pour raccourcir l'amplitude.
+search_terms:
+  - crunch chiffre 4
+  - crunch oblique jambe croisée
+  - crunch cheville sur genou
+  - crunch oblique unilatéral
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

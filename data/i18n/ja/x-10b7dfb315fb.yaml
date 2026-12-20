@@ -1,0 +1,53 @@
+exercise_id: x-10b7dfb315fb
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・シールロウ
+description: 高く上げたフラットベンチにうつ伏せになって行う厳密なチェストサポートロウイングで、腰の疲労や反動を完全に排して背中上部・中部を鍛えます。
+instructions:
+  - ダンベルを持って腕を完全に伸ばしても重りが床に触れない高さになるよう、フラットベンチを丈夫なボックスやプレートの上へ安定して乗せます。
+  - 胸をベンチに預け脚を後ろへ真っ直ぐ伸ばし、頭を背骨の延長線上に置いてうつ伏せになります。
+  - ニュートラルまたはオーバーハンドグリップでベンチの下のダンベルを握り、肩甲骨を軽く外へ開いたストレッチを取ります。
+  - 肘を後ろへ駆動させて肩甲骨を寄せながら、両ダンベルを下部肋骨・腹部へ向かって引き上げます。
+  - トップで一瞬止め、完全なコントロールでデッドハングまでダンベルを下ろします。
+cues:
+  - 動作の開始から終了まで胸骨をベンチパッドにピタッと密着させます。
+  - 肘を曲げる前にまず肩甲骨を後ろへ引く意識で毎レップを始めます。
+  - 重いダンベルを使う前に、ベンチの土台が完全に安定していることを必ず確認しましょう。
+common_mistakes:
+  - 最後の数センチをごまかすために胸をベンチから浮かせてしまうこと。
+  - 真下の床を見ずに首を反らして前を向いてしまうこと。
+  - ベンチが低すぎて腕を伸ばしきる前にダンベルが床へ当たってしまうこと。
+search_terms:
+  - ダンベルシールロウ
+  - DBシールロウ
+  - シールロウ
+  - うつ伏せベンチダンベルロウ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

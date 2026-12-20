@@ -1,0 +1,62 @@
+exercise_id: x-4cbe84f7cec5
+language: sv
+status: ai_authored
+translated_from: en
+name: Plan bänkpress i smithmaskin
+description: |-
+  En plan bänkpress längs den styrda skenan i en smithmaskin. Den fasta stångbanan tar bort behovet av sidobalans och låter dig fokusera helt på presskraft och kontrollerad bröstspänning.
+instructions:
+  - |-
+    Centrera en plan bänk under smithstången så att skenan löper rakt över mellersta till nedre bröstet när du ligger ned. Ställ in säkerhetsstoppen strax under brösthöjd.
+  - |-
+    Sätt fötterna stadigt i golvet, dra skulderbladen bakåt och nedåt mot bänken och greppa stången något bredare än axelbrett.
+  - |-
+    Vrid stången framåt eller bakåt för att haka av den och håll den stabil över bröstet.
+  - |-
+    Sänk stången kontrollerat längs den fasta skenan tills den nuddar lätt eller kommer strax ovanför mitten av bröstet med armbågarna i ungefär 45 graders vinkel.
+  - |-
+    Pressa kraftfullt uppåt tills armbågarna nästan är utlåsta med aktiv spänning i bröstet, och haka tillbaka stången säkert efter avslutat set.
+cues:
+  - |-
+    Kontrollera bänkens placering med tom stång så att skenan träffar rätt punkt på bröstet.
+  - Tryck övre ryggen stadigt mot dynan och fötterna i golvet i varje repetition.
+  - Använd ett jämnt tempo nedåt i stället för att släppa ned vikten snabbt.
+common_mistakes:
+  - |-
+    Att ställa bänken för långt fram eller bak så att stången hamnar nära halsen eller magen.
+  - |-
+    Att fälla ut armbågarna till 90 grader, vilket skapar axelobehag längs den fasta banan.
+  - Att hoppa över säkerhetsstoppen när du tränar ensam nära utmattning.
+search_terms:
+  - bänkpress i smith
+  - smithmaskin bröstpress
+  - guidad plan bänkpress
+  - smith bänk
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

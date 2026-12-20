@@ -1,0 +1,56 @@
+exercise_id: x-74a8a90e2acf
+language: it
+status: ai_authored
+translated_from: en
+name: Curl bicipiti con doppio kettlebell
+description: |-
+  Un curl bilaterale in piedi eseguito con una coppia di kettlebell che allena anche la stabilità della presa e il controllo dei polsi insieme ai bicipiti.
+instructions:
+  - |-
+    Stai in piedi eretto con i piedi alla larghezza delle anche, tenendo un kettlebell per mano lungo i fianchi con palmi rivolti avanti e braccia tese.
+  - |-
+    Posiziona le spalle indietro e in basso mantenendo i gomiti morbidamente aderenti alle costole.
+  - |-
+    Porta entrambi i kettlebell verso l'alto in modo fluido finché gli avambracci superano l'orizzontale e i polsi si trovano appena più in alto dei gomiti.
+  - |-
+    Riabbassa lentamente i kettlebell fino a braccia tese senza far dondolare le maniglie o oscillare il busto.
+cues:
+  - |-
+    Stringi saldamente le maniglie e mantieni i polsi neutri contro il baricentro spostato della sfera.
+  - Resta ben eretto contraendo glutei e addominali.
+common_mistakes:
+  - Inarcare la zona lombare per superare il punto morto.
+  - Lasciare che i polsi si pieghino all'indietro sotto il peso del kettlebell.
+search_terms:
+  - curl con due kettlebell
+  - bicipiti con doppio kettlebell
+  - kettlebell curl in piedi
+  - double kettlebell curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

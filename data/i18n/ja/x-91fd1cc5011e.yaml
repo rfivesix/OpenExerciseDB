@@ -1,0 +1,55 @@
+exercise_id: x-91fd1cc5011e
+language: ja
+status: ai_authored
+translated_from: en
+name: エアロビクス・セッション
+description: ステップパターン、腕の振り付け、全身のコーディネーションを組み合わせたリズミカルで継続的なロー〜モデレートインパクトの有酸素運動。心拍数と持久力を高める。
+instructions:
+  - 周囲の床スペースを十分に確保し、横方向のステップに適したサポート性のある運動靴を履く。
+  - 軽いマーチング、肩回し、ゆったりしたサイドステップで3〜5分間ウォーミングアップする。
+  - リズミカルなステップ、ニーリフト、サイドシャッフル、連動した腕の動きを一定で続けやすいテンポで連続して行う。
+  - 衝撃を滑らかに吸収できるよう、膝を柔らかく保ちながら足裏中央からかかとにかけて優しく着地する。
+  - 最後の数分間はゆっくりしたステップ、深く落ち着いた呼吸、軽いモビリティ運動でクールダウンする。
+cues:
+  - 足取りを軽やかに保ち、膝がつま先の方向へ自然に動くようにする。
+  - 衝撃を抑えたい時は、動きの高さを低くしたり跳ねる動作を省いたりして調整する。
+  - セッションのリズムに合わせて一定した呼吸を保つ。
+common_mistakes:
+  - ステップやジャンプの際に膝を硬くロックしたまま強く着地してしまう。
+  - 腕を積極的に振るのを忘れたり、首に余計な力が入ったりする。
+  - 徐々に強度を上げるのではなく、最初から維持できないハイペースで始めてしまう。
+search_terms:
+  - エアロビクス
+  - エアロビ
+  - 有酸素 エアロビクス
+  - グループフィットネス カーディオ
+  - ステップエアロビクス
+  - ローインパクト 有酸素
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

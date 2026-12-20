@@ -1,0 +1,53 @@
+exercise_id: x-79292def1404
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・アップライトロウ
+description: ストレートバーを使って垂直に引き上げ、三角筋中部と僧帽筋上部を同時に発達させる肩のプル種目です。
+instructions:
+  - 腰幅で直立し、肩幅よりやや狭い（肩の快適さのため肩幅でも可）オーバーハンドグリップで前ももの前にバーベルを持ちます。
+  - 体幹を締め、肩を優しく下げて胸を高く保ちます。
+  - 上腕が床とほぼ平行になるまで、肘を外・上へ駆動させて体の近くを垂直にバーベルを引き上げます。
+  - 手首が不自然に曲がらないようにしながら、上部胸部の高さで一瞬止めます。
+  - 腕が完全に伸びるまで体の前面に沿ってゆっくりとバーベルを下ろします。
+cues:
+  - 狭いグリップで肩の前が詰まる場合は、手幅を肩幅近くまで広げましょう。
+  - 手で引っ張るのではなく、肘を外・上へ持ち上げるイメージで行います。
+  - 肘がほぼ肩の高さに達したら引き上げを止めます。
+common_mistakes:
+  - 極端に狭いグリップで顎より高く引き上げ、肩インピンジメントのストレスを高めること。
+  - 股関節を前後に振って反動でバーを引き上げること。
+  - バーベルが体幹から前方へ離れてしまうこと。
+search_terms:
+  - バーベルアップライトロウ
+  - BBアップライトロウ
+  - アップライトロウ
+  - 肩・僧帽筋アップライトロウ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

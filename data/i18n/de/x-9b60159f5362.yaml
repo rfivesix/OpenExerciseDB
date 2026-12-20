@@ -1,0 +1,62 @@
+exercise_id: x-9b60159f5362
+language: de
+status: ai_authored
+translated_from: en
+name: Seitlicher Box-Jump
+description: |-
+  Ein seitlich ausgeführter plyometrischer Sprung mit beiden Füßen auf eine stabile Plyo-Box. Er entwickelt seitliche Sprungkraft, Hüftstabilität und eine sichere Landetechnik.
+instructions:
+  - |-
+    Stelle dich seitlich mit angenehmem Abstand neben eine stabile Plyo-Box; die Füße stehen etwa hüftbreit.
+  - |-
+    Senke dich leicht in eine Viertelkniebeuge ab und führe die Arme nach hinten, um Schwung aufzubauen.
+  - |-
+    Schwinge die Arme kraftvoll nach oben und springe explosiv seitlich-aufwärts mittig auf die Box.
+  - |-
+    Lande weich mit beiden vollständigen Füßen gleichzeitig und federe die Landung über Hüfte und Knie ab.
+  - |-
+    Richte dich oben vollständig auf, steige sicher Fuß für Fuß wieder herunter und wechsle regelmäßig die Sprungseite.
+cues:
+  - Leise und vollflächig in der Boxmitte landen
+  - Füße bei Absprung und Landung parallel ausgerichtet lassen
+  - Zum Herunterkommen sicher absteigen statt seitlich zurückzuspringen
+  - Beide Seiten mit gleicher Wiederholungszahl trainieren
+common_mistakes:
+  - Eine zu hohe Box wählen und zusammengesackt tief landen
+  - Mit zu großem Abstand abspringen und die Boxkante streifen
+  - Die Knie bei Absprung oder Landung zusammenschlagen lassen
+  - Bei Ermüdung unkontrolliert seitlich von der Box herunterspringen
+search_terms:
+  - Lateral Box Jump
+  - Side Box Jump
+  - Seitlicher Kastensprung
+  - Boxsprung seitlich
+  - Plyo Box seitlich
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

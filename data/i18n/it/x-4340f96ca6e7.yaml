@@ -1,0 +1,69 @@
+exercise_id: x-4340f96ca6e7
+language: it
+status: ai_authored
+translated_from: en
+name: Stacco Rumeno Monopodalico con Bilanciere
+description: |-
+  Un hip hinge unilaterale avanzato in equilibrio su una gamba tenendo un bilanciere, che richiede forza nella catena posteriore, stabilità d'anca ed equilibrio.
+instructions:
+  - |-
+    Stai dritto impugnando un bilanciere con presa prona appena fuori dalle anche, centrando bene il peso sul piede di lavoro.
+  - |-
+    Imposta una leggera flessione stabile sul ginocchio d'appoggio, attiva il core e solleva leggermente da terra il piede opposto.
+  - |-
+    Fletti fluidamente l'anca della gamba d'appoggio mentre mandi la gamba libera tesa indietro come contrappeso, tenendo il bilanciere vicino a coscia e tibia.
+  - |-
+    Scendi finché busto e gamba posteriore non formano una linea quasi orizzontale o finché senti piena tensione nel femorale con bacino allineato.
+  - |-
+    Spingi con forza attraverso tallone e centro del piede d'appoggio per riportare le anche sotto di te e tornare eretto; completa tutte le ripetizioni prima di cambiare lato.
+cues:
+  - |-
+    Afferra saldamente il pavimento con dita, tallone e avampiede della gamba d'appoggio per stabilizzare l'equilibrio.
+  - |-
+    Punta le dita del piede posteriore dritte verso terra per mantenere il bacino dritto.
+  - |-
+    Fai scorrere il bilanciere direttamente sotto le spalle senza lasciarlo allontanare dalla tibia.
+  - |-
+    Fissa lo sguardo su un punto stabile sul pavimento un paio di metri davanti a te.
+common_mistakes:
+  - |-
+    Lasciare che l'anca della gamba sollevata si apra verso l'alto e ruoti all'esterno invece di restare allineata.
+  - Incurvare la parte alta o bassa della schiena per cercare maggiore profondità.
+  - |-
+    Permettere al bilanciere di oscillare lontano dalla gamba d'appoggio sbilanciando il baricentro.
+  - |-
+    Restare troppo rigidi e verticali sul ginocchio senza arretrare realmente l'anca.
+search_terms:
+  - stacco rumeno monopodalico bilanciere
+  - stacco rumeno una gamba bilanciere
+  - single leg RDL bilanciere
+  - RDL unilaterale bilanciere
+  - stacco una gamba bilanciere
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

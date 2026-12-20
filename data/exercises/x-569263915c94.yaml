@@ -1,0 +1,79 @@
+id: x-569263915c94
+slug: resistance-band-bent-over-row
+status: active
+modality: strength
+mechanic: compound
+movement_pattern: horizontal_pull
+laterality: bilateral
+difficulty: beginner
+usage_tags:
+  - accessory
+  - warmup
+tracking_type: bodyweight_reps
+load_mode: variable
+supports_added_weight: false
+primary_equipment: resistance_band
+setup: []
+muscles:
+  - {id: latissimus_dorsi, role: primary}
+  - {id: rhomboids, role: primary}
+  - {id: traps_middle, role: secondary}
+  - {id: delt_posterior, role: secondary}
+  - {id: biceps_brachii, role: secondary}
+  - {id: erector_spinae, role: secondary}
+provenance:
+  id:
+    source: derived
+    at: '2026-12-20'
+  slug:
+    source: derived
+    at: '2026-12-20'
+  modality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  mechanic:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  movement_pattern:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  laterality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  difficulty:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  usage_tags:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  tracking_type:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  load_mode:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  supports_added_weight:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  primary_equipment:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  setup:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  muscles:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream: null

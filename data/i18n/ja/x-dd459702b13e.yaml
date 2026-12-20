@@ -1,0 +1,55 @@
+exercise_id: x-dd459702b13e
+language: ja
+status: ai_authored
+translated_from: en
+name: フラット・ケーブルベンチプレス
+description: |-
+  低く設定した2つのケーブルプーリーとDハンドルを使ってフラットベンチ上で行うプレス。ダンベルプレスの自然な収束軌道と、内側へ向かう持続的なケーブル張力を両立する。
+instructions:
+  - デュアルケーブルスタックの中央にフラットベンチを置き、両プーリーを最も低い位置に設定してシングルDハンドルを取り付ける。
+  - 片方ずつハンドルを握って慎重にベンチへ仰向けになり、足裏を床につけ、肩甲骨を寄せて下げ、ハンドルを胸の外側横にセットする。
+  - 手首をニュートラルに保ち、肘を胴体から約45度の角度にする。
+  - 滑らかな軌道で両ハンドルを斜め上・やや内側へ押し上げ、胸の中央上で腕を伸ばし、内側へ引く張力に逆らって大胸筋を強く収縮させる。
+  - 両ケーブルの張力を常に維持しながら、胸に心地よいストレッチを感じる高さまでコントロールして下ろす。
+cues:
+  - 動作の最初から最後まで肩甲骨をベンチに固定しておく。
+  - 収束するケーブルラインを活かすため、トップで手をわずかに内側へ寄せる。
+  - 開始前に左右のピン重量とプーリー高さが同じであることを確認する。
+common_mistakes:
+  - ベンチが中央からずれていて、左右の負荷が均等になっていない。
+  - 適度に脇を閉じず、肘を90度まで大きく開いてしまう。
+  - 背中の張りが抜け、ロックアウトで肩が前方に巻き込んでしまう。
+search_terms:
+  - ケーブル ベンチプレス
+  - フラット ケーブル チェストプレス
+  - デュアル ケーブルプレス
+  - ライイング ケーブルプレス
+  - ベンチ ケーブルプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,57 @@
+exercise_id: x-0fc62fb4bed2
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación de rodillas tumbado
+description: |-
+  Un ejercicio de core en el suelo apto para principiantes que trabaja la parte inferior del recto abdominal y los flexores de la cadera acercando las rodillas flexionadas al pecho.
+instructions:
+  - |-
+    Túmbate boca arriba sobre una esterilla con los brazos descansando a los lados, las palmas hacia abajo y las piernas juntas y estiradas.
+  - |-
+    Presiona suavemente la zona lumbar contra el suelo activando el core antes de mover las piernas.
+  - |-
+    Flexiona las rodillas mientras elevas ambas piernas hacia el pecho, dejando que la pelvis se despegue ligeramente de la esterilla arriba.
+  - |-
+    Baja las piernas despacio hasta que los talones queden suspendidos justo sobre el suelo sin dejar que se arquee la zona lumbar.
+cues:
+  - Mantén la zona lumbar pegada a la esterilla mientras las piernas descienden.
+  - |-
+    Exhala de manera continua al llevar las rodillas al pecho para intensificar la contracción abdominal.
+common_mistakes:
+  - Permitir que la zona lumbar se arquee y se despegue del suelo en la bajada.
+  - |-
+    Usar impulso rápido con las piernas en lugar de una basculación pélvica controlada.
+search_terms:
+  - elevación de rodillas en el suelo
+  - encogimiento de rodillas supino
+  - elevación de piernas flexionadas
+  - rodillas al pecho tumbado
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

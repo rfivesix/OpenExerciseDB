@@ -1,0 +1,67 @@
+exercise_id: x-5adc8d1de713
+language: es
+status: ai_authored
+translated_from: en
+name: Empuje de cadera a una pierna con peso corporal
+description: |-
+  Un empuje de cadera unilateral apoyado en banco y realizado sobre una sola pierna para ganar fuerza en los glúteos, corregir desequilibrios entre lados y mejorar el control pélvico.
+instructions:
+  - |-
+    Siéntate en el suelo frente a un banco estable y apoya con firmeza la parte inferior de los omóplatos contra su borde acolchado.
+  - |-
+    Planta un pie plano de modo que la espinilla quede aproximadamente vertical en la extensión y acerca la otra rodilla cómodamente hacia el pecho o mantén el pie en el aire.
+  - |-
+    Mantén la barbilla ligeramente recogida y las costillas bajas mientras empujas directamente con el talón y la parte media del pie de apoyo.
+  - |-
+    Eleva las caderas hasta que el torso y el muslo de trabajo queden paralelos al suelo, haciendo una pausa con una fuerte contracción de glúteo sin inclinar la pelvis.
+  - |-
+    Baja las caderas con control hasta justo antes de tocar el suelo, completa todas las repeticiones de un lado y luego cambia de pierna.
+cues:
+  - |-
+    Mantén ambos huesos de la cadera nivelados arriba sin dejar caer el lado sin apoyo.
+  - |-
+    Pivota con suavidad sobre el borde del banco manteniendo la mirada al frente en vez de mirar al techo.
+  - |-
+    Adelanta un poco el pie de apoyo si sientes demasiada presión en la rodilla, o acércalo si se acalambran los isquiotibiales.
+  - |-
+    Recoge sutilmente el coxis arriba para maximizar la activación del glúteo frente al arqueo lumbar.
+common_mistakes:
+  - Dejar que la pelvis gire o caiga hacia la pierna libre durante la subida.
+  - |-
+    Hiperextender la zona lumbar en la extensión en lugar de terminar con extensión pura de cadera.
+  - Empujar con la punta del pie dejando que el talón se despegue del suelo.
+  - Dejar caer las caderas demasiado rápido entre repeticiones.
+search_terms:
+  - empuje de cadera a una pierna
+  - empuje de cadera unilateral
+  - empuje de cadera monopodial
+  - empuje de cadera una pierna sin peso
+  - glúteo unilateral en banco
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

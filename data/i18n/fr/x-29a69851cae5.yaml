@@ -1,0 +1,56 @@
+exercise_id: x-29a69851cae5
+language: fr
+status: ai_authored
+translated_from: en
+name: Bûcheron à la poulie basse-haute
+description: |-
+  Un exercice de rotation diagonale ascendante à la poulie basse visant à développer la puissance et la stabilité des obliques et des hanches.
+instructions:
+  - |-
+    Réglez la poulie au cran le plus bas avec une poignée simple, puis placez-vous de profil face à la colonne, les pieds à largeur d'épaules.
+  - |-
+    Saisissez la poignée à deux mains près de la hanche la plus proche de la colonne, les bras tendus et les genoux légèrement fléchis.
+  - |-
+    Poussez dans les hanches et pivotez le buste en diagonale vers le haut en amenant la poignée en travers du corps au-delà de l'épaule opposée.
+  - |-
+    Marquez une brève pause en haut, puis inversez la trajectoire avec contrôle jusqu'à la hanche de départ ; terminez toutes les répétitions avant de changer de côté.
+cues:
+  - |-
+    Gardez les bras longs et laissez la cage thoracique et les hanches guider la rotation.
+  - Pivotez légèrement sur l'avant du pied arrière pour protéger les genoux.
+common_mistakes:
+  - Tirer la poignée en pliant les coudes comme un tirage menton maladroit.
+  - Laisser la poulie ramener brutalement le buste vers le bas lors du retour.
+search_terms:
+  - woodchopper poulie basse
+  - bûcheron inversé poulie
+  - rotation montante poulie
+  - lift diagonal poulie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

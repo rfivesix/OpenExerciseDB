@@ -1,0 +1,55 @@
+exercise_id: x-053b2356c0f4
+language: ja
+status: ai_authored
+translated_from: en
+name: ランニング・スプリント
+description: 決められた距離を最大またはほぼ最大速度で走る短時間の高出力インターバル。無酸素パワー、トップスピード、ランニングエコノミーを高める。
+instructions:
+  - 軽いジョギング、動的なレッグスイング、ハイニー、段階的に速度を上げる2〜3本の流し走りで十分にウォーミングアップする。
+  - 平坦なトラック、芝フィールド、または安全な直線のスタートラインに立ち、40〜400mの目標距離を設定する。
+  - 上体をわずかに前傾させて滑らかに加速し、膝を前へ送り出しながら腕を頬から腰へ大きく振る。
+  - トップスピードでは直立姿勢へ移行し、重心の真下に軽く接地して地面を力強く掻く。
+  - フィニッシュラインで急停止せず数歩かけて徐々に減速し、次の本数まで完全に休息する。
+cues:
+  - 最大出力時でも顔・首・肩の力は抜いてリラックスする。
+  - 肘をまっすぐ後ろへ引き、手は腰から頬の範囲で振る。
+  - 硬く弾力のある足首で股関節の真下に接地する。
+common_mistakes:
+  - 段階的なウォーミングアップなしで全力疾走を始め、ハムストリングの肉離れリスクを高める。
+  - ストライドが伸びすぎ、重心よりかなり前方に足が着地してしまう。
+  - フィニッシュ地点でピタッと急停止してしまう。
+search_terms:
+  - スプリント
+  - スプリント インターバル
+  - トラック スプリント
+  - 短距離走
+  - ダッシュ
+  - スピード練習
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

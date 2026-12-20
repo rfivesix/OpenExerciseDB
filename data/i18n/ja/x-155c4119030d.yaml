@@ -1,0 +1,53 @@
+exercise_id: x-155c4119030d
+language: ja
+status: ai_authored
+translated_from: en
+name: シーテッド・ホリゾンタルレッグプレスマシン
+description: 座った状態でフットプレートを水平方向へ押し出すピンロード式レッグプレスマシンで、背中を支えたまま大腿四頭筋と大臀筋を安全に鍛えます。
+instructions:
+  - フットプレートに肩幅で足裏をフラットに置いた際に膝が約90度になるよう、シート位置を調整します。
+  - 腰・臀部・頭をシートパッドに心地よく預け、サイドハンドルをしっかりと握ります。
+  - 体幹を締め、足裏全体で均等に踏ん張ってプラットフォームを水平方向へ押し出します（マシンによってはシートが後ろへスライドします）。
+  - 脚の緊張を継続させるため、膝を完全にロックアウトする少し手前で止めます。
+  - ウェイトスタックが音を立てて戻らないよう、滑らかに切り返して開始位置へ戻します。
+cues:
+  - 毎レップを通じて膝をつま先と同じ向きに揃えて動かします。
+  - 最大屈曲のボトムでも尾骨をシートパッドにフラットに固定します。
+  - スタックを勢いよく戻さず、戻し動作を丁寧にコントロールします。
+common_mistakes:
+  - プレスのトップで膝を勢いよく過伸展させてロックしてしまうこと。
+  - シートが近すぎてかかとがプレートから浮いてしまうこと。
+  - 高重量レップ中に膝が内側へ倒れ込んでしまうこと。
+search_terms:
+  - シーテッドレッグプレス
+  - ホリゾンタルレッグプレス
+  - 水平レッグプレスマシン
+  - ピンロードレッグプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,57 @@
+exercise_id: x-50183addf72b
+language: sv
+status: ai_authored
+translated_from: en
+name: Framåtlutad rodd med hantlar
+description: |-
+  En fri bilateral horisontell rodd utförd i en stadig höftfällning med en hantel i varje hand, vilket ger naturlig handledsvinkel och oberoende armkontroll.
+instructions:
+  - Ställ dig med fötterna höft- till axelbrett isär med en hantel i varje hand.
+  - |-
+    Skjut höften bakåt, mjuka upp knäna och fäll den raka överkroppen framåt till ungefär 30 till 45 grader över horisontalplanet med hantlarna hängande rakt under axlarna.
+  - |-
+    Håll bålen spänd och dra båda hantlarna samtidigt bakåt mot nedre revbenen och höfterna med neutralt eller överhandsgrepp.
+  - Pausa kort medan du drar ihop skulderbladen i toppläget.
+  - |-
+    Sänk hantlarna med kontroll tills armarna hänger rakt under dig och behåll samma ryggvinkel genom hela setet.
+cues:
+  - Tänk på att driva armbågarna bakåt mot bakfickorna.
+  - Håll nacken neutral genom att se på en punkt i golvet en bit framför dig.
+  - Spänn mage och säte som i en stark höftfällning.
+common_mistakes:
+  - Att runda ländryggen i stället för att hålla en rak, stadig fällning.
+  - Att resa sig mer och mer upprätt när repetitionerna blir tyngre.
+  - Att dra upp axlarna mot öronen i stället för att klämma ihop mellersta ryggen.
+search_terms:
+  - framåtlutad rodd hantlar
+  - hantelrodd
+  - skivstångsrodd med hantlar
+  - stående hantelrodd
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

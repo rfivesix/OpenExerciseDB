@@ -1,0 +1,60 @@
+exercise_id: x-569263915c94
+language: de
+status: ai_authored
+translated_from: en
+name: Vorgebeugtes Rudern mit Widerstandsband
+description: |-
+  Eine rückenfreundliche Ruderübung aus der Hüftbeuge mit einem Widerstandsband unter den Füßen, bei der die Zuglast zur Endkontraktion hin kontinuierlich zunimmt.
+instructions:
+  - |-
+    Stelle dich schulterbreit mittig auf ein Widerstandsband und greife beide Enden oder Griffe fest.
+  - |-
+    Wähle die Griffposition so, dass das Band bereits eine leichte Grundspannung hat, wenn du dich mit geradem Rücken und leicht gebeugten Knien vorbeugst.
+  - |-
+    Halte den Rumpf fest und bleibe stabil im etwa 45-Grad-Winkel nach vorne gebeugt.
+  - |-
+    Ziehe beide Hände in Richtung unterer Rippenbogen und Hüfte, führe die Ellbogen eng nach hinten und presse die Schulterblätter im Punkt der höchsten Bandspannung zusammen.
+  - |-
+    Halte kurz inne und strecke die Arme dann langsam wieder gegen den Zug nach unten, ohne die Spannung komplett zu verlieren.
+cues:
+  - |-
+    Greife das Band kürzer oder stelle dich etwas breiter, um den Widerstand zu erhöhen.
+  - Nutze eine kurze Pause am obersten Punkt, wo das Band am stärksten zieht.
+  - Halte die Schultern bewusst weg von den Ohren.
+common_mistakes:
+  - Die Arme vom Band unkontrolliert nach vorne zurückschnellen lassen.
+  - Mit zu schlaffem Band starten, sodass im unteren Bereich kaum Widerstand wirkt.
+  - Den Rücken runden oder mit dem Oberkörper wippen.
+search_terms:
+  - Rudern mit Widerstandsband
+  - vorgebeugtes Rudern Band
+  - Resistance Band Row
+  - Fitnessband Rudern
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

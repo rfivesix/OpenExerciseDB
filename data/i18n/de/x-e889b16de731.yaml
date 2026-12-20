@@ -1,0 +1,63 @@
+exercise_id: x-e889b16de731
+language: de
+status: ai_authored
+translated_from: en
+name: Double Kettlebell Thruster
+description: |-
+  Eine fordernde beidseitige Ganzkörperübung, die eine tiefe Frontkniebeuge mit zwei Kettlebells fließend in ein explosives Überkopfdrücken überführt. Die nahtlose Kraftübertragung aus Beinen und Hüfte macht sie zum Klassiker für Kraftausdauer und Athletik.
+instructions:
+  - |-
+    Setze zwei gleich schwere Kettlebells sauber in die Front-Rack-Position um: gerade Handgelenke, Daumen auf Schlüsselbeinhöhe und Ellbogen nah am Oberkörper.
+  - |-
+    Wähle einen schulterbreiten Stand mit leicht nach außen gedrehten Fußspitzen und spanne den Rumpf fest an.
+  - |-
+    Beuge dich mit stolzer Brust und festem Fersenkontakt kontrolliert tief in die Frontkniebeuge, bis die Hüfte mindestens auf Kniehöhe ist.
+  - |-
+    Drücke dich explosiv aus beiden Beinen nach oben und leite den Schwung ohne Pause weiter, indem du beide Kettlebells mit gestreckten Armen stabil über Kopf neben die Ohren drückst.
+  - |-
+    Lasse die Kugeln kontrolliert zurück in die Rack-Position sinken und fange das Gewicht direkt fließend in der nächsten Kniebeuge ab.
+cues:
+  - |-
+    Halte die Ellbogen hoch und den Brustkorb aufrecht, damit die Kugeln dich unten nicht nach vorne ziehen.
+  - |-
+    Nutze den vollen Beinimpuls, bevor die Schultern den Restweg nach oben übernehmen.
+  - Atme beim Ausdrücken kraftvoll aus und halte die Rippen oben stabil unten.
+common_mistakes:
+  - |-
+    Nach dem Aufstehen kurz zu pausieren und Kniebeuge und Schulterdrücken zu trennen.
+  - |-
+    In der unteren Position die Ellbogen abzusenken und im oberen Rücken rund zu werden.
+  - In der Überkopfposition stark ins Hohlkreuz auszuweichen.
+search_terms:
+  - Double KB Thruster
+  - Kettlebell Thruster
+  - Doppel-Kettlebell Kniebeuge mit Drücken
+  - KB Squat to Press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

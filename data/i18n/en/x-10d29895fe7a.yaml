@@ -1,0 +1,63 @@
+exercise_id: x-10d29895fe7a
+language: en
+status: ai_authored
+name: Kettlebell Clean
+description: |-
+  A ballistic hip-hinge lift that drives a kettlebell from the backswing between the legs smoothly into the front-rack position against the torso and forearm. It builds explosive posterior-chain power, grip resilience, and rack stability without overhead pressing.
+instructions:
+  - |-
+    Stand slightly wider than shoulder width with the kettlebell on the floor roughly a foot ahead of you. Hinge back with a flat spine and grip the handle with one hand, thumb angled slightly inward.
+  - |-
+    Hike the bell back high between your thighs like a football snap, loading your hamstrings and glutes.
+  - |-
+    Snap your hips and knees into tall extension while keeping the upper arm tucked close to your ribs to guide the bell upward along a tight vertical path.
+  - |-
+    As the kettlebell floats near chest height, spear your hand smoothly through the handle so the bell rotates around your forearm and settles softly against the crease of your shoulder and biceps with a straight wrist.
+  - |-
+    Briefly stabilize in the rack with a tight core and packed shoulder, then tip the bell slightly forward off the forearm and guide it straight back into the next backswing.
+cues:
+  - Zip the bell close to your torso instead of swinging it out in a wide arc.
+  - |-
+    Think of punching your hand around the handle so it lands silently on the forearm.
+  - |-
+    Stand tall with locked knees and squeezed glutes as the bell arrives in the rack.
+common_mistakes:
+  - |-
+    Letting the bell arc far forward and flop hard onto the back of the forearm or wrist.
+  - |-
+    Pulling primarily with the biceps and shoulder instead of powering the lift with the hips.
+  - |-
+    Leaning the torso backward in the rack position instead of stacking ribs over hips.
+search_terms:
+  - KB Clean
+  - Single-Arm Kettlebell Clean
+  - One-Arm KB Clean
+  - Kettlebell Rack Clean
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

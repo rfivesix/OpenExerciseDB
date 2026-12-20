@@ -1,0 +1,60 @@
+exercise_id: x-6993b9a222c6
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Standing Calf Raise
+description: |-
+  Zware tweebenige staande kuitoefening met een barbell stevig op de bovenste monnikskapspier, gericht op de gastrocnemius via volledige plantairflexie van de enkel.
+instructions:
+  - |-
+    Stel een barbell in een squatrek net onder schouderhoogte af en leg zo nodig een stevig laag blok of een schijf onder je voeten voor extra rek.
+  - |-
+    Stap onder de stang zodat deze gelijkmatig op je bovenste traps rust (zoals bij een high-bar back squat), pak stevig vast, sta op en stap rustig terug.
+  - |-
+    Ga rechtop staan met je voeten op heupbreedte, tenen recht naar voren of licht naar buiten, knieën licht gestrekt en core aangespannen.
+  - |-
+    Laat je hielen soepel zakken tot je een gecontroleerde rek in je kuiten voelt, pauzeer kort en druk je dan zo hoog mogelijk verticaal omhoog via de bal van je voeten.
+  - |-
+    Houd de piekcontractie even vast voordat je langzaam terugzakt, en stap aan het eind voorzichtig naar voren om de stang terug te leggen.
+cues:
+  - |-
+    Houd je ribbenkast boven je heupen en je knieën gestrekt zodat het geen minisquat wordt.
+  - Pauzeer kort onderin om vering uit de achillespees weg te halen.
+  - Druk recht omhoog over de lijn van je grote en tweede teen.
+common_mistakes:
+  - De knieën en heupen buigen om de stang omhoog te veren.
+  - Met veel gewicht op een onstabiele of gladde verhoging staan.
+  - Bovenin naar de buitenranden van je voeten rollen.
+search_terms:
+  - staande barbell calf raise
+  - barbell kuiten oefening
+  - barbell calf raise
+  - BB calf raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

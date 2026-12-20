@@ -1,0 +1,50 @@
+exercise_id: x-f1e7c79ee433
+language: ja
+status: ai_authored
+translated_from: en
+name: スパイダーマンプランク
+description: 膝を外側から同じ側の肘へ交互に引き寄せる動的プランクバリエーション。抗伸展の安定性に腹斜筋の働きと股関節の可動性を組み合わせる。
+instructions:
+  - ハイプランクまたはフォアアームプランクの姿勢を取り、頭からかかとまでを一直線にして体幹をしっかり固める。
+  - 右足を床からわずかに浮かせ、股関節を外側に開いて右膝を右肘または上腕三頭筋の方へ前に運ぶ。
+  - 腰が落ちたりお尻が浮き上がったりしないよう保ちながら、一瞬収縮をキープする。
+  - 右脚を滑らかにプランクの位置へ戻し、次は左側を交互に行う。
+cues:
+  - 脚を前に動かしている間も、肩は手首または肘の真上にしっかり保ち続ける。
+  - 胴体が水平を保ちねじれないよう、丁寧に動作する。
+common_mistakes:
+  - 股関節を開く際に腰が床の方へ落ちてしまう。
+  - 膝を動かすスペースを作るためにお尻を高く突き上げてしまう。
+search_terms:
+  - ニートゥエルボー プランク
+  - スパイダープランク
+  - リザードプランク
+  - プランク ニードライブ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-c2cbd18e0854
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla con mancuernas
+description: |-
+  Una sentadilla bilateral básica realizada sosteniendo un par de mancuernas a los lados o apoyadas sobre los hombros. Fortalece todo el tren inferior y la zona media con poco equipo y una mecánica muy accesible.
+instructions:
+  - |-
+    Colócate con los pies aproximadamente al ancho de los hombros y las puntas ligeramente hacia fuera, sosteniendo una mancuerna en cada mano a los lados con agarre neutro (o apoyadas sobre los hombros).
+  - |-
+    Lleva los hombros atrás, eleva el pecho y toma una respiración firme para activar el abdomen.
+  - |-
+    Flexiona caderas y rodillas a la vez para bajar suavemente hasta que los muslos queden paralelos o ligeramente por debajo.
+  - |-
+    Mantén ambas mancuernas cerca de la cara externa de los muslos y ambos pies bien planos en el suelo.
+  - |-
+    Empuja de forma uniforme con toda la planta de los pies para incorporarte y exhala cerca de arriba.
+cues:
+  - Mantén las mancuernas quietas y pegadas a los lados de las piernas.
+  - |-
+    Alinea las rodillas cómodamente sobre las puntas de los pies durante todo el recorrido.
+  - Siéntate entre las caderas conservando el pecho erguido.
+  - Empuja con todo el pie sin balancearte hacia las puntas.
+common_mistakes:
+  - Dejar que las rodillas se junten hacia dentro al subir.
+  - Redondear la espalda alta o baja bajo la carga.
+  - Permitir que las mancuernas se adelanten y arrastren el torso hacia abajo.
+  - Quedarse demasiado alto en lugar de bajar hasta una profundidad cómoda completa.
+search_terms:
+  - sentadilla con mancuernas
+  - sentadilla maleta con mancuernas
+  - sentadilla dos mancuernas
+  - sentadilla peso libre mancuernas
+  - sentadilla bilateral mancuernas
+  - sentadilla pierna mancuernas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

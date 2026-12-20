@@ -1,0 +1,62 @@
+exercise_id: x-ea6bf7db2e68
+language: de
+status: ai_authored
+translated_from: en
+name: Unterstützte Pistol-Squat
+description: |-
+  Eine tiefe einbeinige Kniebeuge, bei der eine Hand oder beide Hände leicht an einem stabilen Pfosten, Rack oder Türrahmen Halt suchen. Sie ist die ideale Vorstufe zur freien Pistol-Squat und baut gezielt Beinkraft, Gleichgewicht und Sprunggelenksmobilität auf.
+instructions:
+  - |-
+    Stelle dich vor ein stabiles Rack, einen Pfosten oder Türrahmen und fasse ihn locker etwa auf Brusthöhe.
+  - |-
+    Strecke das freie Bein gerade nach vorne in die Luft und halte es aktiv gestreckt.
+  - |-
+    Halte die Ferse des Standbeins fest am Boden, schiebe die Hüfte zurück und beuge dich kontrolliert tief in die einbeinige Kniebeuge.
+  - |-
+    Nutze die Arme nur so stark wie nötig für Balance und leichte Unterstützung am schwierigsten Punkt.
+  - |-
+    Drücke dich über den ganzen Fuß des Standbeins zurück in den Stand und wechsle nach dem Satz das Bein.
+cues:
+  - Die Stütze vor allem fürs Gleichgewicht nutzen—die Arbeit leistet das Standbein
+  - Den gesamten Standfuß inklusive Ferse flach am Boden halten
+  - Das freie Bein gestreckt und frei über dem Boden führen
+  - Langsam absenken und unten aktiv unter Spannung bleiben
+common_mistakes:
+  - Sich zu stark mit den Armen nach oben ziehen statt aus dem Bein zu drücken
+  - Die Ferse des Standbeins deutlich anheben
+  - Das Knie des Standbeins nach innen knicken lassen
+  - Unkontrolliert in die tiefste Position fallen
+search_terms:
+  - Assisted Pistol Squat
+  - Pistol Squat mit Hilfe
+  - Unterstützte einbeinige Kniebeuge
+  - Pistol Squat Progression
+  - Einbeinige Kniebeuge mit Festhalten
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

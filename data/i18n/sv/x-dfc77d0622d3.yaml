@@ -1,0 +1,61 @@
+exercise_id: x-dfc77d0622d3
+language: sv
+status: ai_authored
+translated_from: en
+name: Front lever raise
+description: |-
+  En avancerad calisthenicsövning med raka armar från hängande position i ett räcke, där hela kroppen hålls stel och lyfts upp till vågrät front lever-linje och sänks tillbaka under strikt kontroll.
+instructions:
+  - |-
+    Greppa ett räck något bredare än axelbrett med fullt överhandsgrepp (tummarna runt stången) och häng aktivt med helt raka armbågar.
+  - |-
+    Spänn sätet, pressa ihop benen, spänn framsida lår och vinkla in bäckenet lätt till en stark hollow body-position.
+  - |-
+    Tryck ned skulderbladen och pressa de raka armarna stadigt nedåt mot stången som i en rakarmad pulldown.
+  - |-
+    Vrid kroppen mjukt från axlarna för att lyfta den raka, spända kroppen upp tills den ligger parallellt med golvet (eller högre beroende på progression).
+  - |-
+    Håll det vågräta toppläget ett rent ögonblick och sänk sedan långsamt tillbaka mot tyngdkraften utan att armarna böjs eller höften viker sig.
+cues:
+  - Håll armbågarna låsta spikraka som stålrör genom hela lyftet.
+  - Pressa nedåt på stången med lats i stället för att svinga upp fötterna framåt.
+  - |-
+    Behåll en rak linje från axlar genom höfter till tår (använd indragna ben eller grensle för att skala).
+common_mistakes:
+  - Att böja armbågarna för att dra sig upp i stället för att arbeta med raka armar.
+  - Att vika i höften och bara lyfta benen medan överkroppen förblir lodrät.
+  - |-
+    Att falla snabbt ned från toppläget i stället för att kontrollera den excentriska sänkningen.
+search_terms:
+  - front lever pull
+  - rakarmad front lever
+  - calisthenics front lever
+  - front lever lyft
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

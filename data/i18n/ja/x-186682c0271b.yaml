@@ -1,0 +1,53 @@
+exercise_id: x-186682c0271b
+language: ja
+status: ai_authored
+translated_from: en
+name: ウエイテッド・シシースクワット
+description: 胸の前にウェイトプレートやダンベルを抱えて行う高難度の膝伸展種目で、大腿四頭筋に強烈な加重ストレッチを与えます。
+instructions:
+  - 腰幅程度で立ち、胸の前でプレートまたはダンベルをしっかり抱えます（片手で持ち、反対の手で支柱を掴んでバランスを取っても構いません）。
+  - 肩から膝までが一直線を保つよう、大臀筋を締め腹筋を強く固めます。
+  - 母趾球の上へつま先立ちになりながら膝を大きく前方へ送り出し、足首から後方へ倒れるように真っ直ぐな体幹を床へ下げます。
+  - 大腿四頭筋に深いストレッチを感じつつ、骨盤の一直線と痛みのない膝コントロールを維持できる深さまで下ろします。
+  - 母趾球で床を強く踏み込み、膝を伸展させて開始時の直立姿勢へ引き戻します。
+cues:
+  - 通常のスクワットのように後ろへ座らず、股関節を真っ直ぐロックします。
+  - ストレッチ局面はゆっくり入り、数週間かけて徐々に可動域を広げましょう。
+  - まずは軽いプレートから始めます。ストレッチ位では小重量でも強烈に効きます。
+common_mistakes:
+  - 股関節から折れ曲がってしまい、浅いスクワットのようになること。
+  - エキセントリックをコントロールせずボトム位置へ勢いよく落下すること。
+  - 自重での痛みのないフルシシースクワットを習得する前に加重すること。
+search_terms:
+  - ウエイテッドシシースクワット
+  - プレートシシースクワット
+  - 加重シシースクワット
+  - シシースクワットダンベル
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

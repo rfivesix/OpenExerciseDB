@@ -1,0 +1,54 @@
+exercise_id: x-84ae5d82fac7
+language: en
+status: ai_authored
+name: V-up
+description: |-
+  A demanding bodyweight core movement that folds straight legs and a straight torso together into a crisp V shape balanced briefly on the sit bones.
+instructions:
+  - |-
+    Lie supine on a mat with your legs extended together and your arms stretched straight overhead.
+  - |-
+    Tighten your core and simultaneously raise your straight torso and straight legs off the ground.
+  - |-
+    Reach your fingers toward your toes at the top while holding a tall, balanced V position on your sit bones for a brief instant.
+  - |-
+    Lower back down smoothly under control without crashing your heels or shoulders onto the floor.
+cues:
+  - Keep both knees locked straight and your chest open as you rise.
+  - Pause for a split second in the V shape so control, not momentum, runs the rep.
+common_mistakes:
+  - Bending the knees sharply to reduce leverage instead of staying long.
+  - Rounding the upper back and dropping the legs unevenly on the descent.
+search_terms:
+  - V-sit up
+  - pike crunch
+  - bodyweight V-up
+  - V-up abs
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-7df8c740ae80
+language: es
+status: ai_authored
+translated_from: en
+name: Caída y empuje bajo la barra (press under)
+description: |-
+  Ejercicio técnico de halterofilia centrado en empujar agresivamente tu cuerpo debajo de la barra hasta un bloqueo sólido en sentadilla o cuarto de sentadilla sobre la cabeza. Se realiza desde rack frontal o trasnuca con agarre de arrancada para mejorar velocidad de entrada y posicionamiento aéreo.
+instructions:
+  - |-
+    Sostén una barra ligera o moderada sobre la parte alta de la espalda (agarre de arrancada) o en posición frontal (agarre de envión), de pie en tu postura de recepción y con el core firme.
+  - |-
+    Sin depender de un gran impulso de piernas, inicia empujando con fluidez hacia arriba contra la barra mientras bajas a la vez las caderas en línea recta por debajo de ella.
+  - |-
+    Mantén el torso vertical y empuja activamente la barra hasta que los codos se bloqueen de golpe sobre la línea media del pie.
+  - |-
+    Sostén brevemente la posición inferior de recepción (cuarto, media o sentadilla completa sobre la cabeza según tu objetivo) para verificar equilibrio y estabilidad de hombros.
+  - |-
+    Ponte de pie limpiamente hasta la extensión completa con la barra bloqueada arriba y bájala con seguridad a la posición inicial.
+cues:
+  - |-
+    Piensa en empujarte tú hacia abajo bajo la barra en vez de levantarla a fuerza de brazos.
+  - |-
+    Mantén la vista al frente y la espalda alta firme para que la barra quede detrás de las orejas.
+  - |-
+    Bloquea los codos de forma decidida en el instante exacto en que los pies se asientan abajo.
+common_mistakes:
+  - Empujar la barra demasiado hacia delante en vez de apilarla sobre el mediopié.
+  - Cargar demasiado peso perdiendo velocidad limpia o colapsando en los hombros.
+  - Codos blandos o arqueo lumbar excesivo en la posición aérea de recepción.
+search_terms:
+  - press under
+  - snatch balance sin impulso
+  - entrada bajo la barra
+  - pressing snatch balance
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

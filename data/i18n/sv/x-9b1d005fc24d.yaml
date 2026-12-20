@@ -1,0 +1,58 @@
+exercise_id: x-9b1d005fc24d
+language: sv
+status: ai_authored
+translated_from: en
+name: Enarms axelpress med kettlebell
+description: |-
+  En strikt stående enarmspress över huvudet från rackposition som bygger axelstyrka, stabilitet över huvudet och sidostabilitet i bålen.
+instructions:
+  - |-
+    Frivänd en kettlebell till rackposition på ena sidan: rak och neutral handled, handtaget diagonalt över handflatan, klotet bekvämt mot yttre underarm och överarm med armbågen nära revbenen.
+  - |-
+    Stå rak med fötterna höft- till axelbrett isär och spänn lår, säte och mage hårt.
+  - |-
+    Pressa kettlebellen rakt uppåt och lätt utåt längs örat utan bendriv, och rotera mjukt tills handflatan pekar framåt i toppläget.
+  - Pausa ovanför huvudet med överarmen nära örat och revbenen neddragna.
+  - |-
+    Dra ner kettlebellen med kontroll tillbaka till en stadig rackposition och gör klart alla repetitioner innan du byter sida.
+cues:
+  - Kläm hårt om handtaget och håll handleden helt rak.
+  - Lås knän och säte så att ingen höftdipp gör om övningen till en push press.
+  - Skapa lätt spänning i den fria handen utåt åt sidan för extra stabilitet.
+common_mistakes:
+  - Att låta handleden vikas bakåt under kettlebellens vikt.
+  - Att luta bort åt sidan eller svanka i ländryggen för att tvinga fram toppläget.
+  - Att ta hjälp av knäna i stället för att pressa strikt.
+search_terms:
+  - enarms axelpress kettlebell
+  - strikt press kettlebell
+  - militärpress enarm kettlebell
+  - kb overhead press enarm
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

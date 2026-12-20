@@ -1,0 +1,56 @@
+exercise_id: x-ca5d15a157f0
+language: ja
+status: ai_authored
+translated_from: en
+name: 自重ヒップスラスト
+description: ベンチに背中上部を乗せ、自重で股関節を完全に伸展させて大臀筋を鍛える両脚エクササイズです。
+instructions:
+  - 安定したベンチの前に床座りし、肩甲骨のすぐ下にベンチの縁が当たる位置に背中を預けます。
+  - 両足を腰幅よりやや広めにフラットに置き、トップでスネが垂直になる位置に調整します。
+  - 両手を太ももか後頭部に軽く添え、顎を軽く引いて体幹を締めます。
+  - 両かかとと足裏中央で均等に踏み込み、体幹と太ももが水平な一直線になるまで臀部を持ち上げます。
+  - 腰を反らさずトップで大臀筋を強く締めて一拍止め、その後コントロールしながら床へ向けて滑らかに下ろします。
+cues:
+  - 目線をやや前方に保ったまま、ベンチの縁を軸にして滑らかに回旋します。
+  - ロックアウトで尾骨をわずかにたくし込み、大臀筋にしっかり張力を乗せます。
+  - 動作中は常に膝をつま先方向へわずかに外開きにします。
+  - 大腿四頭筋に効きすぎる場合は足をやや前へ、ハムストリングスに逃げる場合は少し手前に置きます。
+common_mistakes:
+  - ニュートラルな股関節伸展で止めず、トップで腰を過伸展させてしまうこと。
+  - 頭をベンチに後ろへ放り投げ、肋骨を上へ大きく開いてしまうこと。
+  - 臀部を押し上げる際に膝が内側へ入ってしまうこと。
+  - トップの大臀筋収縮を保持せず、上下に急いで繰り返すこと。
+search_terms:
+  - 自重ヒップスラスト
+  - ノーウエイトヒップスラスト
+  - ベンチヒップスラスト
+  - ボディウェイトヒップスラスト
+  - お尻トレーニング自重
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

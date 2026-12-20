@@ -1,0 +1,61 @@
+exercise_id: x-7df8c740ae80
+language: it
+status: ai_authored
+translated_from: en
+name: Press under con bilanciere
+description: |-
+  Esercizio tecnico della pesistica olimpica incentrato sullo spingere attivamente il corpo sotto il bilanciere in un saldo blocco overhead (in quarto di squat o overhead squat). Eseguito dal front rack o dietro al collo con presa da snatch, allena velocità d'incastro, sicurezza in chiusura e posizionamento sopra la testa.
+instructions:
+  - |-
+    Tieni un bilanciere leggero o moderato appoggiato sul dorso alto (presa snatch) oppure in front rack (presa jerk), in piedi con i piedi nella posizione di ricezione e il core contratto.
+  - |-
+    Senza affidarti a una grande spinta delle gambe, inizia spingendo fluidamente verso l'alto contro il bilanciere mentre porti contemporaneamente i fianchi dritti verso il basso sotto la barra.
+  - |-
+    Mantieni il busto verticale e spingi attivamente nell'asta finché i gomiti si bloccano in una posizione rigida sopra la testa allineata direttamente sul mesopiede.
+  - |-
+    Mantieni brevemente la posizione di ricezione (quarto, mezzo o overhead squat completo a seconda dell'obiettivo) per verificare equilibrio e stabilità delle spalle.
+  - |-
+    Risali pulitamente fino alla completa estensione con il bilanciere bloccato in alto, poi riabbassalo in sicurezza nella posizione iniziale.
+cues:
+  - |-
+    Pensa a spingerti verso il basso sotto la barra anziché sollevarla di forza verso l'alto.
+  - |-
+    Mantieni sguardo avanti e parte alta della schiena attiva così il bilanciere resta dietro le orecchie.
+  - Blocca i gomiti con decisione esattamente quando i piedi si assestano in basso.
+common_mistakes:
+  - Spingere il bilanciere troppo avanti invece di allinearlo sul mesopiede.
+  - Caricare troppo peso perdendo rapidità o cedendo con le spalle.
+  - Gomiti morbidi e piegati o eccessivo inarcamento lombare in ricezione.
+search_terms:
+  - press under
+  - drop under bilanciere
+  - snatch press under
+  - pressing snatch balance
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

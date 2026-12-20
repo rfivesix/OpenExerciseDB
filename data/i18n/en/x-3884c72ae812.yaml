@@ -1,0 +1,55 @@
+exercise_id: x-3884c72ae812
+language: en
+status: ai_authored
+name: Jackknife Sit-up
+description: |-
+  A synchronized bodyweight abdominal exercise where torso and straight legs fold together simultaneously to meet overhead.
+instructions:
+  - |-
+    Lie flat on your back with your legs straight together and your arms extended behind your head.
+  - |-
+    Brace your abdominals and lift both your upper body and straight legs off the floor at the same time.
+  - |-
+    Reach your hands forward to tap your shins or ankles at the peak of the fold while keeping your chest lifted.
+  - |-
+    Lower torso and legs smoothly back toward the floor under control, stopping just short of resting between reps.
+cues:
+  - |-
+    Move shoulders and heels at an even pace so you fold squarely through the center.
+  - Exhale forcefully as you fold together at the top.
+common_mistakes:
+  - Jerking the neck forward with the chin tucked into the chest.
+  - Dropping the heels heavily to the mat between repetitions.
+search_terms:
+  - jackknife crunch
+  - bodyweight jackknife
+  - double fold sit-up
+  - folding sit-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

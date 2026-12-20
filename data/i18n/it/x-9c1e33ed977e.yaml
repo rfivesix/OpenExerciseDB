@@ -1,0 +1,56 @@
+exercise_id: x-9c1e33ed977e
+language: it
+status: ai_authored
+translated_from: en
+name: Hammer curl con elastico
+description: |-
+  Un curl in presa neutra delicato sulle articolazioni eseguito contro la resistenza progressiva di un elastico per allenare brachiale, brachioradiale e bicipiti.
+instructions:
+  - |-
+    Stai dritto con entrambi i piedi saldamente al centro di una banda elastica e afferra le estremità con presa neutra (palmi rivolti uno verso l'altro).
+  - |-
+    Tieni i gomiti bloccati ai fianchi ed elimina eventuale lasco dall'elastico prima di iniziare.
+  - |-
+    Porta le mani verso le spalle mantenendo i pollici rivolti verso l'alto per tutto l'arco di movimento.
+  - |-
+    Torna giù in modo fluido contrastando il ritorno dell'elastico fino a braccia tese senza perdere completamente tensione.
+cues:
+  - |-
+    Mantieni la parte superiore delle braccia incollata alle costole per concentrare lo sforzo sui gomiti.
+  - Fai una breve pausa in cima dove la resistenza elastica raggiunge il picco.
+common_mistakes:
+  - Lasciar tornare giù le braccia troppo velocemente sotto il richiamo elastico.
+  - Partire con l'elastico molle così da perdere tensione nella metà inferiore.
+search_terms:
+  - curl a martello con elastico
+  - band hammer curl
+  - curl presa neutra banda elastica
+  - bicipiti elastico a martello
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-a800d3bba37f
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat tirage à la poulie
+description: |-
+  Un exercice polyarticulaire fluide associant un squat assisté par la tension du câble à un tirage horizontal debout. Descendre en squat bras tendus permet de charger les jambes profondément, et la remontée puissante s'enchaîne naturellement dans un tirage efficace du haut du dos.
+instructions:
+  - |-
+    Réglez une poulie à hauteur de hanches ou de taille avec une corde ou une poignée en V. Saisissez l'accessoire à deux mains et reculez jusqu'à soulever légèrement les plaques.
+  - |-
+    Tenez-vous pieds largeur d'épaules, pointes légèrement ouvertes, bras tendus devant vous, poitrine haute et abdominaux gainés.
+  - |-
+    Reculez les hanches et pliez les genoux pour descendre en squat profond et contrôlé en gardant les bras tendus vers la poulie sans arrondir le dos.
+  - |-
+    Poussez fermement sur l'ensemble des pieds pour vous redresser ; en fin de montée, tirez fluidement la poignée vers le bas des côtes en resserrant les omoplates.
+  - |-
+    Marquez un instant épaules en arrière et fessiers serrés en haut, puis retendez les bras en redescendant dans le squat suivant.
+cues:
+  - |-
+    Profitez de la légère traction avant du câble pour vous asseoir proprement dans un squat vertical.
+  - Synchronisez fluidement le tirage avec la dernière phase de la montée en squat.
+  - Gardez les épaules abaissées loin des oreilles pendant tout le tirage.
+common_mistakes:
+  - Laisser la poulie tirer le buste en avant et arrondir le haut ou le bas du dos.
+  - Tirer la poignée avec les bras alors que vous êtes encore en bas du squat.
+  - |-
+    Précipiter les répétitions avec de l'élan sans marquer la profondeur du squat ni la contraction du dos.
+search_terms:
+  - squat row poulie
+  - squat tirage corde
+  - squat to row câble
+  - tirage debout squat poulie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

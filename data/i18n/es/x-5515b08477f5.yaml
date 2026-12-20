@@ -1,0 +1,69 @@
+exercise_id: x-5515b08477f5
+language: es
+status: ai_authored
+translated_from: en
+name: Caminata lateral con banda elástica
+description: |-
+  Un ejercicio de pasos laterales con minibanda realizado en una postura atlética semiflexionada para activar y fortalecer los abductores laterales de la cadera.
+instructions:
+  - |-
+    Coloca una minibanda elástica alrededor de ambas piernas justo por encima de las rodillas, en las espinillas o en los tobillos para aumentar la palanca.
+  - |-
+    Desciende a una cuarta parte de sentadilla controlada con las caderas hacia atrás, el pecho erguido y los pies lo bastante separados para generar ligera tensión en la banda.
+  - |-
+    Da un paso lateral con el pie adelantado manteniendo las puntas mirando al frente y las rodillas alineadas hacia fuera sobre la parte media del pie.
+  - |-
+    Acerca el pie rezagado solo hasta la mitad con control —nunca tanto como para que la banda se afloje— manteniendo constante la altura de las caderas.
+  - |-
+    Completa todos los pasos indicados en una dirección antes de regresar al punto de partida.
+cues:
+  - Mantén la cabeza a la misma altura durante toda la serie sin subir y bajar.
+  - |-
+    Impulsa cada paso lateral desde la parte externa de la cadera y el glúteo en lugar de inclinar el torso.
+  - |-
+    Conserva ambos pies apuntando al frente para evitar que dominen los flexores de cadera.
+  - |-
+    Mantén una presión constante de las rodillas hacia fuera contra la banda en cada paso.
+common_mistakes:
+  - |-
+    Dejar que la banda tire de las rodillas hacia dentro o que pierda tensión por completo entre pasos.
+  - Balancear el tren superior de lado a lado para impulsar cada paso lateral.
+  - |-
+    Girar mucho las puntas hacia fuera y activar los muslos anteriores en lugar de los glúteos.
+  - |-
+    Arrastrar el pie de atrás por el suelo en vez de levantarlo y apoyarlo con limpieza.
+search_terms:
+  - caminata lateral con banda
+  - pasos laterales con minibanda
+  - caminata de monstruo
+  - caminata de cangrejo
+  - paso lateral con goma
+  - activación glúteo con banda
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

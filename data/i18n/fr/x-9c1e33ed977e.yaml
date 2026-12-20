@@ -1,0 +1,57 @@
+exercise_id: x-9c1e33ed977e
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl marteau à l'élastique
+description: |-
+  Un curl en prise neutre respectueux des articulations, réalisé contre la tension progressive d'un élastique pour cibler le brachial, le brachio-radial et les biceps.
+instructions:
+  - |-
+    Tenez-vous droit avec les deux pieds bien posés sur le milieu d'un élastique de résistance et saisissez les extrémités en prise neutre (paumes face à face).
+  - |-
+    Collez les coudes contre vos flancs et supprimez tout mou dans l'élastique avant de démarrer.
+  - |-
+    Montez les mains vers les épaules en gardant les pouces pointés vers le haut pendant tout le mouvement.
+  - |-
+    Redescendez avec fluidité en retenant la traction de l'élastique jusqu'aux bras tendus sans perdre complètement la tension.
+cues:
+  - |-
+    Gardez le haut des bras fermement collé aux côtes pour concentrer la tension dans les coudes.
+  - Marquez une brève pause en haut là où la résistance élastique est maximale.
+common_mistakes:
+  - Se laisser ramener trop vite vers le bas lorsque l'élastique se rétracte.
+  - |-
+    Démarrer avec du mou dans l'élastique, annulant toute tension dans la moitié inférieure.
+search_terms:
+  - curl marteau bande élastique
+  - curl prise neutre élastique
+  - curl marteau résistance élastique
+  - hammer curl élastique
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

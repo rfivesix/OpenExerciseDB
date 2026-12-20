@@ -1,0 +1,54 @@
+exercise_id: x-e889b16de731
+language: ja
+status: ai_authored
+translated_from: en
+name: ダブルケトルベル・スラスター
+description: |-
+  深いダブルケトルベル・フロントスクワットから爆発的なオーバーヘッドプレスへ直結する高強度全身パワー種目。股関節と膝の推進力をシームレスに頭上へ伝える、コンディショニングと全身筋力の中核種目。
+instructions:
+  - 2つの同じ重さのケトルベルをフロントラック位置へ滑らかにクリーンし、手首を真っ直ぐに、親指を鎖骨近くへ収め、肘を胴体の前でタイトに閉じる。
+  - 足を肩幅・つま先やや外向きのスクワットスタンスを取り、体幹を強く固める。
+  - 胸を張ってかかとを床につけたまま、股関節がパラレルかやや下になるまで直立気味の深いフロントスクワットへ下ろす。
+  - 両足で爆発的に床を蹴って立ち上がり、その勢いをそのまま頭上へつなげて両腕が耳の横で完全にロックアウトするまでプレスする。
+  - 両方のケトルベルを滑らかにフロントラック位置へ戻しながら、その重みをそのまま次のスクワット動作へ吸収させる。
+cues:
+  - スクワット中に前へ引き倒されないよう、肘をしっかり締め胸を張り続ける。
+  - 肩は勢いに乗せるだけで済むよう、脚の押し切りを最後まで強く行う。
+  - オーバーヘッドプレス時に鋭く息を吐き、ロックアウトで肋骨を締めておく。
+common_mistakes:
+  - スクワットのトップで止まってしまい、スクワットとストリクトプレスの別動作になる。
+  - ボトムで肘が低く下がり、背中上部が丸まってしまう。
+  - 両方のケトルベルを頭上に押す際に腰を過度に反らせてしまう。
+search_terms:
+  - ダブル KB スラスター
+  - ケトルベル スクワット トゥ プレス
+  - デュアル ケトルベル スラスター
+  - 両手 KB スラスター
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

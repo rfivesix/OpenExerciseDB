@@ -1,0 +1,62 @@
+exercise_id: x-de550f49a177
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension de nuque allongée (Neck Extension)
+description: |-
+  Un exercice d'isolation à plat ventre au poids du corps qui renforce les muscles postérieurs du cou contre la gravité. C'est un point de départ accessible pour développer l'endurance cervicale, le maintien postural et la robustesse de la nuque.
+instructions:
+  - |-
+    Allongez-vous à plat ventre sur un banc plat, poitrine confortablement appuyée sur le coussin, tête et cou dépassant du bord.
+  - |-
+    Posez les mains sur les côtés du banc ou légèrement derrière le dos et relâchez les épaules vers le bas.
+  - |-
+    Abaissez doucement le menton vers la poitrine jusqu'à sentir un léger étirement à l'arrière du cou.
+  - |-
+    Relevez fluidement la tête contre la gravité légèrement au-delà de la position neutre en contractant brièvement l'arrière du cou.
+  - Redescendez lentement sous contrôle complet et répétez sans élan.
+cues:
+  - Gardez la poitrine et les épaules totalement immobiles sur le banc.
+  - Adoptez un tempo lent et contrôlé sans jamais balancer la tête.
+  - Restez dans une amplitude totalement indolore.
+  - Détendez la mâchoire et respirez de manière régulière.
+common_mistakes:
+  - Projeter brusquement la tête en arrière dans une hyperextension inconfortable.
+  - Hausser les épaules vers les oreilles pendant la montée.
+  - Cambrer le haut du dos et décoller la poitrine du banc.
+  - Accélérer les répétitions au lieu de sentir le travail des extenseurs cervicaux.
+search_terms:
+  - extension nuque allongée
+  - neck extension poids du corps
+  - extension cervicale ventre
+  - renforcement arrière cou
+  - relevé de tête plat ventre
+  - exercice nuque postérieure
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

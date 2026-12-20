@@ -269,6 +269,8 @@ is an optional user capability rather than a change to the fundamental base exer
 
 ## 7. Translations
 
+Translation language codes use ISO 639-1: Swedish is `sv`. Sweden's ISO 3166-1 country code is `SE`; it is not the Swedish language code.
+
 One file per exercise per language under `data/i18n/<lang>/<id>.yaml`. Fields:
 `name`, `description`, `instructions[]`, `cues[]`, `common_mistakes[]`, `search_terms[]`.
 

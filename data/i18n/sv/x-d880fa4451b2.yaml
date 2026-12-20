@@ -1,0 +1,56 @@
+exercise_id: x-d880fa4451b2
+language: sv
+status: ai_authored
+translated_from: en
+name: Sidoliggande sned crunch
+description: |-
+  En enkel ensidig magcrunch som utförs liggande på sidan för att isolera de sneda bukmusklerna genom kontrollerad sidoböjning av bålen.
+instructions:
+  - |-
+    Ligg på ena sidan på en matta med böjda knän staplade bekvämt på varandra och undre armen rakt ut på golvet för balans.
+  - |-
+    Placera den övre handen lätt bakom huvudet med armbågen pekande rakt upp mot taket.
+  - |-
+    Spänn den övre sneda bukmuskeln och lyft överkroppen snett uppåt i sidled genom att föra bröstkorgen närmare höften.
+  - |-
+    Sänk tillbaka kontrollerat; gör klart alla önskade repetitioner på ena sidan innan du rullar över och byter.
+cues:
+  - |-
+    Minska avståndet mellan nedersta revbenet och övre höftbenet i stället för att trycka ifrån med golvhanden.
+  - Håll de staplade höfterna vända rakt framåt under hela setet.
+common_mistakes:
+  - Att rycka huvudet i sidled med den övre handen.
+  - Att rulla över på rygg eller mage för att göra övningen lättare.
+search_terms:
+  - sidocrunch på golv
+  - sned magcrunch sidoliggande
+  - lateral crunch
+  - sneda magmuskler golv
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

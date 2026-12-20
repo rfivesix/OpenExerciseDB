@@ -1,0 +1,63 @@
+exercise_id: x-a357758c51cc
+language: it
+status: ai_authored
+translated_from: en
+name: Chest press con elastico
+description: |-
+  Distensione orizzontale per il petto eseguita contro la resistenza elastica crescente di una banda ancorata dietro o fatta passare attorno alla parte alta della schiena, ideale a casa, in viaggio o per serie ad alte ripetizioni.
+instructions:
+  - |-
+    Ancora saldamente un elastico dietro di te a metà altezza del petto, oppure fai passare un loop band lungo la parte alta della schiena sotto le scapole.
+  - |-
+    Impugna le estremità con polsi neutri e fai un passo avanti in posizione sfalsata così da partire con una leggera tensione.
+  - |-
+    Posiziona i gomiti a circa 45 gradi dai fianchi, solleva leggermente il petto e contrai l'addome.
+  - |-
+    Spingi entrambe le mani dritte avanti fino a distendere le braccia davanti al petto, contraendo i pettorali alla chiusura.
+  - |-
+    Ritorna fluidamente con controllo riportando le mani ai lati del petto senza lasciare che l'elastico strattoni i gomiti dietro il busto.
+cues:
+  - |-
+    Mantieni i polsi dritti in linea con gli avambracci affinché l'elastico scorra in modo pulito.
+  - |-
+    Spingi partendo da un torace stabile senza inarcare la zona lombare mentre sale la resistenza.
+  - Fai una breve pausa a braccia tese per sfruttare il picco di tensione elastica.
+common_mistakes:
+  - |-
+    Lasciare che l'elastico scivoli verso il collo quando è passato dietro la schiena.
+  - Aprire i gomiti esattamente a 90 gradi sovraccaricando le spalle.
+  - Sbilanciare in avanti tutto il busto invece di spingere solo con le braccia.
+search_terms:
+  - spinte petto con elastico
+  - band chest press
+  - distensioni pettorali banda elastica
+  - chest press in piedi elastico
+  - push con elastico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

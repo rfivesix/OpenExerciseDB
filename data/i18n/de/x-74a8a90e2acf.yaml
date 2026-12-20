@@ -1,0 +1,56 @@
+exercise_id: x-74a8a90e2acf
+language: de
+status: ai_authored
+translated_from: en
+name: Beidarmiger Kettlebell-Bizepscurl
+description: |-
+  Stehender Bizepscurl mit zwei Kettlebells, der neben dem Bizeps durch den verlagerten Schwerpunkt auch Griffkraft und Handgelenkstabilität fordert.
+instructions:
+  - |-
+    Stelle dich hüftbreit und aufrecht hin; halte in jeder Hand eine Kettlebell seitlich am Körper mit nach vorn zeigenden Handflächen.
+  - |-
+    Ziehe die Schultern leicht nach hinten unten und halte die Ellbogen nah am Oberkörper.
+  - |-
+    Führe beide Kettlebells kontrolliert nach oben, bis die Handgelenke etwas höher als die Ellbogen stehen.
+  - |-
+    Senke die Kugeln langsam bis in die Ausgangsposition ab, ohne dass der Rumpf mitschwingt.
+cues:
+  - |-
+    Umgreife die Griffe fest und halte die Handgelenke gerade gegen die Hebelwirkung der Kugel.
+  - Spanne Gesäß und Rumpf an für einen stabilen Stand.
+common_mistakes:
+  - Zurücklehnen im unteren Rücken, um die Kettlebells nach oben zu schwingen.
+  - Abknicken der Handgelenke unter dem Gewicht der Kugel.
+search_terms:
+  - Doppel-Kettlebell-Curl
+  - Kettlebell Bizepscurl
+  - zwei Kettlebells Curls
+  - Kettlebell Armbeugen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

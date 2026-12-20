@@ -1,0 +1,62 @@
+exercise_id: x-7d3f7ef94ef0
+language: en
+status: ai_authored
+name: Jumping Lunges
+description: |-
+  A dynamic alternating plyometric lunge where you explode straight upward and switch leg positions in mid-air. It develops lower-body explosive power, coordination, balance, and conditioning.
+instructions:
+  - |-
+    Start in a balanced split stance with both knees bent around 90 degrees and your back knee hovering just above the floor.
+  - |-
+    Keep your torso tall, core braced, and arms bent at your sides ready to drive the jump.
+  - |-
+    Push forcefully through both legs to jump straight upward and smoothly scissor your legs to swap front and back positions mid-air.
+  - |-
+    Land softly into the opposite split stance, absorbing the impact through the balls of the feet, quads, and glutes.
+  - |-
+    Maintain control through the hips and torso and repeat continuously with even rhythm.
+cues:
+  - Jump vertically for hang time before switching your feet
+  - Land softly and quietly while keeping the front knee aligned
+  - Use a coordinated opposite-arm swing to assist balance
+  - Keep your chest proud and avoid slamming the back knee down
+common_mistakes:
+  - Banging the rear knee hard into the floor on landing
+  - Letting the front knee cave inward or shoot excessively past the toes
+  - Leaning far forward instead of jumping straight upward
+  - Continuing with sloppy landings once fatigued
+search_terms:
+  - jump lunge
+  - split squat jump
+  - plyometric lunge
+  - alternating jump lunge
+  - switch lunge
+  - lunge jumps
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

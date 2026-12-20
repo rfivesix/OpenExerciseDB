@@ -1,0 +1,60 @@
+exercise_id: x-fb2976be7eed
+language: it
+status: ai_authored
+translated_from: en
+name: Calf raise in piedi su una gamba alla macchina
+description: |-
+  Sollevamento polpacci unilaterale eseguito una gamba per volta alla standing calf machine, offrendo resistenza guidata elevata e allungamento completo per correggere squilibri tra destra e sinistra.
+instructions:
+  - |-
+    Scegli un carico più leggero rispetto al peso bilaterale e regola gli spallacci in modo che poggino comodamente stando leggermente accovacciato.
+  - |-
+    Entra sotto gli spallacci, contrai il core, raddrizzati per sollevare il carico e appoggia saldamente l'avampiede della gamba che lavora sul blocco incrociando l'altro piede dietro la caviglia.
+  - |-
+    Mantieni il busto verticale e il ginocchio che lavora quasi teso con una leggera flessione naturale.
+  - |-
+    Abbassa lentamente il tallone oltre il bordo del blocco in un allungamento profondo e controllato, fai una breve pausa e spingi fluidamente fino alla massima flessione plantare.
+  - |-
+    Contrai forte in cima, scendi con controllo, completa tutte le ripetizioni sulla prima gamba e appoggia entrambi i piedi prima di cambiare lato.
+cues:
+  - |-
+    Fermati per un secondo pieno nell'allungamento in basso per eliminare lo slancio.
+  - Spingi direttamente attraverso avampiede e alluce.
+  - Tieni le anche allineate sotto gli spallacci.
+common_mistakes:
+  - Usare troppo peso rimbalzando velocemente su un'escursione ridottissima.
+  - Inarcare eccessivamente la zona lombare sotto gli spallacci.
+  - Piegare il ginocchio in fase di spinta per guadagnare leva.
+search_terms:
+  - standing calf machine una gamba
+  - calf macchina unilaterale
+  - single-leg calf machine
+  - polpacci una gamba macchina
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

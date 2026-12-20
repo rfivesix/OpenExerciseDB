@@ -1,0 +1,54 @@
+exercise_id: x-47bd6d8e4406
+language: ja
+status: ai_authored
+translated_from: en
+name: ウェイトプレート・バイセップスカール
+description: 1枚のウェイトプレートの外縁を両手で握って（または片手に1枚ずつ持って）行う立位バイセップスカール。肘屈曲に前腕とピンチグリップの負荷が加わる。
+instructions:
+  - 足を腰幅に開いて背筋を伸ばし、体幹を固め、ウェイトプレートの3時と9時の位置をしっかり握る（または両手に1枚ずつ持つ）。
+  - 両腕を太ももの前で伸ばし、肘を肋骨の近くに引き締めて構える。
+  - 肘だけを曲げて滑らかな軌道でプレートを胸の高さ付近までカールする。
+  - トップで一瞬静止し、プレートのグリップを保ちながら上腕二頭筋を収縮させる。
+  - 肘が後ろへ流れたり肩が前へ落ちたりしないよう、プレートを開始位置までゆっくり下ろす。
+cues:
+  - 全レップを通じて上腕を体側にしっかり固定しておく。
+  - 手首をニュートラルに保ち前腕も連動させるため、プレートの縁を積極的に握り込む。
+  - 下ろす局面を2〜3秒かけてコントロールする。
+common_mistakes:
+  - プレートを振り上げるために胴体を揺らしたり腰の反動を使ったりする。
+  - 三角筋前部の力を借りようとして肘が大きく前へ流れてしまう。
+  - 下ろす局面でプレートを一気に落下させてしまう。
+search_terms:
+  - プレートカール
+  - プレート バイセップスカール
+  - バンパープレート カール
+  - ウェイトプレート アームカール
+  - グリップ プレートカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

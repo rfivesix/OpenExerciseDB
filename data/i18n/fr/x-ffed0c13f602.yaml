@@ -1,0 +1,68 @@
+exercise_id: x-ffed0c13f602
+language: fr
+status: ai_authored
+translated_from: en
+name: Kipping Pull-up
+description: |-
+  Une traction dynamique inspirée de la gymnastique utilisant un balancier coordonné arche-hollow et la poussée des hanches pour enchaîner de nombreuses répétitions au-dessus de la barre.
+instructions:
+  - |-
+    Suspendez-vous à une barre solide en prise complète avec pouces enroulés, un peu plus large que les épaules, dans un espace dégagé devant et derrière vous.
+  - |-
+    Alternez fluidement entre une position arquée (poitrine sortie, pieds légèrement en arrière) et une position hollow (côtes rentrées, pieds devant), impulsées par les épaules plutôt que par les genoux.
+  - |-
+    En sortant proprement du balancier arrière lorsque les hanches remontent vers l'avant, claquez les hanches vers le haut tout en poussant sur la barre bras tendus.
+  - |-
+    Tirez énergiquement avec les dorsaux et les bras pour amener nettement le menton au-dessus de la barre sur un arc fluide.
+  - |-
+    Repoussez légèrement la poitrine de la barre en haut pour retomber directement dans le balancier arqué et enchaîner la répétition suivante.
+cues:
+  - |-
+    Construisez d'abord une base solide de tractions strictes et de kip swings contrôlés avant d'enchaîner.
+  - |-
+    Gardez les jambes serrées et les pointes légèrement tendues pour transmettre la force proprement.
+  - |-
+    Générez le balancier depuis les épaules en extension/flexion plutôt qu'en pliant excessivement les genoux.
+  - Repoussez la barre à la descente pour préserver les articulations des épaules.
+common_mistakes:
+  - |-
+    Tenter le kipping pull-up sans force suffisante en traction stricte ni stabilité scapulaire.
+  - |-
+    Se laisser tomber verticalement à la descente au lieu de repousser la barre en arc.
+  - |-
+    Pédaler ou agiter les jambes au lieu de conserver un corps gainé en arche-hollow.
+  - Utiliser une prise sans pouce au risque de glisser sous l'élan dynamique.
+search_terms:
+  - kipping pull-up
+  - traction kipping
+  - traction gymnastique
+  - traction cross-training
+  - traction dynamique
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

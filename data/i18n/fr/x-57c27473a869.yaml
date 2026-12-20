@@ -1,0 +1,61 @@
+exercise_id: x-57c27473a869
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension mollets unilatérale debout à l'haltère
+description: |-
+  Une extension unilatérale des mollets debout en tenant un haltère du côté actif et en se stabilisant légèrement avec la main libre, idéale pour corriger les déséquilibres droite-gauche.
+instructions:
+  - |-
+    Tenez un haltère dans la main du même côté que la jambe active, en posant éventuellement la main libre légèrement contre un mur, un rack ou un banc pour l'équilibre.
+  - |-
+    Tenez-vous droit sur le pied actif à plat au sol ou l'avant du pied posé sur le bord d'une marche stable, l'autre pied replié derrière la cheville.
+  - |-
+    Abaissez lentement le talon actif jusqu'à un étirement complet du mollet sans laisser le genou fléchir.
+  - |-
+    Poussez de façon fluide par l'avant du pied et le gros orteil pour lever le talon au maximum, avec une courte pause en haut.
+  - |-
+    Redescendez sous contrôle jusqu'à l'étirement, terminez toutes les répétitions d'une jambe puis changez de côté.
+cues:
+  - |-
+    N'utilisez la main libre que pour l'équilibre : évitez de vous tirer vers le haut.
+  - Gardez le genou actif presque tendu et stable.
+  - Marquez un temps de pause en haut et en bas de chaque répétition.
+common_mistakes:
+  - Précipiter les répétitions avec des rebonds au lieu de pauses contrôlées.
+  - |-
+    Basculer le poids sur l'extérieur du pied au lieu de pousser de manière équilibrée par le gros orteil.
+  - Laisser les hanches vriller ou s'affaisser pendant la montée.
+search_terms:
+  - mollets une jambe haltère
+  - extension mollets unilatérale haltère
+  - calf raise une jambe
+  - mollets debout unilatéral
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

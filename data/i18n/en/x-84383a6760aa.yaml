@@ -1,0 +1,61 @@
+exercise_id: x-84383a6760aa
+language: en
+status: ai_authored
+name: Hiking
+description: |-
+  Sustained outdoor walking over trails, hills, and uneven terrain with elevation gain, offering low-impact aerobic conditioning with greater demand on the glutes, quads, and calves than level walking.
+instructions:
+  - |-
+    Choose footwear with reliable traction and pack water, weather layers, and basic navigation suited to the route.
+  - |-
+    Start at a comfortable pace for the first 10 minutes to warm up your ankles, knees, and hips before steeper climbs.
+  - |-
+    On uphill stretches, shorten your stride, lean slightly forward from the ankles, and push steadily through your glutes and full foot.
+  - |-
+    On descents, keep a slight knee bend, take shorter controlled steps, and place feet carefully on loose rocks or roots.
+  - |-
+    Adjust your pacing to match elevation and terrain, maintaining rhythmic breathing throughout the hike.
+cues:
+  - |-
+    Shorten your step on steep climbs to preserve steady rhythm and protect your calves.
+  - Stay attentive to foot placement several paces ahead on uneven trail surfaces.
+  - Keep shoulders relaxed even when carrying a daypack.
+common_mistakes:
+  - Taking overly long strides uphill and fatiguing early.
+  - Locking the knees on steep descents, increasing joint stress and slip risk.
+  - Setting out too fast and neglecting hydration on longer outings.
+search_terms:
+  - hike
+  - trekking
+  - trail walk
+  - hill walking
+  - mountain hike
+  - day hike
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

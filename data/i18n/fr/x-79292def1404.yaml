@@ -1,0 +1,61 @@
+exercise_id: x-79292def1404
+language: fr
+status: ai_authored
+translated_from: en
+name: Tirage menton à la barre (Upright Row)
+description: |-
+  Un exercice de tirage vertical à la barre droite visant à développer simultanément les deltoïdes latéraux et les trapèzes supérieurs.
+instructions:
+  - |-
+    Tenez-vous droit, pieds largeur de hanches, barre droite devant les cuisses en prise pronation légèrement plus serrée que les épaules (ou largeur d'épaules pour plus de confort articulaire).
+  - Gainez le tronc, abaissez doucement les épaules et gardez la poitrine sortie.
+  - |-
+    Tirez la barre verticalement près du corps en dirigeant les coudes vers l'extérieur et le haut jusqu'à ce que les bras approchent la parallèle au sol.
+  - |-
+    Marquez un court arrêt lorsque la barre atteint le haut de la poitrine sans casser les poignets.
+  - |-
+    Redescendez lentement la barre le long du buste jusqu'à l'extension complète des bras.
+cues:
+  - |-
+    Élargissez un peu la prise vers la largeur d'épaules si une prise serrée pince l'avant de l'épaule.
+  - |-
+    Pensez à monter les coudes vers l'extérieur et le haut plutôt qu'à tirer avec les mains.
+  - Stoppez la montée lorsque les coudes arrivent environ à hauteur des épaules.
+common_mistakes:
+  - |-
+    Utiliser une prise trop serrée tout en tirant au-dessus du menton, aggravant le pincement de l'épaule.
+  - Balancer les hanches d'avant en arrière pour lancer la barre.
+  - Laisser la barre s'éloigner fortement du buste.
+search_terms:
+  - tirage menton barre
+  - rowing menton barre
+  - upright row barre
+  - tirage vertical épaules trapèzes
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

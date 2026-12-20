@@ -1,0 +1,63 @@
+exercise_id: x-4cbe84f7cec5
+language: es
+status: ai_authored
+translated_from: en
+name: Press de banca plano en máquina Smith
+description: |-
+  Un press de banca plano ejecutado sobre el raíl guiado de una máquina Smith. La trayectoria fija elimina la necesidad de estabilizar lateralmente la barra, permitiendo centrarse en la fuerza de empuje y la tensión pectoral controlada con topes de seguridad.
+instructions:
+  - |-
+    Centra un banco plano bajo la barra de la máquina Smith para que baje directamente sobre la mitad o parte baja del pecho al tumbarte. Ajusta los topes de seguridad justo bajo el nivel del pecho.
+  - |-
+    Apoya firme los pies, junta las escápulas atrás y abajo contra el banco y sujeta la barra ligeramente más ancho que los hombros.
+  - |-
+    Gira la barra hacia delante o hacia atrás para soltarla de los ganchos y mantenla estable sobre el pecho.
+  - |-
+    Baja la barra bajo control por la guía fija hasta tocar ligeramente o quedar justo sobre la mitad del pecho con los codos a unos 45 grados del torso.
+  - |-
+    Empuja con fuerza hacia arriba hasta casi bloquear los codos manteniendo la tensión en el pecho, y vuelve a engancharla con seguridad al acabar.
+cues:
+  - |-
+    Comprueba la ubicación del banco con la barra vacía para que el raíl caiga en el punto exacto del pecho.
+  - |-
+    Empuja la parte alta de la espalda contra el banco y los pies contra el suelo en cada repetición.
+  - Usa un ritmo controlado al bajar en vez de dejarla caer contra los topes.
+common_mistakes:
+  - |-
+    Colocar el banco demasiado adelante o atrás de modo que la barra caiga cerca de la garganta o el estómago.
+  - |-
+    Abrir demasiado los codos a 90 grados provocando molestias en los hombros en el raíl rígido.
+  - No colocar los topes de seguridad al entrenar solo cerca del fallo.
+search_terms:
+  - press de banca en multipower
+  - press plano en máquina Smith
+  - bench press guiado
+  - press de pecho en Smith
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

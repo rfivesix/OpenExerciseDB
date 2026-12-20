@@ -1,0 +1,62 @@
+exercise_id: x-b6acae5846f0
+language: en
+status: ai_authored
+name: Barbell Bulgarian Split Squat
+description: |-
+  A heavy unilateral rear-foot-elevated split squat performed with a barbell across the upper back. It allows substantial loading for building single-leg strength, glute hypertrophy, and hip stability.
+instructions:
+  - |-
+    Position a flat bench a few feet behind the squat rack, unrack the barbell onto your upper trapezius, and step out cleanly.
+  - |-
+    Plant your front foot firmly on the floor and rest the top of your rear foot (laces down) lightly on the bench behind you.
+  - |-
+    Square your hips forward, brace your core hard, and lower your back knee smoothly toward the floor by bending the front knee and hip.
+  - |-
+    Descend until your front thigh reaches parallel or slightly below without letting the rear foot carry heavy load.
+  - |-
+    Drive firmly through the full front foot to return to standing, finish all reps on one leg, then switch sides.
+cues:
+  - Keep the front heel planted and knee tracking smoothly over your toes
+  - Treat the bench as a balance aid—most of your weight stays on the front leg
+  - Stay braced through the upper back so the bar never shifts sideways
+  - Set your rack safety pins or use spotter arms for confident heavy sets
+common_mistakes:
+  - Standing too close to the bench, causing excessive knee shift and heel lift
+  - Twisting the hips open instead of keeping them square forward
+  - Letting the barbell tilt toward one side as balance wobbles
+  - Pushing hard off the elevated back foot instead of driving through the front leg
+search_terms:
+  - barbell rfess
+  - barbell rear foot elevated split squat
+  - bb bulgarian split squat
+  - back-loaded bulgarian split squat
+  - barbell split squat bench
+  - rfess barbell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

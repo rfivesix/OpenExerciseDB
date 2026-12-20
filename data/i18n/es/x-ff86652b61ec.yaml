@@ -1,0 +1,57 @@
+exercise_id: x-ff86652b61ec
+language: es
+status: ai_authored
+translated_from: en
+name: Encogimiento en suspensión (jackknife)
+description: |-
+  Un encogimiento de rodillas en plancha alta en suspensión utilizando estribos para los pies, que desafía la estabilidad profunda del core, el recto abdominal y el control escapular.
+instructions:
+  - |-
+    Ajusta el entrenador en suspensión para que los estribos queden aproximadamente a la altura de los gemelos y asegura ambos pies en ellos mirando en sentido contrario al anclaje.
+  - |-
+    Empuja hacia arriba hasta adoptar una plancha alta sólida con las manos bajo los hombros, el cuerpo recto y el abdomen y los glúteos apretados.
+  - |-
+    Lleva ambas rodillas rectas hacia el pecho en un movimiento fluido y recogido mientras mantienes los hombros inmóviles sobre las manos.
+  - |-
+    Extiende las piernas con control hasta volver a la plancha inicial, deteniéndote con cuidado antes de que se hunda la zona lumbar.
+cues:
+  - |-
+    Empuja con firmeza contra el suelo para protraer los omóplatos y mantenerte estable.
+  - Exhala al recoger las rodillas y mueve ambos pies al mismo tiempo y a la par.
+common_mistakes:
+  - Dejar caer la zona lumbar al volver a la extensión completa en plancha.
+  - |-
+    Balancearse hacia atrás con los hombros en lugar de encoger limpiamente desde el core y la cadera.
+search_terms:
+  - jackknife en TRX
+  - encogimiento de rodillas en TRX
+  - crunch en suspensión
+  - rodillas al pecho en suspensión
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

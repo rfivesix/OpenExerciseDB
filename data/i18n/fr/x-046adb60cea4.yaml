@@ -1,0 +1,58 @@
+exercise_id: x-046adb60cea4
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl biceps 21 à la barre
+description: |-
+  Un protocole de curl barre à fort temps sous tension associant deux séries partielles de sept répétitions à sept répétitions complètes pour fatiguer intensément les biceps.
+instructions:
+  - |-
+    Tenez-vous droit avec une barre droite en prise supination largeur d'épaules, les bras tendus devant les cuisses et les coudes près des côtes.
+  - |-
+    Réalisez 7 répétitions sur la moitié inférieure en montant la barre de l'extension complète des coudes jusqu'à un angle de 90 degrés, puis redescendez avec fluidité.
+  - |-
+    Enchaînez immédiatement avec 7 répétitions sur la moitié supérieure en partant de 90 degrés jusqu'aux épaules avant de revenir à mi-hauteur.
+  - |-
+    Terminez la série sans pause par 7 curls à amplitude complète du bas jusqu'en haut en gardant le buste parfaitement immobile.
+cues:
+  - |-
+    Verrouillez le haut des bras le long des flancs et ne laissez pivoter que les avant-bras.
+  - |-
+    Choisissez une charge plus légère que votre curl habituel pour que chaque phase reste propre.
+common_mistakes:
+  - |-
+    Balancer les hanches ou pencher le dos en arrière pour tricher sur les sept dernières répétitions complètes.
+  - Précipiter les transitions et effacer l'arrêt net à 90 degrés.
+search_terms:
+  - 21 à la barre
+  - curl 21 biceps
+  - curl 7-7-7 barre
+  - curl 21 répétitions
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

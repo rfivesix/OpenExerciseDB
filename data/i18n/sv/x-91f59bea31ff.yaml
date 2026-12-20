@@ -1,0 +1,59 @@
+exercise_id: x-91f59bea31ff
+language: sv
+status: ai_authored
+translated_from: en
+name: Hängande ryck med skivstång
+description: |-
+  Ett olympiskt ryck som startar från hängande position – mitt på låren eller strax över knäna – och fångas med raka armar över huvudet i en djup ryckböj för maximal acceleration och dropphastighet.
+instructions:
+  - |-
+    Stå rakt med skivstången i brett ryckgrepp (tumgrepp rekommenderas) så att den vilar rent i höftvecket, med höftbrett mellan fötterna.
+  - |-
+    Fäll höfterna bakåt med neutral, spänd rygg och lätt böjda knän så att stången glider mjukt nedför låren till mitten av låren eller strax över knäna med axlarna rakt över stången.
+  - |-
+    Explodera uppåt genom fotleder, knän och höfter samtidigt medan du drar axlarna kraftfullt uppåt och för stången rakt upp nära överkroppen.
+  - |-
+    När stången når sin högsta punkt faller du snabbt ned under den i en djup ryckböj samtidigt som du slår ut raka armar till en stabil utlåsning över huvudet.
+  - |-
+    Pausa kort i botten för att känna balans och axelstabilitet, res dig sedan rakt upp med stången låst över huvudet innan du sänker den säkert till hängande position.
+cues:
+  - Låt stången stryka tätt längs lår och överkropp under hela explosionen.
+  - Ha tålamod tills full bensträckning är klar innan du droppar ned under.
+  - Möt stången aktivt med stela, helt utlåsta armar över huvudet.
+common_mistakes:
+  - Att svinga stången framåt bort från höften i stället för att driva rakt upp.
+  - Att dra tidigt med böjda armbågar innan trippelsträckningen nått toppen.
+  - Att falla ned passivt med mjuka armbågar, vilket ger instabilitet i ryckböjen.
+search_terms:
+  - hang snatch
+  - hängande ryck
+  - hängande squat snatch
+  - olympiskt ryck häng
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

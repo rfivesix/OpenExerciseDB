@@ -1,0 +1,65 @@
+exercise_id: x-8e245958cfc9
+language: it
+status: ai_authored
+translated_from: en
+name: Sci
+description: |-
+  Sport invernale all'aperto che comprende sia lo sci alpino da discesa che lo sci di fondo nordico, unendo lavoro cardiovascolare continuo a resistenza delle gambe, equilibrio e coordinazione sulle lamine.
+instructions:
+  - |-
+    Controlla attacchi, scarponi, bastoncini, abbigliamento a strati e protezioni come il casco prima di scendere in pista.
+  - |-
+    Inizia su un pendio dolce con una discesa leggera o una breve scivolata per attivare anche, ginocchia e caviglie.
+  - |-
+    Nello sci alpino mantieni il peso centrale sugli sci con caviglie e ginocchia flesse, impostando curve fluide sugli spigoli con il busto rivolto verso valle.
+  - |-
+    Nello sci di fondo collega spinte ritmiche delle gambe a puntate coordinate dei bastoncini mantenendo una postura alta e rilassata.
+  - |-
+    Gestisci la fatica con pause programmate e idratazione costante per mantenere reazioni pronte per tutta la giornata.
+cues:
+  - |-
+    Premi leggermente le tibie sulla linguetta anteriore degli scarponi evitando di arretrare il peso.
+  - Tieni le mani visibili davanti al busto per migliorare l'equilibrio.
+  - Guarda avanti lungo la pista per anticipare curve e transizioni.
+common_mistakes:
+  - |-
+    Sedersi indietro sulle code facendo bruciare rapidamente i quadricipiti e perdendo controllo.
+  - |-
+    Sciare con gambe rigide invece di assorbire dinamicamente le irregolarità del terreno.
+  - |-
+    Insistere con forte fatica a fine giornata quando il rischio di infortuni aumenta.
+search_terms:
+  - sci alpino
+  - sci da discesa
+  - sci di fondo
+  - sci nordico
+  - sessione di sci
+  - sport sulla neve
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

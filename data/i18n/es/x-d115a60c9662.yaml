@@ -1,0 +1,63 @@
+exercise_id: x-d115a60c9662
+language: es
+status: ai_authored
+translated_from: en
+name: Zancada lateral con peso corporal
+description: |-
+  Una zancada dinámica en el plano frontal dando un paso amplio hacia un lado, absorbiendo la carga en la cadera que pisa y empujando de vuelta al inicio. Desarrolla fuerza unilateral, movilidad de aductores y capacidad atlética de cambio de dirección.
+instructions:
+  - |-
+    Ponte erguido con los pies juntos o al ancho de las caderas y las manos unidas frente al pecho para equilibrarte.
+  - |-
+    Da un paso amplio y firme directamente hacia un lado dejando ambos pies mirando aproximadamente hacia delante.
+  - |-
+    Cuando el pie que pisa apoye plano, lleva las caderas atrás y flexiona esa rodilla manteniendo completamente recta la pierna trasera.
+  - |-
+    Baja con control hasta que el muslo flexionado se acerque a la horizontal manteniendo el torso erguido y la columna neutra.
+  - |-
+    Empuja con energía desde el pie lateral para volver al inicio y alterna los lados.
+cues:
+  - Mantén ambos pies apuntando al frente y bien apoyados al aterrizar.
+  - Lleva las caderas hacia atrás sobre el talón de la pierna que da el paso.
+  - Impúlsate fuerte desde la pierna activa en vez de arrastrarte de vuelta.
+  - Mantén completamente estirada la pierna fija para estirar los aductores.
+common_mistakes:
+  - Dar un paso demasiado corto o girar bruscamente el pie lateral hacia fuera.
+  - Dejar que la rodilla activa se hunda hacia dentro o que se levante el talón.
+  - Doblar ambas rodillas en vez de conservar extendida la pierna opuesta.
+  - Dejar caer el pecho adelante y redondear la espalda abajo.
+search_terms:
+  - zancada lateral
+  - estocada lateral
+  - zancada lateral sin peso
+  - zancada lateral con paso
+  - zancada lateral alterna
+  - zancada plano frontal
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

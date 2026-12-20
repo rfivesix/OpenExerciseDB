@@ -1,0 +1,59 @@
+exercise_id: x-fc6662956a2b
+language: sv
+status: ai_authored
+translated_from: en
+name: Stående vadpress i smithmaskin
+description: |-
+  Stående vadpress med en guidad stång i smithmaskin vilande över övre trapezius, vilket ger stabil och tung belastning utan fria balanskrav.
+instructions:
+  - |-
+    Placera ett stadigt vadblock eller platta viktskivor under stången om extra sträckning önskas, och se till att kanten inte kan tippa.
+  - |-
+    Ställ stången strax under axelhöjd, kliv in under den så att den vilar över övre trapezius, haka av säkerhetskrokarna och placera främre trampdynorna stadigt på blocket eller golvet.
+  - Stå upprätt med nästan raka knän, höftbrett mellan fötterna och spänd bål.
+  - |-
+    Sänk hälarna stadigt tills du når en full, kontrollerad sträckning i vaderna, pausa kort och pressa sedan vertikalt upp genom trampdynorna så högt som möjligt.
+  - |-
+    Spänn ordentligt i toppläget, sänk långsamt och vrid tillbaka stången säkert på krokarna när setet är klart.
+cues:
+  - Håll överkroppen lodrät längs skenans bana utan att luta dig framåt eller bakåt.
+  - Lägg in en kort paus i bottenläget för att undvika studs.
+  - Pressa jämnt över trampdynan med tyngdpunkt längs stortålinjen.
+common_mistakes:
+  - |-
+    Att placera foten så nära kanten på en tunn skiva att den tippar under belastning.
+  - Att böja knäna för att studsa upp stången i stället för att isolera fotleden.
+  - Att stanna långt ifrån full höjd eller djup sträckning.
+search_terms:
+  - smith vadpress
+  - stående tåhävningar smithmaskin
+  - vadpress i smith
+  - guidad vadpress
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

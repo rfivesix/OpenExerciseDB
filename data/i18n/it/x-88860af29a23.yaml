@@ -1,0 +1,63 @@
+exercise_id: x-88860af29a23
+language: it
+status: ai_authored
+translated_from: en
+name: Neck Curl da Sdraiato con Disco
+description: |-
+  Un esercizio di isolamento da supino per i flessori anteriori del collo eseguito con un disco leggero ammortizzato sulla fronte. Sviluppa in sicurezza forza in flessione cervicale e resistenza muscolare se eseguito lentamente.
+instructions:
+  - |-
+    Sdraiati supino su una panca piana con le spalle vicino al bordo così che testa e collo sporgano liberamente.
+  - |-
+    Appoggia un asciugamano piegato sulla fronte e stabilizza delicatamente un disco leggero contro di esso con entrambe le mani.
+  - Abbassa lentamente la testa all'indietro in una leggera estensione controllata.
+  - |-
+    Porta fluidamente il mento verso la parte alta del petto finché non avverti una forte contrazione nella parte anteriore del collo.
+  - |-
+    Fai una breve pausa in cima, poi torna lentamente verso il basso mantenendo tensione costante.
+cues:
+  - Tieni le spalle appoggiate alla panca in modo che si fletta solo il collo.
+  - Usa le mani ferme solo per stabilizzare il disco, mai per sollevarlo.
+  - Muoviti con un ritmo lento e deliberato in ogni ripetizione.
+  - Usa dischi leggeri e aumenta il volume gradualmente.
+common_mistakes:
+  - Caricare eccessivamente rischiando di sovraccaricare la colonna cervicale.
+  - |-
+    Tirare leggermente il disco verso l'alto con le mani anziché far lavorare il collo.
+  - Dare strappi con il mento o sollevare la parte alta della schiena dalla panca.
+  - Lasciar cadere troppo indietro la testa in un'iperestensione fastidiosa.
+search_terms:
+  - neck curl con peso
+  - neck curl con disco
+  - flessione collo sovraccarico
+  - curl collo fronte disco
+  - allenamento collo anteriore
+  - weighted neck curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

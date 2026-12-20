@@ -1,0 +1,67 @@
+exercise_id: x-9684c6a537b2
+language: fr
+status: ai_authored
+translated_from: en
+name: Soulevé de terre avec élastique
+description: |-
+  Un soulevé de terre en charnière de hanche effectué debout sur un élastique en boucle, offrant une tension progressive qui atteint son pic à l'extension complète des hanches.
+instructions:
+  - |-
+    Placez-vous debout sur un élastique fermé, pieds à la largeur des hanches, avec des longueurs égales dépassant de chaque côté.
+  - |-
+    Poussez les hanches en arrière en pliant légèrement les genoux et saisissez les boucles de l'élastique assez bas pour sentir une tension nette dès le départ.
+  - |-
+    Gardez le dos plat, abaissez les épaules et gainez la sangle abdominale avant d'initier la montée.
+  - |-
+    Poussez dans toute la plante des pieds et avancez les hanches contre la tension élastique croissante jusqu'à vous tenir bien droit.
+  - |-
+    Marquez un court arrêt en haut fessiers contractés, puis redescendez lentement en charnière de hanche pour éviter que l'élastique ne vous tire brutalement en avant.
+cues:
+  - |-
+    Écartez davantage les pieds ou saisissez l'élastique plus bas si le départ manque de tension.
+  - |-
+    Gardez le dos droit et le regard dirigé obliquement vers le bas dans l'axe du buste.
+  - |-
+    Verrouillez proprement avec les fessiers sans vous pencher en arrière au pic de tension.
+  - Résistez uniformément à la traction de l'élastique jusqu'en bas.
+common_mistakes:
+  - |-
+    Être placé de travers sur l'élastique, donnant plus de tension d'un côté que de l'autre.
+  - |-
+    Démarrer avec du mou dans l'élastique et perdre la tension sur la chaîne postérieure près du sol.
+  - Arrondir le bas du dos en voulant aller chercher plus bas.
+  - Laisser l'élastique ramener brusquement le buste vers le sol.
+search_terms:
+  - soulevé de terre élastique
+  - deadlift bande élastique
+  - charnière de hanche élastique
+  - soulevé de terre maison
+  - band deadlift
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

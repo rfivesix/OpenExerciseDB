@@ -1,0 +1,60 @@
+exercise_id: x-eb4f4d1c7661
+language: sv
+status: ai_authored
+translated_from: en
+name: Frivändningsdrag med skivstång
+description: |-
+  En olympisk lyftningskomplementövning som efterliknar frivändningens första och andra drag från golvet utan att fånga stången. Den tillåter tyngre vikter för att överbelasta explosiv trippelsträckning, ryggstyrka och shrug.
+instructions:
+  - |-
+    Ställ dig över skivstången med höftbrett mellan fötterna, tårna lätt utåt och axelbrett frivändningsgrepp (tumgrepp eller dragremmar vid tyngre set).
+  - |-
+    Skapa en stark, rak rygg, lyft bröstet, placera axlarna något framför stången och aktivera lats för att ta bort glappet i stången.
+  - |-
+    Tryck mjukt med benen från golvet med bibehållen ryggvinkel tills stången passerar knäna.
+  - |-
+    Svep stången tätt uppför övre låren och explodera kraftfullt uppåt genom fotleder, knän och höfter till full vertikal trippelsträckning.
+  - |-
+    Avsluta med en aggressiv shrug med raka armar rakt upp mot öronen utan att dra med böjda armbågar, och sänk sedan stången kontrollerat ned till golvet.
+cues:
+  - Tryck tålmodigt med benen från golvet och spara maxfarten till övre låren.
+  - Driv vertikalt uppåt – luta dig aldrig kraftigt bakåt bakom hälarna.
+  - Håll armarna långa och raka hela vägen genom toppmomentet.
+common_mistakes:
+  - Att böja armbågarna för tidigt så att draget blir en slarvig upprätt rodd.
+  - Att skjuta upp höfterna först från golvet medan bröstet stannar lågt.
+  - |-
+    Att slå ut stången horisontellt framåt från låren i stället för att driva rakt uppåt.
+search_terms:
+  - clean pull
+  - frivändningsdrag
+  - olympiskt drag skivstång
+  - explosivt marklyftsdrag
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

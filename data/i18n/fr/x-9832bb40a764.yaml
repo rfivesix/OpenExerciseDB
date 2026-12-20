@@ -1,0 +1,62 @@
+exercise_id: x-9832bb40a764
+language: fr
+status: ai_authored
+translated_from: en
+name: Dips pectoraux assistés à la machine
+description: |-
+  Des dips assistés par contrepoids aux barres parallèles réalisés buste penché en avant et prise large afin de cibler le bas des pectoraux tout en réduisant la charge effective. Plus le contrepoids est élevé, plus l'assistance est grande.
+instructions:
+  - |-
+    Sélectionnez un contrepoids sur la pile : souvenez-vous qu'une valeur plus élevée soulage davantage votre poids du corps et rend chaque répétition plus facile.
+  - |-
+    Tournez les poignées en position large si disponible, saisissez-les fermement et posez les genoux ou les pieds avec précaution sur le plateau d'assistance.
+  - |-
+    Penchez le buste d'environ 20 à 30 degrés vers l'avant, abaissez les épaules loin des oreilles et gainez les abdominaux.
+  - |-
+    Descendez en douceur en écartant modérément les coudes jusqu'à ressentir un étirement confortable des pectoraux, bras à peu près parallèles au sol.
+  - |-
+    Poussez fermement dans les poignées pour remonter en conservant l'inclinaison avant, en vous arrêtant juste avant de verrouiller brutalement les coudes.
+cues:
+  - |-
+    Maintenez le buste légèrement penché en avant pendant toute la série pour garder la tension sur les pectoraux.
+  - Abaissez les omoplates afin que votre nuque reste longue.
+  - Suivez votre progression en diminuant petit à petit le poids d'assistance.
+common_mistakes:
+  - |-
+    Descendre parfaitement à la verticale, ce qui transfère la majorité du travail sur les triceps.
+  - Hausser les épaules vers les oreilles en bas de l'étirement.
+  - Descendre au-delà d'une amplitude confortable et stresser l'avant de l'épaule.
+search_terms:
+  - machine dips assistés
+  - dips pectoraux machine
+  - dips assistés barres parallèles
+  - dips contrepoids
+  - gravitron dips pectoraux
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

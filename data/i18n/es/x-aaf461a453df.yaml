@@ -1,0 +1,61 @@
+exercise_id: x-aaf461a453df
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación lateral doble en polea
+description: |-
+  Una elevación lateral bilateral cruzada realizada entre dos poleas bajas, cargando los deltoides laterales con fuerte tensión continua desde el estiramiento inferior.
+instructions:
+  - |-
+    Sitúate centrado en un cruce de poleas con ambas en la posición más baja (o algo más altas, cerca de media espinilla, para maximizar la tensión abajo).
+  - |-
+    Cruza los brazos frente a los muslos agarrando el asa opuesta con cada mano (mano izquierda agarra polea derecha y viceversa).
+  - |-
+    Da un pequeño paso adelante o atrás para que los cables no rocen los muslos, activa el abdomen y mantén una ligera flexión de codos.
+  - |-
+    Eleva ambos brazos suavemente hacia los lados (algo adelantados en el plano escapular) hasta que las manos lleguen aproximadamente a la altura de los hombros.
+  - |-
+    Haz una breve pausa arriba y baja lentamente cruzando frente al cuerpo sin dejar tocar las placas.
+cues:
+  - |-
+    Ajusta las poleas a la altura de muñeca o rodilla si buscas máxima tensión en el rango estirado.
+  - |-
+    Lleva las manos lejos hacia las paredes opuestas en lugar de encoger hacia arriba.
+  - Mantén el pecho alto y evita balancearte atrás en las repeticiones duras.
+common_mistakes:
+  - Ponerse justo entre los cables haciendo que rocen las piernas toda la serie.
+  - Doblar demasiado los codos convirtiendo el gesto en una flexión lateral.
+  - Usar impulso del torso para lanzar las poleas arriba.
+search_terms:
+  - elevación lateral doble en polea
+  - elevación lateral cruzada polea
+  - laterales ambas poleas
+  - elevación lateral cables dos brazos
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

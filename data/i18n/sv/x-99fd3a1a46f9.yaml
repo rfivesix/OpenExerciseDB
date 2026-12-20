@@ -1,0 +1,58 @@
+exercise_id: x-99fd3a1a46f9
+language: sv
+status: ai_authored
+translated_from: en
+name: Knäböj i suspensionsband
+description: |-
+  En bandassisterad kroppsviktsknäböj som ger balans och lätt överkroppsstöd, idealisk för att lära in djup knäböjsteknik, uppvärmning eller rehab.
+instructions:
+  - |-
+    Ställ in suspensionsbanden på medellängd och ställ dig vänd mot fästpunkten med fötterna ungefär axelbrett och tårna lätt utåtvinklade.
+  - |-
+    Håll lätt i handtagen framför dig med böjda armbågar, avslappnade axlar och lätt spänning i remmarna.
+  - |-
+    Sätt höften bakåt och böj knäna för att sjunka mjukt ner i en djup, upprätt knäböj med hela foten i golvet.
+  - |-
+    Använd bara så mycket spänning i handtagen som behövs för att behålla balansen och en upprätt hållning.
+  - Tryck genom hela foten för att resa dig upp rak och spänn sätet i toppläget.
+cues:
+  - Se handtagen som lätt balanshjälp, inte som en roddmaskin.
+  - Låt knäna spåra bekvämt i linje med tårna.
+  - Sträva efter en mjuk, upprätt överkropp och fullt bekvämt djup.
+common_mistakes:
+  - Att dra hårt med armarna så att benen får göra betydligt mindre arbete.
+  - Att låta hälarna lyfta från golvet när djupet ökar.
+  - Att låta remmarna bli helt slappa innan du plötsligt lutar dig bakåt.
+search_terms:
+  - knäböj suspensionsband
+  - TRX knäböj
+  - assisterad knäböj remmar
+  - bandassisterad knäböj
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

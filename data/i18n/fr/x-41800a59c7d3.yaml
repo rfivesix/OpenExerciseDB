@@ -1,0 +1,57 @@
+exercise_id: x-41800a59c7d3
+language: fr
+status: ai_authored
+translated_from: en
+name: Relevé de genoux à la chaise romaine
+description: |-
+  Un relevé de genoux vertical avec appui réalisé sur une station à dips ou une chaise romaine afin de renforcer le grand droit de l'abdomen et les fléchisseurs de la hanche sans fatiguer la prise.
+instructions:
+  - |-
+    Soutenez le poids de votre corps sur une station à dips ou une chaise romaine, les avant-bras posés sur les coussins (ou les mains agrippant les barres parallèles) et les jambes tendues vers le bas.
+  - |-
+    Abaissez les épaules loin des oreilles et plaquez solidement le tronc contre le dossier s'il y en a un.
+  - |-
+    Fléchissez les genoux et enroulez-les vers la poitrine en basculant activement le bassin vers le haut en fin de mouvement.
+  - |-
+    Redescendez lentement les jambes jusqu'à la position de départ suspendue en évitant tout balancement du corps.
+cues:
+  - |-
+    Enroulez le coccyx vers l'avant en haut du mouvement pour que les abdominaux travaillent et pas seulement les hanches.
+  - |-
+    Gardez les épaules activement abaissées plutôt que de vous enfoncer dans la nuque.
+common_mistakes:
+  - Balancer les jambes d'avant en arrière pour prendre de l'élan.
+  - S'arrêter à hauteur des hanches sans enrouler le bassin vers le haut.
+search_terms:
+  - relevé de genoux chaise romaine
+  - relevé de genoux station à dips
+  - relevé de genoux barres parallèles
+  - relevé de genoux vertical
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-7df8c740ae80
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Press Under
+description: |-
+  Een technische gewichthefoefening gericht op het actief onder een barbell duwen van je lichaam in een stevige overhead squat of kwart squat. Vanuit de front rack of achter de nek in snatch-greep bouwt dit omkeersnelheid, lockout-vertrouwen en een sterke positie boven het hoofd op.
+instructions:
+  - |-
+    Houd een lichte tot matige barbell op je bovenrug (snatch-greep) of in de front rack (jerk-greep), sta rechtop met je voeten in ontvangststand en span je core aan.
+  - |-
+    Zet zonder grote beendip in door vloeiend omhoog tegen de stang te drukken terwijl je tegelijk je heupen recht omlaag onder de stang laat zakken.
+  - |-
+    Houd je romp verticaal en duw actief tegen de stang tot je ellebogen scherp vergrendelen recht boven het midden van je voeten.
+  - |-
+    Houd de onderste ontvangstpositie (kwart, halve of diepe overhead squat, afhankelijk van je doel) kort vast om balans en schouderstabiliteit te controleren.
+  - |-
+    Sta netjes op tot volledige strekking met de stang vergrendeld boven je hoofd en laat hem veilig terugzakken naar de startpositie.
+cues:
+  - 'Denk: duw jezelf omlaag onder de stang in plaats van de stang omhoog te spieren.'
+  - |-
+    Houd je blik vooruit en je bovenrug aangespannen zodat de stang achter je oren blijft gestapeld.
+  - |-
+    Vergrendel je ellebogen beslist op exact hetzelfde moment dat je voeten onderin landen.
+common_mistakes:
+  - |-
+    De stang te ver naar voren drukken in plaats van hem netjes boven de middenvoet te plaatsen.
+  - Te zwaar laden waardoor snelheid verdwijnt of de schouders instorten.
+  - |-
+    Zachte, gebogen ellebogen of een overdreven holle onderrug in de ontvangstpositie.
+search_terms:
+  - press under
+  - barbell drop under
+  - snatch press under
+  - pressing snatch balance
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

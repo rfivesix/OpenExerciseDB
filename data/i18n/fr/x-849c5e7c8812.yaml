@@ -1,0 +1,61 @@
+exercise_id: x-849c5e7c8812
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension triceps à la poulie haute en supination
+description: |-
+  Une variante d'isolation des triceps à la poulie haute exécutée en prise inversée (supination), imposant un suivi strict des coudes et sollicitant modestement les avant-bras.
+instructions:
+  - |-
+    Fixez une barre droite ou barre EZ à une poulie haute et placez-vous face à la machine, pieds décalés ou largeur de hanches.
+  - |-
+    Saisissez la barre largeur d'épaules en supination (paumes vers le haut) et collez les coudes près des côtes.
+  - |-
+    Inclinez très légèrement le buste depuis les hanches pour stabiliser la posture ; gainez les abdos et verrouillez les poignets droits.
+  - |-
+    Tendez les coudes vers le bas pour pousser la barre vers les cuisses jusqu'à extension complète en contractant fort les triceps.
+  - |-
+    Revenez fluidement en ne pliant que les coudes jusqu'à dépasser légèrement l'horizontale, bras supérieurs immobiles.
+cues:
+  - Gardez le haut des bras plaqué contre les côtes du début à la fin.
+  - |-
+    Utilisez une charge plus légère qu'en pronation pour garder les poignets totalement neutres.
+  - Concentrez-vous sur le fait de pousser le bord de l'auriculaire vers le bas.
+common_mistakes:
+  - Laisser les coudes avancer et transformer le geste en poussée vers le bas.
+  - Casser les poignets en arrière sous la traction du câble.
+  - |-
+    Charger trop lourd au point d'enrouler les épaules vers l'avant pour verrouiller.
+search_terms:
+  - extension triceps supination poulie
+  - triceps pushdown prise inversée
+  - pushdown supination câble
+  - reverse grip pushdown
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

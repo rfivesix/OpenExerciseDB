@@ -1,0 +1,65 @@
+exercise_id: x-dcc749eddab9
+language: it
+status: ai_authored
+translated_from: en
+name: Leverage Squat alla Macchina
+description: |-
+  Uno squat bilaterale guidato eseguito su una macchina leverage con cuscini per le spalle, V-squat o pendulum squat. La traiettoria fissa elimina i limiti di equilibrio permettendo di spingere quadricipiti e glutei in sicurezza vicino al cedimento.
+instructions:
+  - |-
+    Carica la macchina, sali sulla pedana con piedi circa alla larghezza delle spalle e posiziona saldamente le spalle sotto le imbottiture.
+  - |-
+    Afferra le maniglie, attiva il core, estendi leggermente le gambe per staccare il carico e sblocca la leva di sicurezza.
+  - |-
+    Scendi fluidamente lungo il percorso guidato finché le cosce arrivano al parallelo o leggermente sotto con i talloni ben piatti sulla pedana.
+  - |-
+    Mantieni le ginocchia ben allineate e la schiena aderente allo schienale se la macchina ne è provvista.
+  - |-
+    Spingi con forza da tutta la pianta dei piedi tornando quasi in estensione completa senza iperestendere le ginocchia e reinserisci la sicurezza a fine serie.
+cues:
+  - Mantieni entrambi i talloni ben appoggiati alla pedana per tutta la ripetizione.
+  - Controlla la discesa anziché lasciarti cadere sui fermi inferiori.
+  - |-
+    Adatta leggermente la posizione dei piedi avanti o indietro in base alle tue leve.
+  - |-
+    Fermati appena prima del blocco articolare completo per mantenere tensione continua sui quadricipiti.
+common_mistakes:
+  - Lasciare staccare i talloni dalla pedana in massima profondità.
+  - Rimbalzare contro i tamponi o i fermi inferiori della macchina.
+  - Lasciare collassare le ginocchia verso l'interno nelle ripetizioni pesanti.
+  - Dimenticare di bloccare la leva di sicurezza prima di uscire.
+search_terms:
+  - leverage squat
+  - v-squat macchina
+  - power squat macchina
+  - squat guidato a spalle
+  - machine leverage squat
+  - squat a dischi macchina
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

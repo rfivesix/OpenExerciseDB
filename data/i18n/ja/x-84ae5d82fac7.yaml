@@ -1,0 +1,50 @@
+exercise_id: x-84ae5d82fac7
+language: ja
+status: ai_authored
+translated_from: en
+name: Vアップ
+description: 伸ばした両脚とまっすぐな上体を同時に折りたたみ、坐骨の上で一瞬バランスを取るシャープなV字姿勢を作る高強度の自重体幹エクササイズ。
+instructions:
+  - マットに仰向けになり、両脚を揃えて伸ばし、両腕を頭上にまっすぐ伸ばす。
+  - 体幹を引き締め、伸ばした上体と伸ばした両脚を同時に床から持ち上げる。
+  - トップで指先をつま先へ伸ばし、坐骨の上で背筋の伸びたバランスのよいV字姿勢を一瞬キープする。
+  - かかとや肩を床に勢いよく落とさず、コントロールしながら滑らかに開始位置へ下ろす。
+cues:
+  - 起き上がる際も両膝をまっすぐ伸ばし、胸を開いた状態を保つ。
+  - 反動ではなくコントロールで動作できるよう、V字姿勢で一瞬静止する。
+common_mistakes:
+  - 体を長く保たず、負荷を逃がすために膝を大きく曲げてしまう。
+  - 背中上部が丸まり、下ろす際に両脚がバラバラに落ちてしまう。
+search_terms:
+  - Vシットアップ
+  - パイククランチ
+  - 自重 Vアップ
+  - Vアップ 腹筋
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

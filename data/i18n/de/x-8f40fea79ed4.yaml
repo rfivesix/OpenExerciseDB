@@ -1,0 +1,63 @@
+exercise_id: x-8f40fea79ed4
+language: de
+status: ai_authored
+translated_from: en
+name: Kettlebell-Sumo-Kniebeuge
+description: |-
+  Eine breitbeinige Kniebeuge mit einer Kettlebell zwischen den Beinen oder vor der Brust. Durch die weite Standbreite und die nach außen gedrehten Füße werden Adduktoren und Gesäß besonders stark mit einbezogen.
+instructions:
+  - |-
+    Stelle dich deutlich breiter als schulterbreit hin und drehe die Fußspitzen etwa 35 bis 45 Grad nach außen.
+  - |-
+    Umgreife den Griff der Kettlebell mit beiden Händen und lasse sie mit langen Armen mittig zwischen den Beinen hängen (alternativ dicht vor der Brust halten).
+  - |-
+    Spanne den Rumpf an, ziehe die Schultern leicht nach hinten-unten und senke die Hüfte kontrolliert nach unten ab.
+  - |-
+    Gehe bis mindestens zur Parallelen, während die Knie sauber in Richtung der Fußspitzen geöffnet bleiben.
+  - |-
+    Drücke dich kraftvoll über beide Füße zurück in den Stand und spanne oben das Gesäß an.
+cues:
+  - Die Kettlebell senkrecht zwischen den Fersen auf und ab bewegen
+  - Die Knie sowohl abwärts als auch aufwärts aktiv nach außen führen
+  - Den Oberkörper aufrecht halten, statt den Rücken rund zu machen
+  - Den ganzen Fuß stabil am Boden verankert halten
+common_mistakes:
+  - Die Knie nach innen einfallen lassen
+  - Aus der Hüfte abklappen, um die Kugel möglichst weit nach unten zu bringen
+  - Die Arme anwinkeln oder die Schultern hochziehen
+  - Zu breit stehen, sodass Fersen oder Balance nachgeben
+search_terms:
+  - KB Sumo Squat
+  - Sumo Squat Kettlebell
+  - Breite Kniebeuge Kettlebell
+  - Kettlebell Plie Squat
+  - Sumo Kniebeuge Kugelhantel
+  - Adduktoren Squat Kettlebell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

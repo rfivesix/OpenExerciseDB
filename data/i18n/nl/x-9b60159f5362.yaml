@@ -1,0 +1,63 @@
+exercise_id: x-9b60159f5362
+language: nl
+status: ai_authored
+translated_from: en
+name: Zijwaartse Box Jump
+description: |-
+  Een zijwaartse plyometrische sprong op een stevige plyobox waarbij beide voeten tegelijk afzetten en landen. Ontwikkelt zijwaartse explosiviteit, heupstabiliteit en veilige landingstechniek.
+instructions:
+  - |-
+    Ga zijwaarts naast een stabiele plyobox staan op een prettige afstand, met je voeten ongeveer op heupbreedte.
+  - |-
+    Buig licht in een kwart-squat terwijl je je armen naar achteren beweegt om heupen en benen op te laden.
+  - |-
+    Zwaai je armen omhoog en spring explosief omhoog en zijwaarts op het midden van de box.
+  - |-
+    Land zacht met beide hele voeten recht op de box en buig heupen en knieën om de klap op te vangen.
+  - |-
+    Sta bovenaan kort rechtop, stap daarna veilig voet voor voet af en maak evenveel herhalingen aan beide kanten.
+cues:
+  - Mik op een stille landing met de hele voet midden op de box.
+  - Houd beide voeten recht en parallel bij zowel afzet als landing.
+  - Stap altijd af in plaats van zijwaarts achteruit te springen.
+  - Train linker- en rechterkant met een gelijk aantal herhalingen.
+common_mistakes:
+  - Een te hoge box kiezen waardoor je in een te diepe, ingezakte squat landt.
+  - De rand van de box raken doordat je te ver weg staat of te gehaast springt.
+  - De knieën bij afzet of landing tegen elkaar laten vallen.
+  - Zijwaarts van de box springen bij vermoeidheid, met hoger risico op verzwikken.
+search_terms:
+  - zijwaartse box jump
+  - lateral box jump
+  - side box jump
+  - plyo box sprong zijwaarts
+  - zijwaartse sprong box
+  - box jump zijkant
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

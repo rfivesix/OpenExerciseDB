@@ -1,0 +1,54 @@
+exercise_id: x-5fc7a2663d7f
+language: ja
+status: ai_authored
+translated_from: en
+name: スミスマシン・デクラインベンチプレス
+description: |-
+  スミスマシンの固定レールに沿って行うガイド付きデクラインベンチプレス。頭が下がる角度によって三角筋前部への負担を抑え、バーのバランス制御なしで胸郭中〜下部（大胸筋下部）を重点的に鍛えられる。
+instructions:
+  - バーの軌道が下胸〜みぞおち上部と滑らかに揃うようスミスマシンの中央にデクラインベンチを配置し、ボトム可動域の直下にセーフティストッパーをセットする。
+  - ローラーパッドの下に足首をしっかり固定して仰向けになり、肩甲骨を寄せて下げ、肩幅よりやや広めのグリップで握る。
+  - バーを回転させてフックから外し、下胸の真上で安定させる。
+  - 肘を体側から約45度に保ちながら、バーベルが下部大胸筋のラインに軽く触れるか直上に来るまでゆっくり下ろす。
+  - 下胸を収縮させながらロックアウトの少し手前までレールに沿って力強く真上へ押し上げ、終了後は安全にバーを回転させてフックに戻す。
+cues:
+  - プレートを載せる前に、空バーで胸に下ろすタッチポイントを確認する。
+  - プレス中ずっと胸を張れるよう、肩甲骨をベンチに固定しておく。
+  - 滑らかに下降をコントロールし、下部肋骨でバウンドさせない。
+common_mistakes:
+  - ベンチの位置が悪く、バーが下胸骨ではなく首の上部を通ってしまう。
+  - デクライン角度で高重量を扱う前にセーフティピンの固定を忘れる。
+  - 勢いをつけすぎたり、下ろす局面を急ぎすぎたりする。
+search_terms:
+  - スミス デクラインベンチプレス
+  - デクライン スミス チェストプレス
+  - 下部大胸筋 スミスプレス
+  - ガイド付き デクラインベンチ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,65 @@
+exercise_id: x-796c386460e3
+language: it
+status: ai_authored
+translated_from: en
+name: Affondi Overhead con Manubri
+description: |-
+  Affondi alternati eseguiti con uno o due manubri bloccati verticalmente sopra la testa. Sostenere il carico in alto aggiunge intense richieste di tenuta del core, stabilità di spalla e mobilità toracica al lavoro per le gambe.
+instructions:
+  - |-
+    Spingi uno o entrambi i manubri dritti sopra la testa fino a distendere i gomiti con i bicipiti vicini alle orecchie.
+  - |-
+    Allinea verticalmente polsi, spalle e anche, chiudi le costole e compatta con forza il core.
+  - |-
+    Fai un passo controllato in avanti o indietro in affondo abbassando fluidamente il ginocchio posteriore verso terra.
+  - |-
+    Tieni i manubri completamente fermi esattamente sopra le spalle finché la coscia anteriore raggiunge il parallelo.
+  - |-
+    Spingi dal piede anteriore per tornare eretto e alterna le gambe preservando il blocco sopra la testa.
+cues:
+  - Spingi idealmente i manubri verso il soffitto per tutto il passo.
+  - |-
+    Tieni la gabbia toracica allineata sul bacino per mantenere la zona lombare neutra.
+  - Muoviti con precisione dando priorità all'equilibrio prima della velocità.
+  - Assicurati che il ginocchio anteriore segua la direzione delle punte dei piedi.
+common_mistakes:
+  - |-
+    Lasciare piegare i gomiti o far scivolare i manubri davanti alla linea delle orecchie.
+  - Iperestendere la bassa schiena aprendo le costole man mano che cresce la fatica.
+  - Camminare su una linea troppo stretta perdendo stabilità laterale.
+  - Scegliere pesi eccessivi per essere sostenuti in sicurezza sopra la testa.
+search_terms:
+  - affondi overhead manubri
+  - affondi sopra la testa manubri
+  - overhead lunge manubri
+  - waiter lunge
+  - affondi braccia alte
+  - db overhead lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

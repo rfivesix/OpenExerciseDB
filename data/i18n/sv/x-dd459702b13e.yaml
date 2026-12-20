@@ -1,0 +1,61 @@
+exercise_id: x-dd459702b13e
+language: sv
+status: ai_authored
+translated_from: en
+name: Plan bänkpress i kabelmaskin
+description: |-
+  Plan bänkpress utförd mellan två lågt inställda kabeltrissor med enhandshandtag, som kombinerar hantlarnas naturliga båge med konstant inåtgående kabelspänning.
+instructions:
+  - |-
+    Ställ en plan bänk centrerad mellan två kabeltorn och sätt båda trissorna i sitt lägsta läge med enhandshandtag.
+  - |-
+    Greppa ett handtag i taget, lägg dig försiktigt på bänken med fötterna plant i golvet, dra skulderbladen nedåt och bakåt och för handtagen till utsidan av bröstet.
+  - |-
+    Håll handlederna neutrala och armbågarna vinklade ungefär 45 grader från överkroppen.
+  - |-
+    Pressa båda handtagen uppåt och lätt inåt längs en mjuk båge tills armarna är sträckta över mitten av bröstet och spänn bröstmusklerna mot draget.
+  - |-
+    Sänk handtagen kontrollerat ned förbi bröstnivå tills du känner en behaglig sträckning med spänning i båda kablarna.
+cues:
+  - Håll skulderbladen stadigt pressade mot bänken från start till mål.
+  - |-
+    För händerna lätt inåt i toppläget för att utnyttja den sammanförande kabelbanan.
+  - |-
+    Kontrollera att vikt och trissahöjd är exakt lika på båda tornen innan du börjar.
+common_mistakes:
+  - Att placera bänken snett så att motståndet blir ojämnt mellan armarna.
+  - Att fälla ut armbågarna till 90 grader i stället för en bekväm vinkel.
+  - Att tappa anspänningen i övre ryggen och låta axlarna rulla framåt i toppläget.
+search_terms:
+  - kabel bänkpress
+  - plan bröstpress kabel
+  - dubbel kabelpress bänk
+  - liggande kabelpress
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

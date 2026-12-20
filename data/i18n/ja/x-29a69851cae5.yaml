@@ -1,0 +1,50 @@
+exercise_id: x-29a69851cae5
+language: ja
+status: ai_authored
+translated_from: en
+name: ロウ・トゥ・ハイ・ケーブルウッドチョッパー
+description: 低い位置のケーブルプーリーから斜め上へ引き上げる回旋系の体幹エクササイズ。腹斜筋と股関節のパワーおよび安定性を高める。
+instructions:
+  - ケーブルプーリーを最も低い位置に設定してシングルハンドルを取り付け、肩幅に足を開いてマシンに対し横向きに立つ。
+  - 腕を伸ばして膝を軽く緩め、マシン側の腰の近くでハンドルを両手で握る。
+  - 股関節の駆動を使って体幹を斜め上に回旋させ、ハンドルを体の前を通して反対側の肩の上まで振り上げる。
+  - トップで一瞬静止してからコントロールして開始位置の腰へ戻し、規定回数終えたら左右を入れ替える。
+cues:
+  - 腕は長く保ち、胸郭と股関節の動きで回旋をリードする。
+  - 膝を守るため、後ろ足の母趾球を軸に軽くピボットする。
+common_mistakes:
+  - 肘を曲げて不自然なアップライトロウのようにハンドルを引いてしまう。
+  - 下ろす局面にケーブルの張力に任せて上体を一気に戻されてしまう。
+search_terms:
+  - ロウトゥハイ ケーブルチョップ
+  - リバース ケーブルウッドチョッパー
+  - ケーブルツイスト アップ
+  - ケーブルリフト
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

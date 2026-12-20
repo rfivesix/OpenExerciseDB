@@ -1,0 +1,64 @@
+exercise_id: x-413e1048cbaa
+language: it
+status: ai_authored
+translated_from: en
+name: Indoor cycling (Spinning)
+description: |-
+  Allenamento cardiovascolare a tempo su cyclette da spinning con volano zavorrato che combina livelli variabili di resistenza, cadenze da seduti, allunghi ad intervalli e salite fuori sella.
+instructions:
+  - |-
+    Regola l'altezza della sella all'incirca all'altezza della cresta iliaca in modo che il ginocchio resti leggermente flesso nel punto morto inferiore, poi imposta altezza e distanza del manubrio in modo comodo.
+  - |-
+    Aggancia gli scarpini o stringi le gabbiette, applica un po' di resistenza di sicurezza e inizia con 5 minuti di riscaldamento fluido.
+  - |-
+    Segui la progressione prevista tra ritmo costante, accelerazioni da seduto e salite ad alta resistenza fuori sella.
+  - |-
+    Quando sali fuori sella mantieni sufficiente resistenza sul volano, sposta leggermente il peso sui pedali e tieni mani rilassate sul manubrio.
+  - |-
+    Riduci gradualmente la resistenza e pedala agilmente per alcuni minuti per far scendere la frequenza cardiaca prima di fermare il volano.
+cues:
+  - |-
+    Mantieni spalle rilassate e gomiti leggermente piegati evitando di irrigidirti sul manubrio.
+  - Pedala in modo fluido sia nella fase di spinta che nel richiamo posteriore.
+  - Aggiungi sempre abbastanza resistenza prima di alzarti sui pedali.
+common_mistakes:
+  - |-
+    Pedalare con pochissima resistenza a cadenza incontrollata rimbalzando sulla sella.
+  - Scaricare troppo peso su polsi e spalle curve.
+  - |-
+    Regolare la sella troppo alta o troppo bassa causando fastidi a ginocchia o anche.
+search_terms:
+  - spinning
+  - lezione di spinning
+  - indoor cycling
+  - cyclette spinning
+  - bike con volano
+  - group cycling
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

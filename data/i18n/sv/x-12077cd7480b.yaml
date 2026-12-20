@@ -1,0 +1,61 @@
+exercise_id: x-12077cd7480b
+language: sv
+status: ai_authored
+translated_from: en
+name: Stående Svend-press med viktskiva
+description: |-
+  En bröstfokuserad klämpress som utförs stående med en eller två platta viktskivor hårt pressade mellan handflatorna. Att sträcka armarna framåt under konstant tryck inåt ger intensiv bröstspänning.
+instructions:
+  - |-
+    Stå rakt med höft- till axelbrett mellan fötterna och håll en eller två platta viktskivor hårt klämda mellan flata handflator i mitten av brösthöjd.
+  - |-
+    Peka fingrarna rakt framåt, dra skulderbladen lätt bakåt och nedåt och spänn bålen så att bröstkorgen hålls staplad.
+  - |-
+    Kläm aktivt skivan eller skivorna inåt mellan händerna och pressa långsamt rakt framåt tills armarna är helt utsträckta framför bröstet.
+  - Håll kort i full sträckning medan du maximerar trycket inåt över bröstmusklerna.
+  - |-
+    Dra skivorna mjukt tillbaka mot bröstbenet utan att lätta på handflatetrycket och starta nästa repetition.
+cues:
+  - |-
+    Föreställ dig att du försöker krossa skivorna mot varandra i varje centimeter av rörelsen.
+  - Håll axlarna nedtryckta bort från öronen när armarna sträcks ut.
+  - |-
+    Rör dig lugnt och medvetet så att spänningen stannar i bröstet och inte flyttas till ländryggen.
+common_mistakes:
+  - |-
+    Att greppa ytterkanterna med fingrarna i stället för att pressa inåt med handflatorna.
+  - Att luta sig bakåt eller svanka i ländryggen när hävarmen blir längre.
+  - Att stressa repetitionerna och låta skivorna sjunka under brösthöjd.
+search_terms:
+  - Svend press
+  - bröstpress med viktskiva
+  - klämpress bröst
+  - stående skivpress
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

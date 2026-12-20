@@ -1,0 +1,62 @@
+exercise_id: x-8f40fea79ed4
+language: en
+status: ai_authored
+name: Kettlebell Sumo Squat
+description: |-
+  A wide-stance squat performed with a kettlebell held between the legs or at chest level. The turned-out stance shifts additional work toward the inner thighs and glutes while keeping the torso upright.
+instructions:
+  - |-
+    Take a wide stance with feet well outside shoulder width and toes rotated outward about 35 to 45 degrees.
+  - |-
+    Grip the kettlebell handle with both hands so the bell hangs straight between your legs with long arms (or hold it close against your chest).
+  - |-
+    Brace your midsection, keep your shoulders pulled down and back, and squat down by flexing hips and knees together.
+  - |-
+    Lower until your thighs reach parallel or slightly below while keeping your knees aligned over your toes.
+  - |-
+    Drive firmly through both feet to stand tall and finish with a solid glute contraction.
+cues:
+  - Keep the kettlebell tracking straight down between your heels
+  - Push your knees out in line with your feet on the way down and up
+  - Keep your chest proud rather than tipping forward to touch the bell down
+  - Stay rooted through heel, big toe, and little toe
+common_mistakes:
+  - Allowing the knees to collapse inward under load
+  - Bending at the waist and rounding the spine to reach the floor
+  - Letting the arms bend and shrug the kettlebell upward at the top
+  - Choosing a stance that feels unstable or forces the heels upward
+search_terms:
+  - kb sumo squat
+  - kettlebell wide squat
+  - sumo squat kettlebell
+  - kettlebell plie squat
+  - wide stance kb squat
+  - inner thigh squat kettlebell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

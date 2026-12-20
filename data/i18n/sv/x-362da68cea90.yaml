@@ -1,0 +1,67 @@
+exercise_id: x-362da68cea90
+language: sv
+status: ai_authored
+translated_from: en
+name: Negativ pull-up
+description: |-
+  En rent excentrisk pull-up-progression där du startar med hakan över stången och sänker dig långsamt ner till fullt häng för att bygga dragstyrka.
+instructions:
+  - |-
+    Ställ en stadig låda eller bänk under pull-up-stången vid behov och greppa stången något bredare än axelbrett med handflatorna bort från dig.
+  - |-
+    Kliv eller hoppa mjukt upp så att hakan kommer över stången och bröstet är nära den, och spänn lats och biceps hårt.
+  - |-
+    Lyft fötterna helt från stödet och pausa kort i toppläget utan att dra upp axlarna mot öronen.
+  - |-
+    Sänk kroppen så stadigt och långsamt som möjligt – sikta på 3 till 5 sekunder – med stilla ben och spänd bål.
+  - |-
+    Avsluta i ett fullt kontrollerat häng med raka armar innan du tar ny ansats på lådan eller hoppar upp för nästa repetition.
+cues:
+  - |-
+    Håll axlarna sänkta och armbågarna pekande lätt framför kroppen när du sänker dig.
+  - |-
+    Kontrollera farten jämnt hela vägen genom den nedre tredjedelen i stället för att falla fort.
+  - Spänn mage och säte lätt så att kroppen hänger i en ren hollow-linje.
+  - Andas ut jämnt under den långsamma sänkningen.
+common_mistakes:
+  - |-
+    Att falla rakt ner när hakan passerat stången för att grepp eller lats slappnar av för tidigt.
+  - Att låta axlarna rulla framåt och åka upp mot öronen i toppläget.
+  - |-
+    Att svinga eller sparka med benen i upphoppet så att det blir svårt att hålla jämn spänning.
+  - |-
+    Att korta av repetitionerna i stället för att sänka sig hela vägen till raka armar.
+search_terms:
+  - negativ pull-up
+  - excentrisk pull-up
+  - negativa chins
+  - långsam sänkning pull-up
+  - nybörjare pull-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

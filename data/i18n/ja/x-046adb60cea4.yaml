@@ -1,0 +1,50 @@
+exercise_id: x-046adb60cea4
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル21s・バイセップスカール
+description: 7レップずつの2種類のパーシャルレンジと7レップのフルレンジを組み合わせ、長い緊張時間で上腕二頭筋を徹底的に追い込むバーベルカール法。
+instructions:
+  - ストレートバーベルを肩幅のアンダーハンドグリップで持ち、背筋を伸ばして立つ。腕は太ももの前で伸ばし、肘を肋骨の横に引き締める。
+  - まずボトムハーフを7レップ行う。肘を伸ばし切った位置から90度の曲げ位置までカールし、滑らかに戻す。
+  - 続けてトップハーフを7レップ行う。90度の中間地点から肩の方までしっかりカールし、中間地点へ戻す。
+  - 休まずそのままフルレンジを7レップ行い、動作中は体幹を動かさないままボトムからトップまでカールして仕上げる。
+cues:
+  - 上腕を体側に固定し、前腕だけを動かすイメージで行う。
+  - 全フェーズでフォームが崩れないよう、通常のカールより軽めの重量を選ぶ。
+common_mistakes:
+  - 最後のフルレンジ7レップで腰を振ったり体を反らしたりして反動を使う。
+  - 切り替えを急ぎすぎて、90度の中間地点での静止が曖昧になる。
+search_terms:
+  - バーベル21s
+  - 21レップ法 カール
+  - セブンセブンセブン カール
+  - 21レップ バイセップスカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

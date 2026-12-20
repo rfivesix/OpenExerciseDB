@@ -1,0 +1,59 @@
+exercise_id: x-79292def1404
+language: sv
+status: ai_authored
+translated_from: en
+name: Upprätt rodd med skivstång
+description: |-
+  En vertikal dragövning med rak skivstång för att samtidigt utveckla mellersta axelmusklerna och övre trapezius.
+instructions:
+  - |-
+    Stå upprätt med fötterna höftbrett isär och håll en rak skivstång framför låren med överhandsgrepp något smalare än axelbrett (eller axelbrett för bättre axelkomfort).
+  - Spänn bålen, sänk axlarna mjukt och håll bröstet lyft.
+  - |-
+    Dra skivstången lodrätt nära kroppen genom att föra armbågarna utåt och uppåt tills överarmarna närmar sig parallellt med golvet.
+  - Pausa kort när stången når övre brösthöjd utan att handlederna viks obekvämt.
+  - |-
+    Sänk stången långsamt tillbaka längs framsidan av kroppen till fullt utsträckta armar.
+cues:
+  - |-
+    Bredda greppet något mot axelbrett om ett smalt grepp nyper i framsidan av axeln.
+  - Tänk på att lyfta armbågarna utåt och uppåt i stället för att dra med händerna.
+  - Avsluta draget när armbågarna når ungefär axelhöjd.
+common_mistakes:
+  - |-
+    Att hålla för smalt grepp och dra högt över hakan, vilket ökar risken för inklämning i axeln.
+  - Att gunga höften fram och tillbaka för att häva upp stången.
+  - Att låta skivstången driva långt bort från överkroppen.
+search_terms:
+  - upprätt rodd skivstång
+  - drag till hakan skivstång
+  - upright row skivstång
+  - skivstång axel och traps
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,57 @@
+exercise_id: x-b72ff9856cf1
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl inversé aux haltères
+description: |-
+  Un curl debout aux haltères en pronation ciblant le brachio-radial, le brachial et les extenseurs du poignet afin de renforcer l'épaisseur des avant-bras et la stabilité des coudes.
+instructions:
+  - |-
+    Tenez-vous droit avec une paire d'haltères le long du corps en prise pronation (paumes tournées vers l'arrière ou vers le bas).
+  - |-
+    Gardez les coudes doucement collés aux côtes et maintenez les poignets fermes et neutres.
+  - |-
+    Montez les deux haltères vers les épaules en gardant le dos des mains orienté vers le haut.
+  - |-
+    Redescendez les haltères avec fluidité jusqu'à l'extension complète sans balancer le buste.
+cues:
+  - |-
+    Serrez fortement les poignées avec les poignets droits afin que les phalanges ne pendent jamais vers le bas.
+  - |-
+    Utilisez un tempo contrôlé à la descente pour maximiser la tension dans les avant-bras.
+common_mistakes:
+  - Balancer les hanches ou hausser les épaules vers l'avant pour amorcer la montée.
+  - Laisser les mains pivoter en prise neutre marteau à mi-parcours.
+search_terms:
+  - curl haltères pronation
+  - curl inversé haltères
+  - curl avant-bras haltères
+  - reverse curl haltères
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

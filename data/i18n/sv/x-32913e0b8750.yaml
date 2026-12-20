@@ -1,0 +1,61 @@
+exercise_id: x-32913e0b8750
+language: sv
+status: ai_authored
+translated_from: en
+name: Armhävningar i ringar
+description: |-
+  En krävande armhävning med händerna i hängande gymnastikringar. De ostabila banden kräver ständig stabilisering i skuldra och bål samtidigt som de ger djupare bröststräckning i botten och möjlighet till rotation utåt i toppläget.
+instructions:
+  - |-
+    Häng gymnastikringarna strax ovanför golvet (höj dem för att göra övningen lättare). Greppa ringarna stadigt och gå bakåt med fötterna till en rak, spänd planka.
+  - |-
+    Håll säte och mage spända så att kroppen bildar en ren linje från huvud till hälar med handlederna rakt under axlarna.
+  - |-
+    Sänk bröstet mjukt ned mellan ringarna med armbågarna i ungefär 30 till 45 graders vinkel från kroppen tills du känner en stark, kontrollerad sträckning i bröstet.
+  - |-
+    Tryck ifrån genom handflatorna för att pressa dig upp igen medan ringarna hålls stadigt intill axlar och underarmar.
+  - |-
+    Vid full armsträckning trycker du lätt igenom skulderbladen och kan rotera ringarna lätt utåt (tummarna bortåt) för maximal bröstkontraktion.
+cues:
+  - Spänn sätet och dra ned revbenen så att höfterna aldrig sjunker ned.
+  - |-
+    Håll ringarna nära kroppen och hindra dem från att glida isär när tröttheten kommer.
+  - Gå hela vägen ned under ringnivå medan axlarna hålls sänkta bort från öronen.
+common_mistakes:
+  - Att svanka i ländryggen och låta höfterna sjunka mot golvet.
+  - |-
+    Att fälla ut armbågarna till 90 grader så att banden skaver obekvämt mot armarna.
+  - Att korta djupet eller tappa spänningen inåt i toppläget.
+search_terms:
+  - ring push-up
+  - armhävningar gymnastikringar
+  - ringar bröst
+  - RTO armhävning
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,66 @@
+exercise_id: x-e8c7eab8416d
+language: fr
+status: ai_authored
+translated_from: en
+name: Tirage vertical à la machine (Lat Pulldown)
+description: |-
+  Une machine de tirage vertical assis à bras de levier avec boudins de maintien pour les cuisses, guidant les mains sur un arc convergent vers le haut de la poitrine.
+instructions:
+  - |-
+    Réglez la hauteur du siège et des boudins pour bloquer confortablement les jambes et atteindre les poignées hautes bras presque tendus.
+  - |-
+    Asseyez-vous droit, poitrine sortie, et saisissez fermement les poignées fixes ou convergentes.
+  - |-
+    Lancez chaque répétition en abaissant légèrement les omoplates depuis une position d'étirement contrôlée.
+  - |-
+    Tirez les poignées vers le haut de la poitrine en dirigeant les coudes vers les côtes, avec une courte pause pour contracter les dorsaux.
+  - |-
+    Ramenez les bras en douceur vers le haut jusqu'à l'étirement complet sans faire claquer les plaques ni secouer les épaules.
+cues:
+  - |-
+    Dirigez les coudes droit vers le bas le long du buste plutôt que de casser les poignets en arrière.
+  - |-
+    Conservez une légère inclinaison fixe du buste au lieu de vous balancer pour soulever plus lourd.
+  - |-
+    Tirez équitablement des deux mains pour développer les dorsaux de façon symétrique.
+  - Gardez le regard droit devant et la nuque neutre pendant toute la série.
+common_mistakes:
+  - Se balancer fortement vers l'arrière sur les répétitions lourdes.
+  - |-
+    Laisser les boudins de cuisses trop lâches, ce qui fait décoller les hanches du siège.
+  - Hausser les épaules vers les oreilles au pic de contraction.
+  - Relâcher brusquement la phase montante au lieu de contrôler le retour.
+search_terms:
+  - tirage vertical machine
+  - lat pulldown machine
+  - tirage dorsaux levier
+  - machine tirage poitrine
+  - tirage convergent assis
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

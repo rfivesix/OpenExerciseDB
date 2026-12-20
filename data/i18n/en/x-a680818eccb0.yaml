@@ -1,0 +1,55 @@
+exercise_id: x-a680818eccb0
+language: en
+status: ai_authored
+name: Barbell Drag Curl
+description: |-
+  A straight-barbell curl where elbows pull straight backward as the bar skims up the torso, limiting front-delt involvement and emphasizing biceps peak contraction.
+instructions:
+  - |-
+    Stand upright holding a straight barbell with a shoulder-width underhand grip against the front of your thighs.
+  - |-
+    Instead of swinging the bar out in front of you, pull your elbows straight backward while sliding the bar close up your stomach and lower chest.
+  - |-
+    Raise the bar until your forearms reach roughly horizontal and squeeze your biceps forcefully.
+  - |-
+    Trace the same close vertical path back down along your torso until your arms return to full extension.
+cues:
+  - Keep the bar skimming lightly against your shirt throughout both phases.
+  - |-
+    Drive the elbows straight behind your ribs rather than letting them drift forward.
+common_mistakes:
+  - Shrugging the shoulders up toward the ears as the bar passes the ribs.
+  - Pushing the elbows forward and turning the rep into a regular barbell curl.
+search_terms:
+  - drag curl
+  - body-drag barbell curl
+  - elbows-back barbell curl
+  - strict drag curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

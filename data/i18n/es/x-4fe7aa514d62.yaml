@@ -1,0 +1,58 @@
+exercise_id: x-4fe7aa514d62
+language: es
+status: ai_authored
+translated_from: en
+name: Sesión de calentamiento general
+description: |-
+  Calentamiento general de duración abierta que combina activación cardiovascular suave, movilidad articular dinámica y preparación progresiva de patrones de movimiento antes de las series principales.
+instructions:
+  - |-
+    Empieza con 2 a 4 minutos de movimiento rítmico suave —como caminar a buen paso, trote ligero, bicicleta o jumping jacks— para elevar temperatura corporal y pulso.
+  - |-
+    Continúa con círculos articulares dinámicos y controlados en tobillos, rodillas, caderas, columna torácica, hombros y muñecas.
+  - |-
+    Realiza ejercicios de movilidad dinámica acordes a la sesión, como balanceos de piernas, el estiramiento más grande del mundo, flexiones escapulares o sentadillas sin peso.
+  - |-
+    Termina con unas pocas repeticiones ligeras y precisas de los patrones principales que vas a entrenar antes de empezar tus series efectivas.
+cues:
+  - Acaba sintiéndote caliente, suelto y con energía, nunca fatigado ni sin aliento.
+  - Muévete con fluidez dentro de rangos sin dolor y respira de manera uniforme.
+  - Ajusta la duración y los ejercicios a los levantamientos principales del día.
+common_mistakes:
+  - Pasar directamente a cargas pesadas sin elevar primero la temperatura corporal.
+  - Convertir el calentamiento en un circuito agotador de acondicionamiento.
+  - |-
+    Depender solo de estiramientos estáticos largos justo antes de levantar de forma explosiva.
+search_terms:
+  - calentamiento general
+  - calentamiento dinámico
+  - activación antes de entrenar
+  - preparación al entrenamiento
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

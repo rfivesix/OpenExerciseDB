@@ -1,0 +1,63 @@
+exercise_id: x-7df8c740ae80
+language: en
+status: ai_authored
+name: Barbell Press Under
+description: |-
+  An Olympic weightlifting skill drill focused on pushing your body aggressively underneath a barbell into a rock-solid overhead squat or quarter-squat lockout. Performed from the front rack or behind the neck in snatch grip, it builds turnover speed, lockout confidence, and overhead positioning.
+instructions:
+  - |-
+    Hold a light-to-moderate barbell across the upper back (snatch grip) or in the front rack (jerk grip), standing tall with feet in your receiving stance and core braced.
+  - |-
+    Without relying on a big leg dip, initiate by smoothly pressing up against the bar while simultaneously dropping your hips straight down beneath it.
+  - |-
+    Keep the torso vertical and push actively into the barbell until your elbows snap to a crisp, rigid overhead lockout aligned directly over the mid-foot.
+  - |-
+    Hold the bottom receiving position (quarter, half, or full overhead squat depending on your goal) briefly to verify balance and shoulder stability.
+  - |-
+    Stand cleanly back up to full extension with the bar locked overhead, then lower it safely back to the starting rack position.
+cues:
+  - |-
+    Think of pushing yourself down under the bar rather than muscling the bar upward.
+  - |-
+    Keep eyes forward and upper back braced so the bar stays stacked behind your ears.
+  - |-
+    Lock the elbows decisively at the exact instant your feet settle into the bottom.
+common_mistakes:
+  - |-
+    Pressing the barbell too far forward instead of stacking it cleanly over the midfoot.
+  - Loading too heavily and losing crisp speed or collapsing at the shoulders.
+  - |-
+    Soft, bent elbows or excessive lumbar arching in the overhead receiving position.
+search_terms:
+  - Press Under
+  - Barbell Drop Under
+  - Snatch Press Under
+  - Pressing Snatch Balance
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

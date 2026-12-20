@@ -1,0 +1,56 @@
+exercise_id: x-9d69c929c920
+language: ja
+status: ai_authored
+translated_from: en
+name: レジスタンスバンド・ラットプルダウン
+description: 頭上に固定したレジスタンスバンドを引き下ろすベントアームの垂直プル種目で、広背筋の最大収縮に向けて張力が徐々に高まります。
+instructions:
+  - 頑丈な頭上バー・ドアアンカー・梁にバンドを確実に固定し、肩幅よりやや広く左右対称に握ります。
+  - 頭上に腕を伸ばした状態でバンドに軽い張力がかかる位置で、立位・座位・膝立ちのいずれかを取ります。
+  - 肋骨が開かないよう体幹を締め、肩甲骨を下制させて引き動作を始めます。
+  - 両手が胸または肩上部の高さにくるまで、肘を肋骨の脇へ引き下ろします。
+  - 広背筋全体で1拍強く収縮させ、アンカーに弾き戻されないよう滑らかに腕を頭上へ戻します。
+cues:
+  - 体幹と一直線のライン上で肘を真下に誘導してリードします。
+  - 大きく後ろへ反らないようにしながら、胸をわずかに起こして保ちます。
+  - 毎セット前にバンドの左右の長さが等しいことを確認しましょう。
+  - ゴムの張力がピークに達するボトム付近ではスピードを落とします。
+common_mistakes:
+  - アンカーに近すぎる位置で行い、垂直ではなく水平の動作になること。
+  - レップの開始やボトムで肩が耳の方へすくみ上がってしまうこと。
+  - 手をさらに低く引くため腰を過剰に反らせてしまうこと。
+  - 戻し動作で急に力を抜き、バンドの張力をコントロールできないこと。
+search_terms:
+  - バンドラットプルダウン
+  - チューブラットプルダウン
+  - レジスタンスバンドプルダウン
+  - 自宅ラットプルダウン
+  - ゴムバンドプルダウン
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

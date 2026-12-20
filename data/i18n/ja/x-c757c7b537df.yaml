@@ -1,0 +1,54 @@
+exercise_id: x-c757c7b537df
+language: ja
+status: ai_authored
+translated_from: en
+name: ビハインドザバック・バーベルリストカール
+description: |-
+  お尻の後ろで手のひらを後ろ向きにバーベルを持って立位で行う前腕アイソレーション種目。指先までバーを丁寧に転がしてから手首を上方へ巻き上げることで、ベンチ不要で手関節屈筋群を鍛えられる。
+instructions:
+  - 太もも・お尻の後ろでバーベルを肩幅のアンダーハンドグリップ（手のひら後ろ向き）で持ち、腕を真っ直ぐ垂らして直立する。
+  - 上体を垂直に保ち、肩をリラックスさせて下げ、肘を体の横で完全に伸ばす。
+  - ゆっくり握りを少し開き、バーベルが手のひらから指先の方へ心地よく転がり落ちるようにする。
+  - 指をしっかり閉じ直してバーを握り、手首を前腕の裏側へ向けて力強く上へ巻き上げる。
+  - ピーク収縮で1拍静止して前腕を強く絞り、完全にコントロールしながら元の位置へ下ろす。
+cues:
+  - 前腕だけで100%動作できるよう、胴体は微動だにせず固定する。
+  - 安全に可動域を最大化するため、コントロールされたフィンガーロールを使う。
+  - 再び手を開く前に、毎レップのトップで強く収縮させる。
+common_mistakes:
+  - 肘を曲げてしまい、部分的なシュラッグやカールに変わってしまう。
+  - 重すぎる重量を使って指から滑らせたり、お尻に当てて跳ね返らせたりする。
+  - 半分の可動域で急いで回数をこなしてしまう。
+search_terms:
+  - ビハインドザバック リストカール
+  - スタンディング バーベル リストカール
+  - リア バーベル リストカール
+  - 立位 前腕 屈曲
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

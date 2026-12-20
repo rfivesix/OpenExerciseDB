@@ -1,0 +1,64 @@
+exercise_id: x-39de6830907f
+language: de
+status: ai_authored
+translated_from: en
+name: Skaten
+description: |-
+  Ausdauerorientiertes oder freizeitmäßiges Skaten – auf Eis, Inlineskates, Rollschuhen oder dem Skateboard – zur Verbesserung der Herz-Kreislauf-Ausdauer, Balance, seitlichen Hüftstabilität und Beinausdauer.
+instructions:
+  - |-
+    Ziehe gut sitzende Skates bzw. geeignetes Schuhwerk sowie passende Schutzausrüstung für den jeweiligen Untergrund an.
+  - |-
+    Gehe in eine athletische Grundposition mit gebeugten Knien, leicht zurückgenommener Hüfte, zentriertem Körperschwerpunkt und Blick nach vorne.
+  - |-
+    Drücke dich mit einem Fuß seitlich nach hinten von der Kante bzw. den Rollen ab, während du auf dem anderen Bein nach vorne gleitest.
+  - |-
+    Führe das Abdruckbein flüssig unter die Hüfte zurück und wechsle die Seiten in einem gleichmäßigen Rhythmus mit lockerem Armschwung.
+  - |-
+    Kontrolliere dein Tempo über saubere Bögen oder geeignete Bremstechniken und fahre zum Abschluss locker aus.
+cues:
+  - |-
+    Bleibe tief in Hüfte und Knien für bessere Kantenkontrolle und mehr Abdruckkraft.
+  - Halte die Brust oben und richte den Blick weit voraus statt auf die Füße.
+  - |-
+    Schließe jeden seitlichen Abdruck sauber ab, bevor du auf das Gleitbein wechselst.
+common_mistakes:
+  - |-
+    Zu aufrecht mit durchgestreckten Knien zu fahren, was Stabilität und Schrittlänge kostet.
+  - Zu weit nach hinten auf die Fersen zu lehnen.
+  - Kurze, hektische Schritte statt langer, ruhiger Gleitphasen zu machen.
+search_terms:
+  - Schlittschuhlaufen
+  - Inlineskating
+  - Inline Skaten
+  - Rollschuhlaufen
+  - Skateboarden
+  - Eislaufen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

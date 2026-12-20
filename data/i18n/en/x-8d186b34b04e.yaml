@@ -1,0 +1,54 @@
+exercise_id: x-8d186b34b04e
+language: en
+status: ai_authored
+name: Floor Sit-up
+description: |-
+  The classic full-range abdominal exercise performed on the floor, lifting the entire torso toward the thighs via spinal and hip flexion.
+instructions:
+  - |-
+    Lie on your back on a mat with your knees bent and feet flat on the floor (optionally anchored under a support).
+  - |-
+    Cross your arms over your chest or place fingertips lightly beside your temples without pulling on your head.
+  - |-
+    Exhale and curl your head, shoulders, and entire torso smoothly up until your chest nears your thighs.
+  - |-
+    Inhale as you unroll back down one vertebra at a time to the mat under full control.
+cues:
+  - Keep your feet grounded and avoid throwing your arms forward to cheat.
+  - Curl down slowly on the way back instead of dropping your shoulders.
+common_mistakes:
+  - Interlocking fingers and pulling aggressively on the neck.
+  - Using jerky momentum off the mat on each repetition.
+search_terms:
+  - standard sit-up
+  - classic sit-up
+  - bodyweight sit-up
+  - anchored sit-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

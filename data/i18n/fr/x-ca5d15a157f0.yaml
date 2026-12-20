@@ -1,0 +1,67 @@
+exercise_id: x-ca5d15a157f0
+language: fr
+status: ai_authored
+translated_from: en
+name: Hip Thrust au poids du corps
+description: |-
+  Un exercice bilatéral pour les fessiers réalisé avec le haut du dos surélevé sur un banc, en poussant les hanches jusqu'à l'extension complète au poids du corps.
+instructions:
+  - |-
+    Asseyez-vous au sol dos contre un banc solide de façon à ce que le bord se place juste sous vos omoplates.
+  - |-
+    Ancrez les pieds à plat un peu plus large que les hanches, placés de sorte que les tibias soient verticaux lorsque les hanches sont en haut.
+  - |-
+    Posez les mains légèrement sur les cuisses ou derrière la tête, rentrez doucement le menton et gainez le tronc.
+  - |-
+    Poussez uniformément dans les talons et le milieu des pieds pour élever les hanches jusqu'à aligner le buste et les cuisses à l'horizontale.
+  - |-
+    Marquez une pause en serrant fort les fessiers sans cambrer le bas du dos, puis redescendez avec contrôle vers le sol.
+cues:
+  - |-
+    Pivotez proprement contre le bord du banc en gardant le regard orienté vers l'avant.
+  - |-
+    Rentrez légèrement le coccyx en haut du mouvement pour concentrer la tension dans les fessiers.
+  - |-
+    Poussez légèrement les genoux vers l'extérieur dans l'axe des orteils à chaque répétition.
+  - |-
+    Avancez les pieds si vous sentez trop les quadriceps, ou rapprochez-les si les ischio-jambiers dominent.
+common_mistakes:
+  - |-
+    Partir en hyperextension lombaire en haut au lieu de s'arrêter à une extension neutre des hanches.
+  - Basculer la tête en arrière sur le banc et ouvrir les côtes vers le plafond.
+  - Laisser les genoux rentrer vers l'intérieur pendant la poussée.
+  - Monter et descendre trop vite sans marquer la contraction fessière en haut.
+search_terms:
+  - hip thrust poids du corps
+  - hip thrust sans charge
+  - hip thrust sur banc
+  - poussée de hanches poids du corps
+  - glute thrust
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

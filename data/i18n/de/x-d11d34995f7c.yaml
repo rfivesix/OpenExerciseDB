@@ -1,0 +1,61 @@
+exercise_id: x-d11d34995f7c
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Sumo-Kniebeuge
+description: |-
+  Eine breitbeinige Langhantel-Kniebeuge mit stark nach außen gedrehten Fußspitzen. Durch die weite Standbreite werden Adduktoren und Gesäßmuskulatur neben dem Quadrizeps besonders kräftig beansprucht.
+instructions:
+  - |-
+    Positioniere dich unter der Langhantel im Rack, lagere sie stabil auf dem oberen Rücken, hebe sie heraus und tritt zurück.
+  - |-
+    Wähle einen deutlich breiter als schulterbreiten Stand und drehe die Fußspitzen etwa 35 bis 45 Grad nach außen.
+  - |-
+    Spanne den Rumpf kräftig an, drücke die Knie aktiv nach außen in Richtung Fußspitzen und beuge kontrolliert ab.
+  - |-
+    Senke die Hüfte bis mindestens parallel zum Boden ab, ohne die neutrale Position der Lendenwirbelsäule zu verlieren.
+  - Drücke dich gleichmäßig über beide vollen Füße kraftvoll zurück in den Stand.
+cues:
+  - Die Knie während der gesamten Bewegung aktiv nach außen öffnen
+  - Die Hantelstange senkrecht über der Fußmitte führen
+  - Den oberen Rücken fest gegen die Stange spannen
+  - Nur so breit stehen, wie du sauber und stabil tief beugen kannst
+common_mistakes:
+  - Die Knie beim Hochdrücken nach innen fallen lassen
+  - Breiter stehen, als es die Hüftmobilität erlaubt
+  - Unten im unteren Rücken deutlich einrunden
+  - Das Gewicht nach vorne auf die Zehenspitzen verlagern
+search_terms:
+  - Sumo Squat Langhantel
+  - Breite Kniebeuge Langhantel
+  - Barbell Sumo Squat
+  - Sumo Back Squat
+  - Weite Langhantelkniebeuge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

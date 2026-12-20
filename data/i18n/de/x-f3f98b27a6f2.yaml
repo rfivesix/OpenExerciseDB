@@ -1,0 +1,63 @@
+exercise_id: x-f3f98b27a6f2
+language: de
+status: ai_authored
+translated_from: en
+name: Klettern
+description: |-
+  Indoor- oder Outdoor-Klettern – einschließlich Bouldern, Toprope und Vorstieg – zur Entwicklung von Griffkraftausdauer, Zugkraft des Rückens, Rumpfspannung und koordinativer Bewegungsökonomie.
+instructions:
+  - |-
+    Wärme dich gründlich mit Schultermobilisation, leichtem Hängen und einfachen Aufwärmrouten auf, bevor du schwere Züge versuchst.
+  - |-
+    Führe sämtliche Sicherheitschecks durch (Gurt, Knoten, Sicherungssystem bzw. sichere Mattenposition beim Bouldern).
+  - |-
+    Halte die Hüfte möglichst nah an der Wand und erzeuge Vortrieb vor allem über präzise Beinarbeit, während die Arme so oft wie möglich gestreckt bleiben.
+  - |-
+    Klettere kontrolliert von Griff zu Griff, halte die Rumpfspannung und nutze Ruhepositionen, um die Unterarme auszuschütteln und ruhig zu atmen.
+  - Lockere im Anschluss Unterarme, Schultern und Hüftbeuger leicht aus.
+cues:
+  - |-
+    Vertraue deinen Füßen und schiebe aus den Beinen statt permanent aus gebeugten Armen zu ziehen.
+  - Halte die Arme zwischen den Zügen lang, um Griff- und Bizepskraft zu sparen.
+  - Atme an schweren Stellen ruhig aus, statt die Luft anzuhalten.
+common_mistakes:
+  - |-
+    Ohne Aufwärmen direkt kleine Leisten zu belasten und die Fingersehnen zu überfordern.
+  - |-
+    Jeden Griff dauerhaft mit Maximalkraft zu umklammern, was schnellen Unterarm-Pump auslöst.
+  - Die Hüfte weit von der Wand weghängen zu lassen.
+search_terms:
+  - Bouldern
+  - Felsklettern
+  - Hallenklettern
+  - Toprope
+  - Vorstieg
+  - Kletterwand
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

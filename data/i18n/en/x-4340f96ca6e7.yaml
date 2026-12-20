@@ -1,0 +1,66 @@
+exercise_id: x-4340f96ca6e7
+language: en
+status: ai_authored
+name: Single-Leg Barbell Romanian Deadlift
+description: |-
+  An advanced unilateral hip hinge balancing on one leg while holding a barbell, demanding posterior-chain strength, hip stability, and balance.
+instructions:
+  - |-
+    Stand tall holding a barbell with an overhand grip just outside your hips, centering your weight solidly over the working foot.
+  - |-
+    Set a soft, stable bend in the standing knee, brace your core, and lift the opposite foot slightly off the floor.
+  - |-
+    Hinge forward smoothly at the standing hip while sending the free leg straight behind you as a counterbalance, keeping the bar close to your front thigh and shin.
+  - |-
+    Lower until your torso and trailing leg form a near-horizontal line or you feel full tension in the standing hamstring with hips square.
+  - |-
+    Drive firmly through the standing heel and mid-foot to pull your hips back under you and return upright, completing all reps before switching legs.
+cues:
+  - |-
+    Grip the floor with your toes, heel, and ball of the standing foot to anchor your balance.
+  - |-
+    Point the toes of the trailing leg straight down toward the floor to keep the pelvis level.
+  - |-
+    Keep the bar gliding directly under your shoulders without drifting forward away from the shin.
+  - Fix your gaze on a steady spot on the floor a couple of meters ahead.
+common_mistakes:
+  - |-
+    Letting the hip of the raised leg open upward and twist outward instead of staying level.
+  - Rounding the upper or lower back while chasing extra depth.
+  - |-
+    Allowing the barbell to swing away from the standing leg, throwing off the center of gravity.
+  - Standing too upright on the knee without actually hinging the hips backward.
+search_terms:
+  - single leg barbell RDL
+  - one leg barbell deadlift
+  - SL barbell RDL
+  - unilateral barbell RDL
+  - single-leg romanian deadlift
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

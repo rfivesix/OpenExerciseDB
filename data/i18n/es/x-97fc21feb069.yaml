@@ -1,0 +1,64 @@
+exercise_id: x-97fc21feb069
+language: es
+status: ai_authored
+translated_from: en
+name: Tirón de trineo
+description: |-
+  Versátil ejercicio con trineo lastrado arrastrando o tirando peso a lo largo de un carril mediante cuerda, correas o arnés. Ya sea mano sobre mano frente al trineo o caminando hacia atrás bajo tensión, desarrolla capacidad de trabajo total, fuerza de tracción y resistencia de piernas amigable para las articulaciones.
+instructions:
+  - |-
+    Carga el trineo con un peso adecuado a la superficie de la pista y asegura bien una cuerda gruesa, asas con correa o arnés.
+  - |-
+    Para tirón de cuerda mano sobre mano: baja a un cuarto de sentadilla atlético frente al trineo, activa el core y alterna tirones fuertes con cada mano hasta que el trineo llegue a la marca.
+  - |-
+    Para arrastre hacia atrás: sujeta las correas con los brazos rectos, inclínate ligeramente hacia atrás con pecho alto y glúteos activos y camina hacia atrás con pasos firmes.
+  - |-
+    Mantén un ritmo limpio y respiración regular hasta completar la distancia o el tiempo fijado.
+  - |-
+    Recoloca con control y deja que el trineo se detenga por completo antes de soltar las asas o girar.
+cues:
+  - |-
+    Mantente bajo y firme con las caderas cargadas en vez de doblarte por la cintura.
+  - |-
+    Conserva tensión continua en la cuerda o correa evitando que quede floja y pegue tirones.
+  - Empuja con decisión en cada paso o tirón sin descuidar el equilibrio.
+common_mistakes:
+  - |-
+    Redondear la zona lumbar y dar tirones bruscos a la cuerda flexionando la columna.
+  - |-
+    Caminar demasiado erguido al arrastrar hacia atrás en vez de inclinarse contra la carga.
+  - |-
+    Sobrecargar tanto el trineo que el desplazamiento se detiene en vez de fluir de forma continua.
+search_terms:
+  - tirón de trineo
+  - arrastre de trineo
+  - sled pull
+  - tirón de trineo hacia atrás
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

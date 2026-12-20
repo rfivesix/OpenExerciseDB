@@ -1,0 +1,69 @@
+exercise_id: x-1fce11d23476
+language: es
+status: ai_authored
+translated_from: en
+name: Peso muerto con barra hexagonal
+description: |-
+  Un peso muerto bilateral realizado dentro de una barra hexagonal con agarres laterales neutros, distribuyendo la carga de forma equilibrada entre las caderas y las piernas.
+instructions:
+  - |-
+    Colócate en el centro de la barra hexagonal con los pies aproximadamente al ancho de las caderas y las puntas ligeramente hacia fuera.
+  - |-
+    Haz bisagra de cadera y flexiona las rodillas para agarrar con firmeza el centro de cada asa lateral neutra.
+  - |-
+    Elimina la holgura del marco elevando el pecho, deprimiendo los hombros y activando con fuerza la zona media.
+  - |-
+    Empuja directamente con toda la planta del pie para levantarte con fluidez, manteniendo el ángulo del torso estable hasta que la barra supere las rodillas.
+  - |-
+    Termina erguido apretando los glúteos sin inclinarte atrás y luego revierte la bisagra y la flexión de rodillas para depositar los discos en silencio.
+cues:
+  - |-
+    Alinea las espinillas y los talones con la línea media de las asas antes de tirar.
+  - |-
+    Piensa en empujar el suelo con las piernas en lugar de tirar hacia arriba con los brazos.
+  - |-
+    Empaqueta los dorsales hacia abajo como si quisieras meter los omóplatos en los bolsillos traseros.
+  - Mantén la mirada neutra unos metros por delante en vez de elevar el cuello.
+common_mistakes:
+  - |-
+    Agarrar demasiado adelante o atrás en las asas, haciendo que la barra se incline en el aire.
+  - |-
+    Redondear la zona lumbar al despegar del suelo por no activar el abdomen antes del tirón.
+  - |-
+    Subir las caderas primero y convertir el levantamiento en un peso muerto de piernas rígidas.
+  - |-
+    Hiperextender la columna arriba inclinándose hacia atrás más allá de la vertical.
+search_terms:
+  - peso muerto barra hexagonal
+  - peso muerto hexagonal
+  - peso muerto agarre neutro
+  - peso muerto con jaula hexagonal
+  - barra hexagonal
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

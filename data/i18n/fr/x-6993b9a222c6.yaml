@@ -1,0 +1,60 @@
+exercise_id: x-6993b9a222c6
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension mollets debout à la barre
+description: |-
+  Une extension bilatérale lourde des mollets debout réalisée avec une barre posée solidement sur les trapèzes supérieurs, ciblant les gastrocnémiens sur une flexion plantaire complète.
+instructions:
+  - |-
+    Placez une barre dans un rack à squat juste en dessous de la hauteur d'épaules et disposez une cale stable ou des disques plats sous vos pieds si vous souhaitez davantage d'étirement.
+  - |-
+    Passez sous la barre pour qu'elle repose de façon équilibrée sur les trapèzes supérieurs (comme pour un back squat barre haute), saisissez-la fermement, redressez-vous et reculez en position.
+  - |-
+    Tenez-vous droit, pieds largeur des hanches, pointes droit devant ou légèrement ouvertes, genoux tendus sans blocage excessif et abdominaux gainés.
+  - |-
+    Abaissez doucement les talons jusqu'à ressentir un étirement contrôlé dans les mollets, marquez une brève pause, puis poussez verticalement sur l'avant des pieds aussi haut que possible.
+  - |-
+    Maintenez la contraction maximale un instant avant de redescendre lentement, puis avancez prudemment pour reposer la barre sur le rack.
+cues:
+  - |-
+    Gardez la cage thoracique alignée au-dessus des hanches et les genoux tendus pour ne pas transformer le mouvement en demi-squat.
+  - Marquez une pause en bas pour supprimer le rebond du tendon d'Achille.
+  - Montez bien droit dans l'axe du gros et du deuxième orteil.
+common_mistakes:
+  - Fléchir les genoux et les hanches pour faire rebondir la barre vers le haut.
+  - Monter sur un support instable ou glissant avec une charge lourde.
+  - Rouler sur le bord externe des pieds en haut du mouvement.
+search_terms:
+  - mollets debout barre
+  - extension mollets barre
+  - calf raise barre debout
+  - mollets barre sur le dos
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

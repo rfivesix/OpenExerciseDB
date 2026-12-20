@@ -1,0 +1,62 @@
+exercise_id: x-d115a60c9662
+language: de
+status: ai_authored
+translated_from: en
+name: Seitlicher Ausfallschritt ohne Gewicht
+description: |-
+  Ein dynamischer Ausfallschritt zur Seite aus dem Stand mit anschließendem Abdrücken zurück in die Ausgangsposition. Er trainiert einseitige Beinkraft, seitliche Stabilität und die Beweglichkeit der Hüftadduktoren.
+instructions:
+  - |-
+    Stelle dich aufrecht mit geschlossenen oder hüftbreiten Füßen hin und halte die Hände für Balance vor der Brust.
+  - |-
+    Mache einen weiten, kontrollierten Schritt gerade zur Seite; beide Fußspitzen zeigen dabei überwiegend nach vorne.
+  - |-
+    Sobald der Fuß flach aufsetzt, schiebe die Hüfte nach hinten und beuge das Arbeitsbein, während das andere Bein gestreckt bleibt.
+  - |-
+    Senke dich kontrolliert ab, bis der gebeugte Oberschenkel nahe der Parallelen ist, und halte den Rücken neutral.
+  - |-
+    Drücke dich kraftvoll über den ganzen Fuß des seitlichen Beins zurück in den Stand und wechsle anschließend die Seite.
+cues:
+  - Beide Füße zeigen nach vorne und bleiben flach auf dem Boden
+  - Die Hüfte aktiv nach hinten über die Ferse des Arbeitsbeins schieben
+  - Kraftvoll vom äußeren Bein zurück in die Mitte abdrücken
+  - Das gestreckte Bein lang lassen, um die Innenseite sauber mitzunehmen
+common_mistakes:
+  - Zu kurz treten oder den Fuß weit nach außen abdrehen
+  - Das Knie des Arbeitsbeins nach innen fallen lassen oder die Ferse heben
+  - Das eigentlich gestreckte Bein ebenfalls anbeugen
+  - Den Oberkörper tief nach vorne klappen und einrunden
+search_terms:
+  - Side Lunge
+  - Lateral Lunge
+  - Seitlicher Ausfallschritt
+  - Ausfallschritt zur Seite
+  - Side Lunge Körpergewicht
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

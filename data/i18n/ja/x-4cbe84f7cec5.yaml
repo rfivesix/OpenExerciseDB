@@ -1,0 +1,54 @@
+exercise_id: x-4cbe84f7cec5
+language: ja
+status: ai_authored
+translated_from: en
+name: スミスマシン・フラットベンチプレス
+description: |-
+  スミスマシンのガイドレールに沿って行うフラットベンチプレス。固定されたバー軌道により左右のバランス制御が不要になり、セーフティストッパーを活用しつつ押す力と大胸筋のコントロールに集中できる。
+instructions:
+  - 仰向けになった時にバーが胸の中〜下部の真上を通るよう、スミスマシンの下にフラットベンチを中央配置し、セーフティキャッチを胸の高さ直下に設定する。
+  - 足を床にしっかり踏みしめ、肩甲骨をベンチへ寄せて下げ、肩幅よりやや広めのグリップでバーを握る。
+  - バーを前後へ回転させてフックから外し、胸の上で安定して保持する。
+  - 肘を胴体から約45度に保ちながら、バーが胸の中央に軽く触れるか直上に来るまで固定レールに沿ってコントロールして下ろす。
+  - 大胸筋の緊張を保ったまま肘をロックアウトする手前まで力強く押し上げ、終了後は安全にフックへ戻す。
+cues:
+  - 固定レールが胸のベストな位置に来るよう、空バーでベンチ位置を確認する。
+  - 毎レップ、背中上部をパッドに、足を床に力強く押しつけ続ける。
+  - キャッチへ素早く落とすのではなく、一定のテンポで下ろす。
+common_mistakes:
+  - ベンチの位置が前後にズレて、バーが喉元やお腹の上に下りてしまう。
+  - 固定軌道の上で肘を90度まで大きく開き、肩に違和感を出す。
+  - 一人で限界近くまで追い込むのにセーフティストッパーの設定を省略する。
+search_terms:
+  - スミス フラットベンチ
+  - スミスマシン ベンチプレス
+  - ガイド付き フラットベンチプレス
+  - スミス チェストプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

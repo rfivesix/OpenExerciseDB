@@ -1,0 +1,59 @@
+exercise_id: x-ac4ced91614c
+language: nl
+status: ai_authored
+translated_from: en
+name: Staande Dumbbell Overhead Press
+description: |-
+  Een fundamentele bilaterale staande shoulder press met dumbbells voor drukkracht boven het hoofd, schouderbladcontrole en volledige rompstabiliteit.
+instructions:
+  - |-
+    Ga rechtop staan met voeten op heup- tot schouderbreedte en houd twee dumbbells op schouderhoogte met handpalmen naar voren (of licht naar binnen gedraaid).
+  - |-
+    Plaats je onderarmen verticaal onder de dumbbells met je ellebogen licht voor je romp.
+  - |-
+    Span quadriceps, bilspieren en buik stevig aan zodat je onderrug neutraal blijft.
+  - |-
+    Druk beide dumbbells vloeiend omhoog tot je armen volledig gestrekt recht boven je schouders en middenvoet staan.
+  - |-
+    Laat de dumbbells gecontroleerd terugzakken naar schouderhoogte zonder te veren of door je knieën te zakken.
+cues:
+  - Houd je ribbenkast laag boven je heupen — duw je borst niet overmatig omhoog.
+  - Houd je ellebogen licht naar voren (~30 graden) in plaats van recht naar buiten.
+  - Eindig de press met je biceps naast je oren.
+common_mistakes:
+  - De onderrug overstrekken zodat de oefening op een staande incline press lijkt.
+  - De polsen bij zware dumbbells achterover laten buigen.
+  - Uit de knieën veren in plaats van pure schouderkracht te gebruiken.
+search_terms:
+  - staande dumbbell overhead press
+  - standing DB shoulder press
+  - dumbbell military press
+  - staand schouderdrukken dumbbells
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

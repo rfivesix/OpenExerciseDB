@@ -1,0 +1,62 @@
+exercise_id: x-f53cfd80328e
+language: sv
+status: ai_authored
+translated_from: en
+name: Knäböj med gummiband
+description: |-
+  En bilateral knäböj där du står på ett slutet gummiband som läggs över axlarna eller hålls i axelhöjd. Det elastiska motståndet ökar gradvis när du reser dig, vilket gör den skonsam och praktisk som resa- eller komplementövning.
+instructions:
+  - |-
+    Ställ dig stadigt på ett slutet gummiband med fötterna ungefär axelbrett isär och tårna lätt utåtvinklade.
+  - |-
+    Dra försiktigt upp bandets övre del mot baksidan av axlarna eller håll det säkert i axelhöjd framför dig.
+  - |-
+    Spänn bålen, håll bröstet lyft och sätt dig mjukt ner tills låren når parallellt läge eller strax under.
+  - Kontrollera bandets drag på vägen ner i stället för att låta det rycka ner dig.
+  - |-
+    Tryck kraftfullt genom hela fötterna för att resa dig mot det ökande motståndet och spänn sätet i toppen.
+cues:
+  - Håll emot bandet mjukt både på vägen ner och på vägen upp.
+  - Håll bröstet stolt – låt inte bandet dra övre ryggen framåt.
+  - Pressa knäna utåt i linje med tårna.
+  - Använd ett tjockare band eller bredda fotställningen något för mer motstånd.
+common_mistakes:
+  - Att skynda neråt och låta bandet rycka dig ner i botten.
+  - Att runda axlar eller ländrygg under bandets nedåtdrag.
+  - Att stå ojämnt på bandet så att motståndet blir snett.
+  - Att korta av djupet i stället för att hålla stabil kontroll ner till parallellt.
+search_terms:
+  - knäböj gummiband
+  - band squat
+  - träningsband knäböj
+  - hemmaträning knäböj
+  - gummiband benböj
+  - elastisk knäböj
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

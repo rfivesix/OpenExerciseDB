@@ -1,0 +1,56 @@
+exercise_id: x-41800a59c7d3
+language: it
+status: ai_authored
+translated_from: en
+name: Sollevamento ginocchia alla dip station
+description: |-
+  Un sollevamento verticale delle ginocchia con supporto eseguito alla dip station (o sedia del capitano) per rinforzare il retto dell'addome e i flessori dell'anca senza affaticare la presa.
+instructions:
+  - |-
+    Sostieni il peso del corpo sulla dip station o sulla sedia del capitano con gli avambracci appoggiati ai cuscini (oppure impugnando le barre parallele con le mani) e le gambe tese verso il basso.
+  - |-
+    Abbassa le spalle lontano dalle orecchie e stabilizza il tronco contro lo schienale, se presente.
+  - |-
+    Piega le ginocchia e portale verso il petto, eseguendo attivamente una retroversione del bacino nel punto più alto.
+  - |-
+    Riabbassa lentamente le gambe fino alla posizione iniziale evitando che il corpo oscilli.
+cues:
+  - |-
+    Arrotola il coccige in avanti in cima in modo da flettere davvero gli addominali e non solo le anche.
+  - Mantieni le spalle attivamente depresse invece di incassare la testa nel collo.
+common_mistakes:
+  - Slanciare le gambe avanti e indietro per sfruttare lo slancio.
+  - Fermarsi all'altezza delle anche senza richiamare il bacino verso l'alto.
+search_terms:
+  - sollevamento ginocchia alla sedia del capitano
+  - knee raise alla sedia romana
+  - alzata ginocchia alle parallele
+  - sollevamento verticale delle ginocchia
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

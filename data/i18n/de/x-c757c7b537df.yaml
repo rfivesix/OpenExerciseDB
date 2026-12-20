@@ -1,0 +1,61 @@
+exercise_id: x-c757c7b537df
+language: de
+status: ai_authored
+translated_from: en
+name: Stehende Handgelenkbeuger-Curls hinter dem Rücken
+description: |-
+  Eine Isolationsübung für die Unterarme im Stand, bei der die Langhantel mit nach hinten zeigenden Handflächen hinter dem Gesäß gehalten wird. Durch das kontrollierte Abrollen in die Finger und das anschließende Einrollen der Handgelenke werden die Handgelenkbeuger ganz ohne Bank trainiert.
+instructions:
+  - |-
+    Stelle dich aufrecht hin und halte eine Langhantel im schulterbreiten Griff hinter deinen Oberschenkeln bzw. dem Gesäß; die Handflächen zeigen nach hinten und die Arme hängen gestreckt herab.
+  - |-
+    Halte den Oberkörper ruhig, die Schultern entspannt tief und die Ellbogen gestreckt.
+  - |-
+    Öffne die Hände langsam leicht, sodass die Stange kontrolliert bis in die vorderen Finger rollt.
+  - |-
+    Schließe die Finger wieder fest um die Stange und beuge die Handgelenke kraftvoll nach oben Richtung Unterarmrückseite.
+  - |-
+    Halte die maximale Anspannung kurz oben, bevor du die Langhantel langsam und kontrolliert wieder absenkst.
+cues:
+  - |-
+    Der gesamte Oberkörper bleibt still – die Arbeit leisten ausschließlich die Unterarme.
+  - Nutze das langsame Abrollen in die Finger für den vollen Bewegungsumfang.
+  - Spanne die Unterarme am obersten Punkt jeder Wiederholung bewusst an.
+common_mistakes:
+  - Die Ellbogen anzuwinkeln oder die Schultern mit hochzuziehen.
+  - |-
+    Zu hohes Gewicht zu wählen, sodass die Stange unkontrolliert aus den Fingern rutscht oder ans Gesäß schlägt.
+  - Zu schnelle Wiederholungen mit stark verkürztem Weg auszuführen.
+search_terms:
+  - Behind-the-Back Wrist Curl
+  - Handgelenkcurls hinter dem Rücken
+  - Unterarmcurls Langhantel stehend
+  - Wrist Curl stehend
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

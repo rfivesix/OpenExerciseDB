@@ -1,0 +1,63 @@
+exercise_id: x-d2253cd0c4b2
+language: sv
+status: ai_authored
+translated_from: en
+name: Assisterad pull-up med gummiband
+description: |-
+  En vertikal dragövning och progression mot fria pull-ups där ett slutet gummiband fästs runt stången under fötterna eller knäna för att lätta bottenläget.
+instructions:
+  - |-
+    Fäst ett kraftigt slutet gummiband säkert runt mitten av pull-up-stången så att det hänger jämnt.
+  - |-
+    Använd en låda eller bänk vid behov och placera en fot, båda fötterna eller knäna säkert i den nedre öglan medan du har full kontroll över bandet.
+  - |-
+    Ta ett överhandsgrepp något bredare än axelbrett och inta ett hängande läge med raka armar, aktiva axlar och spänd bål.
+  - |-
+    Dra ner skulderbladen och driv sedan armbågarna ner mot revbenen för att dra hakan rent över stången.
+  - |-
+    Sänk dig med mjuk kontroll hela vägen tillbaka till raka armar innan nästa repetition, och kliv försiktigt ur bandet när du är klar.
+cues:
+  - Håll benen pressade ihop rakt nedåt så att bandet aldrig glider av skon.
+  - Studsa inte ur stretchen i botten – pausa kort innan du drar uppåt.
+  - Led lyftet med armbågarna nedåt och bröstet vinklat lätt mot stången.
+  - Byt gradvis till ett lättare band i takt med att din strikta dragstyrka ökar.
+common_mistakes:
+  - |-
+    Att använda ett alltför tjockt band som tar bort nästan all ansträngning i botten.
+  - Att studsa kraftigt upp ur det utsträckta bandet i stället för att dra mjukt.
+  - Att låta bandet glida bakom foten eller knät genom att slappna av i benen.
+  - Att göra halva repetitioner och inte sträcka ut armbågarna helt i bottenläget.
+search_terms:
+  - pull-up med gummiband
+  - assisterade chins gummiband
+  - räckhäv gummiband
+  - gummiband pull-up
+  - lättade pull-ups
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

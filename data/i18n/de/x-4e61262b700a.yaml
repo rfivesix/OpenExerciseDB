@@ -1,0 +1,64 @@
+exercise_id: x-4e61262b700a
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel Hang Clean
+description: |-
+  Eine olympische Umsetz-Variante aus dem Hang (knapp über den Knien oder auf Oberschenkelmitte) statt vom Boden. Durch den verkürzten ersten Zug liegt der Fokus voll auf explosiver Hüftstreckung, präzisem Shrug-Timing und schnellem Eintauchen in die tiefe Frontkniebeuge.
+instructions:
+  - |-
+    Hebe die Langhantel zunächst mit schulterbreitem Griff (empfohlen: Daumenklemmen-Griff) in den hüftbreiten Stand.
+  - |-
+    Schiebe die Hüfte mit geradem, festem Rücken leicht nach hinten und beuge die Knie minimal, bis die Stange knapp über den Knien oder auf Oberschenkelmitte hängt; die Schultern stehen über der Stange.
+  - |-
+    Drücke dich explosiv in die vollständige Streckung von Sprunggelenken, Knien und Hüfte, ziehe die Schultern kraftvoll nach oben und lasse die Arme bis zum Höhepunkt der Streckung lang.
+  - |-
+    Führe die Stange eng am Oberkörper aufwärts, ziehe dich blitzschnell darunter und drehe die Ellbogen zügig hoch nach vorne, um die Hantel in einer tiefen Frontkniebeuge auf den vorderen Schultern zu fangen.
+  - |-
+    Stabilisiere mit aufrechtem Oberkörper und hohen Ellbogen, stehe vollständig auf und senke die Stange kontrolliert zurück in den Hang.
+cues:
+  - |-
+    Halte die Stange beim Ausholen und Beschleunigen permanent dicht an den Oberschenkeln.
+  - |-
+    Schließe erst die Bein- und Hüftstreckung ab, bevor du dich unter die Stange ziehst.
+  - |-
+    Drehe die Ellbogen blitzschnell durch, damit die Last auf den Schultern statt auf den Handgelenken liegt.
+common_mistakes:
+  - |-
+    Die Hantel von den Oberschenkeln nach vorne wegzustoßen statt sie senkrecht zu ziehen.
+  - Die Arme zu früh zu beugen und die Last aus dem Bizeps zu reißen.
+  - |-
+    In der Fangposition die Ellbogen absinken zu lassen, sodass der Oberkörper nach vorne kippt.
+search_terms:
+  - Hang Clean
+  - Umsetzen aus dem Hang
+  - Hang Squat Clean
+  - Langhantel Hang-Umsetzen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

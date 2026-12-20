@@ -1,0 +1,61 @@
+exercise_id: x-2b7ffa78ab1c
+language: es
+status: ai_authored
+translated_from: en
+name: Extensión de tríceps sobre la cabeza a un brazo con mancuerna
+description: |-
+  Una extensión unilateral sobre la cabeza que aísla cada brazo por separado y coloca la cabeza larga del tríceps bajo un profundo estiramiento.
+instructions:
+  - |-
+    Ponte de pie erguido o sentado en un banco sosteniendo una mancuerna arriba en una mano con el brazo totalmente extendido.
+  - |-
+    Mantén el brazo superior cerca de la oreja y activa el abdomen para mantener las costillas sobre las caderas.
+  - |-
+    Dobla solo el codo con control para bajar la mancuerna detrás de la cabeza hasta notar un estiramiento profundo y cómodo.
+  - |-
+    Extiende el codo con fluidez para volver a subir la mancuerna hasta el bloqueo manteniendo quieto el brazo superior.
+  - Completa todas las repeticiones previstas en un brazo antes de cambiar al otro.
+cues:
+  - Apunta el codo hacia el techo durante todo el ejercicio.
+  - |-
+    Apoya suavemente la mano libre en las costillas o sostén ligeramente el codo solo si el hombro lo necesita.
+  - Evita adelantar la barbilla contra el antebrazo.
+common_mistakes:
+  - |-
+    Abrir demasiado el codo hacia el lado restando estiramiento al tríceps y cargando el hombro.
+  - |-
+    Arquear en exceso la zona lumbar para compensar falta de movilidad en dorsales u hombros.
+  - Acortar el estiramiento inferior usando una mancuerna demasiado pesada.
+search_terms:
+  - extensión tríceps a un brazo
+  - extensión tríceps sobre la cabeza mancuerna
+  - press francés unilateral mancuerna
+  - tríceps copa un brazo
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

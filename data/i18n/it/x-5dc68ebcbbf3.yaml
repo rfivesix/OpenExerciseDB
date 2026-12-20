@@ -1,0 +1,66 @@
+exercise_id: x-5dc68ebcbbf3
+language: it
+status: ai_authored
+translated_from: en
+name: Squat Laterale a Corpo Libero
+description: |-
+  Uno squat sul piano frontale a corpo libero eseguito da uno stance largo fisso spostando il peso da un lato all'altro. Sviluppa forza monopodalica, stabilità d'anca e mobilità degli adduttori senza bisogno di staccare i piedi.
+instructions:
+  - |-
+    Posizionati con i piedi molto larghi — circa il doppio della larghezza delle spalle — con le punte dritte o leggermente ruotate in fuori.
+  - Tieni entrambi i piedi piatti e ancorati al pavimento per tutta la serie.
+  - |-
+    Sposta le anche indietro e verso un lato, piegando quel ginocchio mentre mantieni completamente dritta la gamba opposta.
+  - |-
+    Estendi le braccia in avanti come contrappeso e tieni il busto eretto mentre scendi sotto controllo.
+  - |-
+    Spingi attraverso tutta la pianta della gamba piegata per scivolare di nuovo al centro, poi ripeti fluidamente sul lato opposto.
+cues:
+  - |-
+    Porta le anche indietro nella gamba lavoratrice anziché spingere il ginocchio troppo avanti.
+  - Mantieni tesa la gamba opposta con l'intera pianta del piede a terra.
+  - |-
+    Muoviti fluidamente alla stessa altezza orizzontale evitando di rimbalzare troppo su e giù.
+  - Tieni il petto aperto e la colonna neutra per tutto l'esercizio.
+common_mistakes:
+  - |-
+    Sollevare il tallone della gamba piegata o lasciare ruotare il piede verso l'interno.
+  - Piegare anche il ginocchio della gamba tesa durante la transizione.
+  - Incurvare la zona lombare o inclinare troppo avanti il busto.
+  - |-
+    Usare uno stance troppo stretto che impedisce uno spostamento laterale e un allungamento efficaci.
+search_terms:
+  - squat laterale
+  - squat laterale corpo libero
+  - side to side squat
+  - lateral squat
+  - preparazione cossack squat
+  - squat sul piano frontale
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

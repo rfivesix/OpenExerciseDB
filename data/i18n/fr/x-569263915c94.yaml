@@ -1,0 +1,60 @@
+exercise_id: x-569263915c94
+language: fr
+status: ai_authored
+translated_from: en
+name: Rowing buste penché à l'élastique
+description: |-
+  Un rowing bilatéral en charnière de hanche exécuté debout sur un élastique, offrant une tension élastique progressive qui atteint son pic à la rétraction complète des omoplates.
+instructions:
+  - |-
+    Placez le milieu d'un élastique à plat sous les deux pieds largeur d'épaules et saisissez fermement les extrémités ou poignées.
+  - |-
+    Ajustez la longueur de prise pour que la bande porte déjà une légère tension lorsque vous penchez le dos plat vers l'avant, genoux souples.
+  - Gardez le tronc gainé et le buste incliné de façon stable autour de 45 degrés.
+  - |-
+    Tirez les deux mains vers le bas des côtes et les hanches en reculant les coudes et en resserrant les omoplates au pic de tension.
+  - |-
+    Maintenez un instant puis tendez lentement les bras contre la traction élastique sans laisser la bande se détendre.
+cues:
+  - Prenez l'élastique plus bas ou écartez les pieds pour augmenter la résistance.
+  - |-
+    Maîtrisez vraiment la contraction d'une seconde en haut là où la tension est maximale.
+  - Gardez les épaules abaissées loin des oreilles.
+common_mistakes:
+  - Laisser l'élastique ramener brusquement les bras vers l'avant au retour.
+  - |-
+    Démarrer sans aucune tension, rendant la moitié basse de la répétition inefficace.
+  - Arrondir le dos ou faire osciller le buste de haut en bas.
+search_terms:
+  - rowing buste penché élastique
+  - tirage dos élastique
+  - band bent-over row
+  - rowing maison élastique
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

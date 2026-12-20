@@ -1,0 +1,58 @@
+exercise_id: x-d115a60c9662
+language: ja
+status: ai_authored
+translated_from: en
+name: 自重ラテラルランジ（サイドランジ）
+description: |-
+  横方向へ大きく踏み出して負荷を踏み込み側の股関節で受け止め、押し戻して立ち上がる前額面のランジ種目です。片脚筋力、内転筋の柔軟性、横方向の切り返し能力を高めます。
+instructions:
+  - 両足を揃えるか腰幅に開いて直立し、バランスを取るため胸の前で両手を組みます。
+  - 両足のつま先をほぼ正面に向けたまま、片側へ大きく丁寧に横へ踏み出します。
+  - 踏み出した足裏がフラットに着地したら、後ろ脚を真っ直ぐ伸ばしたままお尻を後ろへ引いて踏み込み側の膝を曲げます。
+  - 上体を起こし背骨をニュートラルに保ったまま、曲げた側の太ももが平行に近づくまでコントロールして下げます。
+  - 踏み出した足裏で力強く床を蹴って開始位置へ戻り、左右交互に行います。
+cues:
+  - 着地時は両足のつま先を正面に向け、床にしっかり根付かせます。
+  - 踏み込み側のかかとの上へお尻を後ろに引くイメージで座ります。
+  - 足を引きずるのではなく、踏み込み脚で力強く押し返します。
+  - 内転筋を気持ちよく伸ばすため、軸に残した脚は真っ直ぐ保ちます。
+common_mistakes:
+  - 踏み出す歩幅が狭すぎたり、つま先を大きく横へ開いたりすること。
+  - 踏み込み側の膝が内側へ入ったり、かかとが浮いたりすること。
+  - 残した脚を伸ばし続けず、両膝とも曲げてしまうこと。
+  - ボトムで胸を前へ落として背中を丸めてしまうこと。
+search_terms:
+  - サイドランジ
+  - ラテラルランジ
+  - 自重サイドランジ
+  - ステップサイドランジ
+  - 交互サイドランジ
+  - 横ランジ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

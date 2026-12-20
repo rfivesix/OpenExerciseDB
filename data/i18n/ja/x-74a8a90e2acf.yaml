@@ -1,0 +1,50 @@
+exercise_id: x-74a8a90e2acf
+language: ja
+status: ai_authored
+translated_from: en
+name: ダブルケトルベル・バイセップスカール
+description: 2つのケトルベルを使って立位で行う両側性のバイセップスカール。上腕二頭筋に加え、前腕の握力安定性と手首のコントロールも鍛えられる。
+instructions:
+  - 足を腰幅に開いて背筋を伸ばし、両手にケトルベルを持って手のひらを前に向け、腕を体の横で伸ばして立つ。
+  - 肩を後ろ下にセットし、肘を肋骨の横に軽く引き締める。
+  - 前腕が水平を越えて手首が肘より少し高くなる位置まで、両方のケトルベルを滑らかにカールする。
+  - ハンドルが暴れたり胴体が揺れたりしないよう、ゆっくりと腕が伸びる開始位置まで下ろす。
+cues:
+  - ハンドルをしっかり握り、ケトルベルの偏った重心に対して手首をニュートラルに保つ。
+  - お尻を締めて腹筋に力を入れ、直立姿勢を安定させる。
+common_mistakes:
+  - スティッキングポイントを越えるために腰を反ってケトルベルを振り上げる。
+  - ケトルベル本体の重さに引かれて手首が後ろに折れてしまう。
+search_terms:
+  - デュアル ケトルベル カール
+  - 両手 ケトルベル バイセップスカール
+  - ケトルベル アームカール
+  - スタンディング ケトルベルカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

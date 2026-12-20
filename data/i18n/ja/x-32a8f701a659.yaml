@@ -1,0 +1,50 @@
+exercise_id: x-32a8f701a659
+language: ja
+status: ai_authored
+translated_from: en
+name: ホローロック
+description: 体操由来の動的な体幹トレーニング。ホローボディの丸まった姿勢を固く維持したまま前後に滑らかに揺れ、抗伸展の筋力を鍛える。
+instructions:
+  - マットに仰向けになり、腰を床にしっかり押しつけて、両腕は頭上に、両脚は揃えてまっすぐ伸ばす。
+  - 肩甲骨と伸ばした両脚を床から数センチ浮かせ、滑らかなバナナ状のカーブを作る。
+  - 股関節・膝・肘の角度を一定に固定したまま、背中上部からお尻にかけて優しく前後に揺らす。
+  - 腰がマットから浮いたり手足が曲がったりしないよう、目標時間まで滑らかに揺れ続ける。
+cues:
+  - 太ももとお尻をしっかり締め、体全体を1つの硬い塊として動かす。
+  - 最初の揺れを始める前に、肋骨を骨盤の方へ引き下げておく。
+common_mistakes:
+  - 腰の接地が外れて滑らかに転がれず、胴体が床にバタンと落ちてしまう。
+  - 揺れる勢いをつけるために腕を振り回したり股関節を曲げたりする。
+search_terms:
+  - ホローボディロック
+  - 体操 ホローロック
+  - バナナロック
+  - ホローホールド ロック
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-053b2356c0f4
+language: de
+status: ai_authored
+translated_from: en
+name: Laufsprints
+description: |-
+  Kurze, hochintensive Laufintervalle bei maximaler oder nahezu maximaler Geschwindigkeit über definierte Distanzen zur Entwicklung von Schnelligkeit, Schnellkraft und anaerober Kapazität.
+instructions:
+  - |-
+    Wärme dich gründlich mit lockerem Einlaufen, dynamischer Mobilisation, Kniehebeläufen und zwei bis drei Steigerungsläufen auf.
+  - |-
+    Positioniere dich an der Startlinie einer ebenen Laufbahn, Rasenfläche oder freien Geraden für eine Zieldistanz zwischen 40 und 400 Metern.
+  - |-
+    Beschleunige kraftvoll mit leichter Vorlage des Oberkörpers, indem du die Knie aktiv nach vorne ziehst und die Arme dynamisch mitschwingst.
+  - |-
+    Richte den Oberkörper bei Höchstgeschwindigkeit auf, setze den Fuß aktiv unter deinem Körperschwerpunkt auf und schiebe explosiv vom Boden ab.
+  - |-
+    Laufe nach der Ziellinie über mehrere Schritte kontrolliert aus, statt abrupt abzubremsen, und erhole dich vor dem nächsten Sprint ausreichend.
+cues:
+  - Halte Gesicht, Nacken und Schultern auch bei vollem Tempo locker.
+  - Führe die Ellbogen eng am Körper gerade nach hinten.
+  - Setze den Fuß direkt unter der Hüfte mit aktiver Fußgelenksspannung auf.
+common_mistakes:
+  - Direkt ohne gezieltes Aufwärmen und Steigerungen mit Maximaltempo zu starten.
+  - Zu große Schritte vor dem Körperschwerpunkt zu machen (Overstriding).
+  - Am Zielpunkt ruckartig stehen zu bleiben, statt sauber auszulaufen.
+search_terms:
+  - Sprints
+  - Sprinttraining
+  - Intervallsprints
+  - Kurzstreckensprint
+  - Laufintervalle
+  - Sprint
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

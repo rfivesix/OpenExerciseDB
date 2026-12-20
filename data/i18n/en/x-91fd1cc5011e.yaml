@@ -1,0 +1,60 @@
+exercise_id: x-91fd1cc5011e
+language: en
+status: ai_authored
+name: Aerobics Session
+description: |-
+  Rhythmic, continuous low- to moderate-impact cardiovascular exercise combining stepping patterns, arm choreography, and full-body coordination to elevate heart rate and endurance.
+instructions:
+  - |-
+    Clear an open floor space around you and wear supportive athletic shoes suited for lateral stepping.
+  - |-
+    Warm up for 3 to 5 minutes with light marching, shoulder rolls, and easy side-to-side steps.
+  - |-
+    Move continuously through rhythmic stepping, knee lifts, lateral shuffles, and coordinated arm patterns at a steady, sustainable tempo.
+  - |-
+    Land softly through the midfoot to heel with relaxed knees to absorb impact smoothly.
+  - |-
+    Wind down during the last few minutes with slower steps, deep controlled breathing, and gentle mobility.
+cues:
+  - Stay light on your feet and keep knees tracking gently over your toes.
+  - Scale movement height or remove hops whenever you want lower impact.
+  - Keep breathing steadily in sync with the rhythm of the session.
+common_mistakes:
+  - Landing heavily on stiff, locked legs during stepping or hopping patterns.
+  - Forgetting to move the arms actively or holding tension in the neck.
+  - Starting at an unsustainable pace instead of building intensity gradually.
+search_terms:
+  - aerobics
+  - aerobic class
+  - cardio aerobics
+  - group fitness cardio
+  - step aerobics
+  - low impact cardio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

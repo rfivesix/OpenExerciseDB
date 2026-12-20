@@ -1,0 +1,57 @@
+exercise_id: x-5dc68ebcbbf3
+language: ja
+status: ai_authored
+translated_from: en
+name: 自重ラテラルスクワット
+description: 固定されたワイドスタンスから左右へ体重を移動させて行う前額面の自重スクワットです。踏み出し動作なしで片脚筋力、股関節の安定性、内ももの柔軟性を養います。
+instructions:
+  - 肩幅の約2倍の広いスタンスで立ち、つま先を正面かわずかに外向きに向けます。
+  - セット中は常に両足の足裏全体を床にフラットに固定したままにします。
+  - 反対側の脚を完全に伸ばしたまま、お尻を後ろ・横へ移動させて片側の膝を曲げます。
+  - バランス用に両腕を前へ伸ばし、上体を起こしたままコントロールして低く下ろします。
+  - 曲げた側の足裏全体で床を押して中央へ滑らかに戻り、反対側も同じように繰り返します。
+cues:
+  - 膝を大きく前へ突き出すのではなく、働く側の股関節へお尻を後ろに引きます。
+  - 伸ばしている側の脚は膝を伸ばし、足裏全体を着けたまま保ちます。
+  - 上下に弾みすぎず、同じ水平ライン上を滑らかに移動します。
+  - 動作中ずっと胸を開き、ニュートラルな背骨を維持します。
+common_mistakes:
+  - 働く側のかかとが浮いたり、足裏が内側へ倒れたりすること。
+  - 切り返しの際に伸ばしている側の膝が曲がってしまうこと。
+  - 腰が丸まったり、上体が前方へ倒れ込みすぎたりすること。
+  - 十分なストレッチと重心移動が得られないほどスタンスが狭すぎること。
+search_terms:
+  - ラテラルスクワット
+  - サイドトゥサイドスクワット
+  - コサックスクワット練習
+  - スタティックサイドランジ
+  - 自重サイドスクワット
+  - 横スクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

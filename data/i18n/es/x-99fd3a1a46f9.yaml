@@ -1,0 +1,59 @@
+exercise_id: x-99fd3a1a46f9
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla en suspensión
+description: |-
+  Una sentadilla asistida con correas que brinda equilibrio y un ligero apoyo del tren superior, ideal para aprender una mecánica profunda, calentar o rehabilitar.
+instructions:
+  - |-
+    Ajusta las correas de suspensión a longitud media y ponte frente al anclaje con los pies al ancho de los hombros y puntas ligeramente abiertas.
+  - |-
+    Sujeta las asas con suavidad frente a ti con codos flexionados, hombros relajados y tensión ligera en las correas.
+  - |-
+    Lleva las caderas atrás y flexiona las rodillas para bajar suave a una sentadilla profunda y erguida con toda la planta del pie apoyada.
+  - |-
+    Usa solo la tensión necesaria en las asas para mantenerte equilibrado y vertical.
+  - Empuja con todo el pie para volver a incorporarte apretando los glúteos arriba.
+cues:
+  - Trata las asas como un apoyo ligero de equilibrio, no como un remo.
+  - Mantén las rodillas cómodamente alineadas con las puntas.
+  - Busca un torso erguido y una profundidad completa y cómoda.
+common_mistakes:
+  - Tirar fuerte con los brazos haciendo que las piernas trabajen mucho menos.
+  - Dejar que los talones se despeguen del suelo al bajar más.
+  - |-
+    Dejar que las correas pierdan tensión por completo antes de inclinarte atrás de golpe.
+search_terms:
+  - sentadilla en suspensión
+  - sentadilla con correas
+  - sentadilla asistida correas
+  - sentadilla equilibrio suspensión
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

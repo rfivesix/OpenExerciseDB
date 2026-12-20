@@ -1,0 +1,63 @@
+exercise_id: x-dfc77d0622d3
+language: fr
+status: ai_authored
+translated_from: en
+name: Relevé en front lever
+description: |-
+  Un exercice avancé de callisthénie bras tendus exécuté depuis une suspension à la barre fixe. En gardant les coudes verrouillés et le corps rigide, vous montez les hanches et les jambes jusqu'à l'horizontale du front lever (ou plus haut) avant de redescendre sous contrôle strict.
+instructions:
+  - |-
+    Saisissez une barre de traction un peu plus large que les épaules en pronation complète (pouces enroulés pour la sécurité) et placez-vous en suspension active, coudes totalement verrouillés.
+  - |-
+    Serrez les fessiers, plaquez les jambes l'une contre l'autre, contractez les quadriceps et rétroversez légèrement le bassin en position creuse.
+  - |-
+    Abaissez les omoplates et appuyez fermement bras tendus vers le bas contre la barre comme pour un pull-over bras tendus.
+  - |-
+    Pivotez fluidement depuis les épaules pour lever tout le corps rigide jusqu'à ce qu'il soit parallèle au sol (ou plus haut selon la progression).
+  - |-
+    Maintenez un instant la ligne horizontale, puis redescendez lentement contre la gravité sans plier les bras ni casser les hanches.
+cues:
+  - |-
+    Gardez les coudes verrouillés comme des barres d'acier pendant toute l'élévation.
+  - |-
+    Poussez vers le bas sur la barre avec les grands dorsaux au lieu de balancer les pieds devant.
+  - |-
+    Conservez une ligne droite des épaules aux orteils (pliez ou écartez les jambes pour adapter la difficulté).
+common_mistakes:
+  - Fléchir les coudes pour se hisser au lieu de rester bras tendus.
+  - |-
+    Fermer les hanches en levant seulement les jambes tandis que le buste reste vertical.
+  - Chuter rapidement depuis le sommet au lieu de contrôler la descente excentrique.
+search_terms:
+  - front lever raise
+  - relevé front lever bras tendus
+  - traction front lever
+  - callisthénie front lever
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

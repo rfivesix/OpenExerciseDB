@@ -1,0 +1,62 @@
+exercise_id: x-ee358cf512c5
+language: es
+status: ai_authored
+translated_from: en
+name: Press en el suelo con barra (floor press)
+description: |-
+  Press horizontal con barra realizado tumbado sobre el suelo para que los brazos se apoyen en cada repetición, acortando el recorrido inferior para proteger los hombros y sobrecargar el bloqueo, los tríceps y el tramo medio.
+instructions:
+  - |-
+    Coloca los soportes bajos dentro de un rack de potencia para poder sacar la barra cómodamente tumbado en el suelo (o ajusta los seguros justo sobre el nivel del pecho).
+  - |-
+    Túmbate boca arriba con los ojos bajo la barra, las piernas flexionadas con pies firmes o estiradas y las escápulas bien retraídas y pegadas al suelo.
+  - |-
+    Sujeta la barra algo más ancha que los hombros con muñecas rectas, sácala sobre el pecho y estabiliza el torso.
+  - |-
+    Baja la barra bajo control hasta que la parte posterior de los brazos y los codos se apoyen suavemente en el suelo sin golpear.
+  - |-
+    Pausa brevemente manteniendo la tensión y empuja con potencia la barra en línea recta hasta extender los brazos.
+cues:
+  - Toca el suelo con suavidad, sin dejarte caer ni rebotar.
+  - |-
+    Mantén las muñecas alineadas justo sobre los antebrazos y los codos a unos 45 grados.
+  - Conserva toda la parte alta de la espalda bien anclada contra el suelo.
+common_mistakes:
+  - |-
+    Rebotar bruscamente con los codos en el suelo para ayudarse en el cambio de dirección.
+  - Sacar la barra demasiado alta o baja sin rack adecuado, cargando los hombros.
+  - Dejar que las muñecas se doblen hacia atrás con pesos altos.
+search_terms:
+  - floor press
+  - press en suelo con barra
+  - press de pecho en el suelo
+  - floor press con pausa
+  - press de tríceps en suelo
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

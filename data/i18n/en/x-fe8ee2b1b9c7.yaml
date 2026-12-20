@@ -1,0 +1,62 @@
+exercise_id: x-fe8ee2b1b9c7
+language: en
+status: ai_authored
+name: Machine Reverse Hyperextension
+description: |-
+  A prone posterior-chain machine exercise stabilizing the torso over a pad while driving both legs backward and up against a weighted pendulum arm.
+instructions:
+  - |-
+    Load the pendulum arm conservatively, secure your ankles in the foot strap or behind the roller pad, and lie face-down with your hip crease resting right at the edge of the torso pad.
+  - |-
+    Grip the front handles firmly to anchor your upper body and keep your spine neutral with eyes angled down.
+  - |-
+    Start with the weighted pendulum hanging vertically beneath your hips and take a firm bracing breath.
+  - |-
+    Contract your glutes and hamstrings to drive both legs backward and upward until they align parallel to your torso.
+  - |-
+    Pause briefly at peak hip extension without hyperextending your lower back, then resist the pendulum smoothly back down to the start.
+cues:
+  - Control the bottom swing rather than letting momentum heave the weight back up.
+  - Keep the torso completely anchored against the pad with hands gripping steadily.
+  - Stop the lift once your legs line up straight with your hips and shoulders.
+  - Maintain a slight knee bend if needed to avoid pulling tension off the glutes.
+common_mistakes:
+  - |-
+    Swinging the legs far forward under the pad to build uncontrolled pendulum momentum.
+  - Over-arching the lumbar spine aggressively above horizontal at the top.
+  - Resting the hips too far onto the pad, blocking clean hip flexion and extension.
+  - Slamming out fast reps instead of holding active eccentric control.
+search_terms:
+  - reverse hyper
+  - reverse hyperextension
+  - machine reverse hyper
+  - pendulum reverse hyper
+  - prone hip extension machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

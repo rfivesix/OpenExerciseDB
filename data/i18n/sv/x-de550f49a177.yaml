@@ -1,0 +1,63 @@
+exercise_id: x-de550f49a177
+language: sv
+status: ai_authored
+translated_from: en
+name: Liggande nackextension
+description: |-
+  En magliggande isolationsövning med kroppsvikt som stärker de bakre nackmusklerna mot gravitationen. Den är en lättillgänglig startpunkt för att bygga uthållighet, hållningsstöd och motståndskraft i nacken.
+instructions:
+  - |-
+    Lägg dig på mage på en plan bänk med bröstet bekvämt mot dynan och huvud och nacke utanför kanten.
+  - |-
+    Låt händerna vila på bänkens sidor eller lätt bakom ryggen och sänk axlarna avslappnat.
+  - |-
+    Sänk hakan mjukt mot bröstet tills du känner en lätt stretch längs baksidan av nacken.
+  - |-
+    Lyft huvudet mjukt uppåt mot gravitationen tills strax förbi neutralt läge och spänn de bakre nackmusklerna kort.
+  - Sänk långsamt tillbaka ner med full kontroll och upprepa utan fart.
+cues:
+  - Håll bröst och axlar helt stilla mot bänken.
+  - Använd ett mjukt, kontrollerat tempo – svinga aldrig huvudet.
+  - Håll dig inom ett smärtfritt rörelseomfång.
+  - Håll käken avslappnad och andas jämnt.
+common_mistakes:
+  - Att kasta huvudet skarpt bakåt in i obekväm översträckning.
+  - Att dra upp axlarna mot öronen under lyftet.
+  - Att svanka i övre ryggen och lyfta bröstet från dynan.
+  - |-
+    Att skynda igenom repetitionerna i stället för att känna baksidan av nacken arbeta.
+search_terms:
+  - liggande nackextension
+  - nackextension kroppsvikt
+  - nacklyft magliggande
+  - bakre nackövning
+  - nacksträckning liggande
+  - nackträning mage
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

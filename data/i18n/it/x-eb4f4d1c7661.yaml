@@ -1,0 +1,63 @@
+exercise_id: x-eb4f4d1c7661
+language: it
+status: ai_authored
+translated_from: en
+name: Clean pull con bilanciere (tirata di slancio)
+description: |-
+  Esercizio complementare del sollevamento pesi olimpico che riproduce la prima e la seconda tirata del clean da terra senza ricevere il bilanciere. Permette carichi superiori allo slancio completo per sovraccaricare tripla estensione esplosiva, forza della schiena e scrollata verticale del trapezio.
+instructions:
+  - |-
+    Posizionati sopra il bilanciere con piedi alla larghezza delle anche, punte leggermente aperte e presa da clean alla larghezza delle spalle (hook grip o fascette per le serie più pesanti).
+  - |-
+    Imposta una schiena piatta e rigida, petto alto, spalle leggermente avanti rispetto alla barra e dorsali attivi per togliere il gioco al bilanciere.
+  - |-
+    Spingi fluidamente con le gambe da terra mantenendo invariato l'angolo della schiena finché la barra supera le ginocchia.
+  - |-
+    Accompagna l'asta rasente alle cosce superiori ed esplodi verticalmente attraverso caviglie, ginocchia e anche in una tripla estensione verticale completa.
+  - |-
+    Concludi con una decisa scrollata a braccia tese dritta verso le orecchie senza tirare piegando i gomiti, poi riporta con controllo il bilanciere a terra.
+cues:
+  - |-
+    Spingi con pazienza con le gambe da terra: conserva la massima velocità per quando la barra raggiunge le cosce alte.
+  - |-
+    Spingi verticalmente verso l'alto evitando di buttarti aggressivamente indietro sui talloni.
+  - Tieni braccia lunghe e tese fino al culmine della scrollata.
+common_mistakes:
+  - |-
+    Piegare presto i gomiti trasformando la tirata in una tirata al mento disordinata.
+  - Alzare subito i fianchi in partenza lasciando il petto basso.
+  - |-
+    Colpire la barra mandandola orizzontalmente avanti dalle cosce invece di spingere dritto verso l'alto.
+search_terms:
+  - clean pull
+  - tirata di girata
+  - tirata di slancio bilanciere
+  - olympic clean pull
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

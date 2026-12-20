@@ -1,0 +1,65 @@
+exercise_id: x-47b51d31c740
+language: it
+status: ai_authored
+translated_from: en
+name: Salti a Rana
+description: |-
+  Un esercizio pliometrico esplosivo a corpo libero eseguito da uno squat largo e profondo con balzi in avanti e verso l'alto. Sviluppa potenza degli arti inferiori, controllo nell'atterraggio e condizionamento cardiovascolare.
+instructions:
+  - |-
+    Sistema i piedi leggermente più larghi delle spalle con le punte appena ruotate fuori e scendi in squat finché la punta delle dita sfiora leggermente terra tra i piedi.
+  - |-
+    Mantieni il petto alto e la colonna neutra caricando anche, quadricipiti e polpacci.
+  - |-
+    Spingi con esplosività attraverso i piedi e slancia le braccia avanti e in alto per saltare diagonalmente in avanti e verso l'alto.
+  - |-
+    Atterra dolcemente sull'avampiede scaricando subito sui talloni e assorbendo fluidamente l'impatto dentro uno squat profondo.
+  - |-
+    Sfiora brevemente terra, ritrova l'equilibrio e riparti pulito nel salto successivo.
+cues:
+  - Atterra silenziosamente come una molla piegando insieme anche e ginocchia.
+  - Tieni il petto rivolto avanti anziché chinarti verso il pavimento.
+  - Spingi le ginocchia verso l'esterno sia nello stacco sia nell'atterraggio.
+  - |-
+    Dai priorità alla qualità dell'atterraggio rispetto alla distanza massima del salto.
+common_mistakes:
+  - Atterrare a gambe rigide battendo rumorosamente i talloni a terra.
+  - |-
+    Arrotondare la schiena per toccare terra con le dita anziché abbassare il bacino.
+  - Lasciare collassare le ginocchia verso l'interno nell'atterraggio.
+  - Affrettare le ripetizioni con la stanchezza perdendo assetto in atterraggio.
+search_terms:
+  - salti a rana
+  - frog jump
+  - frog jumps
+  - salto della rana
+  - squat jump pliometrico
+  - balzi a rana corpo libero
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

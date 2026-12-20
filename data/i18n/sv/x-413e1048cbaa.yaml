@@ -1,0 +1,63 @@
+exercise_id: x-413e1048cbaa
+language: sv
+status: ai_authored
+translated_from: en
+name: Inomhuscykling (spinning)
+description: |-
+  Tidsbaserad konditionsträning på en spinningcykel med tungt svänghjul som kombinerar varierande motstånd, sittande kadens, intervaller och stående klättringar.
+instructions:
+  - |-
+    Ställ in sadelhöjden nära höftbenskammen så att knäet behåller en lätt böjning längst ned i tramptaget och justera styrets höjd och avstånd bekvämt.
+  - |-
+    Klicka i eller spänn fast fötterna i pedalremmarna, lägg på lite lätt motstånd för säkerhet och börja med 5 minuters lugn uppvärmning.
+  - |-
+    Följ ditt planerade pass med jämnt tempo, sittande fartökningar eller stående klättringar med högre motstånd.
+  - |-
+    När du reser dig för att klättra behåller du tillräckligt motstånd på svänghjulet, lutar dig lätt över pedalerna och håller avslappnade händer på styret.
+  - |-
+    Minska motståndet gradvis och trampa lugnt några minuter för att sänka pulsen innan du stoppar svänghjulet.
+cues:
+  - |-
+    Håll axlarna avslappnade och armbågarna lätt böjda i stället för att låsa fast dem på styret.
+  - Trampa jämnt genom både nedtrycket och tillbakadraget.
+  - Lägg alltid på tillräckligt motstånd innan du reser dig ur sadeln.
+common_mistakes:
+  - |-
+    Att cykla med för lite motstånd i okontrollerat hög kadens så att du studsar i sadeln.
+  - Att lägga för mycket kroppsvikt på handlederna och sjunka ihop i axlarna.
+  - Att ha sadeln för högt eller för lågt, vilket ger obehag i knän eller höfter.
+search_terms:
+  - spinning
+  - spinningpass
+  - inomhuscykel
+  - motionscykel
+  - spin bike
+  - cykelpass
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

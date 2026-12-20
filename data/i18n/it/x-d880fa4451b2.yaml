@@ -1,0 +1,57 @@
+exercise_id: x-d880fa4451b2
+language: it
+status: ai_authored
+translated_from: en
+name: Crunch obliqui sdraiato su un fianco
+description: |-
+  Un semplice crunch unilaterale eseguito sdraiati su un fianco per isolare gli obliqui tramite una flessione laterale controllata del tronco.
+instructions:
+  - |-
+    Sdraiati su un fianco su un tappetino con le ginocchia piegate e sovrapposte comodamente, appoggiando il braccio inferiore teso a terra per equilibrio.
+  - |-
+    Appoggia leggermente la mano superiore dietro la testa con il gomito rivolto verso il soffitto.
+  - |-
+    Contrai l'obliquo superiore per sollevare lateralmente il busto, avvicinando la gabbia toracica all'anca.
+  - |-
+    Torna giù in modo fluido e controllato; completa tutte le ripetizioni previste su un lato prima di girarti dall'altro.
+cues:
+  - |-
+    Riduci la distanza tra l'ultima costola e la cresta iliaca superiore invece di spingerti con la mano a terra.
+  - |-
+    Mantieni le anche sovrapposte e rivolte esattamente in avanti per tutta la serie.
+common_mistakes:
+  - Tirare lateralmente la testa con la mano superiore.
+  - Ruotare sulla schiena o sulla pancia per rendere il movimento più facile.
+search_terms:
+  - crunch laterale a terra
+  - crunch obliquo sul fianco
+  - flessione laterale su fianco
+  - addominali obliqui sul fianco
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

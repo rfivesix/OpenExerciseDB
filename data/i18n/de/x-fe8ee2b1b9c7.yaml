@@ -1,0 +1,65 @@
+exercise_id: x-fe8ee2b1b9c7
+language: de
+status: ai_authored
+translated_from: en
+name: Reverse Hyperextension an der Maschine
+description: |-
+  Eine geführte Maschine für die hintere Kette, bei der der Oberkörper in Bauchlage fixiert bleibt und beide Beine gegen einen gewichteten Pendelarm nach hinten oben geführt werden.
+instructions:
+  - |-
+    Belade den Pendelarm moderat, fixiere die Fußgelenke in der Schlaufe oder hinter dem Polster und lege dich so auf den Bauch, dass die Hüftbeuge direkt an der Polsterkante abschließt.
+  - |-
+    Halte die vorderen Griffe fest, stabilisiere deinen Oberkörper und halte Kopf und Wirbelsäule neutral.
+  - |-
+    Starte mit senkrecht unter der Hüfte hängendem Pendel und baue ruhige Rumpfspannung auf.
+  - |-
+    Führe beide Beine durch aktive Anspannung von Gesäß und Beinbeuger nach hinten oben, bis sie etwa eine Linie mit dem Oberkörper bilden.
+  - |-
+    Halte die gestreckte Position kurz ohne starkes Hohlkreuz und bremse das Pendel kontrolliert zurück nach unten.
+cues:
+  - |-
+    Kontrolliere das Zurückschwingen unten, statt das Gewicht mit reinem Schwung hochzuwerfen.
+  - Verankere den Oberkörper fest auf dem Polster mit stabilem Griff.
+  - |-
+    Stoppe die Aufwärtsbewegung, sobald Beine und Oberkörper eine gerade Linie bilden.
+  - Halte die Knie bei Bedarf ganz leicht gebeugt, um das Gesäß optimal zu treffen.
+common_mistakes:
+  - Zu weites Vorschwingen unter das Polster mit unkontrolliertem Pendelschwung.
+  - Starkes Überstrecken der Lendenwirbelsäule deutlich über die Waagerechte hinaus.
+  - |-
+    Zu weit auf dem Polster aufliegende Hüfte, wodurch der Bewegungsumfang blockiert wird.
+  - Hektisches Durchfedern ohne bewusste Bremsarbeit beim Absenken.
+search_terms:
+  - Reverse Hyper
+  - Reverse Hyperextension Maschine
+  - Hüftstrecker Bauchlage Maschine
+  - Pendel Reverse Hyper
+  - Hintere Kette Maschine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,60 @@
+exercise_id: x-3b17294b391e
+language: en
+status: ai_authored
+name: Wide-Grip Barbell Bench Press
+description: |-
+  A flat barbell bench press performed with a noticeably wider-than-standard hand spacing. Widening the grip shortens the pressing stroke and lowers triceps contribution, placing greater horizontal-adduction demand and stretch directly on the pectorals.
+instructions:
+  - |-
+    Lie on a flat bench with eyes beneath the barbell, feet planted solidly on the floor, and a firm upper-back arch with shoulder blades pinched back and down.
+  - |-
+    Take a wide overhand grip—typically placing middle or index fingers near the outer power-lifting rings—ensuring both hands are symmetrical and wrists stay straight.
+  - |-
+    Unrack the bar straight over your shoulder joints, take a bracing breath, and stabilize before descending.
+  - |-
+    Lower the barbell under control toward the lower-to-mid sternum while keeping forearms vertical under the bar at the bottom.
+  - |-
+    Touch your chest lightly without bouncing, then drive the bar smoothly back up and slightly toward your shoulders to lockout.
+cues:
+  - |-
+    Keep your shoulder blades pinned tightly into the bench throughout the entire set.
+  - Stack your forearms straight underneath the wrists at the chest touch.
+  - |-
+    Stay tight at the bottom—use a touch-and-go control rather than bouncing off the ribs.
+common_mistakes:
+  - Gripping excessively wide to the point of pinching the anterior shoulders.
+  - Bouncing the bar heavily off the sternum to overcome the bottom stretch.
+  - Allowing the wrists to bend sharply backward under the heavier outer load.
+search_terms:
+  - Wide Bench Press
+  - Wide-Grip Bench
+  - Max-Width Barbell Bench Press
+  - Wide Barbell Chest Press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

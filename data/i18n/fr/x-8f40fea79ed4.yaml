@@ -1,0 +1,64 @@
+exercise_id: x-8f40fea79ed4
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat sumo au kettlebell
+description: |-
+  Un squat à écartement large exécuté avec un kettlebell tenu entre les jambes ou contre la poitrine. L'ouverture des pieds sollicite davantage l'intérieur des cuisses et les fessiers tout en conservant un buste redressé.
+instructions:
+  - |-
+    Adoptez une posture large, pieds bien au-delà des épaules et orteils ouverts d'environ 35 à 45 degrés.
+  - |-
+    Saisissez la poignée du kettlebell des deux mains pour qu'il pende droit entre les jambes bras tendus (ou tenez-le serré contre la poitrine).
+  - |-
+    Gainez la sangle abdominale, gardez les épaules basses et tirées en arrière, puis descendez en fléchissant hanches et genoux ensemble.
+  - |-
+    Descendez jusqu'à atteindre la parallèle ou légèrement en dessous en gardant les genoux alignés au-dessus des orteils.
+  - |-
+    Poussez fermement dans les deux pieds pour remonter et terminez par une contraction solide des fessiers.
+cues:
+  - Laissez le kettlebell descendre bien verticalement entre vos talons.
+  - |-
+    Poussez les genoux vers l'extérieur dans l'axe des pieds à la descente comme à la montée.
+  - Gardez la poitrine haute au lieu de basculer vers l'avant pour toucher le sol.
+  - Restez bien ancré sur le talon, le gros orteil et le petit orteil.
+common_mistakes:
+  - Laisser les genoux rentrer vers l'intérieur sous la charge.
+  - Casser la taille et arrondir le dos pour aller toucher le sol.
+  - Plier les bras et hausser les épaules pour soulever le kettlebell en haut.
+  - Choisir un écartement instable qui force les talons à décoller.
+search_terms:
+  - squat sumo kettlebell
+  - squat large kettlebell
+  - kb sumo squat
+  - squat plié kettlebell
+  - squat adducteurs kettlebell
+  - kettlebell sumo squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

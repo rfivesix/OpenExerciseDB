@@ -1,0 +1,53 @@
+exercise_id: x-ac4ced91614c
+language: ja
+status: ai_authored
+translated_from: en
+name: スタンディング・ダンベル・オーバーヘッドプレス
+description: 立位で両手のダンベルを頭上へ押し上げる基本的なショルダープレスで、頭上プレス筋力・肩甲骨コントロール・全身のブレーシング安定性を築きます。
+instructions:
+  - 腰幅〜肩幅で直立し、手のひらを前（または肩甲骨面に合わせてやや内側）に向け、肩の高さで両手のダンベルを構えます。
+  - 肘を体幹よりわずかに前へ出し、前腕がダンベルの真下で垂直になるようセットします。
+  - 腰がニュートラルに保たれるよう、大腿四頭筋・大臀筋・腹筋を強く締めます。
+  - 肩と足裏中央の真上で腕が完全に伸びきるまで、両ダンベルを滑らかに頭上へプレスします。
+  - バウンドや膝の沈み込みを使わず、コントロールしながら肩の高さまで下ろします。
+cues:
+  - 胸を上へ開きすぎず、肋骨を骨盤の真上に引き込んで保ちます。
+  - 真横に張り出さず、肘を約30度ほどわずかに前へ向けます。
+  - 上腕二頭筋が耳の横に並ぶ位置でプレスをフィニッシュします。
+common_mistakes:
+  - 腰を過剰に反らせてしまい、立位インクラインプレスのようになること。
+  - 重いダンベルの下で手首が後ろへ折れてしまうこと。
+  - 純粋な肩の筋力ではなく、膝の反動を使って押し上げてしまうこと。
+search_terms:
+  - スタンディングダンベルプレス
+  - 立位ダンベルショルダープレス
+  - ダンベルミリタリープレス
+  - オーバーヘッドプレスダンベル
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

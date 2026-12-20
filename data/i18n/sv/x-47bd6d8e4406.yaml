@@ -1,0 +1,60 @@
+exercise_id: x-47bd6d8e4406
+language: sv
+status: ai_authored
+translated_from: en
+name: Bicepscurl med viktskiva
+description: |-
+  Stående bicepscurl där du greppar en viktskiva i ytterkanterna (eller håller en skiva i varje hand), vilket kombinerar armbågsböjning med extra krav på underarms- och nypstyrka.
+instructions:
+  - |-
+    Stå rakt med höftbrett mellan fötterna, spänd bål och greppa en viktskiva stadigt vid klockan 3 och 9 (eller håll en skiva i varje hand).
+  - Starta med raka armar framför låren och armbågarna nära revbenen.
+  - |-
+    Curla skivan uppåt i en mjuk båge genom att enbart böja i armbågarna tills den närmar sig brösthöjd.
+  - |-
+    Pausa kort i toppläget medan du spänner biceps och håller ett stadigt grepp om skivan.
+  - |-
+    Sänk skivan långsamt tillbaka till startpositionen utan att låta armbågarna glida bakåt eller axlarna falla framåt.
+cues:
+  - Håll överarmarna pressade längs sidorna i varje repetition.
+  - |-
+    Krama skivans kanter aktivt så att handlederna förblir neutrala och underarmarna aktiverade.
+  - Bromsa nedgångsfasen under två till tre sekunder.
+common_mistakes:
+  - Att svinga överkroppen eller ta hjälp av höften för att lyfta skivan.
+  - Att låta armbågarna åka långt framåt för att låna kraft från främre axlarna.
+  - Att släppa ned skivan snabbt i den excentriska fasen.
+search_terms:
+  - plate curl
+  - viktskivecurl
+  - bumperplate curl
+  - bicepscurl skiva
+  - greppträning bicepscurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

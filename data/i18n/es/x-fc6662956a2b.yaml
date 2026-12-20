@@ -1,0 +1,62 @@
+exercise_id: x-fc6662956a2b
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación de gemelos de pie en máquina Smith
+description: |-
+  Elevación bilateral de gemelos de pie realizada en la barra guiada de una máquina Smith apoyada sobre el trapecio superior, permitiendo cargar peso estable sin limitaciones de equilibrio.
+instructions:
+  - |-
+    Coloca un bloque firme para gemelos o discos planos bajo la barra de la máquina Smith si buscas más recorrido de estiramiento, asegurándote de que no se vuelquen.
+  - |-
+    Sitúa la barra justo por debajo de los hombros, colócate debajo para apoyarla en el trapecio superior, desengancha los seguros y alinea los metatarsos firmemente sobre el bloque o el suelo.
+  - |-
+    Mantente erguido con las rodillas suavemente extendidas, los pies al ancho de las caderas y el core firme.
+  - |-
+    Baja los talones de forma controlada hasta sentir un estiramiento completo en los gemelos, pausa brevemente y empuja en vertical con los metatarsos tan alto como puedas.
+  - |-
+    Aprieta con fuerza en el punto más alto, baja despacio y gira la barra de forma segura sobre los ganchos al terminar la serie.
+cues:
+  - |-
+    Mantén el torso vertical siguiendo el raíl guiado; no te inclines adelante ni atrás.
+  - Usa una breve pausa en el fondo para evitar el rebote.
+  - Empuja por igual sobre el metatarso dando prioridad a la línea del dedo gordo.
+common_mistakes:
+  - |-
+    Poner el borde de un disco fino demasiado descentrado de modo que se incline bajo el peso.
+  - |-
+    Flexionar las rodillas para rebotar la barra hacia arriba en vez de aislar la flexión plantar.
+  - Quedarse muy corto tanto arriba en la elevación como abajo en el estiramiento.
+search_terms:
+  - gemelos en multipower
+  - elevación de gemelos en máquina Smith
+  - pantorrillas en Smith
+  - gemelos de pie guiados
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

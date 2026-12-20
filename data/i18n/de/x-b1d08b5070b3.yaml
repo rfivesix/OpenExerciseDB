@@ -1,0 +1,65 @@
+exercise_id: x-b1d08b5070b3
+language: de
+status: ai_authored
+translated_from: en
+name: Gironda-Brustbein-Klimmzug
+description: |-
+  Eine anspruchsvolle, strikte Klimmzug-Variante mit zurückgelehntem Oberkörper und aufgerichtetem oberen Rücken, bis das untere Brustbein die Stange berührt.
+instructions:
+  - |-
+    Hänge dich im sicheren Ober- oder mittelweiten Untergriff an eine Klimmzugstange, je nach Schulterkomfort.
+  - |-
+    Führe die Beine leicht nach vorn, neige den Kopf sanft in den Nacken mit Blick zur Decke und leite den Zug durch tiefes Herunterziehen der Schulterblätter ein.
+  - |-
+    Lehne den Oberkörper beim Hochziehen zunehmend nach hinten und strecke die Brustwirbelsäule, bis du etwa einen 45-Grad-Winkel erreichst.
+  - |-
+    Ziehe die Ellbogen kraftvoll nach unten und hinten, bis das untere Brustbein die Stange leicht berührt, und spanne Latissimus sowie oberen Rücken fest an.
+  - |-
+    Senke dich auf demselben kontrollierten Bogen wieder vollständig in den gestreckten Hang ab.
+cues:
+  - |-
+    Ziehe gedanklich das untere Brustbein zur Stange statt nur das Kinn darüber zu schieben.
+  - Führe die Schulterblätter auf dem letzten Wegstück aktiv zusammen.
+  - Halte die gesamte Bewegung strikt ohne Hüftschwung oder Beinschlag.
+  - |-
+    Steigere die Höhe Schritt für Schritt – zunächst bis zur oberen Brust zu ziehen, ist völlig normal.
+common_mistakes:
+  - |-
+    Einrunden der oberen Wirbelsäule wie bei einem normalen Kinn-über-Stange-Klimmzug.
+  - Hochwerfen der Beine, um Schwung zur Stange zu erzeugen.
+  - Zu weiter Griff, der das Zusammenziehen der Schulterblätter einschränkt.
+  - Schnelles Herausfallen aus der oberen Bogenposition.
+search_terms:
+  - Gironda Sternum Pull-up
+  - Sternum Pull-up
+  - Brustbein Klimmzug
+  - Sternum Chin-up
+  - Chest to Bar Klimmzug
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

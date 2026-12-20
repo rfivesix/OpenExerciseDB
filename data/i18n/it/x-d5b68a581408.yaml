@@ -1,0 +1,63 @@
+exercise_id: x-d5b68a581408
+language: it
+status: ai_authored
+translated_from: en
+name: Around the world con manubri
+description: |-
+  Esercizio di isolamento supino su panca piana con manubri leggeri in cui si descrive un ampio semicerchio dai fianchi fino a sopra la testa, stimolando mobilità della spalla, pettorali e deltoidi anteriori.
+instructions:
+  - |-
+    Sdraiati supino su una panca piana impugnando una coppia di manubri leggeri con palmi rivolti verso l'alto lungo i fianchi e piedi saldamente a terra.
+  - |-
+    Mantieni una leggera e fissa flessione dei gomiti, retrai leggermente le spalle e contrai il core per proteggere la zona lombare.
+  - |-
+    Apri entrambe le braccia ampiamente e parallele a terra descrivendo un semicerchio fluido oltre le spalle finché i manubri si sfiorano dietro la testa.
+  - |-
+    Fai una breve pausa nell'allungamento sopra la testa senza spingere in alto le costole.
+  - |-
+    Ripercorri lo stesso ampio arco all'inverso tornando dolcemente oltre le spalle fino a riportare i manubri accanto ai fianchi.
+cues:
+  - |-
+    Usa pesi leggeri: la leva lunga esercita una forte tensione sulle articolazioni delle spalle.
+  - |-
+    Tieni le mani appena sopra l'altezza della panca disegnando un cerchio fluido e controllato.
+  - Mantieni le costole basse mentre le braccia viaggiano oltre la testa.
+common_mistakes:
+  - Scegliere manubri troppo pesanti sollecitando eccessivamente le spalle.
+  - |-
+    Inarcare troppo la zona lombare staccandola dalla panca quando si arriva dietro la testa.
+  - Affrettare il semicerchio oppure piegare ed estendere troppo i gomiti.
+search_terms:
+  - around the world manubri
+  - giro del mondo manubri
+  - croci circolari panca piana
+  - apertura circolare petto manubri
+  - supine around the world
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

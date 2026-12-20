@@ -1,0 +1,63 @@
+exercise_id: x-186682c0271b
+language: it
+status: ai_authored
+translated_from: en
+name: Sissy Squat con Sovraccarico
+description: |-
+  Un impegnativo esercizio di estensione del ginocchio in piedi che porta i quadricipiti sotto un intenso allungamento con carico, tenendo un disco o un manubrio sul petto.
+instructions:
+  - |-
+    Stai eretto con piedi circa alla larghezza delle anche impugnando un disco o un manubrio aderente al petto (oppure tienilo con un braccio usando un montante stabile per l'equilibrio con l'altro).
+  - |-
+    Contrai glutei e addome mantenendo il corpo in un'unica linea retta dalle spalle alle ginocchia.
+  - |-
+    Sollevati sugli avampiedi mentre spingi intenzionalmente le ginocchia molto avanti e ti inclini indietro dalle caviglie, abbassando il busto dritto verso il pavimento.
+  - |-
+    Scendi solo finché riesci a mantenere la linea dell'anca dritta e un controllo senza dolore alle ginocchia, sentendo un profondo allungamento sui quadricipiti.
+  - |-
+    Spingi con forza attraverso gli avampiedi ed estendi le ginocchia per riportarti nella posizione eretta di partenza.
+cues:
+  - |-
+    Mantieni le anche bloccate e distese: non sederti indietro come in uno squat convenzionale.
+  - |-
+    Scendi lentamente nell'allungamento e amplia l'escursione gradualmente nel corso delle settimane.
+  - |-
+    Inizia con un disco leggero: anche un piccolo carico risulta intenso in massimo allungamento.
+common_mistakes:
+  - Flettere le anche trasformando il movimento in un mezzo squat.
+  - Cadere velocemente verso il basso anziché controllare la fase eccentrica.
+  - |-
+    Aggiungere carico prima di padroneggiare il sissy squat completo e indolore a corpo libero.
+search_terms:
+  - sissy squat con peso
+  - sissy squat con disco
+  - weighted sissy squat
+  - sissy squat sovraccarico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

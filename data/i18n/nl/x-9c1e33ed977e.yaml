@@ -1,0 +1,56 @@
+exercise_id: x-9c1e33ed977e
+language: nl
+status: ai_authored
+translated_from: en
+name: Resistance Band Hammer Curl
+description: |-
+  Een gewrichtsvriendelijke curl met neutrale greep tegen toenemende elastische bandweerstand om de brachialis, brachioradialis en biceps te trainen.
+instructions:
+  - |-
+    Ga rechtop staan met beide voeten stevig op het midden van een weerstandsband en pak de uiteinden met een neutrale greep (handpalmen naar elkaar toe).
+  - |-
+    Zet je ellebogen vast tegen je zij en haal voor de start alle speling uit de band.
+  - |-
+    Curl je handen omhoog richting je schouders terwijl je duimen de hele beweging omhoog blijven wijzen.
+  - |-
+    Laat je handen soepel terugzakken tegen de trekkracht van de band in tot je armen gestrekt zijn, zonder alle spanning te verliezen.
+cues:
+  - |-
+    Houd je bovenarmen stevig tegen je ribben zodat de spanning op je ellebogen blijft.
+  - Pauzeer kort bovenin waar de elastische weerstand het hoogst is.
+common_mistakes:
+  - Te snel terug laten schieten zodra de band weer samentrekt.
+  - Met speling in de band staan waardoor het onderste deel geen spanning heeft.
+search_terms:
+  - weerstandsband hammer curl
+  - band hammer curl
+  - elastiek hammer curl
+  - neutrale greep band curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

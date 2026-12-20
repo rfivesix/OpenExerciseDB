@@ -1,0 +1,56 @@
+exercise_id: x-8c9ed364e333
+language: sv
+status: ai_authored
+translated_from: en
+name: Kabelrotation uppifrån och ned
+description: |-
+  En diagonal, nedåtgående rotationsövning i kabelmaskin som tränar de sneda bukmusklerna och den djupa bålstabiliteten genom kontrollerad rotation i bröstrygg och höft.
+instructions:
+  - |-
+    Ställ in en kabeltrissa över huvudhöjd med ett enhandshandtag och ställ dig med sidan mot viktmagasinet, med fötterna något bredare än höftbrett.
+  - |-
+    Håll handtaget med båda händerna ovanför den axel som är närmast maskinen, med nästan raka armar och spänd bål.
+  - |-
+    Rotera bröstkorgen och höfterna diagonalt nedåt och dra handtaget snett över kroppen förbi motsatt höft.
+  - |-
+    Bromsa rörelsen tillbaka upp till startpositionen utan att låta vikten dra överkroppen ur balans; gör klart alla repetitioner innan du byter sida.
+cues:
+  - Flytta handtaget genom bålrotation medan armarna hålls raka framför bröstet.
+  - |-
+    Vrid lätt på den bakre foten så att rotationen även flyter smidigt genom höfterna.
+common_mistakes:
+  - Att rycka handtaget rakt ned med armar och lats i stället för att rotera bålen.
+  - Att svanka för mycket i ländryggen i den övre startpositionen.
+search_terms:
+  - woodchopper uppifrån och ned
+  - kabel woodchopper nedåt
+  - sneda magmuskler kabel
+  - diagonal kabelrotation
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

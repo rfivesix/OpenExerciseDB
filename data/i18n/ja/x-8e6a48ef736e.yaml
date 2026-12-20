@@ -1,0 +1,54 @@
+exercise_id: x-8e6a48ef736e
+language: ja
+status: ai_authored
+translated_from: en
+name: ダウンドッグ（下向きの犬のポーズ）
+description: |-
+  手のひらと足裏を床に固定し、お尻を高く後ろへ押し上げる逆V字の基本的なヨガポーズ。ハムストリング、ふくらはぎ、肩、脊柱を積極的に伸ばしつつ、穏やかな頭上の肩支持力と落ち着いた呼吸を促す。
+instructions:
+  - マットの上で手首を肩の下に置いて指を広く開き、膝を腰の下、つま先を立てた四つん這いから始める。
+  - 手のひらと人差し指の付け根で床を強く押し、膝を床から浮かせてお尻を高く後ろへ押し、逆V字の形を作る。
+  - まず背骨を長く伸ばす（ハムストリングや腰が硬い場合は膝を軽く曲げておく）。頭は両上腕の間で自然にリラックスさせる。
+  - 腰を丸めないよう注意しながら、かかとをマットの方へ優しく近づけ、ふくらはぎとハムストリングのストレッチを深める。
+  - 肩を広く保って耳からわずかに離すように回旋させながら、深く一定した呼吸でポーズを維持する。
+cues:
+  - かかとを床へ無理につけることより、長くフラットな背骨を最優先する。
+  - 体重が脚の方へしっかり移るように、両手で床を遠くへ押す。
+  - 首の力を抜き、視線は太ももやすねの方へ柔らかく向ける。
+common_mistakes:
+  - 脚を伸ばしてかかとを床につけるためだけに腰を丸めてしまう。
+  - 肩甲骨が下に落ちたり、手首の上へ体重が前倒しになったりする。
+  - 息を止めたり、正面を見ようとして首に力を入れてしまう。
+search_terms:
+  - ダウンドッグ
+  - アド・ムカ・シュヴァーナーサナ
+  - 下向きの犬のポーズ
+  - ヨガ ダウンドッグ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

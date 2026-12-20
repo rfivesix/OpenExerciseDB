@@ -1,0 +1,53 @@
+exercise_id: x-d3d03228f467
+language: ja
+status: ai_authored
+translated_from: en
+name: レジスタンスバンド・フロントレイズ
+description: ゴムバンドの上に立って行う関節に優しいフロントレイズで、肩の高さに向けて徐々に張力が高まる負荷を三角筋前部へ与えます。
+instructions:
+  - 腰幅でバンドの中央を踏み、手のひらを下向きにして太ももの前で両端またはハンドルを握ります。
+  - 軽い初期張力を作り、体幹と大臀筋を締めて肘をわずかに柔らかく曲げます。
+  - 肩の高さに届くまで、両腕を体の前方・上方へ滑らかに持ち上げます。
+  - 肩を耳から離してリラックスさせたまま、最大張力で一瞬止めます。
+  - バンドに腕を下へ弾き返されないよう、開始位置までゆっくり下ろします。
+cues:
+  - 軽くしたい場合は片足で踏み、強くしたい場合は両足を広く開いて踏みます。
+  - トップで後ろへ反らないよう、体幹を真っ直ぐ積み上げて保ちます。
+  - 上げるときと同じくらい丁寧に下ろす局面をコントロールします。
+common_mistakes:
+  - ゴムの張力が強くなるトップ付近で後ろへ倒れて腰を反らせてしまうこと。
+  - 肩を耳の方へすくみ上げてしまうこと。
+  - バンドに抵抗せず腕を素早く落としてしまうこと。
+search_terms:
+  - レジスタンスバンドフロントレイズ
+  - バンドフロントレイズ
+  - チューブフロントレイズ
+  - バンド肩前トレーニング
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

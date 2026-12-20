@@ -1,0 +1,62 @@
+exercise_id: x-9832bb40a764
+language: de
+status: ai_authored
+translated_from: en
+name: Unterstützte Brust-Dips (Maschine)
+description: |-
+  Gegengewichtsunterstützte Dips mit nach vorne geneigtem Oberkörper und etwas breiterem Griff zur gezielten Betonung der unteren Brustmuskulatur. Ein höheres eingestelltes Gewicht bedeutet mehr Unterstützung und macht die Übung leichter.
+instructions:
+  - |-
+    Wähle das gewünschte Gegengewicht am Steckgewichtsturm – ein höherer Wert entlastet stärker und verringert den Widerstand.
+  - |-
+    Stelle die Griffholme bei Bedarf etwas breiter ein, umgreife sie fest und platziere Knie oder Füße sicher auf dem Unterstützungspolster.
+  - |-
+    Neige den Oberkörper etwa 20 bis 30 Grad nach vorne, ziehe die Schultern aktiv tief weg von den Ohren und spanne den Rumpf an.
+  - |-
+    Senke den Körper kontrolliert ab, während die Ellbogen leicht nach außen wandern, bis eine angenehme Dehnung in der Brust spürbar ist (Oberarme etwa waagerecht).
+  - |-
+    Drücke dich kraftvoll über die Handflächen wieder nach oben, halte dabei die leichte Vorlage bei und vermeide ein ruckartiges Durchdrücken der Ellbogen.
+cues:
+  - |-
+    Halte die leichte Oberkörpervorlage konstant, um die Spannung in der Brust zu bewahren.
+  - Ziehe die Schulterblätter nach unten und hinten, damit der Nacken lang bleibt.
+  - |-
+    Miss deinen Fortschritt darüber, das Unterstützungsgewicht schrittweise zu reduzieren.
+common_mistakes:
+  - Zu aufrecht zu arbeiten, wodurch der Trizeps statt der Brust dominiert.
+  - In der unteren Position die Schultern zu den Ohren hochzuziehen.
+  - Unkontrolliert zu tief abzusinken und die vordere Schulterkapsel zu überlasten.
+search_terms:
+  - Brust Dips Maschine
+  - Assisted Chest Dip
+  - Dips mit Gegengewicht
+  - unterstützte Dips
+  - Gravitron Brust Dips
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

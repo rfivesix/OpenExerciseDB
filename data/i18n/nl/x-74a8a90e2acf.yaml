@@ -1,0 +1,57 @@
+exercise_id: x-74a8a90e2acf
+language: nl
+status: ai_authored
+translated_from: en
+name: Double Kettlebell Biceps Curl
+description: |-
+  Een staande tweearmige biceps curl met twee kettlebells, die naast de biceps ook de gripstabiliteit van je onderarmen en polscontrole uitdaagt.
+instructions:
+  - |-
+    Ga rechtop staan met je voeten op heupbreedte en houd in elke hand een kettlebell langs je zij met de handpalmen naar voren en gestrekte armen.
+  - |-
+    Trek je schouders licht naar achteren en omlaag en houd je ellebogen rustig tegen je ribbenkast.
+  - |-
+    Curl beide kettlebells vloeiend omhoog tot je onderarmen voorbij horizontaal komen en je polsen iets hoger zitten dan je ellebogen.
+  - |-
+    Laat de kettlebells langzaam zakken naar gestrekte armen zonder dat de handvatten klappen of je romp gaat wiebelen.
+cues:
+  - |-
+    Knijp stevig in de handvatten en houd je polsen neutraal tegen het excentrische gewicht van de kettlebells in.
+  - Blijf rechtop staan door je billen aan te spannen en je buik vast te zetten.
+common_mistakes:
+  - Je onderrug hol trekken om de kettlebells voorbij het zware punt te zwaaien.
+  - |-
+    Je polsen naar achteren laten knikken wanneer de bol van de kettlebell omlaag trekt.
+search_terms:
+  - dubbele kettlebell curl
+  - tweearmige kettlebell biceps curl
+  - kettlebell arm curl
+  - staande kettlebell curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

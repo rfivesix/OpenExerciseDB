@@ -1,0 +1,50 @@
+exercise_id: x-c6ea20d7f36f
+language: ja
+status: ai_authored
+translated_from: en
+name: シーテッド・インクライン・ダンベルハンマーカール
+description: インクラインベンチに背中を預け、腕を胴体の後ろ側に垂らして行うニュートラルグリップカール。肩関節伸展位からの張力で上腕筋、腕橈骨筋、上腕二頭筋長頭を鍛える。
+instructions:
+  - インクラインベンチを約45〜60度に設定し、頭と肩をパッドに預けて深く座る。
+  - ダンベルを手のひら向かい合わせ（ニュートラルグリップ）で握り、両腕を胴体のラインより後ろに垂直に垂らす。
+  - 肘を肩の真下に固定したまま、両ダンベルを肩の前部に向かってカールする。
+  - 肘が前へ振れないように保ちながら、腕が完全に伸びる位置まで滑らかに下ろす。
+cues:
+  - セット全体を通して、肩をベンチパッドに押しつけておく。
+  - 手首をニュートラルに保ち、親指を肩の方へ向けて引き上げる。
+common_mistakes:
+  - 挙上中に肘が前へ流れてしまい、インクライン特有のストレッチが抜けてしまう。
+  - 重いレップをやり切るために頭や背中上部がベンチから浮いてしまう。
+search_terms:
+  - インクライン ハンマーカール
+  - シーテッド インクライン ニュートラルグリップカール
+  - インクラインベンチ ハンマーカール
+  - インクライン ダンベルハンマーカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,56 @@
+exercise_id: x-49f9b05de794
+language: ja
+status: ai_authored
+translated_from: en
+name: リング・プルアップ（懸垂）
+description: 自由に揺れる体操用吊り輪（リング）で行う自重プルアップで、動作全体を通して手首と肩の自然な回旋を許容します。
+instructions:
+  - 床に足がつかない高さに吊るしたリングに腕を伸ばしてぶら下がり、手のひらは前向きかわずかに斜め向きから開始します。
+  - ストラップの揺れを最小限にするため、腹筋と大臀筋を引き締めて安定した体のラインを作ります。
+  - 肩甲骨を下に引くことで動作を開始し、リングが自然にニュートラル〜やや逆手へ回るのに合わせて肘を肋骨へ引き下ろします。
+  - ハンドルを肩の近くに保ったまま、顎または上部胸部がリングの高さまで来るよう滑らかに引き上げます。
+  - 手首が優しく元の向きに戻るのを許しながら、完全なコントロールのもと腕を伸ばした開始姿勢まで下ろします。
+cues:
+  - 手首を固めず、肘の自然な回旋軌道に合わせてリングを回しましょう。
+  - トップで胸をリングとリングの間の空間へ向かって軽く押し上げます。
+  - 切り替え全体を通して肩を耳から離した位置に下げて保ちます。
+  - 毎レップをバウンドなしで始めるため、ボトムのデッドハングで一瞬止めます。
+common_mistakes:
+  - リングの不安定さを補うため、脚や腰を前方へ振ってしまうこと。
+  - 肩をすくめ上げて無理に顎だけをハンドルの上へ出すこと。
+  - 肘が伸びきる手前でボトムを切り上げてしまうこと。
+  - リングが胸の外側へ離れすぎて肩に余計なねじれ負荷がかかること。
+search_terms:
+  - リングプルアップ
+  - 吊り輪懸垂
+  - ジムナスティックリング懸垂
+  - ローテーティングプルアップ
+  - リングチンアップ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

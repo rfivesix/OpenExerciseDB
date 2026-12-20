@@ -1,0 +1,54 @@
+exercise_id: x-d2f2eda08085
+language: ja
+status: ai_authored
+translated_from: en
+name: バーピー・オーバー・ザ・バー
+description: |-
+  床に置いたバーベルの横または正面で行う高出力バーピーバリエーション。胸を床につけるフルバーピーの後、両足で横または前へバーベルを飛び越え、反対側ですぐに繰り返す。
+instructions:
+  - 両側に十分なスペースがある平坦な床にプレート装着または空バーのバーベルを置き、その横（ラテラル）または正面（バーフェイシング）に立つ。
+  - 床に手をついて足を滑らかに後ろへキックしてプランクに入り、胸と太ももを完全に床につける。
+  - 完全に直立して時間をロスすることなく、力強く押し上げながら手の近くへ足を素早く戻す。
+  - 両足揃えて踏み切り、安全に高さを確保してバーベルを飛び越え、反対側で柔らかく着地する。
+  - 持続可能な呼吸リズムを保ちながら、移動した側ですぐに次のバーピーに入る。
+cues:
+  - 必要以上に高く跳ばず、確実にクリアできる低めの軌道でバーを越える。
+  - 歯切れの良い両足踏み切りで跳び、膝を軽く曲げて柔らかく着地する。
+  - 長いコンディショニングセットでも一定のペースを保てるよう呼吸を整える。
+common_mistakes:
+  - 両足プライオメトリック跳躍のつもりが、片足ずつのステップ越しになってしまう。
+  - 疲労下で急ぎすぎて、つま先をバーベルに引っ掛けてしまう。
+  - 床から押し上がる際に腰を大きく反って蛇のようにうねってしまう。
+search_terms:
+  - バーフェイシング バーピー
+  - ラテラル バーピー オーバーバー
+  - バーベル バーピー ジャンプ
+  - バーピー オーバーバーベル
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

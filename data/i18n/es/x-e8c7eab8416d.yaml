@@ -1,0 +1,64 @@
+exercise_id: x-e8c7eab8416d
+language: es
+status: ai_authored
+translated_from: en
+name: Jalón al pecho en máquina
+description: |-
+  Una máquina sentada de jalón dorsal con brazos de palanca y rodillos para los muslos que guía las manos en un arco vertical convergente hacia la parte superior del pecho.
+instructions:
+  - |-
+    Ajusta la altura del asiento y las almohadillas de los muslos para que las piernas queden bien fijadas y alcances las asas superiores con los brazos casi estirados.
+  - |-
+    Siéntate erguido con el pecho elevado y sujeta con firmeza las asas fijas o convergentes.
+  - |-
+    Inicia cada repetición deprimiendo suavemente los omóplatos desde un estiramiento controlado.
+  - |-
+    Tira de las asas hacia la parte alta del pecho llevando los codos hacia los lados de las costillas y pausa para apretar los dorsales.
+  - |-
+    Devuelve los brazos suavemente arriba hasta el estiramiento completo sin golpear las placas ni dar tirones con los hombros.
+cues:
+  - |-
+    Baja los codos en línea recta a los lados en vez de doblar las muñecas hacia atrás.
+  - Conserva un ángulo de torso firme y ligero sin balancearte para mover más carga.
+  - Tira por igual con ambas asas para trabajar ambos dorsales de forma simétrica.
+  - Mantén la mirada al frente con el cuello neutro durante toda la serie.
+common_mistakes:
+  - Balancearse muy hacia atrás usando inercia en las repeticiones pesadas.
+  - |-
+    Dejar flojas las almohadillas de los muslos de modo que las caderas se levanten del asiento.
+  - Encoger los hombros hacia las orejas en la contracción máxima.
+  - Soltar de golpe el estiramiento arriba en lugar de controlar el regreso.
+search_terms:
+  - jalón al pecho en máquina
+  - máquina de jalón dorsal
+  - jalón de palanca
+  - jalón dorsal con discos
+  - jalón convergente sentado
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

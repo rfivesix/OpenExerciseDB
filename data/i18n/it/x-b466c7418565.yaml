@@ -1,0 +1,60 @@
+exercise_id: x-b466c7418565
+language: it
+status: ai_authored
+translated_from: en
+name: Calf raise in piedi su una gamba con bilanciere
+description: |-
+  Impegnativo sollevamento polpacci unilaterale in piedi con bilanciere sui trapezi superiori, che combina elevata tensione sul polpaccio e forte richiesta di stabilizzazione della caviglia e del core.
+instructions:
+  - |-
+    Posiziona un bilanciere all'altezza della parte alta del petto dentro uno squat rack, scegliendo un carico prudente che puoi bilanciare in sicurezza su una gamba sola.
+  - |-
+    Appoggia l'asta sui trapezi superiori, impugnala bene, staccala con fluidità e sposta il peso su un piede agganciando leggermente l'altro dietro la caviglia.
+  - |-
+    Mantieni il busto eretto, le anche in squadra e il ginocchio che lavora quasi disteso con una leggera morbidezza.
+  - |-
+    Abbassa fluidamente il tallone in allungamento controllato, fai una breve pausa e spingi verso l'alto sull'avampiede fino al picco.
+  - |-
+    Scendi lentamente, completa tutte le ripetizioni su quel lato, appoggia entrambi i piedi saldamente prima di cambiare gamba e riponi con cura il bilanciere.
+cues:
+  - Tieni entrambe le anche livellate e rivolte avanti per tutta la serie.
+  - |-
+    Rimani sul pavimento piano finché l'equilibrio non è impeccabile prima di considerare un rialzo basso.
+  - Controlla la pausa in basso per eliminare il rimbalzo.
+common_mistakes:
+  - Caricare troppo peso e perdere equilibrio a metà ripetizione.
+  - Piegare e distendere il ginocchio per spingere il bilanciere verso l'alto.
+  - Ruotare il bacino o lasciar cadere il fianco della gamba libera.
+search_terms:
+  - calf unilaterale bilanciere
+  - polpacci una gamba bilanciere
+  - single-leg barbell calf raise
+  - sollevamento polpaccio 1 gamba bilanciere
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

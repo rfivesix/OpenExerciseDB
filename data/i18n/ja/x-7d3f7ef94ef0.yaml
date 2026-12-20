@@ -1,0 +1,57 @@
+exercise_id: x-7d3f7ef94ef0
+language: ja
+status: ai_authored
+translated_from: en
+name: ジャンピングランジ
+description: 真上へ爆発的に跳び上がり空中で前後の脚を入れ替える動的なプライオメトリックランジです。下半身の爆発的パワー、コーディネーション、バランス、心肺機能を高めます。
+instructions:
+  - 両膝を約90度に曲げ、後ろ膝を床のすぐ上に浮かせた安定したスプリットスタンスから開始します。
+  - 上体を高く起こして体幹を締め、ジャンプを助けるため両腕を曲げて体側に構えます。
+  - 両脚で力強く踏み込んで真上へジャンプし、空中で滑らかに脚を入れ替えて前後のポジションをスワップします。
+  - 母趾球・大腿四頭筋・大臀筋で衝撃を吸収し、反対側のスプリットスタンスへ静かに着地します。
+  - 股関節と体幹のコントロールを保ち、一定のリズムで連続して繰り返します。
+cues:
+  - 脚を入れ替える前に、滞空時間を稼ぐため真上へジャンプします。
+  - 前膝の向きを保ちながら、柔らかく静かに着地します。
+  - バランス補助として脚と逆側の腕振りをリズミカルに使います。
+  - 胸を誇らしく張り、後ろ膝を床へ叩きつけないよう意識します。
+common_mistakes:
+  - 着地時に後ろ膝を床に強くぶつけてしまうこと。
+  - 前膝が内側へ入ったり、つま先を大きく越えて流れたりすること。
+  - 真上へ跳ばず、上体を大きく前へ倒してしまうこと。
+  - 疲労して着地が雑になったまま続けてしまうこと。
+search_terms:
+  - ジャンピングランジ
+  - ジャンプランジ
+  - スプリットスクワットジャンプ
+  - プライオメトリックランジ
+  - スイッチランジ
+  - ランジジャンプ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

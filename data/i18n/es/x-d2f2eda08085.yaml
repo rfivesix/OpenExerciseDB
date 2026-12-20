@@ -1,0 +1,63 @@
+exercise_id: x-d2f2eda08085
+language: es
+status: ai_authored
+translated_from: en
+name: Burpees sobre la barra
+description: |-
+  Variante de burpee de alta intensidad realizada junto a una barra o frente a ella. Tras completar el burpee completo pecho al suelo, se salta lateralmente o de frente con ambos pies por encima de la barra y se repite enseguida al otro lado.
+instructions:
+  - |-
+    Coloca una barra cargada o vacía sobre una zona despejada con suficiente espacio a ambos lados. Ponte de lado (estilo lateral) o mirando hacia ella (estilo frontal).
+  - |-
+    Apoya las manos en el suelo, lanza los pies atrás en plancha y baja por completo el pecho y los muslos hasta el suelo.
+  - |-
+    Empuja con decisión hacia arriba recogiendo los pies cerca de las manos sin perder tiempo en erguirte del todo.
+  - |-
+    Despega con ambos pies juntos y salta limpiamente sobre la barra, superándola con seguridad y aterrizando suave en el lado contrario.
+  - |-
+    Baja de inmediato al siguiente burpee en ese lado manteniendo un ritmo constante de respiración.
+cues:
+  - |-
+    Mantente bajo al pasar sobre la barra: solo la altura justa para superarla con limpieza.
+  - |-
+    Despega de forma clara con ambos pies a la vez y aterriza suave con rodillas ligeramente flexionadas.
+  - |-
+    Dosifica la respiración para mantener el ritmo en series largas de acondicionamiento.
+common_mistakes:
+  - |-
+    Saltar escalonando un pie detrás de otro cuando se busca un salto pliométrico con ambos pies.
+  - Enganchar la puntera con la barra por correr bajo mucha fatiga.
+  - Hundir y arquear mucho la zona lumbar al despegar del suelo.
+search_terms:
+  - burpees sobre barra
+  - burpee lateral sobre la barra
+  - bar-facing burpee
+  - burpee salto sobre barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

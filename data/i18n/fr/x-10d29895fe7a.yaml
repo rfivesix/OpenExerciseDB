@@ -1,0 +1,64 @@
+exercise_id: x-10d29895fe7a
+language: fr
+status: ai_authored
+translated_from: en
+name: Épaulé au kettlebell (Clean)
+description: |-
+  Un mouvement balistique de flexion de hanche qui amène un kettlebell du balancier entre les jambes jusqu'en position de front rack contre le buste et l'avant-bras. Il développe la puissance explosive de la chaîne postérieure, la prise et la stabilité en rack sans développé.
+instructions:
+  - |-
+    Tenez-vous un peu plus large que les épaules, kettlebell posé environ 30 cm devant vous. Penchez-vous dos plat et saisissez la poignée d'une main, pouce légèrement tourné vers l'intérieur.
+  - |-
+    Lancez le kettlebell haut vers l'arrière entre vos cuisses en chargeant les ischio-jambiers et les fessiers.
+  - |-
+    Claquez les hanches et les genoux en extension complète en gardant le haut du bras près des côtes pour guider le kettlebell vers le haut en trajectoire verticale serrée.
+  - |-
+    Lorsque le poids flotte à hauteur de poitrine, glissez la main avec fluidité dans la poignée pour que la boule tourne autour de l'avant-bras et se pose en douceur contre le creux de l'épaule, poignet droit.
+  - |-
+    Stabilisez un bref instant en rack, buste gainé et épaule fixée, puis basculez légèrement le kettlebell vers l'avant pour le guider dans le balancier suivant.
+cues:
+  - |-
+    Faites monter le kettlebell tout près du buste au lieu de l'envoyer loin en avant.
+  - |-
+    Glissez vivement la main autour de la poignée pour qu'il se pose sans choc sur l'avant-bras.
+  - Redressez-vous grand, genoux tendus et fessiers serrés, dès l'arrivée en rack.
+common_mistakes:
+  - |-
+    Laisser le kettlebell partir loin devant puis claquer durement sur le dos de l'avant-bras ou du poignet.
+  - |-
+    Tirer principalement avec le biceps et l'épaule au lieu de propulser avec les hanches.
+  - |-
+    Se pencher en arrière en rack au lieu de garder les côtes alignées au-dessus des hanches.
+search_terms:
+  - KB clean
+  - épaulé un bras kettlebell
+  - clean kettlebell
+  - épaulé rack kettlebell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

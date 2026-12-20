@@ -1,0 +1,67 @@
+exercise_id: x-49f9b05de794
+language: nl
+status: ai_authored
+translated_from: en
+name: Ring Pull-up
+description: |-
+  Een verticale pull-up aan vrij hangende gymnastische ringen die een natuurlijke rotatie van polsen en schouders tijdens de hele beweging toestaan.
+instructions:
+  - |-
+    Hang met volledig gestrekte armen aan turnringen die hoog genoeg hangen om vrij van de vloer te blijven, met de handpalmen naar voren of licht ingedraaid.
+  - |-
+    Span buik- en bilspieren aan tot een stabiele lichaamslijn om slingeren van de banden te beperken.
+  - |-
+    Zet de trek in door je schouderbladen omlaag te trekken en drijf daarna je ellebogen richting je ribben terwijl de ringen vanzelf naar een neutrale of licht onderhandse greep draaien.
+  - |-
+    Trek vloeiend door tot je kin of bovenborst op ringhoogte komt en houd de ringen dicht bij je schouders.
+  - |-
+    Laat jezelf volledig gecontroleerd terugzakken naar gestrekte armen terwijl je polsen rustig terugdraaien naar de beginstand.
+cues:
+  - |-
+    Laat de ringen de natuurlijke rotatie van je ellebogen volgen in plaats van je polsen stijf vast te zetten.
+  - Breng je borst bovenaan licht omhoog richting de ruimte tussen de ringen.
+  - Houd je schouders tijdens de hele overgang laag en weg van je oren.
+  - |-
+    Pauzeer onderaan even in gestrekte hang zodat elke herhaling zonder stuiter begint.
+common_mistakes:
+  - |-
+    Met de benen of heupen naar voren zwaaien om instabiliteit van de ringen op te vangen.
+  - De schouders optrekken en de kin onhandig over de ringen trekken.
+  - |-
+    De onderste bewegingsuitslag afkappen in plaats van de ellebogen volledig te strekken.
+  - |-
+    De ringen te ver buiten de borst laten drijven, wat extra wringing in de schouders geeft.
+search_terms:
+  - ring pull-up
+  - turnringen optrekken
+  - roterende pull-up
+  - ring chin-up
+  - ringen pull-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

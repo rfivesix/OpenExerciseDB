@@ -1,0 +1,64 @@
+exercise_id: x-e889b16de731
+language: es
+status: ai_authored
+translated_from: en
+name: Thruster con dos pesas rusas
+description: |-
+  Exigente ejercicio bilateral de potencia de cuerpo completo que combina una sentadilla frontal profunda con dos pesas rusas directamente con un press explosivo sobre la cabeza. La transferencia continua de impulso desde caderas y rodillas lo convierte en un básico de fuerza y acondicionamiento.
+instructions:
+  - |-
+    Carga dos pesas rusas iguales en posición de rack frontal, con muñecas rectas, pulgares junto a las clavículas y codos cerrados delante del torso.
+  - |-
+    Adopta una postura de sentadilla al ancho de los hombros con puntas algo hacia fuera y activa firmemente el core.
+  - |-
+    Desciende a una sentadilla frontal completa y erguida manteniendo el pecho alto y los talones apoyados hasta llegar al paralelo o un poco por debajo.
+  - |-
+    Empuja con explosividad hacia arriba con ambos pies y aprovecha ese impulso continuo para elevar ambas pesas sobre la cabeza hasta bloquear los brazos junto a las orejas.
+  - |-
+    Baja con suavidad ambas pesas de vuelta al rack frontal absorbiendo enseguida la carga para bajar a la siguiente sentadilla.
+cues:
+  - |-
+    Mantén los codos cerrados y el pecho erguido para que las pesas no te inclinen hacia delante en la sentadilla.
+  - |-
+    Empuja con fuerza hasta acabar con las piernas para que los hombros solo aprovechen el impulso.
+  - |-
+    Exhala fuerte en el press sobre la cabeza y mantén las costillas abajo al bloquear.
+common_mistakes:
+  - |-
+    Pararse arriba tras la sentadilla separando el ejercicio en sentadilla y press estricto.
+  - Dejar caer los codos en el fondo redondeando la parte alta de la espalda.
+  - |-
+    Hiperextender la zona lumbar al empujar ambas pesas rusas por encima de la cabeza.
+search_terms:
+  - thruster con pesas rusas
+  - thruster doble kettlebell
+  - sentadilla con press pesas rusas
+  - bilateral kettlebell thruster
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

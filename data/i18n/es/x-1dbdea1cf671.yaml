@@ -1,0 +1,67 @@
+exercise_id: x-1dbdea1cf671
+language: es
+status: ai_authored
+translated_from: en
+name: Abducción de cadera en cuadrupedia con peso corporal
+description: |-
+  Un ejercicio de abducción de cadera en cuatro apoyos sobre manos y rodillas que aísla la parte lateral de los glúteos mientras desarrolla la estabilidad pélvica.
+instructions:
+  - |-
+    Colócate sobre una esterilla a cuatro apoyos, con las manos directamente debajo de los hombros y las rodillas debajo de las caderas.
+  - |-
+    Activa suavemente el abdomen para mantener la columna neutra y la cabeza alineada con el torso.
+  - |-
+    Manteniendo la rodilla flexionada aproximadamente a 90 grados, eleva un muslo directamente hacia el lado hasta acercarlo a la altura de la cadera.
+  - |-
+    Haz una pausa arriba apretando la parte lateral del glúteo que trabaja sin girar la pelvis.
+  - |-
+    Baja la rodilla con suavidad hacia el suelo, deteniéndote justo antes de apoyarla para iniciar la siguiente repetición, y luego cambia de lado.
+cues:
+  - |-
+    Mantén ambos codos extendidos y empuja suavemente el suelo para no hundirte entre los omóplatos.
+  - |-
+    Mueve únicamente la articulación de la cadera manteniendo el frente de la pelvis orientado hacia la esterilla.
+  - |-
+    Dirige la subida con la cara externa de la rodilla y la espinilla en lugar de lanzar el pie hacia arriba.
+  - Exhala al separar la pierna e inhala en el regreso controlado.
+common_mistakes:
+  - |-
+    Cargar demasiado peso corporal sobre la cadera de apoyo e inclinarse hacia un lado para fingir mayor altura.
+  - Arquear o torcer la zona lumbar al elevar la pierna de trabajo.
+  - Estirar la rodilla que trabaja o levantar el pie más alto que la rodilla.
+  - |-
+    Apresurar las repeticiones con impulso en lugar de sostener la tensión en el glúteo medio.
+search_terms:
+  - hidrante
+  - abducción de cadera en cuadrupedia
+  - elevación lateral de rodilla
+  - patada lateral en cuatro apoyos
+  - activación de glúteo medio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-2f8a99cf0b66
+language: fr
+status: ai_authored
+translated_from: en
+name: Lu Raise aux disques
+description: |-
+  Une élévation latérale en amplitude complète jusqu'au-dessus de la tête réalisée avec un disque dans chaque main, entraînant les deltoïdes, les trapèzes et la rotation supérieure de l'omoplate sur un arc continu.
+instructions:
+  - |-
+    Tenez-vous grand, pieds largeur de hanches, un disque léger dans chaque main le long des cuisses, paumes face à l'intérieur.
+  - |-
+    Gainez le tronc et gardez les coudes presque tendus (une très légère flexion confortable).
+  - |-
+    Élevez les deux bras sur les côtés dans un léger plan scapulaire (environ 15 à 20 degrés vers l'avant).
+  - |-
+    Poursuivez au-delà de la hauteur d'épaules sans marquer d'arrêt en tournant naturellement les pouces vers le haut jusqu'à approcher les disques au-dessus de la tête.
+  - |-
+    Redescendez lentement les disques sur exactement le même grand arc jusqu'aux cuisses.
+cues:
+  - |-
+    Laissez vos omoplates pivoter naturellement vers le haut lorsque les bras dépassent l'horizontale.
+  - |-
+    Commencez très léger : le grand bras de levier rend même 2,5 kg exigeants au-dessus de la tête.
+  - Gardez les côtes abaissées en haut sans cambrer le bas du dos.
+common_mistakes:
+  - S'arrêter à hauteur d'épaules au lieu de parcourir l'arc complet overhead.
+  - |-
+    Forcer les paumes vers le bas au-dessus des épaules, ce qui limite la mobilité naturelle.
+  - |-
+    Utiliser l'élan des hanches ou trop de poids et transformer le mouvement en haussement brusque.
+search_terms:
+  - Lu raise disques
+  - Lu raise
+  - élévation latérale complète overhead
+  - élévation latérale disques
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

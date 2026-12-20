@@ -1,0 +1,70 @@
+exercise_id: x-ffed0c13f602
+language: es
+status: ai_authored
+translated_from: en
+name: Dominada con impulso de cadera
+description: |-
+  Una tracción vertical gimnástica y dinámica que combina balanceos coordinados de arco a posición hueca con impulso de cadera para encadenar un alto volumen de repeticiones.
+instructions:
+  - |-
+    Cuélgate de una barra firme con agarre completo rodeando con los pulgares algo más ancho que los hombros y asegúrate de tener espacio libre delante y detrás.
+  - |-
+    Alterna suavemente entre un arco tenso (pecho proyectado adelante y pies algo atrás) y una posición hueca (costillas recogidas y pies adelante) impulsado desde los hombros, no desde las rodillas.
+  - |-
+    Al salir con fluidez del arco con las caderas subiendo hacia delante, golpea con fuerza la cadera hacia arriba mientras empujas la barra hacia abajo con los brazos rectos.
+  - |-
+    Tira enérgicamente con dorsales y brazos para que la barbilla supere limpiamente la barra en un arco ascendente fluido.
+  - |-
+    Empuja el pecho ligeramente lejos de la barra arriba para volver a caer en el arco y enlazar de inmediato la siguiente repetición.
+cues:
+  - |-
+    Construye primero una buena base de dominadas estrictas y balanceos controlados antes de encadenar repeticiones completas.
+  - |-
+    Mantén las piernas bien juntas y las puntas ligeramente extendidas para transferir la fuerza limpiamente.
+  - |-
+    Genera el balanceo desde la flexión y extensión activa de hombros en vez de doblar las rodillas sin control.
+  - |-
+    Empuja lejos de la barra con suavidad al bajar para proteger las articulaciones del hombro.
+common_mistakes:
+  - |-
+    Intentar dominadas con impulso sin suficiente fuerza estricta ni estabilidad en los hombros.
+  - |-
+    Dejarse caer verticalmente en un colgado pasivo en lugar de alejarse suavemente de la barra.
+  - |-
+    Agitar las piernas o pedalear en vez de conservar una línea unificada de arco y hueco.
+  - |-
+    Usar un agarre sin pulgares que aumenta el riesgo de resbalar con la fuerza dinámica.
+search_terms:
+  - dominada con impulso
+  - dominada gimnástica
+  - dominada con balanceo
+  - dominada dinámica
+  - dominada de cadera
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

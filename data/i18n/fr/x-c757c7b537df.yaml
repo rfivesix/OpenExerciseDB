@@ -1,0 +1,62 @@
+exercise_id: x-c757c7b537df
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl poignet à la barre derrière le dos
+description: |-
+  Un mouvement d'isolation des avant-bras réalisé debout en tenant une barre derrière les fessiers, paumes vers l'arrière. Laisser rouler prudemment la barre jusqu'aux doigts avant de fléchir les poignets vers le haut cible les fléchisseurs sans avoir besoin de banc.
+instructions:
+  - |-
+    Tenez-vous droit avec une barre derrière les cuisses/fessiers en prise supination largeur d'épaules (paumes tournées vers l'arrière) et bras tendus.
+  - |-
+    Gardez le buste vertical, les épaules relâchées vers le bas et les coudes parfaitement tendus le long du corps.
+  - |-
+    Ouvrez lentement légèrement la prise pour laisser la barre rouler confortablement le long des paumes vers le bout des doigts.
+  - |-
+    Refermez fermement les doigts autour de la barre et enroulez les poignets vers le haut en direction de l'arrière des avant-bras.
+  - |-
+    Marquez un temps de pause au pic de contraction en serrant fort les avant-bras, puis redescendez sous contrôle complet.
+cues:
+  - Gardez le buste immobile afin que les avant-bras réalisent 100 % du travail.
+  - |-
+    Utilisez un déroulé contrôlé sur les doigts pour maximiser l'amplitude en sécurité.
+  - Contractez fort en haut de chaque répétition avant de rouvrir les mains.
+common_mistakes:
+  - |-
+    Plier les coudes et transformer l'exercice en haussement d'épaules ou curl partiel.
+  - |-
+    Mettre trop lourd et laisser la barre glisser des doigts ou rebondir contre les fessiers.
+  - Précipiter les répétitions sur une demi-amplitude.
+search_terms:
+  - curl poignet derrière le dos
+  - flexion poignet debout barre
+  - curl avant-bras derrière dos
+  - behind-the-back wrist curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

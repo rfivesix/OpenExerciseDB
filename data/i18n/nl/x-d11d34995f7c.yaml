@@ -1,0 +1,65 @@
+exercise_id: x-d11d34995f7c
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Sumo Squat
+description: |-
+  Een brede back squat met barbell en naar buiten gedraaide tenen voor extra activatie van de adductoren en bilspieren naast de quadriceps. Laat zwaar laden toe met een relatief rechte romp.
+instructions:
+  - |-
+    Plaats de barbell in een squatrek, ga er stevig onder staan met de stang over je bovenrug, haal hem uit het rek en stap naar achteren.
+  - |-
+    Neem een brede stand aan ruim voorbij schouderbreedte en draai je tenen ongeveer 35 tot 45 graden naar buiten.
+  - |-
+    Span je buik keihard aan, duw je knieën actief naar buiten in lijn met je tenen en zak gecontroleerd omlaag.
+  - |-
+    Daal tot je bovenbenen parallel of iets daaronder staan zonder een neutrale onderrug te verliezen.
+  - |-
+    Duw door je hele voeten om op te staan en eindig rechtop met gestrekte heupen en knieën.
+cues:
+  - Duw je knieën zowel op de heen- als terugweg actief naar buiten.
+  - Houd de stangbaan recht omlaag boven het midden van je voeten.
+  - Houd je bovenrug strak aangespannen tegen de barbell.
+  - Kies een brede stand waarmee je nog steeds comfortabel goede diepte haalt.
+common_mistakes:
+  - De knieën tijdens het opstaan naar elkaar toe laten vallen.
+  - |-
+    Breder staan dan je heupmobiliteit toelaat, wat liespijn of loskomende hielen geeft.
+  - De onderrug onderin scherp bollen.
+  - |-
+    Naar voren op de tenen leunen in plaats van gelijkmatig door de hele voet te duwen.
+search_terms:
+  - barbell sumo squat
+  - brede squat barbell
+  - sumo back squat
+  - plie squat barbell
+  - adductor squat
+  - brede stand squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

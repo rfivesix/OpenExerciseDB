@@ -1,0 +1,63 @@
+exercise_id: x-5bea7d578876
+language: fr
+status: ai_authored
+translated_from: en
+name: Élévations latérales à l'élastique
+description: |-
+  Un exercice d'isolation des épaules debout sur un élastique, sollicitant les deltoïdes latéraux avec une résistance qui augmente progressivement vers la hauteur d'épaules.
+instructions:
+  - |-
+    Placez-vous debout au centre d'un élastique, pieds largeur de hanches à épaules, poignées ou extrémités le long du corps, paumes vers l'intérieur.
+  - |-
+    Maintenez une légère tension de départ, gainez le tronc et gardez les coudes légèrement fléchis.
+  - |-
+    Élevez les deux bras sur les côtés (légèrement vers l'avant dans le plan scapulaire) jusqu'à ce que les mains atteignent environ la hauteur des épaules.
+  - |-
+    Marquez une courte pause en haut tout en gardant les épaules basses loin des oreilles.
+  - |-
+    Redescendez lentement les bras le long du corps en résistant à la traction élastique tout du long.
+cues:
+  - |-
+    Tenez-vous sur la bande avec un seul pied pour moins de résistance, ou deux pieds écartés pour plus de tension.
+  - Poussez les mains vers les murs latéraux plutôt que simplement vers le plafond.
+  - |-
+    Arrêtez-vous à hauteur d'épaules pour éviter que les trapèzes ne prennent le relais.
+common_mistakes:
+  - Hausser fortement les épaules vers les oreilles lorsque la bande se tend.
+  - |-
+    Se pencher en avant ou donner un petit rebond des genoux pour forcer la position haute.
+  - |-
+    Laisser les bras redescendre brusquement au lieu de contrôler la phase excentrique.
+search_terms:
+  - élévations latérales élastique
+  - side raise élastique
+  - épaules latéral bande
+  - resistance band lateral raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

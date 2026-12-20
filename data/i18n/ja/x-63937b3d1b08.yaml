@@ -1,0 +1,50 @@
+exercise_id: x-63937b3d1b08
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・スパイダーカール
+description: インクラインベンチにうつ伏せになって行うチェストサポート付きバーベルカール。体の反動を排除し、上腕二頭筋短頭を強く刺激する。
+instructions:
+  - インクラインベンチを約45度に設定し、肩が上端から出るように胸をパッドに乗せてうつ伏せになり、つま先を床に固定する。
+  - ストレートバーベルを肩幅のアンダーハンドグリップで持ち、両腕を床に対して垂直に垂らす。
+  - 上腕を床に対して垂直に保ったまま、バーベルを顎の方へ向かってカールする。
+  - ピーク収縮で一瞬静止してから、肘が完全に伸びる位置までゆっくり下ろす。
+cues:
+  - セット全体を通して、胸をパッドにしっかり押しつけ続ける。
+  - 肘を後ろへ引くのではなく、前腕を真上へ引き上げる意識で行う。
+common_mistakes:
+  - 重量を無理に上げようとして胸をベンチから浮かせてしまう。
+  - 腕が完全に垂直に伸び切る前にボトムの可動域を切ってしまう。
+search_terms:
+  - スパイダーカール
+  - チェストサポート バーベルカール
+  - プローン インクライン バーベルカール
+  - うつ伏せ カール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

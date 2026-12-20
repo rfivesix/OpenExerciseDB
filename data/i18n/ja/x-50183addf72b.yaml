@@ -1,0 +1,53 @@
+exercise_id: x-50183addf72b
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・ベントオーバーロウ
+description: 安定したヒップヒンジ姿勢から両手のダンベルを同時に引くフリーウェイト種目で、自然な手首角度と左右独立した腕コントロールで背中を鍛えます。
+instructions:
+  - 腰幅〜肩幅で立ち、両手にダンベルを持って構えます。
+  - お尻を後ろに引いて膝を柔らかく曲げ、ダンベルを肩の真下に垂らしたまま平らな上体を水平から30〜45度ほど前傾させます。
+  - 体幹を固めたまま、ニュートラルまたはオーバーハンドグリップで両ダンベルを同時に下部肋骨・腰側へ引き上げます。
+  - トップで肩甲骨同士を引き寄せて一瞬止めます。
+  - セット中ずっと上体角度を一定に保ちながら、腕が真下へ伸びきるまでコントロールして下ろします。
+cues:
+  - 肘を後ろポケットへ向けて引くイメージを持ちましょう。
+  - 数フィート先の床を見ることで首をニュートラルに保ちます。
+  - 強いヒップヒンジを保持するように腹筋と大臀筋を締めます。
+common_mistakes:
+  - 強固なヒンジを維持できず腰が丸まってしまうこと。
+  - レップがキツくなるにつれて上体が次第に起きてしまうこと。
+  - 背中中部を寄せる代わりに肩を耳の方へすくみ上げてしまうこと。
+search_terms:
+  - ダンベルベントオーバーロウ
+  - DBベントオーバーロウ
+  - 両手ダンベルロウ
+  - ベントオーバーDBロウ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

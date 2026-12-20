@@ -1,0 +1,61 @@
+exercise_id: x-91f59bea31ff
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Hang Snatch
+description: |-
+  Een olympische snatch die start vanuit de hangpositie — halverwege het bovenbeen of net boven de knieën — en met gestrekte armen boven het hoofd wordt opgevangen in een diepe overhead squat. Dit benadrukt explosieve versnelling in de tweede trek en snelheid om onder de stang te zakken.
+instructions:
+  - |-
+    Ga rechtop staan met de barbell in een brede snatch-greep (hook grip aanbevolen) zodat hij netjes in je heupplooi rust, voeten op heupbreedte.
+  - |-
+    Scharnier je heupen naar achteren met een neutrale, strakke rug en licht gebogen knieën om de stang soepel langs je bovenbenen te laten glijden tot halverwege het bovenbeen of net boven de knieën, met je schouders recht boven de stang.
+  - |-
+    Explodeer tegelijk door enkels, knieën en heupen omhoog terwijl je krachtig shrugt en de stang recht omhoog dicht langs je romp trekt.
+  - |-
+    Zodra de stang zijn hoogste punt bereikt, zak je razendsnel eronder in een diepe overhead squat terwijl je je ellebogen stevig in lockout boven je hoofd uitstoot.
+  - |-
+    Pauzeer kort onderin om balans en schouderspanning te bevestigen, sta daarna rechtop op met de stang vergrendeld boven je hoofd en laat hem veilig zakken terug naar de hang.
+cues:
+  - Laat de stang tijdens de hele explosie langs je bovenbenen en romp scheren.
+  - Blijf geduldig tot de volledige beenstrekking klaar is voordat je eronder zakt.
+  - Vang de stang actief op met stijve, vergrendelde armen boven je hoofd.
+common_mistakes:
+  - |-
+    De stang naar voren vanaf de heupen zwaaien in plaats van recht omhoog te drijven.
+  - Te vroeg trekken met gebogen ellebogen voordat de triple extension piekt.
+  - |-
+    Passief met zachte ellebogen eronder vallen, wat instabiliteit geeft in de overhead squat.
+search_terms:
+  - hang snatch
+  - hang squat snatch
+  - barbell mid-thigh snatch
+  - olympic hang snatch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

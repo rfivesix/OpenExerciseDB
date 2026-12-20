@@ -1,0 +1,59 @@
+exercise_id: x-8e6a48ef736e
+language: de
+status: ai_authored
+translated_from: en
+name: Herabschauender Hund
+description: |-
+  Eine grundlegende Yoga-Haltung in Form eines umgekehrten V, bei der Hände und Füße fest im Boden verankert sind und die Hüfte hoch nach hinten geschoben wird. Sie dehnt intensiv Beinbeuger, Waden, Schultern und Rücken und kräftigt zugleich sanft den Schultergürtel.
+instructions:
+  - |-
+    Beginne im Vierfüßlerstand auf einer Matte; die Hände mit gespreizten Fingern stehen unter den Schultern, die Knie unter der Hüfte, die Zehen sind aufgestellt.
+  - |-
+    Drücke dich kräftig über Handflächen und Fingerballen vom Boden ab, löse die Knie und schiebe die Hüfte hoch und weit nach hinten in ein umgekehrtes V.
+  - |-
+    Sorge zuerst für eine lange, gerade Wirbelsäule – beuge die Knie ruhig leicht an, wenn Beinbeuger oder unterer Rücken spannen – und lasse den Kopf entspannt zwischen den Oberarmen hängen.
+  - |-
+    Führe die Fersen sanft Richtung Matte, um die Dehnung in Waden und Beinbeugern zu vertiefen, ohne im unteren Rücken rund zu werden.
+  - |-
+    Halte die Position bei ruhiger, tiefer Atmung und halte die Schultern breit und weg von den Ohren.
+cues:
+  - Ein langer, gerader Rücken geht immer vor flach aufliegenden Fersen.
+  - Schiebe den Boden aktiv von dir weg, sodass das Gewicht Richtung Beine wandert.
+  - Entspanne den Nacken und richte den Blick locker zwischen deine Beine.
+common_mistakes:
+  - Den unteren Rücken einzurunden, nur um die Beine ganz durchzustrecken.
+  - Mit zu viel Körpergewicht nach vorne über die Handgelenke zu sinken.
+  - Den Atem anzuhalten oder den Kopf in den Nacken zu legen.
+search_terms:
+  - Herabschauender Hund
+  - Downward Dog
+  - Downward-Facing Dog
+  - Adho Mukha Svanasana
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

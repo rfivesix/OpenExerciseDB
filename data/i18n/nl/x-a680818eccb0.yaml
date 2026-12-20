@@ -1,0 +1,57 @@
+exercise_id: x-a680818eccb0
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Drag Curl
+description: |-
+  Een curl met een rechte halterstang waarbij de ellebogen recht naar achteren trekken terwijl de stang langs je romp omhoog glijdt. Dit beperkt de inzet van de voorste schouderkop en benadrukt de piekcontractie van de biceps.
+instructions:
+  - |-
+    Ga rechtop staan met een rechte barbell in een onderhandse greep op schouderbreedte tegen de voorkant van je bovenbenen.
+  - |-
+    In plaats van de stang naar voren te zwaaien, trek je je ellebogen recht naar achteren terwijl je de stang vlak langs je buik en onderkant borst omhoog laat glijden.
+  - |-
+    Breng de stang omhoog tot je onderarmen ongeveer horizontaal staan en span je biceps krachtig aan.
+  - |-
+    Volg dezelfde nauwe verticale baan weer terug naar beneden langs je romp tot je armen volledig gestrekt zijn.
+cues:
+  - Laat de stang in beide fasen licht langs je shirt schuiven.
+  - |-
+    Trek je ellebogen recht achter je ribben in plaats van ze naar voren te laten schuiven.
+common_mistakes:
+  - Je schouders optrekken richting je oren zodra de stang je ribben passeert.
+  - |-
+    Je ellebogen naar voren duwen zodat de oefening verandert in een gewone barbell curl.
+search_terms:
+  - drag curl
+  - body-drag barbell curl
+  - barbell curl ellebogen naar achter
+  - strikte drag curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

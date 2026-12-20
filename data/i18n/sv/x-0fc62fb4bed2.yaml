@@ -1,0 +1,55 @@
+exercise_id: x-0fc62fb4bed2
+language: sv
+status: ai_authored
+translated_from: en
+name: Liggande knälyft
+description: |-
+  En nybörjarvänlig bålövning på golv som tränar den nedre delen av raka bukmuskeln och höftböjarna genom att dra böjda knän mot bröstet.
+instructions:
+  - |-
+    Ligg plant på rygg på en matta med armarna längs sidorna, handflatorna nedåt och benen utsträckta ihop.
+  - |-
+    Pressa ned ländryggen mjukt i golvet genom att spänna bålen innan du börjar röra benen.
+  - |-
+    Böj knäna medan du lyfter båda benen upp mot bröstet och låt bäckenet rulla upp något från mattan i toppläget.
+  - |-
+    Sänk benen långsamt ned igen tills hälarna svävar strax över golvet utan att svanka i ländryggen.
+cues:
+  - Håll ländryggen klistrad mot mattan när benen rör sig nedåt.
+  - Andas ut lugnt medan du drar in knäna för djupare magkontraktion.
+common_mistakes:
+  - Att låta ländryggen svanka upp från golvet i nedgångsfasen.
+  - Att använda snabb bensving i stället för en kontrollerad bäckenrullning.
+search_terms:
+  - knälyft på golv
+  - ryggliggande knäindrag
+  - liggande benlyft böjda knän
+  - nedre mage golv
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

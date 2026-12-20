@@ -1,0 +1,56 @@
+exercise_id: x-a680818eccb0
+language: it
+status: ai_authored
+translated_from: en
+name: Drag curl con bilanciere
+description: |-
+  Un curl con bilanciere dritto in cui i gomiti tirano dritti all'indietro mentre l'asta scorre aderente al busto, riducendo il coinvolgimento del deltoide anteriore ed enfatizzando il picco di contrazione del bicipite.
+instructions:
+  - |-
+    Stai dritto impugnando un bilanciere dritto con presa supina alla larghezza delle spalle appoggiato davanti alle cosce.
+  - |-
+    Invece di descrivere un arco in avanti, tira i gomiti dritti indietro facendo scorrere il bilanciere rasente all'addome e alla parte bassa del petto.
+  - |-
+    Solleva l'asta finché gli avambracci sono circa orizzontali e contrai con forza i bicipiti.
+  - |-
+    Ripercorri lo stesso tragitto verticale ravvicinato lungo il busto tornando fino alla completa estensione delle braccia.
+cues:
+  - Mantieni il bilanciere a sfiorare leggermente la maglietta in entrambe le fasi.
+  - Porta i gomiti dritti dietro le costole invece di lasciarli avanzare.
+common_mistakes:
+  - Alzare le spalle verso le orecchie mentre il bilanciere supera le costole.
+  - |-
+    Spingere i gomiti in avanti trasformando la ripetizione in un normale curl con bilanciere.
+search_terms:
+  - drag curl
+  - curl strisciato con bilanciere
+  - curl gomiti indietro bilanciere
+  - drag curl bicipiti
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

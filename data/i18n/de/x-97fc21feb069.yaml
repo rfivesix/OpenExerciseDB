@@ -1,0 +1,62 @@
+exercise_id: x-97fc21feb069
+language: de
+status: ai_authored
+translated_from: en
+name: Schlittenziehen
+description: |-
+  Eine vielseitige Ganzkörper- und Konditionsübung mit beladenem Gewichtsschlitten, der über Seil, Schlaufen oder Gurt über eine feste Distanz gezogen wird. Ob im Hand-über-Hand-Zug oder im Rückwärtsgehen: Sie trainiert Zugkraft, Arbeitskapazität und gelenkschonende Beinausdauer.
+instructions:
+  - |-
+    Belade den Gewichtsschlitten passend zum Untergrund und befestige ein dickes Zugseil, Griffschlaufen oder einen Gurt sicher.
+  - |-
+    Für das Hand-über-Hand-Ziehen: Stelle dich mit Blick zum Schlitten tief in eine athletische Viertelkniebeuge, spanne den Rumpf an und ziehe das Seil kraftvoll abwechselnd mit beiden Händen heran.
+  - |-
+    Für das Rückwärtsziehen: Halte die Schlaufen mit gestreckten Armen, lehne dich leicht nach hinten bei aufrechtem Brustkorb und gehe kontrolliert Schritt für Schritt rückwärts.
+  - |-
+    Halte einen gleichmäßigen Rhythmus und atme ruhig weiter, bis die Zieldistanz oder Zielzeit erreicht ist.
+  - |-
+    Lasse den Schlitten vollständig zum Stillstand kommen, bevor du die Griffe ablegst oder die Richtung wechselst.
+cues:
+  - |-
+    Bleibe tief und stabil in der Hüfte statt nur aus dem Rücken nach vorne zu kippen.
+  - |-
+    Halte durchgehend Spannung auf dem Seil bzw. den Schlaufen ohne ruckartiges Nachgeben.
+  - Setze jeden Zug und jeden Schritt bewusst und kontrolliert.
+common_mistakes:
+  - Den unteren Rücken einzurunden und das Seil ruckartig mit dem Rumpf zu reißen.
+  - |-
+    Beim Rückwärtsziehen zu aufrecht zu gehen statt sich stabil gegen den Widerstand zu lehnen.
+  - Zu viel Gewicht aufzulegen, sodass die Bewegung komplett ins Stocken gerät.
+search_terms:
+  - Sled Pull
+  - Prowler Pull
+  - Gewichtsschlitten ziehen
+  - Schlitten Rückwärtsziehen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

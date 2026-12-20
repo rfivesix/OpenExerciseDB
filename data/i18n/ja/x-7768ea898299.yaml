@@ -1,0 +1,50 @@
+exercise_id: x-7768ea898299
+language: ja
+status: ai_authored
+translated_from: en
+name: ライイング・フィギュア4・オブリーククランチ
+description: 片足の足首を反対の太ももに組んで行う片側性のフロアクランチ。脊柱の屈曲と体幹の回旋を組み合わせ、腹斜筋を集中的に鍛える。
+instructions:
+  - マットに仰向けになり、膝を立てて足裏を床につけた後、片方の外くるぶしを反対の太ももに乗せて数字の4の形を作る。
+  - 反対側の手を頭の後ろに軽く添えて肘を大きく開き、もう片方の腕はバランスのため床に置く。
+  - 上体を起こしながら上げた膝の方へ胸郭をひねり、肩と肘を正中線を越えるように近づける。
+  - コントロールしながら肩甲骨を床へ下ろし、片側の回数を終えてから脚と手を入れ替える。
+cues:
+  - 肘を内側に引くだけでなく、反対側の肩甲骨をマットから持ち上げる意識で行う。
+  - 首が力まないよう、顎と胸の間にテニスボール1個分のスペースを保つ。
+common_mistakes:
+  - 体幹を回旋させずに、手で後頭部を強く引っ張ってしまう。
+  - 可動域を楽にするために、組んだ膝を内側へ倒してしまう。
+search_terms:
+  - フィギュア4 クランチ
+  - 足組み オブリーククランチ
+  - クロスレッグ クランチ
+  - 片側 腹斜筋クランチ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

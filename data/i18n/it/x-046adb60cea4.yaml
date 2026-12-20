@@ -1,0 +1,58 @@
+exercise_id: x-046adb60cea4
+language: it
+status: ai_authored
+translated_from: en
+name: Curl bicipiti 21 con bilanciere
+description: |-
+  Un protocollo ad alto tempo sotto tensione con bilanciere che abbina due serie parziali da sette ripetizioni a sette ripetizioni complete per esaurire intensamente i bicipiti.
+instructions:
+  - |-
+    Stai in piedi eretto impugnando un bilanciere dritto con presa supina alla larghezza delle spalle, braccia distese davanti alle cosce e gomiti vicini alle costole.
+  - |-
+    Esegui 7 ripetizioni nella metà inferiore, portando il bilanciere dalla completa estensione fino a 90 gradi e riabbassandolo con fluidità.
+  - |-
+    Senza fermarti esegui 7 ripetizioni nella metà superiore, salendo dai 90 gradi fino alle spalle e tornando a metà escursione.
+  - |-
+    Concludi la serie senza pausa con 7 ripetizioni complete dal basso all'alto, mantenendo il busto immobile per tutto il tempo.
+cues:
+  - |-
+    Blocca la parte superiore delle braccia lungo i fianchi lasciando ruotare solo gli avambracci.
+  - |-
+    Scegli un carico più leggero del tuo curl standard affinché ogni fase resti pulita.
+common_mistakes:
+  - |-
+    Slanciare le anche o piegarsi indietro per superare le ultime sette ripetizioni complete.
+  - Affrettare le transizioni perdendo lo stop preciso a 90 gradi.
+search_terms:
+  - curl 21 bilanciere
+  - bicipiti 21
+  - serie 21 curl
+  - 7-7-7 bilanciere bicipiti
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

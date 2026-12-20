@@ -1,0 +1,55 @@
+exercise_id: x-582e711fbcd1
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl en croix à la poulie haute
+description: |-
+  Un curl double biceps à la poulie réalisé avec le haut des bras parallèle au sol afin d'offrir une tension continue et un pic de contraction intense des biceps.
+instructions:
+  - |-
+    Réglez les deux poulies d'un vis-à-vis à hauteur d'épaules ou légèrement au-dessus et fixez deux poignées simples.
+  - |-
+    Placez-vous au centre, saisissez une poignée dans chaque main paumes vers le haut et levez les bras tendus sur les côtés parallèles au sol.
+  - |-
+    En gardant les coudes hauts et immobiles, ramenez les deux poignées vers les côtés de la tête et contractez fortement.
+  - |-
+    Retendez lentement les bras pour revenir en position de croix sans laisser les coudes s'abaisser.
+cues:
+  - Figez le haut des bras en place comme lors d'une pose double biceps de face.
+  - Tournez légèrement les auriculaires vers l'intérieur au pic de contraction.
+common_mistakes:
+  - Abaisser les coudes lorsque les poignées se rapprochent de la tête.
+  - Mettre trop lourd, ce qui force les épaules à hausser ou à partir vers l'avant.
+search_terms:
+  - curl crucifix poulie
+  - curl double biceps poulie
+  - curl poulie haute
+  - curl vis-à-vis haut
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

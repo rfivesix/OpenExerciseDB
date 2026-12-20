@@ -1,0 +1,62 @@
+exercise_id: x-7d3f7ef94ef0
+language: sv
+status: ai_authored
+translated_from: en
+name: Hoppande utfall
+description: |-
+  Ett dynamiskt växlande plyometriskt utfall där du hoppar rakt upp och byter benposition i luften. Övningen utvecklar explosiv benstyrka, koordination, balans och kondition.
+instructions:
+  - |-
+    Starta i en balanserad utfallsposition med båda knäna böjda cirka 90 grader och bakre knät svävande strax ovanför golvet.
+  - |-
+    Håll överkroppen rak, bålen spänd och armarna böjda vid sidorna redo att hjälpa till i hoppet.
+  - |-
+    Tryck ifrån kraftfullt med båda benen för att hoppa rakt upp och saxa benen smidigt för att byta främre och bakre ben i luften.
+  - |-
+    Landa mjukt i motsatt utfallsposition och fånga upp kraften genom framfot, framsida lår och säte.
+  - Behåll kontroll i höfter och bål och upprepa kontinuerligt med jämn rytm.
+cues:
+  - Hoppa rakt uppåt för bra lufttid innan du byter fötter.
+  - Landa mjukt och tyst med främre knät i god linje.
+  - Använd en koordinerad motsatt armsving för bättre balans.
+  - Håll bröstet stolt och undvik att slå i bakre knät i golvet.
+common_mistakes:
+  - Att smälla ner bakre knät hårt i golvet i landningen.
+  - Att låta främre knät falla inåt eller glida långt förbi tårna.
+  - Att luta långt framåt i stället för att hoppa rakt upp.
+  - Att fortsätta med slarviga landningar när tröttheten tar över.
+search_terms:
+  - hoppande utfall
+  - utfallshopp
+  - jump lunges
+  - saxhopp utfall
+  - plyometriska utfall
+  - växlande hopputfall
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

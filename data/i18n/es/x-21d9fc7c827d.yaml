@@ -1,0 +1,63 @@
+exercise_id: x-21d9fc7c827d
+language: es
+status: ai_authored
+translated_from: en
+name: Extensión de gemelos en máquina rotativa
+description: |-
+  Aislamiento de gemelos sentado con piernas rectas realizado en una máquina de gemelos horizontal o rotativa, empujando con los metatarsos contra una plataforma pivotante sin compresión espinal.
+instructions:
+  - |-
+    Ajusta la posición del asiento para que las piernas queden casi extendidas con una ligera flexión en las rodillas cuando los metatarsos descansen en la mitad inferior de la plataforma.
+  - |-
+    Siéntate erguido contra el respaldo, sujeta con firmeza las asas laterales para fijar las caderas y desbloquea o carga la posición inicial.
+  - |-
+    Deja que los talones se acerquen despacio hacia tu cuerpo hasta sentir un estiramiento completo y cómodo en los gemelos.
+  - |-
+    Empuja con potencia usando los metatarsos y los dedos gordos para alejar la plataforma pivotante, haciendo una pausa breve en la máxima flexión plantar.
+  - |-
+    Vuelve despacio bajo control hasta el estiramiento profundo antes de empezar la siguiente repetición.
+cues:
+  - |-
+    Empuja de manera uniforme con la parte anterior del pie, dando énfasis al dedo gordo para mantener neutros los tobillos.
+  - |-
+    Haz una pausa completa tanto en el estiramiento inferior como en la contracción superior.
+  - |-
+    Mantén las rodillas fijas con una ligera flexión para que todo el trabajo recaiga en los gemelos.
+common_mistakes:
+  - Flexionar y extender las rodillas para empujar la placa hacia delante.
+  - Rebotar rápido desde el estiramiento inferior y acortar la contracción arriba.
+  - Dejar que los tobillos se vuelquen hacia fuera sobre el dedo meñique.
+search_terms:
+  - máquina de gemelos rotativa
+  - prensa de gemelos horizontal
+  - gemelos sentado piernas rectas
+  - extensión de gemelos en máquina
+  - pantorrillas en prensa
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

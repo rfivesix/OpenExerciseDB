@@ -1,0 +1,57 @@
+exercise_id: x-7bbd2da4d658
+language: es
+status: ai_authored
+translated_from: en
+name: Curl predicador con barra
+description: |-
+  Un curl estricto sentado con barra realizado en un banco Scott o predicador que impide el balanceo del hombro y aísla la cabeza corta del bíceps y el braquial.
+instructions:
+  - |-
+    Ajusta el asiento del banco predicador para que las axilas queden bien apoyadas sobre el borde superior de la almohadilla inclinada con el pecho firme.
+  - |-
+    Sujeta una barra recta con agarre supino al ancho de los hombros y apoya toda la parte posterior de los brazos plana sobre la almohadilla.
+  - |-
+    Eleva la barra con fluidez hacia la altura de los hombros manteniendo los codos bien presionados contra el soporte.
+  - |-
+    Baja la barra lentamente bajo control hasta que los brazos queden casi rectos, deteniéndote justo antes de bloquear de golpe los codos.
+cues:
+  - |-
+    Mantén ambas axilas pegadas con firmeza al borde superior del banco para inmovilizar el torso.
+  - |-
+    Controla mucho el estiramiento inferior para proteger los codos y el tendón del bíceps.
+common_mistakes:
+  - Echar el torso hacia atrás separándolo del soporte para mover más peso.
+  - Dejarse caer con rapidez hasta la hiperextensión en el fondo de cada repetición.
+search_terms:
+  - curl Scott con barra
+  - curl predicador barra recta
+  - curl en banco Scott
+  - curl predicador de bíceps
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

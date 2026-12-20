@@ -1,0 +1,57 @@
+exercise_id: x-c6ea20d7f36f
+language: it
+status: ai_authored
+translated_from: en
+name: Hammer curl seduto su panca inclinata con manubri
+description: |-
+  Un curl in presa neutra con supporto su panca inclinata in cui le braccia pendono dietro la linea del busto, creando tensione in estensione di spalla su brachiale, brachioradiale e capo lungo del bicipite.
+instructions:
+  - |-
+    Imposta una panca inclinata a circa 45–60 gradi e siediti appoggiando saldamente testa e spalle allo schienale.
+  - |-
+    Impugna due manubri con palmi rivolti all'interno (presa neutra) e lascia pendere verticalmente le braccia dietro la linea del busto.
+  - |-
+    Mantenendo i gomiti fermi esattamente sotto le spalle, solleva entrambi i manubri verso la parte anteriore delle spalle.
+  - |-
+    Riabbassali fluidamente fino alla completa estensione senza lasciare che i gomiti oscillino in avanti.
+cues:
+  - Mantieni le spalle incollate allo schienale per tutta la serie.
+  - Punta i pollici verso le spalle mantenendo i polsi neutri.
+common_mistakes:
+  - |-
+    Portare avanti i gomiti durante la salita, eliminando lo stiramento dato dall'inclinazione.
+  - |-
+    Staccare testa o parte alta della schiena dalla panca per chiudere le ripetizioni pesanti.
+search_terms:
+  - hammer curl su panca inclinata
+  - curl a martello inclinato
+  - curl presa neutra su inclinata
+  - incline hammer curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

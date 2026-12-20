@@ -1,0 +1,60 @@
+exercise_id: x-fb75f9afd36e
+language: sv
+status: ai_authored
+translated_from: en
+name: Liggande nackcurl
+description: |-
+  En ryggliggande isolationsövning med kroppsvikt för de främre nackböjarna mot gravitationen. Den ger en kontrollerad och lättillgänglig grund för att förbättra nackstyrka, stabilitet och hållningsuthållighet.
+instructions:
+  - |-
+    Lägg dig på rygg på en plan bänk med axlarna nära kanten så att huvud och nacke hänger fritt utanför.
+  - Håll överkropp, armar och axlar avslappnade och plant mot bänken.
+  - Sänk huvudet långsamt bakåt in i en mild, bekväm sträckning.
+  - |-
+    För hakan mjukt uppåt och mot bröstet tills du känner en tydlig anspänning längs framsidan av nacken.
+  - Håll toppläget kort och återgå sedan långsamt nedåt med kontinuerlig kontroll.
+cues:
+  - Håll axlarna vilande plant mot bänken – lyft inte övre ryggen från dynan.
+  - Rör dig långsamt och mjukt utan några ryck.
+  - Stanna strax innan något obehag känns i nacke eller svalg.
+  - Andas jämnt genom hela setet.
+common_mistakes:
+  - Att använda fart eller nicka snabbt upp och ner med hakan.
+  - Att lyfta axlar och övre överkropp från bänken som en crunch.
+  - Att släppa huvudet för långt bakåt in i överdriven sträckning.
+  - Att hålla andan och bita ihop käken i onödan.
+search_terms:
+  - liggande nackcurl
+  - nackcurl kroppsvikt
+  - nackflexion liggande
+  - främre nackövning
+  - nackträning ryggliggande
+  - haka mot bröst liggande
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

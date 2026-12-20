@@ -1,0 +1,56 @@
+exercise_id: x-1fce11d23476
+language: ja
+status: ai_authored
+translated_from: en
+name: トラップバー・デッドリフト
+description: 六角形のトラップバーの中に入りニュートラルグリップのサイドハンドルを握って行うデッドリフトで、股関節と脚に均等に負荷を分散します。
+instructions:
+  - トラップバーの中央に立ち、足をほぼ腰幅に開いてつま先をわずかに外向きにします。
+  - 股関節を引いて膝を曲げ、左右のニュートラルハンドルの中央をしっかりと握ります。
+  - 胸を張り、肩を下げ、体幹を強く固めてフレームの遊びを取り除きます。
+  - バーが膝の高さを通過するまで上体角度を安定させながら、足裏全体で床を押して滑らかに立ち上がります。
+  - 後ろへ反らずに大臀筋を締めて直立でフィニッシュし、ヒンジと膝曲げを逆再生して静かにプレートを下ろします。
+cues:
+  - 引く前にスネとかかとをハンドルの中央ラインにしっかり揃えます。
+  - 腕で引き上げるのではなく、脚で床を押し離すイメージを持ちます。
+  - 肩甲骨をバックポケットに差し込むように広背筋を引き下げて固めます。
+  - 首を反らさず、数メートル先の床に自然な目線を向けます。
+common_mistakes:
+  - ハンドルの前寄りや後ろ寄りを握ってしまい、バーが空中で傾くこと。
+  - 体幹のブレーシングが不十分なまま引き始め、床から腰が丸まること。
+  - お尻だけが先に上がってしまい、スティッフレッグ気味の引き方になること。
+  - ロックアウトで垂直を超えて後ろへ反り返ること。
+search_terms:
+  - ヘックスバーデッドリフト
+  - トラップバーDL
+  - 六角バーデッドリフト
+  - ニュートラルグリップデッドリフト
+  - シュラッグバーデッドリフト
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

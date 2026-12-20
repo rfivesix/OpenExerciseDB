@@ -1,0 +1,59 @@
+exercise_id: x-57c27473a869
+language: en
+status: ai_authored
+name: Single-Leg Dumbbell Standing Calf Raise
+description: |-
+  Unilateral standing calf raise holding a dumbbell on the working side while optionally steadying yourself with the free hand, ideal for correcting side-to-side calf strength imbalances.
+instructions:
+  - |-
+    Hold a dumbbell in the hand on the same side as the working leg, optionally placing your free hand lightly on a wall, rack, or bench for balance.
+  - |-
+    Stand tall on the working foot on a flat floor or with the ball of the foot on a stable step edge, tucking the non-working foot behind the opposite ankle.
+  - |-
+    Lower the working heel slowly until you reach a full stretch across the calf without letting the knee buckle.
+  - |-
+    Drive smoothly through the ball of the foot and big toe to raise your heel as high as possible, pausing briefly at peak contraction.
+  - |-
+    Lower under control back to the bottom stretch, complete all reps on one leg, and repeat on the other side.
+cues:
+  - Use the free hand only for light balance—avoid pulling yourself upward.
+  - Keep the working knee nearly straight with a soft, stable lock.
+  - Pause for a beat at both the top and bottom of every rep.
+common_mistakes:
+  - Rushing repetitions with ankle bounce instead of controlled pauses.
+  - |-
+    Shifting weight onto the pinky-toe edge instead of pressing evenly through the big toe.
+  - Allowing the hips to twist or drop during the ascent.
+search_terms:
+  - one-leg dumbbell calf raise
+  - single-leg calf raise
+  - unilateral dumbbell calf raise
+  - 1-leg standing calf raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

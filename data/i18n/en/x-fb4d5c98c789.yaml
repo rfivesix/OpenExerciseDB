@@ -1,0 +1,59 @@
+exercise_id: x-fb4d5c98c789
+language: en
+status: ai_authored
+name: Pilates Session
+description: |-
+  An open-ended, duration-tracked Pilates practice emphasizing deep core control, spinal articulation, hip stability, and synchronized lateral breathing. Suitable for low-impact conditioning, active recovery, or postural prehab.
+instructions:
+  - |-
+    Prepare a supportive exercise mat with room to stretch out fully on your back, side, and front.
+  - |-
+    Open with gentle breathing and pelvic-alignment drills to engage the deep abdominal wall (transversus abdominis) and lengthen the spine.
+  - |-
+    Move deliberately through a balanced sequence of controlled core, glute, and spinal-mobility exercises—such as hundred, roll-up, bridges, side-lying leg work, and spine twists.
+  - |-
+    Synchronize every effort phase with steady exhalation and keep movements smooth, precise, and free of momentum.
+  - |-
+    Close with a brief spinal release or gentle stretch while letting heart rate and breathing settle.
+cues:
+  - Prioritize control and precision over speed or repetition count.
+  - Maintain gentle length through the crown of your head and relaxed shoulders.
+  - Match breath smoothly with each transition to avoid holding tension in the neck.
+common_mistakes:
+  - Rushing through exercises using momentum instead of deep core engagement.
+  - Holding your breath during challenging abdominal holds.
+  - |-
+    Gripping the neck or shrugging the shoulders toward the ears on supine curl exercises.
+search_terms:
+  - Pilates
+  - Mat Pilates
+  - Pilates Practice
+  - Pilates Workout
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-193917f54281
+language: es
+status: ai_authored
+translated_from: en
+name: Remo inclinado en máquina Smith
+description: |-
+  Un remo horizontal inclinado sobre el riel guiado de una máquina Smith que fija la trayectoria para concentrar el esfuerzo en espalda alta y dorsales.
+instructions:
+  - |-
+    Coloca la barra de la máquina Smith justo bajo la rodilla (o un poco más baja) y acércate con pies al ancho de caderas.
+  - |-
+    Haz bisagra de cadera con rodillas ligeramente dobladas y espalda plana, agarrando un poco más ancho que los hombros en pronación o supinación.
+  - |-
+    Desengancha la barra y fija el ángulo del torso —normalmente de 30 a 45 grados sobre la horizontal.
+  - |-
+    Tira de la barra recto por el riel hacia el pecho bajo o abdomen alto llevando los codos atrás y retrayendo los omóplatos.
+  - |-
+    Baja la barra con fluidez a lo largo de la guía hasta estirar por completo los brazos antes de la siguiente repetición.
+cues:
+  - |-
+    Colócate de modo que la guía vertical suba recta hacia el ombligo o costillas bajas.
+  - Conserva congelado el ángulo del torso de la primera a la última repetición.
+  - Pausa brevemente arriba apretando en lugar de rebotar en los topes.
+common_mistakes:
+  - |-
+    Ponerse demasiado adelante o atrás creando una trayectoria incómoda contra el riel.
+  - Usar excesivo impulso del torso para despegar la barra.
+  - Redondear la zona lumbar bajo cargas pesadas.
+search_terms:
+  - remo inclinado en smith
+  - remo máquina smith
+  - remo guiado con barra
+  - remo multipower inclinado
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

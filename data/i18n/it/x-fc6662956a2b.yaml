@@ -1,0 +1,62 @@
+exercise_id: x-fc6662956a2b
+language: it
+status: ai_authored
+translated_from: en
+name: Calf raise in piedi al multipower
+description: |-
+  Sollevamento polpacci bilaterale in piedi eseguito con il bilanciere guidato del multipower (Smith machine) sui trapezi superiori, ideale per carichi stabili e pesanti senza limiti di equilibrio.
+instructions:
+  - |-
+    Posiziona un blocco stabile per polpacci o dei dischi piatti sotto la barra del multipower se desideri maggiore allungamento, verificando che non possano ribaltarsi.
+  - |-
+    Regola la barra appena sotto l'altezza delle spalle, posizionati sotto sui trapezi superiori, sgancia i fermi di sicurezza e allinea saldamente gli avampiedi sul blocco o sul pavimento.
+  - |-
+    Stai dritto con ginocchia morbide ma distese, piedi alla larghezza delle anche e core contratto.
+  - |-
+    Abbassa con controllo i talloni fino a raggiungere un pieno allungamento dei polpacci, fai una breve pausa e spingi verticalmente sugli avampiedi più in alto possibile.
+  - |-
+    Contrai forte al picco, scendi lentamente e ruota in sicurezza la barra sui ganci al termine della serie.
+cues:
+  - |-
+    Mantieni il busto verticale lungo la guida della macchina senza inclinarti avanti o indietro.
+  - Usa una breve pausa in basso per evitare il rimbalzo.
+  - Spingi uniformemente sull'avampiede privilegiando la linea dell'alluce.
+common_mistakes:
+  - |-
+    Appoggiarsi sul bordo esterno di un disco sottile rischiando che si ribalti sotto carico.
+  - |-
+    Piegare le ginocchia per far rimbalzare la barra invece di isolare la flessione plantare.
+  - Fermarsi ben prima della massima altezza o dell'allungamento profondo.
+search_terms:
+  - calf al multipower
+  - polpacci Smith machine
+  - standing calf raise multipower
+  - calf raise guidato
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

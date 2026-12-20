@@ -1,0 +1,55 @@
+exercise_id: x-c6ea20d7f36f
+language: de
+status: ai_authored
+translated_from: en
+name: Hammercurl auf der Schrägbank
+description: |-
+  Sitzender Curl im neutralen Griff auf einer Schrägbank; durch die zurückgezogenen Arme entsteht eine starke Dehnungsspannung auf Brachialis, Brachioradialis und langem Bizepskopf.
+instructions:
+  - |-
+    Stelle eine Schrägbank auf etwa 45 bis 60 Grad ein und lehne dich mit Rücken, Schultern und Kopf fest an das Polster.
+  - |-
+    Halte zwei Kurzhanteln im neutralen Griff (Handflächen zueinander) und lass die Arme senkrecht hinter der Körperachse hängen.
+  - |-
+    Halte die Ellbogen ruhig unter den Schultern fixiert und führe beide Hanteln kontrolliert nach oben.
+  - |-
+    Senke die Gewichte langsam bis in die volle Streckung zurück, ohne die Ellbogen nach vorn wandern zu lassen.
+cues:
+  - Drücke die Schulterblätter durchgehend sauber an die Rückenlehne.
+  - Führe die Daumen gerade in Richtung Schultern bei stabilem Handgelenk.
+common_mistakes:
+  - Vorschieben der Ellbogen beim Beugen, wodurch die Dehnung verloren geht.
+  - Abheben des oberen Rückens oder des Kopfs vom Polster.
+search_terms:
+  - Schrägbank Hammercurl
+  - Incline Hammer Curl
+  - Hammercurls sitzend Schrägbank
+  - Kurzhantel Hammercurl schräg
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

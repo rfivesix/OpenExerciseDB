@@ -1,0 +1,60 @@
+exercise_id: x-07b3b67d10b8
+language: fr
+status: ai_authored
+translated_from: en
+name: Écarté unilatéral à la poulie (crossover)
+description: |-
+  Un écarté unilatéral à la poulie avec poignée simple qui amène un bras au-delà de la ligne médiane du corps. Travailler un côté à la fois permet un raccourcissement plus complet du pectoral qu'en bilatéral tout en sollicitant le gainage anti-rotation.
+instructions:
+  - |-
+    Réglez une poulie vers la hauteur d'épaules (ou plus haut/bas pour cibler différentes fibres pectorales) et fixez une poignée simple.
+  - |-
+    Placez-vous de profil ou légèrement tourné dos à la colonne en position décalée, saisissez la poignée avec la main proche et reculez légèrement le bras derrière le buste pour créer la tension.
+  - |-
+    Gainez le tronc et gardez une légère flexion fixe du coude en traçant un large arc vers l'avant et en travers de la ligne médiane.
+  - |-
+    Marquez une brève pause au pic de contraction lorsque la main passe devant le côté opposé de la poitrine en serrant fort le pectoral.
+  - |-
+    Contrôlez le retour sur la même trajectoire jusqu'à un étirement confortable, puis répétez avant de changer de côté.
+cues:
+  - |-
+    Amenez le coude en travers du sternum plutôt que de tirer seulement avec la main.
+  - Gardez le buste face à l'avant et résistez à l'envie de pivoter vers la poulie.
+  - Maintenez exactement le même angle léger du coude pendant toute la répétition.
+common_mistakes:
+  - Transformer l'écarté en développé en pliant et tendant le coude.
+  - Pivoter la cage thoracique et les épaules pour ramener une charge trop lourde.
+  - Laisser l'épaule active hausser ou partir vers l'avant pendant l'étirement.
+search_terms:
+  - écarté unilatéral poulie
+  - crossover un bras
+  - poulie vis-à-vis unilatérale
+  - fly pectoraux un bras
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

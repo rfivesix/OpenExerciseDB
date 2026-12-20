@@ -1,0 +1,63 @@
+exercise_id: x-de550f49a177
+language: it
+status: ai_authored
+translated_from: en
+name: Estensione del Collo da Sdraiato
+description: |-
+  Un esercizio di isolamento prono a corpo libero che rinforza i muscoli posteriori del collo contro gravità. È un punto di partenza accessibile per sviluppare resistenza cervicale, supporto posturale e solidità del collo.
+instructions:
+  - |-
+    Sdraiati prono su una panca piana con il petto comodamente appoggiato sul cuscino e testa e collo oltre il bordo.
+  - |-
+    Tieni le mani ai lati della panca o appoggiate leggermente dietro la schiena e rilassa le spalle verso il basso.
+  - |-
+    Abbassa fluidamente il mento verso il petto finché non senti un leggero allungamento lungo la parte posteriore del collo.
+  - |-
+    Solleva fluidamente la testa contro gravità fino a superare leggermente la posizione neutra, contraendo brevemente i muscoli posteriori del collo.
+  - Riabbassa lentamente la testa con pieno controllo e ripeti senza slancio.
+cues:
+  - Tieni petto e spalle completamente fermi sulla panca.
+  - 'Adotta un ritmo fluido e controllato: non lanciare mai la testa.'
+  - Resta sempre in un arco di movimento privo di dolore.
+  - Mantieni la mascella rilassata e respira con regolarità.
+common_mistakes:
+  - Lanciare bruscamente la testa indietro in un'iperestensione fastidiosa.
+  - Sollevare le spalle verso le orecchie durante l'estensione.
+  - Inarcare la parte alta della schiena sollevando il petto dal cuscino.
+  - |-
+    Eseguire ripetizioni frettolose senza sentire il lavoro dei muscoli posteriori del collo.
+search_terms:
+  - estensione collo corpo libero
+  - estensione collo prona
+  - neck extension sdraiato
+  - estensori collo corpo libero
+  - rinforzo collo posteriore
+  - lying neck extension
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,54 @@
+exercise_id: x-41800a59c7d3
+language: en
+status: ai_authored
+name: Dip Station Knee Raise
+description: |-
+  A supported vertical knee raise performed on a dip station or captain's chair to strengthen the rectus abdominis and hip flexors without taxing grip.
+instructions:
+  - |-
+    Support your bodyweight on a dip station or captain's chair with forearms resting on the pads (or hands gripping parallel bars) and legs hanging straight down.
+  - |-
+    Press your shoulders down away from your ears and brace your trunk against the backrest if present.
+  - |-
+    Bend your knees and curl them upward toward your chest, actively tucking your pelvis upward at the top.
+  - |-
+    Lower your legs slowly back to the hanging start position while preventing your body from swinging.
+cues:
+  - Roll the tailbone forward at the top so the abs flex instead of only the hips.
+  - Keep your shoulders actively depressed rather than sinking into your neck.
+common_mistakes:
+  - Swinging the legs forward and backward to gain momentum.
+  - Stopping at hip height without curling the pelvis upward.
+search_terms:
+  - captain's chair knee raise
+  - roman chair knee raise
+  - parallel bar knee raise
+  - vertical knee raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,58 @@
+exercise_id: x-50183addf72b
+language: de
+status: ai_authored
+translated_from: en
+name: Vorgebeugtes Kurzhantelrudern
+description: |-
+  Beidseitiges Rudern aus der freien Hüftbeuge mit je einer Kurzhantel pro Hand, das eine natürliche Handgelenkstellung und eine gleichmäßige Entwicklung beider Rückenseiten ermöglicht.
+instructions:
+  - Stelle dich hüft- bis schulterbreit hin und halte in jeder Hand eine Kurzhantel.
+  - |-
+    Schiebe die Hüfte nach hinten, beuge die Knie leicht und neige den geraden Oberkörper auf etwa 30 bis 45 Grad vor, sodass die Hanteln senkrecht unter den Schultern hängen.
+  - |-
+    Spanne den Rumpf fest an und ziehe beide Hanteln im neutralen Griff oder Obergriff gleichzeitig in Richtung unterer Rippenbogen und Hüfte.
+  - |-
+    Halte am höchsten Punkt kurz inne, während du die Schulterblätter aktiv zusammenziehst.
+  - |-
+    Senke die Hanteln kontrolliert wieder bis in die volle Armstreckung ab, ohne den Neigungswinkel des Oberkörpers zu verändern.
+cues:
+  - Führe die Ellbogen gedanklich nach hinten zu den Hosentaschen.
+  - Halte den Nacken lang und richte den Blick schräg vor dir auf den Boden.
+  - Halte die Spannung in Bauch und Gesäß über den gesamten Satz.
+common_mistakes:
+  - Den unteren Rücken einrunden statt stabil aus der Hüfte gebeugt zu bleiben.
+  - Mit jeder Wiederholung weiter nach oben ausweichen und zu aufrecht rudern.
+  - Die Schultern zu den Ohren ziehen statt sauber aus dem Rücken zu arbeiten.
+search_terms:
+  - Vorgebeugtes Kurzhantelrudern
+  - Kurzhantel Rudern vorgebeugt
+  - Dumbbell Bent-Over Row
+  - KH Rudern beidarmig
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

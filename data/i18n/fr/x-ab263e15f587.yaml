@@ -1,0 +1,57 @@
+exercise_id: x-ab263e15f587
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl au pupitre à la machine
+description: |-
+  Un exercice de flexion guidée du coude à la machine utilisant un appui incliné pour fournir une résistance fluide et constante sur le chef court du biceps et le brachial.
+instructions:
+  - |-
+    Réglez la hauteur du siège pour que vos aisselles reposent confortablement sur le haut du coussin incliné et que vos coudes soient alignés avec l'axe de rotation de la machine.
+  - |-
+    Saisissez les poignées en supination et appuyez l'arrière des deux bras bien à plat sur le coussin.
+  - |-
+    Montez le levier vers les épaules en suivant un arc régulier et contractez les biceps en haut.
+  - |-
+    Redescendez lentement les poignées vers l'extension complète sans faire claquer les plaques entre les répétitions.
+cues:
+  - |-
+    Alignez directement vos coudes avec l'axe de la machine pour un ressenti optimal.
+  - Gardez les poignets droits et les épaules relâchées loin des oreilles.
+common_mistakes:
+  - |-
+    Être assis trop haut ou trop bas, ce qui fait décoller les coudes du coussin en milieu de série.
+  - Laisser tomber les bras en verrouillage brutal sous une charge lourde.
+search_terms:
+  - machine curl pupitre
+  - machine Larry Scott
+  - curl biceps guidé
+  - preacher curl machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

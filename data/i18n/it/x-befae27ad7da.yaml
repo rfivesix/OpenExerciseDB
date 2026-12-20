@@ -1,0 +1,65 @@
+exercise_id: x-befae27ad7da
+language: it
+status: ai_authored
+translated_from: en
+name: Sessione di Stretching Generale
+description: |-
+  Una sessione libera di stretching per tutto il corpo tracciata in base alla durata totale. Ideale per registrare defaticamenti post-allenamento, routine di recupero dedicate o brevi sessioni quotidiane di mobilità.
+instructions:
+  - |-
+    Scegli i gruppi muscolari contratti o più sollecitati su cui vuoi lavorare, usando se vuoi un tappetino per le posizioni a terra.
+  - |-
+    Entra fluidamente in ogni allungamento statico o dinamico dolce finché non avverti una tensione lieve e confortevole, mai dolore acuto.
+  - |-
+    Mantieni le posizioni statiche per 20-60 secondi per lato respirando lentamente e profondamente.
+  - |-
+    Dedica tempo equilibrato sia al lato sinistro che al destro prima di passare al gruppo muscolare successivo.
+  - Ferma il timer una volta completata la routine prevista.
+cues:
+  - |-
+    Respira lentamente per aiutare i muscoli a rilassarsi più a fondo nell'allungamento.
+  - Cerca una tensione leggera e piacevole, mai fastidio o pizzicore.
+  - Evita di molleggiare con forza nel punto massimo di un allungamento statico.
+  - Dedica più tempo alle zone che hai sentito più rigide durante l'allenamento.
+common_mistakes:
+  - |-
+    Trattenere il respiro irrigidendo esattamente il muscolo che stai cercando di allungare.
+  - Spingere con forza dentro un dolore acuto ad articolazioni o tendini.
+  - Molleggiare ripetutamente in allungamenti passivi profondi.
+  - |-
+    Correre mantenendo le posizioni solo pochi secondi senza dare tempo ai tessuti di adattarsi.
+search_terms:
+  - stretching
+  - sessione stretching
+  - stretching completo
+  - defaticamento stretching
+  - flessibilità
+  - stretching recupero
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

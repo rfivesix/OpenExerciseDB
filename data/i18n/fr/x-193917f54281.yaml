@@ -1,0 +1,62 @@
+exercise_id: x-193917f54281
+language: fr
+status: ai_authored
+translated_from: en
+name: Rowing buste penché à la barre guidée (Smith)
+description: |-
+  Un rowing horizontal buste penché sur le rail guidé d'une Smith machine, verrouillant la trajectoire de la barre pour se concentrer lourdement sur le haut du dos et les grands dorsaux.
+instructions:
+  - |-
+    Placez la barre Smith juste sous les genoux (ou légèrement plus bas) et tenez-vous près de la barre, pieds largeur de hanches.
+  - |-
+    Fléchissez en charnière de hanche, genoux légèrement pliés et dos plat, en saisissant la barre un peu plus large que les épaules en pronation ou supination.
+  - |-
+    Décrochez la barre et fixez votre angle de buste penché — généralement autour de 30 à 45 degrés au-dessus de l'horizontale.
+  - |-
+    Tirez la barre droit le long du rail fixe vers le bas de la poitrine ou le haut de l'abdomen en reculant les coudes et en rétractant les omoplates.
+  - |-
+    Redescendez la barre fluidement sur le rail jusqu'à l'extension complète des bras avant la répétition suivante.
+cues:
+  - |-
+    Placez-vous afin que le rail vertical se dirige droit vers votre nombril ou le bas des côtes.
+  - Gardez l'angle du buste figé de la première à la dernière répétition.
+  - |-
+    Marquez un court arrêt à la contraction haute au lieu de faire rebondir la barre sur les butées.
+common_mistakes:
+  - |-
+    Se tenir trop loin devant ou derrière, créant une trajectoire inconfortable contre le rail.
+  - Donner un grand coup de buste pour lancer la barre.
+  - Arrondir les lombaires sous une charge trop lourde.
+search_terms:
+  - rowing barre guidée smith
+  - rowing buste penché multipress
+  - smith machine bent-over row
+  - tirage dos smith machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-5e589262e2c5
+language: sv
+status: ai_authored
+translated_from: en
+name: Step-up med hantlar
+description: |-
+  En enbensövning där du kliver upp på en stadig låda, bänk eller trappsteg med hantlar längs sidorna. Den bygger enbensstyrka i framsida lår och säte samtidigt som den jämnar ut sidoskillnader.
+instructions:
+  - |-
+    Stå rak vänd mot en stabil låda eller bänk i ungefär knähöjd med en hantel i varje hand längs sidorna.
+  - |-
+    Placera hela främre foten stadigt mitt på ytan så att hälen aldrig hänger utanför kanten.
+  - |-
+    Luta överkroppen lätt framåt, spänn bålen och tryck rakt upp genom främre benet utan att skjuta ifrån hårt med det bakre.
+  - |-
+    Res dig helt rak i toppläget med sträckt höft och knä och nudda lätt lådan med bakre foten vid behov.
+  - |-
+    Sänk dig långsamt och kontrollerat tillbaka ner till golvet och växla ben eller gör klart ena sidan först.
+cues:
+  - Låt det övre benet göra jobbet – håll bakre tån lätt mot golvet.
+  - Låt främre knät spåra mjukt över mitten av foten.
+  - Bromsa nedgången långsamt i stället för att falla ner.
+  - Håll axlarna bakåt och hantlarna stilla längs sidorna.
+common_mistakes:
+  - Att fjädra uppåt från bakre foten för att fuska i uppgången.
+  - Att låta främre knät falla inåt när du trycker upp.
+  - |-
+    Att dunsa snabbt ner i golvet i stället för att kontrollera den excentriska fasen.
+  - Att välja en så hög låda att bäckenet tippar och ländryggen rundas.
+search_terms:
+  - step-up hantlar
+  - kliv upp på låda hantlar
+  - bänk step-up hantlar
+  - dumbbell step-up
+  - enbens step-up
+  - stepup
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

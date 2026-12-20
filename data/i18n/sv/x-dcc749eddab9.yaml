@@ -1,0 +1,65 @@
+exercise_id: x-dcc749eddab9
+language: sv
+status: ai_authored
+translated_from: en
+name: Hävstångsknäböj i maskin
+description: |-
+  En styrd bilateral knäböj i en axelstödd leverage-, V-squat- eller pendelknäböjsmaskin. Den fasta rörelsebågen tar bort balanskrav så att du kan pressa framsida lår och säte säkert nära utmattning.
+instructions:
+  - |-
+    Lasta maskinen, kliv upp på fotplattan med fötterna ungefär axelbrett isär och placera axlarna stadigt under dynorna.
+  - |-
+    Greppa handtagen, spänn bålen, res dig lätt för att frigöra vikten och koppla ur säkerhetsspärren.
+  - |-
+    Sänk dig mjukt längs maskinens bana tills låren når parallellt läge eller strax under med hälarna plant mot plattformen.
+  - |-
+    Behåll stabil knäinriktning och kontakt mot ryggstödet om maskinen har ett sådant.
+  - |-
+    Tryck stadigt genom hela fötterna nästan tillbaka till utsträckta knän utan att smälla i lederna, och lås säkerhetsspärren efter sista repetitionen.
+cues:
+  - Håll båda hälarna hårt pressade mot fotplattan genom hela repetitionen.
+  - Kontrollera det excentriska tempot i stället för att falla ner i bottenstoppen.
+  - |-
+    Justera fotplaceringen något framåt eller bakåt så att den passar dina proportioner.
+  - |-
+    Stanna strax innan fullt utlåsta knän för att behålla jämn spänning i framsida lår.
+common_mistakes:
+  - Att låta hälarna lätta från plattformen i djupet.
+  - Att studsa mot maskinens nedre dämpare eller säkerhetsstopp.
+  - Att låta knäna falla inåt under tunga repetitioner.
+  - Att glömma att låsa säkerhetsspärren ordentligt innan du kliver ur.
+search_terms:
+  - hävstångsknäböj maskin
+  - leverage squat
+  - v-squat maskin
+  - power squat maskin
+  - stående knäböjsmaskin
+  - knäböjsmaskin axelkuddar
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

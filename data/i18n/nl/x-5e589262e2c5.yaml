@@ -1,0 +1,63 @@
+exercise_id: x-5e589262e2c5
+language: nl
+status: ai_authored
+translated_from: en
+name: Dumbbell Step-up
+description: |-
+  Een eenbenige opstap-oefening op een stevige box, bank of verhoging met dumbbells langs je zij. Bouwt unilaterale kracht in quadriceps en bilspieren op en verhelpt links-rechtsverschillen.
+instructions:
+  - |-
+    Ga rechtop staan voor een stabiele box of bank op ongeveer kniehoogte met een dumbbell in elke hand langs je zij.
+  - |-
+    Zet je hele voorste voet recht in het midden van het oppervlak zodat je hiel niet over de rand hangt.
+  - |-
+    Leun met je romp licht naar voren, span je core aan en duw recht omhoog door het voorste been zonder hard af te zetten met je achterste voet.
+  - |-
+    Ga bovenaan helemaal rechtop staan met gestrekte heup en knie en tik de achterste voet desgewenst lichtjes op het platform aan.
+  - |-
+    Laat jezelf langzaam gecontroleerd terugzakken naar de vloer en wissel per herhaling of maak eerst één kant af.
+cues:
+  - Laat het bovenste been het werk doen — houd de achterste teen licht.
+  - Laat de knie van het standbeen mooi boven je middenvoet sporen.
+  - Rem de daling rustig af in plaats van terug omlaag te vallen.
+  - Houd je schouders naar achteren en de dumbbells stil langs je zij.
+common_mistakes:
+  - Met het achterste been omhoog springen om de opwaartse fase te smokkelen.
+  - De knie van het voorste been tijdens het opduwen naar binnen laten zakken.
+  - Snel op de vloer neerkomen in plaats van de excentrische fase te controleren.
+  - Een box kiezen die zo hoog is dat je bekken kantelt en je onderrug bolt.
+search_terms:
+  - dumbbell step-up
+  - db step-up
+  - opstappen met dumbbells
+  - box step-up dumbbells
+  - eenbenige step-up
+  - step-up bankje
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

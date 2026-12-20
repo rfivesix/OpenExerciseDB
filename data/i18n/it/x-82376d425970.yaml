@@ -1,0 +1,63 @@
+exercise_id: x-82376d425970
+language: it
+status: ai_authored
+translated_from: en
+name: Snowboard
+description: |-
+  Sport invernale di resistenza sulla neve che richiede forza isometrica prolungata delle gambe, equilibrio del core, flessione dinamica di ginocchia e caviglie e cambi fluidi di lamina.
+instructions:
+  - |-
+    Assicurati che scarponi, attacchi, tavola e protezioni come il casco siano regolati e chiusi correttamente prima di partire.
+  - |-
+    Adotta una postura centrata con ginocchia flesse, anche in linea con la tavola, spalle parallele alla direzione della tavola e testa rivolta verso la direzione di marcia.
+  - |-
+    Inizia le curve spostando dolcemente la pressione tra lamina back (talloni) e lamina front (punte) usando insieme caviglie, ginocchia e anche.
+  - |-
+    Assorbi dossi e cambi di neve con gambe flessibili e attive invece di bloccare le articolazioni.
+  - |-
+    Fai brevi soste nelle discese lunghe e resta idratato durante tutta la sessione per preservare controllo ed equilibrio.
+cues:
+  - |-
+    Mantieni il peso leggermente spostato avanti sul piede anteriore quando imposti la curva.
+  - |-
+    Muovi insieme caviglie, ginocchia e anche anziché ruotare solo la parte superiore del corpo.
+  - Osserva lontano lungo la pista per anticipare il pendio e gli altri rider.
+common_mistakes:
+  - Arretrare il peso sulla coda perdendo presa sulla lamina di guida.
+  - |-
+    Contro-ruotare le spalle invece di guidare in modo fluido dalla parte inferiore del corpo.
+  - Scendere con gambe rigide e bloccate sulla neve sconnessa.
+search_terms:
+  - snowboarding
+  - tavola da snowboard
+  - sport invernali
+  - snowboard all-mountain
+  - freeride snowboard
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

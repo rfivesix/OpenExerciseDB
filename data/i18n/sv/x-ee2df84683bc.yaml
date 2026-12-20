@@ -1,0 +1,64 @@
+exercise_id: x-ee2df84683bc
+language: sv
+status: ai_authored
+translated_from: en
+name: Knästående latsdrag med gummiband
+description: |-
+  Ett hel- eller halvknästående vertikalt drag med ett gummiband förankrat ovanför huvudet som utmanar bålstabiliteten tillsammans med latsstyrkan.
+instructions:
+  - |-
+    Förankra ett gummiband säkert ovanför huvudet och gå ner på knä på en matta eller vikt handduk vänd mot fästet på ett avstånd som ger lätt spänning med raka armar.
+  - |-
+    Greppa bandet jämnt med båda händerna något bredare än axelbrett och rada upp öron, axlar, höfter och knän lodrätt (eller främre foten platt om du står halvknästående).
+  - |-
+    Spänn mage och säte ordentligt så att ländryggen inte svankar eller gungar bakåt.
+  - |-
+    Dra ner skulderbladen och driv båda armbågarna nedåt mot revbenen tills händerna når bröst- eller axelhöjd.
+  - |-
+    Pausa kort vid maximal spänning och låt sedan armarna glida mjukt tillbaka upp över huvudet under full kontroll.
+cues:
+  - Spänn sätet och håll revbenen rakt ovanför bäckenet genom hela setet.
+  - |-
+    Tänk på att dra armbågarna ner längs sidorna av bålen i stället för bakåt mot ansiktet.
+  - Håll överkroppen helt stilla – bara armar och skulderblad ska röra sig.
+  - Andas ut lugnt när du drar ner och andas in på vägen tillbaka upp.
+common_mistakes:
+  - Att sjunka bak med höften mot hälarna eller luta kraftigt bakåt när du drar.
+  - Att svanka i ländryggen för att få mer hävkraft mot det spända bandet.
+  - Att sitta för långt från fästpunkten så att rörelsen blir en horisontell rodd.
+  - |-
+    Att låta axlarna åka upp mot öronen när bandet sträcker ut armarna ovanför huvudet.
+search_terms:
+  - knästående latsdrag gummiband
+  - halvknästående latsdrag
+  - latsdrag på knä band
+  - hemmaträning latsdrag
+  - kneeling band pulldown
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

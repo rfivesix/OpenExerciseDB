@@ -1,0 +1,66 @@
+exercise_id: x-ee2df84683bc
+language: fr
+status: ai_authored
+translated_from: en
+name: Tirage vertical à genoux avec élastique
+description: |-
+  Un tirage vertical à deux genoux ou un genou au sol réalisé avec un élastique ancré en hauteur, combinant travail des dorsaux et fort gainage du tronc.
+instructions:
+  - |-
+    Fixez solidement un élastique en hauteur et agenouillez-vous sur un tapis face au point d'ancrage, assez loin pour maintenir une légère tension bras tendus.
+  - |-
+    Saisissez l'élastique de façon symétrique un peu plus large que les épaules et alignez oreilles, épaules, hanches et genoux verticalement (ou pied avant à plat en demi-agenouillé).
+  - |-
+    Contractez fort les abdominaux et les fessiers pour empêcher le bas du dos de cambrer ou de partir en arrière.
+  - |-
+    Abaissez les omoplates et tirez les coudes vers les côtes jusqu'à amener les mains vers la poitrine ou les épaules.
+  - |-
+    Marquez une courte pause au pic de tension, puis laissez les bras remonter en douceur sous contrôle complet.
+cues:
+  - |-
+    Serrez les fessiers et gardez les côtes empilées au-dessus du bassin pendant toute la série.
+  - Pensez à tirer les coudes le long du buste plutôt que vers le visage.
+  - 'Gardez le buste totalement immobile : seuls les bras et les omoplates bougent.'
+  - Expirez doucement sur le tirage et inspirez lors du retour vers le haut.
+common_mistakes:
+  - |-
+    Reculer les fesses vers les talons ou se pencher fortement en arrière pendant le tirage.
+  - Cambrer le bas du dos pour gagner du levier contre la résistance élastique.
+  - |-
+    S'agenouiller trop loin du point d'ancrage, transformant le geste en tirage horizontal.
+  - |-
+    Laisser les épaules remonter vers les oreilles lorsque l'élastique tire les bras vers le haut.
+search_terms:
+  - tirage vertical à genoux élastique
+  - pulldown à genoux bande
+  - tirage dorsaux élastique genou
+  - half-kneeling band pulldown
+  - tirage élastique maison
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

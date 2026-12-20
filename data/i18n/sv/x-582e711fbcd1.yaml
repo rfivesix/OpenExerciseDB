@@ -1,0 +1,55 @@
+exercise_id: x-582e711fbcd1
+language: sv
+status: ai_authored
+translated_from: en
+name: Dubbel hög kabelcurl
+description: |-
+  En dubbel bicepscurl i kabelmaskin med överarmarna lyfta parallellt med golvet för konstant spänning och stark toppkontraktion i biceps.
+instructions:
+  - |-
+    Ställ båda trissorna i en dubbel kabelmaskin i axelhöjd eller något högre och fäst enhandshandtag.
+  - |-
+    Stå centrerad mellan tornen, greppa ett handtag i varje hand med handflatorna uppåt och sträck armarna rakt ut åt sidorna parallellt med golvet.
+  - |-
+    Håll armbågarna högt och stilla, curla båda handtagen inåt mot sidorna av huvudet och spänn hårt.
+  - |-
+    Sträck långsamt ut armarna tillbaka till korspositionen utan att låta armbågarna sjunka ned.
+cues:
+  - Frys överarmarna på plats som i en dubbel bicepsposering.
+  - Vrid in lillfingrarna något i toppläget för maximal bicepskontraktion.
+common_mistakes:
+  - Att sänka armbågarna nedåt när handtagen rör sig inåt.
+  - Att använda för tung vikt så att axlarna dras upp eller framåt.
+search_terms:
+  - kabel crucifix curl
+  - dubbel bicepscurl kabel
+  - hög kabelcurl
+  - overhead cable curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

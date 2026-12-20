@@ -1,0 +1,65 @@
+exercise_id: x-befae27ad7da
+language: es
+status: ai_authored
+translated_from: en
+name: Sesión general de estiramientos
+description: |-
+  Una sesión abierta de estiramientos de cuerpo completo registrada por duración total. Ideal para enfriamientos tras entrenar, rutinas de recuperación o movilidad diaria flexible.
+instructions:
+  - |-
+    Elige los grupos musculares tensos o más entrenados que quieras trabajar, usando opcionalmente una esterilla para las posiciones en el suelo.
+  - |-
+    Entra con suavidad en cada estiramiento estático o dinámico suave hasta sentir una tensión ligera y cómoda, nunca dolor agudo.
+  - |-
+    Mantén los estiramientos estáticos entre 20 y 60 segundos por lado respirando lenta y profundamente por nariz y boca.
+  - |-
+    Equilibra el lado izquierdo y el derecho antes de pasar al siguiente grupo muscular.
+  - Detén el temporizador una vez que completes la rutina prevista.
+cues:
+  - |-
+    Respira despacio para favorecer que los músculos se relajen más en el estiramiento.
+  - Busca una ligera sensación de tirantez agradable, no incomodidad ni pinzamiento.
+  - Evita rebotar con fuerza al final de un estiramiento estático.
+  - |-
+    Dedica tiempo extra a las zonas que sentiste más rígidas durante el entrenamiento.
+common_mistakes:
+  - Contener la respiración y tensar justo el músculo que intentas estirar.
+  - Forzar agresivamente hasta sentir dolor agudo en articulaciones o tendones.
+  - Rebotar repetidamente en estiramientos pasivos profundos.
+  - |-
+    Acortar las posturas a solo unos segundos sin dar tiempo a que el tejido se adapte.
+search_terms:
+  - estiramientos
+  - sesión de estiramientos
+  - estiramientos cuerpo completo
+  - vuelta a la calma
+  - sesión de flexibilidad
+  - estiramientos recuperación
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

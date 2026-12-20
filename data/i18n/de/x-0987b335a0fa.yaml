@@ -1,0 +1,61 @@
+exercise_id: x-0987b335a0fa
+language: de
+status: ai_authored
+translated_from: en
+name: Kettlebell Gorilla Row
+description: |-
+  Eine alternierende Ruderübung aus einer tiefen, breitbeinigen Hüftbeuge, bei der eine Kettlebell aktiv in den Boden gedrückt wird, während die andere kontrolliert zur Hüfte rudert.
+instructions:
+  - |-
+    Stelle zwei gleich schwere Kettlebells nebeneinander auf den Boden und nimm einen breiten Stand ein, sodass die Kugeln zwischen deinen Füßen stehen.
+  - |-
+    Beuge dich mit leicht gebeugten Knien und geradem, festem Rücken tief in der Hüfte nach vorne und greife beide Griffe fest.
+  - |-
+    Drücke die ruhende Kettlebell aktiv nach unten in den Boden, um Schulter und Rumpf zu stabilisieren.
+  - |-
+    Ziehe die andere Kettlebell eng am Körper in Richtung unterer Rippenbogen und Hüfte und führe das Schulterblatt dabei bewusst zur Wirbelsäule.
+  - |-
+    Setze die Kugel wieder ruhig auf dem Boden ab, verlagere den Gegendruck auf diese Seite und wiederhole die Bewegung mit dem anderen Arm.
+cues:
+  - Schiebe die Hüfte weit nach hinten und halte die Brust aufgerichtet.
+  - |-
+    Drücke dich aktiv in die stehende Kettlebell, damit dein Oberkörper nicht mitrotiert.
+  - Führe den Ellbogen schräg nach hinten zur Hüfte statt gerade nach oben.
+common_mistakes:
+  - |-
+    Einrunden im unteren Rücken durch fehlende Rumpfspannung oder zu geringe Hüftbeugung.
+  - Aufdrehen des Oberkörpers während der Zugphase statt stabiler Anti-Rotation.
+  - Zu aufrechte Körperhaltung, wodurch mehr gezuckt als sauber gerudert wird.
+search_terms:
+  - Kettlebell Gorilla Row
+  - Gorilla Row
+  - alternierendes Kettlebell Rudern
+  - KB Gorilla Row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

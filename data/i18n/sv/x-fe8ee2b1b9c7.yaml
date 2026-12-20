@@ -1,0 +1,64 @@
+exercise_id: x-fe8ee2b1b9c7
+language: sv
+status: ai_authored
+translated_from: en
+name: Omvänd ryggresning i maskin
+description: |-
+  En magliggande maskinövning för baksidan där överkroppen stabiliseras mot en dyna medan båda benen drivs bakåt och uppåt mot en viktbelastad pendelarm.
+instructions:
+  - |-
+    Lasta pendelarmen försiktigt, fäst fotlederna i remmen eller bakom rullen och lägg dig på mage med höftvecket precis vid dynans kant.
+  - |-
+    Greppa de främre handtagen stadigt för att förankra överkroppen och håll ryggraden neutral med blicken snett neråt.
+  - |-
+    Börja med att låta den viktade pendeln hänga lodrätt rakt under höfterna och ta ett stadigt bålandetag.
+  - |-
+    Spänn säte och baksida lår för att driva båda benen bakåt och uppåt tills de ligger i linje med överkroppen.
+  - |-
+    Pausa kort i full höftsträckning utan att översträcka ländryggen, och bromsa sedan pendeln mjukt tillbaka till startläget.
+cues:
+  - Kontrollera bottenvändningen i stället för att låta fart svinga upp vikten igen.
+  - Håll överkroppen helt förankrad mot dynan med ett stadigt grepp i handtagen.
+  - Avsluta lyftet när benen ligger i rak linje med höfter och axlar.
+  - Behåll en lätt böjning i knäna vid behov för att inte tappa spänningen i sätet.
+common_mistakes:
+  - Att svinga benen långt fram under dynan för att skapa okontrollerad pendelfart.
+  - Att överdriva svanken i ländryggen kraftigt ovanför horisontalläget i toppen.
+  - |-
+    Att ligga för långt upp på dynan med höfterna, vilket blockerar ren höftböjning och -sträckning.
+  - |-
+    Att stressa igenom snabba repetitioner i stället för att hålla aktiv excentrisk kontroll.
+search_terms:
+  - reverse hyper
+  - omvänd ryggresning
+  - reverse hyperextension
+  - pendelmaskin baksida
+  - höftextension magliggande maskin
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

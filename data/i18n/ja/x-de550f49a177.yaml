@@ -1,0 +1,57 @@
+exercise_id: x-de550f49a177
+language: ja
+status: ai_authored
+translated_from: en
+name: ライイング・ネックエクステンション
+description: 重力に逆らって首の後ろ側（頚部伸筋群）を強化するうつ伏せの自重アイソレーション種目です。首の持久力・姿勢維持・タフさを養うための安全な出発点となります。
+instructions:
+  - フラットベンチにうつ伏せになり、胸をパッドに心地よく乗せ、頭と首を縁から外へ出します。
+  - 両手はベンチの側面か背中に軽く添え、肩の力を抜いて下に下げます。
+  - 首の後ろ側に心地よいストレッチを感じるまで、顎を胸の方へ滑らかに下ろします。
+  - 重力に逆らってニュートラルよりわずかに上の位置まで頭を滑らかに持ち上げ、首の後ろ側を軽く収縮させます。
+  - 反動を使わずに完全なコントロールでゆっくり下ろし、繰り返します。
+cues:
+  - 胸と肩はベンチ上で完全に静止させたまま保ちます。
+  - 決して頭を振らず、滑らかでコントロールされたテンポで行います。
+  - 痛みのない安全な可動域の範囲内にとどめます。
+  - 顎の力を抜き、安定した呼吸を続けます。
+common_mistakes:
+  - 頭を勢いよく後方へ跳ね上げ、不快な過伸展をしてしまうこと。
+  - 持ち上げる際に肩を耳の方へすくみ上げてしまうこと。
+  - 背中上部を反らせて胸をパッドから浮かせてしまうこと。
+  - 首後ろの働きを感じず、反復を急いでしまうこと。
+search_terms:
+  - 自重ネックエクステンション
+  - うつ伏せネックエクステンション
+  - ライイングネックレイズ
+  - 首後ろトレーニング
+  - リアネックレイズ
+  - ネック強化うつ伏せ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

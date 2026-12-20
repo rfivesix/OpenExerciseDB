@@ -1,0 +1,55 @@
+exercise_id: x-63937b3d1b08
+language: sv
+status: ai_authored
+translated_from: en
+name: Spider curl med skivstång
+description: |-
+  En bröststödd skivstångscurl som utförs framåtlutad på en lutande bänk, vilket tar bort all gungning och lägger starkt fokus på biceps korta huvud.
+instructions:
+  - |-
+    Ställ in en lutande bänk på cirka 45 grader och lägg dig med bröstet mot dynan, axlarna över överkanten och tårna stadigt i golvet.
+  - |-
+    Håll en rak skivstång i axelbrett underhandsgrepp och låt armarna hänga rakt ned vertikalt.
+  - Curla stången uppåt mot hakan medan överarmarna hålls vinkelräta mot golvet.
+  - |-
+    Pausa ett ögonblick i toppläget och sänk sedan stången långsamt tillbaka till full armsträckning.
+cues:
+  - Håll bröstet stadigt pressat mot dynan genom hela setet.
+  - |-
+    Tänk att du för underarmarna rakt uppåt i stället för att svinga armbågarna bakåt.
+common_mistakes:
+  - Att lyfta bröstet från bänken för att rycka upp vikten.
+  - Att korta bottenläget innan armarna hänger helt vertikalt.
+search_terms:
+  - spider curl
+  - bröststödd bicepscurl
+  - magliggande lutande curl
+  - skivstång spider curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

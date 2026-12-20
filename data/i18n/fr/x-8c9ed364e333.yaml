@@ -1,0 +1,58 @@
+exercise_id: x-8c9ed364e333
+language: fr
+status: ai_authored
+translated_from: en
+name: Bûcheron à la poulie haute-basse
+description: |-
+  Un exercice de rotation diagonale descendante à la poulie ciblant les obliques et les stabilisateurs profonds du tronc grâce à une rotation contrôlée du thorax et des hanches.
+instructions:
+  - |-
+    Réglez une poulie au-dessus de la tête avec une poignée simple et placez-vous de profil face à la colonne, les pieds légèrement plus écartés que la largeur des hanches.
+  - |-
+    Saisissez la poignée à deux mains au-dessus de l'épaule la plus proche de la poulie, en gardant les bras presque tendus et la sangle abdominale gainée.
+  - |-
+    Pivotez la cage thoracique et les hanches en diagonale vers le bas en tirant la poignée en travers du corps jusqu'au-delà de la hanche opposée.
+  - |-
+    Contrôlez le retour vers la position de départ sans laisser la charge déséquilibrer le buste ; terminez toutes les répétitions avant de changer de côté.
+cues:
+  - |-
+    Déplacez la poignée grâce à la rotation du buste en gardant les bras tendus devant la poitrine.
+  - |-
+    Pivotez légèrement sur le pied arrière pour que la rotation passe également de manière fluide par les hanches.
+common_mistakes:
+  - |-
+    Tirer la poignée tout droit vers le bas avec les bras et les grands dorsaux au lieu de faire pivoter le tronc.
+  - Cambrer excessivement le bas du dos en position haute de départ.
+search_terms:
+  - woodchopper poulie haute
+  - bûcheron poulie descendant
+  - rotation buste poulie haute
+  - tirage diagonal poulie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

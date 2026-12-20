@@ -1,0 +1,60 @@
+exercise_id: x-47bd6d8e4406
+language: de
+status: ai_authored
+translated_from: en
+name: Bizeps-Curls mit Hantelscheibe
+description: |-
+  Stehende Bizepsübung, bei der eine Hantelscheibe außen gegriffen (oder je eine Scheibe pro Hand gehalten) und über eine saubere Ellbogenbeugung nach oben geführt wird – mit zusätzlicher Beanspruchung der Griffkraft.
+instructions:
+  - |-
+    Stelle dich hüftbreit und aufrecht hin, spanne den Rumpf an und greife eine Hantelscheibe fest an den Positionen 3 und 9 Uhr (oder je eine Scheibe pro Hand).
+  - |-
+    Beginne mit gestreckten Armen vor den Oberschenkeln und halte die Ellbogen eng an den Rippen.
+  - |-
+    Beuge ausschließlich die Ellbogen, um die Scheibe in einem kontrollierten Bogen bis etwa auf Brusthöhe anzuheben.
+  - |-
+    Halte die Spannung oben kurz und drücke den Bizeps sowie die Griffkraft aktiv zusammen.
+  - |-
+    Senke die Scheibe langsam und kontrolliert wieder in die Ausgangsposition ab, ohne die Schultern nach vorne fallen zu lassen.
+cues:
+  - Fixiere die Oberarme eng an deinem Oberkörper.
+  - Halte die Handgelenke neutral und greife die Scheibe aktiv fest.
+  - Lasse die Abwärtsbewegung kontrolliert über zwei bis drei Sekunden ablaufen.
+common_mistakes:
+  - Mit dem Oberkörper oder der Hüfte Schwung zu holen.
+  - Die Ellbogen weit nach vorne zu schieben, sodass die vordere Schulter übernimmt.
+  - Die Scheibe in der Abwärtsphase einfach nach unten fallen zu lassen.
+search_terms:
+  - Plate Curl
+  - Hantelscheiben Curl
+  - Bizepscurl mit Scheibe
+  - Scheiben-Curl
+  - Plate Biceps Curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

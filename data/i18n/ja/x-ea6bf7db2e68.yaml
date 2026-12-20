@@ -1,0 +1,58 @@
+exercise_id: x-ea6bf7db2e68
+language: ja
+status: ai_authored
+translated_from: en
+name: アシスト・ピストルスクワット
+description: |-
+  ラックの支柱やドア枠などの頑丈な支えに手を軽く添えて行う片脚フルスクワットです。片脚の筋力と足首の柔軟性を養いながら、補助なしピストルスクワットへ向かう理想的な練習になります。
+instructions:
+  - 頑丈な支柱・ラック・ドア枠の前に立ち、胸の高さで片手または両手を軽く添えます。
+  - 反対側の脚を床から浮かせて真っ直ぐ前に伸ばし、つま先を軽く上向きに保ちます。
+  - 軸足のかかとを床に貼り付けたままお尻を引き、膝を曲げて深い片脚スクワットへ滑らかに下ろします。
+  - バランス維持ときつい局面を通過するのに必要な分だけ、手の補助を使います。
+  - 軸足で強く踏み込んで立ち上がり、片側の回数を終えたら脚を切り替えます。
+cues:
+  - 支えは主にバランス用と考え、脚にしっかり仕事をさせましょう。
+  - 軸足の足裏全体、特にかかとを床にしっかり着けたままにします。
+  - 前に伸ばした脚は床に触れないようアクティブに持ち上げ続けます。
+  - ボトムへ崩れ落ちず、ゆっくりとコントロールして下ろします。
+common_mistakes:
+  - 脚で押すのではなく、腕の力で強く体を引き上げてしまうこと。
+  - 軸足のかかとが床から浮き上がってしまうこと。
+  - 軸足の膝が鋭く内側へ倒れ込んでしまうこと。
+  - コントロールなしにボトム位置へ急激に落下してしまうこと。
+search_terms:
+  - アシストピストルスクワット
+  - 補助付き片脚スクワット
+  - ラックアシストピストルスクワット
+  - ドア枠ピストルスクワット
+  - ピストルスクワット練習
+  - ワンレッグスクワット補助
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

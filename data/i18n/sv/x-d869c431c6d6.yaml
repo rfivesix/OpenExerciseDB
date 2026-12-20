@@ -1,0 +1,56 @@
+exercise_id: x-d869c431c6d6
+language: sv
+status: ai_authored
+translated_from: en
+name: Waiter curl med hantel
+description: |-
+  En tvåhands bicepscurl med en enda hantel där de öppna handflatorna vänds uppåt under den övre viktskivan, vilket ger strikt supination och kraftig toppkontraktion.
+instructions:
+  - |-
+    Stå rakt med höftbrett mellan fötterna och håll en hantel lodrätt genom att lägga de öppna handflatorna platt under den övre viktskivans insida.
+  - |-
+    Håll armbågarna prydligt intill sidorna medan hantelns nedre del hänger rakt ned.
+  - |-
+    Curla hanteln uppåt framför överkroppen med handflatorna helt platta och vända mot taket.
+  - |-
+    Spänn hårt nära övre brösthöjd och sänk sedan vikten långsamt tillbaka till raka armar utan att greppa hårt med fingrarna.
+cues:
+  - |-
+    Föreställ dig att du balanserar en tung bricka platt på handflatorna under hela repetitionen.
+  - Håll axlarna nedåt och bakåt så att främre axlarna inte tar över lyftet.
+common_mistakes:
+  - Att luta hanteln eller greppa slarvigt så att handlederna rullar inåt.
+  - Att dra upp axlarna eller skjuta fram armbågarna rakt fram i toppläget.
+search_terms:
+  - waiter curl
+  - brickcurl hantel
+  - servitörcurl
+  - tvåhands hantelcurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

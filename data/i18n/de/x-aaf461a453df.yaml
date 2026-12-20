@@ -1,0 +1,62 @@
+exercise_id: x-aaf461a453df
+language: de
+status: ai_authored
+translated_from: en
+name: Beidseitiges Seitheben am Kabelzug
+description: |-
+  Überkreuztes beidseitiges Seitheben zwischen zwei tiefen Kabelzügen, das der seitlichen Schulter bereits in der gedehnten unteren Position hohe, durchgehende Spannung bietet.
+instructions:
+  - |-
+    Stelle dich mittig zwischen zwei Kabeltürme mit tief eingestellten Umlenkrollen (etwa knöchel- bis schienbeinhoch).
+  - |-
+    Fasse überkreuz mit jeder Hand den gegenüberliegenden Griff (linke Hand greift rechtes Kabel, rechte Hand greift linkes Kabel).
+  - |-
+    Mache einen kleinen Schritt vor oder zurück, damit die Kabel frei vor deinen Oberschenkeln laufen, spanne den Rumpf an und halte die Ellbogen leicht gebeugt.
+  - |-
+    Führe beide Arme flüssig seitlich leicht vor der Körperebene nach oben bis ungefähr auf Schulterhöhe.
+  - |-
+    Halte oben kurz inne und senke die Arme kontrolliert zurück vor den Körper, ohne dass die Gewichtsblöcke absetzen.
+cues:
+  - |-
+    Eine Rollenhöhe knapp unter Knie- oder Handgelenkshöhe sorgt für noch mehr Spannung in der Dehnung.
+  - |-
+    Schiebe die Hände weit nach außen Richtung Wände statt die Schultern hochzuziehen.
+  - Halte den Oberkörper ruhig und arbeite ohne Rücklage.
+common_mistakes:
+  - |-
+    Die Kabel an den Oberschenkeln schleifen lassen, weil man exakt auf einer Linie mit den Rollen steht.
+  - Die Ellbogen stark beugen und das Gewicht eher mit den Armen hochreißen.
+  - Aus dem Oberkörper Schwung holen.
+search_terms:
+  - beidseitiges Seitheben Kabelzug
+  - Dual-Cable Lateral Raise
+  - Seitheben überkreuz Kabelzug
+  - Cable Crossover Seitheben
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

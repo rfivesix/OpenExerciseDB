@@ -1,0 +1,62 @@
+exercise_id: x-dcc749eddab9
+language: en
+status: ai_authored
+name: Machine Leverage Squat
+description: |-
+  A guided bilateral squat performed on a shoulder-pad leverage, V-squat, or pivot squat machine. The fixed resistance arc removes balance limitations so you can push the quadriceps and glutes safely close to failure.
+instructions:
+  - |-
+    Load the machine, step onto the footplate with feet around shoulder-width apart, and position your shoulders firmly beneath the pads.
+  - |-
+    Grip the handles, brace your core, stand slightly to unrack the load, and disengage the safety lever.
+  - |-
+    Descend smoothly along the machine's path until your thighs reach parallel or slightly below with heels flat on the platform.
+  - |-
+    Maintain steady knee alignment and back contact against the pads if your machine includes a backrest.
+  - |-
+    Drive firmly through your full feet to return nearly to lockout without snapping your knees, and re-engage the safety lever after the final rep.
+cues:
+  - Keep both heels pressed flat against the footplate throughout the rep
+  - Control the eccentric tempo instead of dropping onto the bottom stops
+  - Adjust foot placement slightly forward or back to fit your leverage comfortably
+  - Stop just shy of hard knee lockout to keep steady tension on the quads
+common_mistakes:
+  - Letting the heels peel off the platform at depth
+  - Bouncing off the machine's bottom bumper or safety stops
+  - Allowing the knees to collapse inward during heavy reps
+  - Forgetting to lock the safety lever securely before stepping out
+search_terms:
+  - leverage squat
+  - v-squat machine
+  - power squat machine
+  - pendulum leverage squat
+  - standing machine squat
+  - plate loaded squat machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

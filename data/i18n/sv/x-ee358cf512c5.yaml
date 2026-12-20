@@ -1,0 +1,62 @@
+exercise_id: x-ee358cf512c5
+language: sv
+status: ai_authored
+translated_from: en
+name: Golvpress med skivstång
+description: |-
+  Horisontell press liggande plant på golvet så att överarmarna tar i underlaget varje repetition, vilket kortar bottenläget för att skona axlarna och överbelasta triceps och utlåsning.
+instructions:
+  - |-
+    Ställ stånghållarna lågt i ett power rack så att du kan lyfta av stången säkert liggande på golvet (eller lägg säkerhetspinnar strax över brösthöjd).
+  - |-
+    Ligg plant på golvet med ögonen under stången, böjda ben med fötterna i golvet eller raka ben, och dra ihop skulderbladen stadigt under dig.
+  - |-
+    Greppa stången något bredare än axelbrett med raka handleder, lyft av den över bröstet och stabilisera kroppen.
+  - |-
+    Sänk stången under kontroll tills baksidan av överarmarna och armbågarna vilar försiktigt mot golvet utan att slå i.
+  - |-
+    Pausa kort med bibehållen spänning och pressa sedan stången kraftfullt rakt upp till utlåsning.
+cues:
+  - Nudda golvet mjukt i stället för att släppa ned och studsa tillbaka.
+  - |-
+    Håll handlederna rakt över underarmarna och armbågarna i ungefär 45 graders vinkel.
+  - Håll hela övre ryggen stadigt förankrad mot golvet.
+common_mistakes:
+  - Att studsa armbågarna hårt mot golvet för att fuska i vändningen.
+  - |-
+    Att lyfta av stången från för högt eller lågt läge utan ställning, vilket belastar axlarna.
+  - Att låta handlederna vikas bakåt under tung belastning.
+search_terms:
+  - floor press
+  - golvpress skivstång
+  - bänkpress på golv
+  - dödstopp golvpress
+  - tricepspress golv
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

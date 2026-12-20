@@ -1,0 +1,64 @@
+exercise_id: x-4cbe84f7cec5
+language: nl
+status: ai_authored
+translated_from: en
+name: Smith Machine Flat Bench Press
+description: |-
+  Een vlakke bench press langs de geleide rail van een Smith machine. De vaste baan neemt zijwaartse balansvragen weg, zodat je je puur kunt richten op drukkracht en gecontroleerde borstspanning, vaak met ingebouwde veiligheidsstoppen.
+instructions:
+  - |-
+    Centreer een vlak bankje onder de stang van de Smith machine zodat de rail recht boven je midden- tot onderborst loopt wanneer je ligt. Zet de veiligheidsstoppen net onder borsthoogte.
+  - |-
+    Zet je voeten stevig neer, knijp je schouderbladen naar achteren en omlaag tegen het bankje en pak de stang iets breder dan schouderbreedte vast.
+  - |-
+    Draai de stang voor- of achteruit los van de haken en houd hem stabiel boven je borst.
+  - |-
+    Laat de stang gecontroleerd zakken langs de vaste geleiding tot hij je middenborst licht raakt of net erboven stopt, met je ellebogen op ongeveer 45 graden.
+  - |-
+    Druk krachtig omhoog tot net voor volledige ellebooglockout, houd spanning op de borst en haak de stang aan het einde veilig terug.
+cues:
+  - |-
+    Check de plaatsing van het bankje met een lege stang zodat de rail op het juiste punt op je borst landt.
+  - |-
+    Duw je bovenrug stevig in het kussen en je voeten in de vloer bij elke herhaling.
+  - |-
+    Hanteer een rustig tempo naar beneden in plaats van de stang snel op de stoppen te laten vallen.
+common_mistakes:
+  - |-
+    Het bankje te ver naar voren of achteren zetten waardoor de stang richting keel of buik zakt.
+  - |-
+    De ellebogen 90 graden wijd uitzetten, wat schouderklachten kan geven op de vaste rail.
+  - De veiligheidsstoppen overslaan wanneer je alleen tot nabij spierfalen traint.
+search_terms:
+  - Smith flat bench
+  - Smith machine bench press
+  - geleid vlak bankdrukken
+  - Smith chest press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

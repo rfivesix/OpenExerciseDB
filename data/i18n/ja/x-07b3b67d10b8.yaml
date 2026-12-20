@@ -1,0 +1,53 @@
+exercise_id: x-07b3b67d10b8
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルアーム・ケーブルクロスオーバー
+description: 1本のDハンドルを使って腕を体の正中線を越えるまで引き込む片腕ケーブルフライ。片側ずつ行うことで両手よりも大胸筋を深く短縮でき、体幹の抗回旋安定性も鍛えられる。
+instructions:
+  - ケーブルプーリーを肩の高さ付近（または狙う線維に合わせて上下に調整）に設定し、Dハンドルを取り付ける。
+  - マシンに対し横向きまたはやや斜め外向きに前後開脚スタンスで立ち、マシン側の手でハンドルを握り、張力がかかるよう腕をわずかに胴体の後ろへ開く。
+  - 体幹を固め、肘の軽い曲げ角度を一定に固定したまま、大きな弧を描いて腕を前・正中線を越える位置へ運ぶ。
+  - 手が胸の反対側の前を通過したピーク収縮の位置で一瞬静止し、大胸筋を強く絞る。
+  - 大胸筋に心地よいストレッチを感じるまで同じ軌道でコントロールして戻し、規定回数終えてから左右を入れ替える。
+cues:
+  - 手だけで引かず、肘を胸骨の前を越える位置へ運ぶ意識で行う。
+  - 胴体を正面に向けたまま固定し、ケーブル側へひねられないように踏ん張る。
+  - レップ全体を通して同じ軽い肘角度を維持する。
+common_mistakes:
+  - 肘を曲げ伸ばししてフライではなくプレス動作になってしまう。
+  - 重い重量を正中線へ引くために胸郭や肩を大きく回旋させてしまう。
+  - ストレッチ局面で動作側の肩がすくんだり前へズレたりする。
+search_terms:
+  - シングルアーム ケーブルフライ
+  - ワンハンド ケーブルクロスオーバー
+  - 片腕 ケーブル チェストフライ
+  - スタンディング シングルアーム ペックフライ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

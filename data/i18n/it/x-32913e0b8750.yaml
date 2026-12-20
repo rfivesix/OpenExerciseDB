@@ -1,0 +1,63 @@
+exercise_id: x-32913e0b8750
+language: it
+status: ai_authored
+translated_from: en
+name: Piegamenti agli anelli
+description: |-
+  Impegnativo piegamento orizzontale eseguito con le mani sospese agli anelli da ginnastica. Le cinghie instabili impongono una stabilizzazione continua del cingolo scapolare e del core, permettendo un allungamento più profondo del petto in basso e una chiusura naturale con rotazione esterna degli anelli (RTO) in alto.
+instructions:
+  - |-
+    Regola un paio di anelli da ginnastica leggermente sollevati dal pavimento (alzali per ridurre la difficoltà). Impugna saldamente gli anelli e porta i piedi indietro in un plank rigido in hollow body.
+  - |-
+    Mantieni glutei e addominali ben contratti affinché il corpo formi un'unica linea pulita dalla testa ai talloni, con i polsi allineati sotto le spalle.
+  - |-
+    Scendi fluidamente con il petto tra gli anelli tenendo i gomiti a circa 30–45 gradi dal busto fino a sentire un intenso allungamento controllato dei pettorali.
+  - |-
+    Spingi con i palmi per risalire mantenendo gli anelli stabili vicino a spalle e avambracci.
+  - |-
+    Alla massima estensione dei gomiti protrai leggermente le scapole e, facoltativamente, ruota gli anelli verso l'esterno (pollici rivolti fuori) per il picco di contrazione del petto.
+cues:
+  - |-
+    Contrai forte i glutei e richiama le costole verso il basso così che le anche non cedano mai.
+  - |-
+    Tieni gli anelli vicini al busto evitando che scappino lateralmente sotto fatica.
+  - |-
+    Scendi sotto il livello degli anelli mantenendo le spalle basse lontano dalle orecchie.
+common_mistakes:
+  - Lasciare che la zona lombare si inarchi e che i fianchi cadano verso terra.
+  - |-
+    Aprire i gomiti a 90 gradi facendo sfregare fastidiosamente le cinghie contro le braccia.
+  - Ridurre la profondità o perdere tensione verso l'interno in chiusura.
+search_terms:
+  - push-up agli anelli
+  - piegamenti anelli ginnastica
+  - ring push-up
+  - RTO push-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

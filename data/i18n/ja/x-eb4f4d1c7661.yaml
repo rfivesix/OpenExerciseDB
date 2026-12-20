@@ -1,0 +1,54 @@
+exercise_id: x-eb4f4d1c7661
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・クリーンプル
+description: |-
+  キャッチ動作を省き、床からのクリーンのファーストプルとセカンドプルを再現するウェイトリフティング補強種目。フルクリーンより重い重量を扱えるため、爆発的なトリプルエクステンション、背筋力、垂直方向のシュラッグを過負荷で鍛えられる。
+instructions:
+  - 足を腰幅でつま先をやや外に向け、肩幅のクリーングリップ（高重量ではフックグリップまたはストラップ）でバーベルを構える。
+  - フラットな背骨と胸の張りを保ち、肩をバーのわずかに前に置き、広背筋を使ってバーの遊び（スラック）を取り除く。
+  - バーが膝を通過するまで背中の角度を一定に保ちながら、脚で床を滑らかに押し切る。
+  - バーを太もも上部に沿わせて引き込み、足首・膝・股関節を真上へ爆発的に伸ばすトリプルエクステンションを行う。
+  - 肘を曲げずに腕を伸ばしたまま耳へ向けて激しく垂直シュラッグしてフィニッシュし、コントロールして床へ滑らかに戻す。
+cues:
+  - 床から離す瞬間は我慢して脚で押し、最大スピードは太もも上部まで温存する。
+  - かかとの後ろへ激しく反らず、真上に向かって垂直に駆動する。
+  - トップのシュラッグまで腕を長く伸ばしたまま維持する。
+common_mistakes:
+  - 早い段階で肘を曲げてしまい、雑なアップライトロウになってしまう。
+  - 胸が低いまま、床から離す瞬間に先にお尻だけが高く上がってしまう。
+  - 真上へ駆動せず、太ももでバーを水平前方に弾き飛ばしてしまう。
+search_terms:
+  - クリーンプル
+  - オリンピック クリーンプル
+  - バーベル クリーンデッドリフトプル
+  - クリーン エクステンションプル
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,56 @@
+exercise_id: x-7bbd2da4d658
+language: sv
+status: ai_authored
+translated_from: en
+name: Scottcurl med skivstång
+description: |-
+  En strikt sittande bicepscurl på scottbänk som hindrar axelsving och isolerar biceps korta huvud samt brachialis.
+instructions:
+  - |-
+    Justera sätet på scottbänken så att armhålorna vilar stadigt över den vinklade dynans övre kant med bröstet stött.
+  - |-
+    Greppa en rak skivstång i axelbrett underhandsgrepp och vila baksidan av båda överarmarna plant mot dynan.
+  - |-
+    Curla stången mjukt uppåt mot axelhöjd medan armbågarna hålls pressade mot dynan.
+  - |-
+    Sänk stången långsamt under kontroll tills armarna nästan är raka, och stanna strax innan de låses ut.
+cues:
+  - |-
+    Håll båda armhålorna förankrade mot toppen av dynan så att överkroppen förblir stilla.
+  - Kontrollera bottenläget noggrant för att skydda armbågar och bicepssenor.
+common_mistakes:
+  - Att kasta överkroppen bakåt från dynan för att lyfta tyngre vikt.
+  - Att falla snabbt ned i översträckning i botten av varje repetition.
+search_terms:
+  - preacher curl skivstång
+  - scottbänk bicepscurl
+  - bicepscurl på scottbänk
+  - rak stång scottcurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-f3e2f7d52728
+language: en
+status: ai_authored
+name: Dumbbell Curtsy Lunge
+description: |-
+  An alternating diagonal reverse lunge holding dumbbells at the sides or goblet position. Crossing the rear leg diagonally behind the front leg increases glute medius and adductor engagement while challenging hip control.
+instructions:
+  - |-
+    Stand tall with feet hip-width apart while holding a dumbbell in each hand at your sides (or one at chest height).
+  - |-
+    Keep your chest and hips facing straight forward as you step one foot diagonally backward and across behind your standing leg.
+  - |-
+    Lower your rear knee smoothly toward the floor until your front thigh approaches parallel and your front heel stays firmly grounded.
+  - |-
+    Maintain steady alignment of the front knee over the mid-foot without letting it twist inward painfully.
+  - |-
+    Push powerfully through the front foot to return to standing, then alternate to the opposite side.
+cues:
+  - Keep your hips and shoulders square to the front wall
+  - |-
+    Step only far enough across that the front knee still feels strong and comfortable
+  - Press through the heel and mid-foot of the working front leg
+  - Lower with control instead of bumping the rear knee into the floor
+common_mistakes:
+  - Crossing the rear leg so far behind that the front knee torques awkwardly
+  - Twisting the torso and pelvis toward the stepping side
+  - Letting the front heel pop upward during the descent
+  - Using excessive load that destabilizes the diagonal stride
+search_terms:
+  - curtsy lunge dumbbell
+  - db curtsy lunge
+  - crossover reverse lunge
+  - diagonal dumbbell lunge
+  - skater lunge dumbbell
+  - curtsy squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

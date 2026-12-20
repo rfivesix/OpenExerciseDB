@@ -1,0 +1,59 @@
+exercise_id: x-fb4d5c98c789
+language: nl
+status: ai_authored
+translated_from: en
+name: Pilates-sessie
+description: |-
+  Een flexibele, op tijd bijgehouden pilatessessie gericht op diepe core-controle, articulatie van de wervelkolom, heupstabiliteit en gesynchroniseerde ademhaling. Geschikt voor training met lage impact, actief herstel of houdingspreventie.
+instructions:
+  - |-
+    Leg een ondersteunende oefenmat klaar met ruimte om je volledig op rug, zij en buik uit te strekken.
+  - |-
+    Start met rustige ademhaling en bekkenuitlijning om de diepe buikspier (transversus abdominis) te activeren en je wervelkolom te verlengen.
+  - |-
+    Beweeg doelbewust door een evenwichtige reeks gecontroleerde core-, bil- en rugmobiliteitsoefeningen — zoals the hundred, roll-up, bridges, zijliggend beenwerk en spine twists.
+  - |-
+    Koppel elke inspanningsfase aan een rustige uitademing en houd bewegingen vloeiend, precies en vrij van momentum.
+  - |-
+    Sluit af met een korte ontspanning of milde rek voor de rug terwijl hartslag en ademhaling tot rust komen.
+cues:
+  - Geef voorrang aan controle en precisie boven snelheid of aantal herhalingen.
+  - Bewaar lichte lengte door de kruin van je hoofd en houd je schouders ontspannen.
+  - Stem je adem soepel af op elke overgang om spanning in de nek te voorkomen.
+common_mistakes:
+  - Te snel door oefeningen gaan met momentum in plaats van diepe core-aanspanning.
+  - Je adem vasthouden tijdens zware buikspierhoudingen.
+  - Je nek aanspannen of je schouders optrekken bij oprollende oefeningen op de rug.
+search_terms:
+  - pilates
+  - mat pilates
+  - pilatessessie
+  - pilates training
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

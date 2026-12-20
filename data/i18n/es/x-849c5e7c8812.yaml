@@ -1,0 +1,60 @@
+exercise_id: x-849c5e7c8812
+language: es
+status: ai_authored
+translated_from: en
+name: Extensión de tríceps en polea agarre inverso
+description: |-
+  Una variante de aislamiento de tríceps en polea alta realizada con agarre supino (palmas arriba), que obliga a mantener un recorrido estricto del codo y exige cierto trabajo del antebrazo.
+instructions:
+  - |-
+    Coloca una barra recta o barra Z en una polea alta y ponte frente a la máquina con los pies al ancho de caderas o en posición escalonada.
+  - |-
+    Agarra la barra al ancho de hombros con agarre supino (palmas arriba) y baja los codos pegados a los costados.
+  - |-
+    Una ligera inclinación adelante ayuda a estabilizar el torso; activa el abdomen y fija las muñecas rectas.
+  - |-
+    Extiende los codos hacia abajo empujando la barra hacia los muslos hasta estirar completamente los brazos apretando fuerte los tríceps.
+  - |-
+    Regresa suave doblando solo los codos hasta superar ligeramente la horizontal mientras los brazos superiores quedan quietos.
+cues:
+  - Mantén los brazos superiores pegados a los costados de principio a fin.
+  - Usa menos peso que en la extensión prona para conservar las muñecas neutras.
+  - Concéntrate en empujar suavemente hacia abajo con el borde del meñique.
+common_mistakes:
+  - Dejar que los codos se adelanten convirtiendo el gesto en un empuje hacia abajo.
+  - Doblar las muñecas hacia atrás bajo la tensión de la polea.
+  - |-
+    Cargar demasiado peso obligando a redondear los hombros adelante para completar el recorrido.
+search_terms:
+  - extensión tríceps agarre inverso
+  - jalón tríceps supino polea
+  - tríceps polea palmas arriba
+  - extensión inversa en polea
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

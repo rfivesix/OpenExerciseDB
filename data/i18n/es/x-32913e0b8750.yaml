@@ -1,0 +1,63 @@
+exercise_id: x-32913e0b8750
+language: es
+status: ai_authored
+translated_from: en
+name: Flexiones en anillas
+description: |-
+  Una exigente flexión horizontal realizada con las manos suspendidas en anillas de gimnasia. La inestabilidad de las cintas obliga a estabilizar continuamente la cintura escapular y el core mientras permite un mayor estiramiento pectoral abajo y un giro externo natural arriba.
+instructions:
+  - |-
+    Ajusta un par de anillas de gimnasia ligeramente por encima del suelo (súbelas para reducir la dificultad). Sujétalas con firmeza y lleva los pies atrás hasta una plancha recta y compacta.
+  - |-
+    Mantén glúteos y abdomen bloqueados formando una línea limpia de cabeza a talones, con las muñecas alineadas justo bajo los hombros.
+  - |-
+    Baja con suavidad el pecho entre las anillas con los codos a unos 30-45 grados del torso hasta notar un estiramiento pectoral fuerte y controlado.
+  - |-
+    Empuja con las palmas para volver a subir manteniendo las anillas estables pegadas a los hombros y antebrazos.
+  - |-
+    Al extender por completo los codos, protrae ligeramente la parte alta de la espalda y, si quieres, gira ligeramente las anillas hacia fuera (pulgares hacia el exterior) para maximizar la contracción pectoral.
+cues:
+  - |-
+    Aprieta los glúteos y recoge las costillas para que las caderas no se hundan nunca.
+  - |-
+    Mantén las anillas cerca del torso y evita que se abran hacia los lados con la fatiga.
+  - |-
+    Baja por debajo del nivel de las anillas manteniendo los hombros lejos de las orejas.
+common_mistakes:
+  - Dejar que se arquee la zona lumbar y caigan las caderas hacia el suelo.
+  - |-
+    Abrir los codos a 90 grados haciendo que las cintas rocen incómodamente en los brazos.
+  - Acortar la profundidad o perder la tensión hacia dentro al bloquear arriba.
+search_terms:
+  - flexiones en anillas gimnásticas
+  - push-ups en anillas
+  - flexiones en suspensión
+  - flexiones RTO
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

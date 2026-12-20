@@ -1,0 +1,68 @@
+exercise_id: x-d2253cd0c4b2
+language: it
+status: ai_authored
+translated_from: en
+name: Trazioni alla Sbarra Assistite con Elastico
+description: |-
+  Una progressione di trazioni verticali eseguita con una banda elastica chiusa ancorata alla sbarra sotto piedi o ginocchia per alleggerire la parte inferiore della salita.
+instructions:
+  - |-
+    Fissa saldamente una banda elastica chiusa robusta al centro della sbarra per trazioni così che penda in modo uniforme.
+  - |-
+    Aiutandoti con un box o una panca se necessario, infila un piede, entrambi i piedi o le ginocchia dentro l'anello inferiore mantenendo sempre il controllo dell'elastico.
+  - |-
+    Impugna in presa prona leggermente più larga delle spalle e posizionati in sospensione a braccia tese con spalle attive e core contratto.
+  - |-
+    Deprimi le scapole, poi porta i gomiti verso il basso lungo le costole per portare il mento nettamente sopra la sbarra.
+  - |-
+    Scendi in modo fluido e controllato fino a distendere del tutto le braccia prima della ripetizione successiva ed esci con cautela dall'elastico a fine serie.
+cues:
+  - |-
+    Tieni le gambe unite e distese verso il basso affinché l'elastico non scivoli via dalla scarpa.
+  - |-
+    Non sfruttare il rimbalzo elastico in basso: fai una breve pausa prima di risalire.
+  - |-
+    Guida la tirata abbassando i gomiti e portando leggermente il petto verso la sbarra.
+  - |-
+    Passa nel tempo a un elastico più leggero man mano che aumenta la tua forza nelle trazioni.
+common_mistakes:
+  - |-
+    Usare un elastico eccessivamente spesso che elimina quasi tutto lo sforzo nella fase bassa.
+  - Rimbalzare bruscamente dall'allungamento elastico anziché tirare in modo fluido.
+  - |-
+    Lasciare scivolare l'elastico dietro il piede o il ginocchio rilassando le gambe.
+  - Fare mezze ripetizioni senza distendere completamente i gomiti in basso.
+search_terms:
+  - trazioni con elastico
+  - trazioni assistite elastico
+  - pull up con elastico
+  - band assisted pull up
+  - trazioni sbarra facilitate
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

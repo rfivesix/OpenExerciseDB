@@ -1,0 +1,59 @@
+exercise_id: x-20a6a0922395
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación frontal en suspensión
+description: |-
+  Un ejercicio con peso corporal para el deltoides anterior usando correas de suspensión en el que mantienes una plancha rígida mientras elevas los brazos rectos hacia delante para subir el torso.
+instructions:
+  - |-
+    Ajusta las correas a longitud media y colócate frente al anclaje sujetando ambas asas en agarre prono.
+  - |-
+    Camina un poco hacia el anclaje e inclínate atrás hasta formar una línea recta con brazos extendidos al frente y tensión en las correas.
+  - Activa abdomen y glúteos y mantén una mínima microflexión en los codos.
+  - |-
+    Eleva ambos brazos adelante y arriba en arco hasta cerca de la altura de los hombros para deslizar el cuerpo arriba y ligeramente al frente.
+  - |-
+    Haz una pausa con tensión y regresa despacio a la plancha inclinada sin dejar caer las caderas ni aflojar las correas.
+cues:
+  - |-
+    Aléjate del anclaje para suavizar la carga o acércate para aumentar la resistencia.
+  - Mueve el cuerpo como una sola plancha sólida de cabeza a talones.
+  - Tira con fluidez sin doblar los codos como en un remo.
+common_mistakes:
+  - Flexionar los codos convirtiendo el ejercicio en un remo en suspensión.
+  - Adelantar las caderas o arquear la zona lumbar para ganar impulso.
+  - Ponerse tan cerca del anclaje que se pierde por completo la tensión arriba.
+search_terms:
+  - elevación frontal en suspensión
+  - frontal con correas
+  - deltoides anterior suspensión
+  - elevación frontal peso corporal
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

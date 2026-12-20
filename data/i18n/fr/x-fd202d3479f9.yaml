@@ -1,0 +1,63 @@
+exercise_id: x-fd202d3479f9
+language: fr
+status: ai_authored
+translated_from: en
+name: Fentes marchées au sandbag
+description: |-
+  Des fentes avant alternées en marche continue avec un sac lesté (sandbag) porté sur le haut du dos, sur une épaule ou contre la poitrine. Cette charge instable développe force unilatérale, gainage et endurance fonctionnelle.
+instructions:
+  - |-
+    Chargez solidement le sandbag sur le haut du dos, sur une épaule ou fermement serré contre la poitrine.
+  - |-
+    Tenez-vous droit, tronc fortement gainé, regard droit devant sur une voie dégagée.
+  - |-
+    Faites un pas contrôlé vers l'avant en posant toute la plante du pied et abaissez doucement le genou arrière vers le sol.
+  - |-
+    Poussez vigoureusement dans le pied avant pour vous redresser et envoyer directement la jambe arrière vers le pas suivant.
+  - |-
+    Gardez une respiration rythmée et effectuez un nombre égal de répétitions de chaque côté.
+cues:
+  - Gardez le buste droit face aux déplacements de charge du sac lesté.
+  - Avancez pieds à peu près largeur de hanches plutôt que sur un fil.
+  - Effleurez doucement le sol du genou arrière sans le cogner.
+  - Si le sac est sur une épaule, changez de côté à mi-série ou à la série suivante.
+common_mistakes:
+  - Frapper durement le genou arrière contre le sol à chaque pas.
+  - Laisser la poitrine s'affaisser et le dos s'arrondir sous le sandbag.
+  - Laisser le genou avant rentrer vers l'intérieur pendant la poussée.
+  - Marcher trop serré et perdre la stabilité latérale.
+search_terms:
+  - fentes marchées sandbag
+  - fentes sac lesté
+  - sandbag walking lunge
+  - fentes avant sandbag
+  - marche en fentes lestée
+  - sandbag lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

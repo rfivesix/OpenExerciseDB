@@ -1,0 +1,66 @@
+exercise_id: x-1fce11d23476
+language: it
+status: ai_authored
+translated_from: en
+name: Stacco da Terra con Trap Bar
+description: |-
+  Uno stacco da terra bilaterale eseguito in piedi all'interno di una trap bar esagonale con prese neutre laterali, distribuendo il carico in modo uniforme tra anche e gambe.
+instructions:
+  - |-
+    Entra al centro della trap bar con i piedi circa alla larghezza delle anche e le punte leggermente ruotate verso l'esterno.
+  - |-
+    Porta le anche indietro e piega le ginocchia per afferrare saldamente il centro di ciascuna maniglia laterale neutra.
+  - |-
+    Elimina il gioco iniziale sollevando il petto, abbassando le spalle e attivando con forza il core.
+  - |-
+    Spingi con tutta la pianta del piede per salire fluidamente, mantenendo costante l'angolo del busto finché la barra non supera le ginocchia.
+  - |-
+    Chiudi eretto contraendo i glutei senza sporgerti indietro, poi inverti flessione d'anca e ginocchia per appoggiare i dischi con controllo.
+cues:
+  - Allinea tibie e talloni al centro delle maniglie prima di iniziare la trazione.
+  - |-
+    Pensa di spingere via il pavimento con le gambe anziché tirare verso l'alto con le braccia.
+  - Attiva i dorsali come se volessi infilare le scapole nelle tasche posteriori.
+  - |-
+    Mantieni uno sguardo neutro qualche metro davanti a te invece di estendere il collo verso l'alto.
+common_mistakes:
+  - |-
+    Impugnare le maniglie troppo avanti o troppo indietro facendo inclinare la barra in aria.
+  - Incurvare la zona lombare staccando da terra per mancata attivazione del core.
+  - |-
+    Sollevare le anche troppo in fretta trasformando la tirata in uno stacco a gambe tese.
+  - Iperestendere la colonna in cima inclinandosi oltre la verticale.
+search_terms:
+  - stacco trap bar
+  - stacco quadra bar
+  - hex bar deadlift
+  - stacco bilanciere esagonale
+  - stacco presa neutra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

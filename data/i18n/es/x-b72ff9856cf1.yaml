@@ -1,0 +1,56 @@
+exercise_id: x-b72ff9856cf1
+language: es
+status: ai_authored
+translated_from: en
+name: Curl inverso con mancuernas
+description: |-
+  Un curl de pie con mancuernas y agarre prono dirigido al braquiorradial, el braquial y los extensores de la muñeca para ganar grosor en el antebrazo y estabilidad del codo.
+instructions:
+  - |-
+    Ponte erguido sujetando un par de mancuernas a los lados con agarre prono (palmas mirando hacia atrás o hacia abajo).
+  - |-
+    Mantén los codos pegados suavemente a las costillas y las muñecas firmes y neutras.
+  - |-
+    Flexiona los codos llevando ambas mancuernas hacia los hombros con el dorso de las manos mirando hacia arriba.
+  - |-
+    Baja las mancuernas con fluidez hasta la extensión completa sin balancear el torso.
+cues:
+  - |-
+    Aprieta fuerte las empuñaduras con las muñecas planas para que los nudillos no caigan hacia abajo.
+  - Controla el ritmo de la bajada para maximizar la tensión en los antebrazos.
+common_mistakes:
+  - Balancear la cadera o encoger los hombros hacia delante para arrancar la subida.
+  - Dejar que las manos roten a un agarre martillo neutro a mitad del recorrido.
+search_terms:
+  - curl inverso mancuernas
+  - curl prono con mancuernas
+  - curl de antebrazo con mancuernas
+  - curl invertido mancuernas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

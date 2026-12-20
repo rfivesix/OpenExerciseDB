@@ -1,0 +1,67 @@
+exercise_id: x-1970a3e6be27
+language: fr
+status: ai_authored
+translated_from: en
+name: Arraché en puissance (Power Snatch)
+description: |-
+  Une variante d'haltérophilie tirée depuis le sol en prise large d'arraché et réceptionnée bras verrouillés au-dessus de la tête en quart de squat au-dessus de la parallèle. Elle développe la vitesse de barre, la puissance explosive et la stabilité overhead.
+instructions:
+  - |-
+    Approchez-vous de la barre, pieds largeur des hanches et pointes légèrement ouvertes. Adoptez une prise large d'arraché (souvent hook grip) pour que la barre repose dans le pli des hanches debout.
+  - |-
+    Placez le dos plat, poitrine haute, épaules légèrement devant la barre et grands dorsaux engagés pour garder la barre proche.
+  - |-
+    Poussez avec fluidité dans le sol en conservant l'angle du buste jusqu'aux genoux, puis glissez la barre tout près des cuisses jusqu'au pli des hanches.
+  - |-
+    Explosez simultanément des chevilles, genoux et hanches en haussant fort et en montant les coudes haut à la verticale.
+  - |-
+    Décollez légèrement les pieds vers l'extérieur et glissez-vous vite sous la barre en verrouillant vivement les coudes au-dessus de la tête en quart de squat au-dessus de la parallèle.
+  - |-
+    Stabilisez au-dessus de la tête, puis redressez-vous complètement avant de reposer prudemment la barre.
+cues:
+  - |-
+    Restez patient au décollage du sol et n'explosez qu'une fois la barre arrivée sur le haut des cuisses.
+  - |-
+    Gardez la barre tout près du corps pour ne jamais devoir courir après devant vous.
+  - |-
+    Frappez activement vers le haut contre la barre pour verrouiller solidement les coudes à la réception.
+common_mistakes:
+  - |-
+    Plier les bras trop tôt avant la fin de la triple extension, ce qui gaspille la puissance des jambes.
+  - |-
+    Faire boucler la barre vers l'avant loin des hanches au lieu de monter verticalement.
+  - |-
+    Réceptionner sous la parallèle (en faisant un arraché complet) ou terminer les derniers centimètres à la force des épaules.
+search_terms:
+  - power snatch
+  - arraché en puissance
+  - arraché debout
+  - arraché au-dessus de la parallèle
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

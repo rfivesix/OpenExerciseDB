@@ -1,0 +1,64 @@
+exercise_id: x-5adc8d1de713
+language: de
+status: ai_authored
+translated_from: en
+name: Einbeiniger Hip Thrust mit Körpergewicht
+description: |-
+  Einseitiger Hip Thrust mit den Schulterblättern auf einer Bank zum Aufbau von Gesäßkraft, Ausgleich von Dysbalancen und stabiler Beckenkontrolle.
+instructions:
+  - |-
+    Setze dich vor eine stabile Flachbank und lehne die unteren Schulterblätter fest an die Kante.
+  - |-
+    Stelle ein Bein so auf, dass das Schienbein oben annähernd senkrecht steht, und halte das andere Bein angewinkelt oder leicht schwebend in der Luft.
+  - |-
+    Ziehe das Kinn leicht zur Brust, halte die Rippen unten und drücke dich kraftvoll über Ferse und Mittelfuß des Standbeins ab.
+  - |-
+    Hebe die Hüfte bis in eine gerade Linie mit dem Oberschenkel, halte die oberste Position kurz und spanne das Gesäß fest an.
+  - |-
+    Senke die Hüfte kontrolliert bis knapp über den Boden ab und wechsle nach allen Wiederholungen die Seite.
+cues:
+  - Halte beide Beckenseiten waagerecht, ohne dass die freie Seite absinkt.
+  - Lass den Blick leicht nach vorn gerichtet und drehe sauber über die Bankkante.
+  - |-
+    Setze den Fuß etwas weiter vor bei Druck im Knie oder minimal näher heran bei Krampf im Beinbeuger.
+  - |-
+    Kippe das Becken oben leicht nach hinten ein, um die Gesäßspannung zu maximieren.
+common_mistakes:
+  - Verdrehen oder Absacken des Beckens zur Seite des freien Beins.
+  - Überstrecken der Lendenwirbelsäule am oberen Punkt statt echter Hüftstreckung.
+  - Abdrücken über die Fußspitzen mit abgehobener Ferse.
+  - Unkontrolliertes Fallenlassen der Hüfte zwischen den Wiederholungen.
+search_terms:
+  - Single Leg Hip Thrust
+  - SL Hip Thrust
+  - einbeiniges Beckenheben Bank
+  - unilateraler Hip Thrust
+  - Hip Thrust einbeinig
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

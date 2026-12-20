@@ -1,0 +1,61 @@
+exercise_id: x-39de6830907f
+language: sv
+status: ai_authored
+translated_from: en
+name: Skridsko- och rullskridskoåkning
+description: |-
+  Uthållig motions- eller konditionsåkning – på skridskor, inlines, rullskridskor eller skateboard – som utvecklar benstyrka, höftstabilitet i sidled, balans och kondition.
+instructions:
+  - |-
+    Sätt på välsittande skridskor eller skor och använd lämplig skyddsutrustning för underlaget.
+  - |-
+    Inta en atletisk position med böjda knän, höfterna lätt bakåt, centrerad vikt och blicken framåt längs färdvägen.
+  - |-
+    Skjut ifrån snett bakåt och utåt genom hela skenan eller hjulkanten med ena foten medan du glider framåt på det andra benet.
+  - |-
+    För tillbaka frånskjutsbenet mjukt in under höfterna och växla sida med jämn rytm och avslappnad armrörelse.
+  - |-
+    Kontrollera farten med säkra svängar eller bromsteknik anpassad efter utrustningen och avsluta med en lugn glidning.
+cues:
+  - Håll dig låg i höfter och knän för bättre kantkontroll och frånskjutskraft.
+  - Håll bröstet uppe och blicken långt fram i stället för ned på fötterna.
+  - Slutför varje sidledsskjut rent innan du flyttar över vikten till glidbenet.
+common_mistakes:
+  - Att stå för upprätt med låsta knän, vilket försämrar stabilitet och skärlängd.
+  - Att luta sig för långt bakåt på hälarna med risk för bakåtfall.
+  - Att ta korta, hackiga steg i stället för att glida effektivt mellan skären.
+search_terms:
+  - skridskoåkning
+  - inlines
+  - rullskridskor
+  - långfärdsskridskor
+  - skateboard
+  - åkning kondition
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

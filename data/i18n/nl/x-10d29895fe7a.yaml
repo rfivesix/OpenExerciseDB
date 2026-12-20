@@ -1,0 +1,64 @@
+exercise_id: x-10d29895fe7a
+language: nl
+status: ai_authored
+translated_from: en
+name: Kettlebell Clean
+description: |-
+  Een ballistische heupscharnieroefening die een kettlebell vanuit de achterzwaai tussen de benen vloeiend in de front-rackpositie tegen romp en onderarm brengt. Dit ontwikkelt explosieve kracht in de achterste keten, gripkracht en rackstabiliteit zonder bovenhands drukken.
+instructions:
+  - |-
+    Ga iets breder dan schouderbreedte staan met de kettlebell ongeveer een voet voor je op de grond. Scharnier met een rechte rug naar achteren en pak het handvat met één hand, duim licht naar binnen gedraaid.
+  - |-
+    Zwaai de kettlebell krachtig hoog tussen je bovenbenen door naar achteren om hamstrings en bilspieren op spanning te brengen.
+  - |-
+    Strek je heupen en knieën explosief uit terwijl je bovenarm dicht bij je ribben blijft om de bell in een strakke verticale lijn omhoog te geleiden.
+  - |-
+    Zodra de kettlebell rond borsthoogte zweeft, steek je je hand vloeiend door het handvat zodat de bell om je onderarm draait en zacht tegen de holte van schouder en biceps landt met een rechte pols.
+  - |-
+    Stabiliseer kort in de rack met aangespannen core en lage schouder, kantel de bell licht voorover van de onderarm en leid hem recht terug naar de volgende achterzwaai.
+cues:
+  - |-
+    Rits de bell dicht langs je romp omhoog in plaats van hem in een wijde boog naar voren te zwaaien.
+  - Steek je hand om het handvat heen zodat de bell geruisloos op je onderarm landt.
+  - |-
+    Sta lang met gestrekte knieën en aangespannen billen zodra de bell in de rack arriveert.
+common_mistakes:
+  - |-
+    De bell ver naar voren laten uitzwaaien waardoor hij hard op de pols of onderarm klapt.
+  - |-
+    Vooral met biceps en schouder trekken in plaats van kracht uit de heupen te halen.
+  - |-
+    In de rackpositie achterover leunen in plaats van de ribben boven de heupen te stapelen.
+search_terms:
+  - KB clean
+  - eenarmige kettlebell clean
+  - single-arm kettlebell clean
+  - kettlebell rack clean
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-10d29895fe7a
+language: it
+status: ai_authored
+translated_from: en
+name: Clean con kettlebell (girata)
+description: |-
+  Sollevamento balistico di estensione d'anca che porta un kettlebell dall'oscillazione tra le gambe fino al front rack contro busto e avambraccio. Sviluppa potenza esplosiva della catena posteriore, resistenza della presa e stabilità in rack senza spinta sopra la testa.
+instructions:
+  - |-
+    Stai leggermente più largo delle spalle con il kettlebell a terra circa 30 cm davanti a te. Porta indietro le anche con schiena piatta e afferra la maniglia con una mano tenendo il pollice leggermente ruotato verso l'interno.
+  - Richiama il kettlebell alto indietro tra le cosce caricando femorali e glutei.
+  - |-
+    Estendi con esplosività anche e ginocchia tenendo la parte superiore del braccio vicina alle costole per guidare il kettlebell verticalmente lungo il corpo.
+  - |-
+    Quando il peso sale leggero vicino al petto infila fluidamente la mano nella maniglia affinché la sfera ruoti attorno all'avambraccio posandosi morbida tra spalla e bicipite con polso dritto.
+  - |-
+    Stabilizza brevemente nel rack con core compatto e spalla bassa, poi ribalta leggermente il peso in avanti riportandolo subito nell'oscillazione successiva.
+cues:
+  - |-
+    Fai salire il kettlebell vicinissimo al busto anziché farlo oscillare in un arco ampio.
+  - |-
+    Pensa a far ruotare la mano attorno alla maniglia così da farlo poggiare silenziosamente sull'avambraccio.
+  - |-
+    Arriva in posizione eretta con ginocchia distese e glutei contratti mentre il kettlebell si assesta nel rack.
+common_mistakes:
+  - |-
+    Far allontanare molto il kettlebell in avanti lasciandolo sbattere duramente sul dorso dell'avambraccio o del polso.
+  - Tirare soprattutto con bicipite e spalla anziché spingere con le anche.
+  - |-
+    Inclinare il busto all'indietro nella posizione di rack invece di tenere costole allineate sul bacino.
+search_terms:
+  - KB clean
+  - kettlebell clean un braccio
+  - girata kettlebell
+  - single-arm kettlebell clean
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

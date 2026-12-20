@@ -1,0 +1,62 @@
+exercise_id: x-5dc68ebcbbf3
+language: en
+status: ai_authored
+name: Bodyweight Lateral Squat
+description: |-
+  A frontal-plane bodyweight squat performed from a fixed wide stance by shifting weight side to side. It develops single-leg strength, hip stability, and inner-thigh mobility without stepping.
+instructions:
+  - |-
+    Stand with both feet planted wide—roughly double shoulder width—with toes pointing straight ahead or slightly turned out.
+  - Keep both feet flat and anchored to the floor throughout the entire set.
+  - |-
+    Shift your hips back and over to one side, bending that knee while keeping the opposite leg completely straight.
+  - |-
+    Extend your arms forward for counterbalance and keep your torso upright as you lower under control.
+  - |-
+    Push through the bent leg's full foot to glide back to center, then repeat smoothly on the opposite side.
+cues:
+  - |-
+    Sit your hips back into the working leg rather than shifting the knee far forward
+  - Keep the non-working leg straight and its entire foot grounded
+  - Move smoothly across the same horizontal level without bobbing excessively
+  - Maintain an open chest and neutral spine throughout
+common_mistakes:
+  - Lifting the heel of the working leg or letting the foot roll inward
+  - Letting the straight leg bend at the knee during the transition
+  - Rounding the lower back or collapsing the torso too far forward
+  - Taking a stance too narrow to get a meaningful stretch and hip shift
+search_terms:
+  - lateral squat
+  - side-to-side squat
+  - cossack prep squat
+  - static lateral lunge
+  - frontal plane squat
+  - bodyweight side squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

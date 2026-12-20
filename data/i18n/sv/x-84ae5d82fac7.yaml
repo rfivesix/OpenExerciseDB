@@ -1,0 +1,57 @@
+exercise_id: x-84ae5d82fac7
+language: sv
+status: ai_authored
+translated_from: en
+name: V-up
+description: |-
+  En krävande magövning med kroppsvikt där raka ben och rak överkropp fälls ihop till en tydlig V-form med kort balans på sittbenen.
+instructions:
+  - |-
+    Ligg på rygg på en matta med benen utsträckta ihop och armarna sträckta rakt över huvudet.
+  - |-
+    Spänn bålen och lyft samtidigt både den raka överkroppen och de raka benen från golvet.
+  - |-
+    Sträck fingrarna mot tårna i toppläget medan du håller en hög, balanserad V-position på sittbenen ett kort ögonblick.
+  - |-
+    Sänk kroppen mjukt ned igen under kontroll utan att hälar eller axlar slår i golvet.
+cues:
+  - Håll båda knäna raka och bröstet öppet under hela uppgången.
+  - |-
+    Pausa en bråkdel av en sekund i V-formen så att kontroll, inte fart, styr repetitionen.
+common_mistakes:
+  - |-
+    Att böja knäna kraftigt för att minska hävarmen i stället för att hålla kroppen lång.
+  - Att runda övre ryggen och släppa ned benen ojämnt i nedgången.
+search_terms:
+  - V-sit up
+  - pike crunch
+  - V-ups mage
+  - fällkniv med balans
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

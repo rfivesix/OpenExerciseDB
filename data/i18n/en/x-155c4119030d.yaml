@@ -1,0 +1,58 @@
+exercise_id: x-155c4119030d
+language: en
+status: ai_authored
+name: Seated Horizontal Leg Press Machine
+description: |-
+  A selectorized seated leg press where you push a footplate horizontally away from your body, providing back-supported lower-body loading primarily for the quads and glutes.
+instructions:
+  - |-
+    Adjust the seat position so your knees bend to roughly 90 degrees with your feet placed flat and shoulder-width apart on the footplate.
+  - |-
+    Keep your lower back, glutes, and head resting comfortably against the seat pad and grip the side handles firmly.
+  - |-
+    Brace your core and drive evenly through your whole foot to push the platform horizontally away (or slide the seat back, depending on machine design).
+  - |-
+    Stop just short of locking out your knees to keep continuous tension on the legs.
+  - |-
+    Reverse smoothly and return to the starting position without letting the weight stack slam down.
+cues:
+  - Keep your knees tracking in line with your toes throughout each rep.
+  - Anchor your tailbone flat against the seat pad at maximum depth.
+  - Control the return phase instead of letting the stack drop rapidly.
+common_mistakes:
+  - Snapping the knees into full hyperextension at the top of the press.
+  - Letting the heels lift off the platform because the seat is too close.
+  - Allowing the knees to cave inward during heavy repetitions.
+search_terms:
+  - seated horizontal leg press machine
+  - horizontal leg press
+  - seated leg press
+  - pin-loaded leg press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

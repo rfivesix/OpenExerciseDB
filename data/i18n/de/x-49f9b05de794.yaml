@@ -1,0 +1,64 @@
+exercise_id: x-49f9b05de794
+language: de
+status: ai_authored
+translated_from: en
+name: Klimmzüge an den Ringen
+description: |-
+  Eine vertikale Zugübung an frei hängenden Turnringen, die eine natürliche Rotation von Handgelenken und Schultern während der gesamten Bewegung erlauben.
+instructions:
+  - |-
+    Hänge dich mit gestreckten Armen an hoch genug eingestellte Turnringe, die Handflächen zeigen anfangs nach vorn oder leicht zueinander.
+  - |-
+    Spanne Bauch und Gesäß zu einer stabilen Körperlinie an, um ein Pendeln der Riemen gering zu halten.
+  - |-
+    Ziehe zuerst die Schulterblätter aktiv nach unten und führe dann die Ellbogen Richtung Rippen, während die Ringe natürlich in eine neutrale oder leicht eingedrehte Position rotieren.
+  - |-
+    Ziehe dich hoch, bis Kinn oder obere Brust auf Höhe der Ringe sind, und halte die Ringe nah an den Schultern.
+  - |-
+    Senke dich kontrolliert zurück in den gestreckten Hang und lass die Handgelenke dabei wieder weich in die Ausgangsposition drehen.
+cues:
+  - |-
+    Erlaube den Ringen ihre natürliche Rotation, statt die Handgelenke starr zu fixieren.
+  - Führe die Brust oben leicht zwischen die Ringe nach vorn oben.
+  - Halte die Schultern fern von den Ohren und stabil nach unten gezogen.
+  - Starte jede Wiederholung sauber aus einem kurzen Stopp im vollen Hang.
+common_mistakes:
+  - Schwingen mit Beinen oder Hüfte, um die Instabilität der Ringe auszugleichen.
+  - |-
+    Hochgezogene Schultern und ein nach oben gestrecktes Kinn, um fehlende Zughöhe zu kaschieren.
+  - Halbe Wiederholungen ohne vollständige Streckung der Ellbogen im unteren Punkt.
+  - Zu weites Auseinanderdriften der Ringe weg vom Oberkörper.
+search_terms:
+  - Ring Pull-up
+  - Turnringe Klimmzug
+  - Gymnastikringe Klimmzüge
+  - Ringe Pullups
+  - Klimmzug rotierend
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

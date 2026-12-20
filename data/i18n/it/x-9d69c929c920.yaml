@@ -1,0 +1,66 @@
+exercise_id: x-9d69c929c920
+language: it
+status: ai_authored
+translated_from: en
+name: Lat Pulldown con Elastico
+description: |-
+  Una tirata verticale a braccia piegate eseguita con una banda elastica ancorata sopra la testa, che offre resistenza crescente fino alla massima contrazione del dorsale.
+instructions:
+  - |-
+    Ancora saldamente una banda elastica a una sbarra alta, un ancoraggio da porta o una trave, quindi afferrala in modo simmetrico con mani leggermente più larghe delle spalle.
+  - |-
+    Posizionati in piedi, seduto o in ginocchio abbastanza lontano sotto l'ancoraggio affinché l'elastico mantenga leggera tensione a braccia tese in alto.
+  - |-
+    Attiva il core tenendo basse le costole, poi deprimi le scapole per avviare la tirata.
+  - |-
+    Porta i gomiti verso il basso ai lati delle costole finché le mani arrivano all'altezza del petto o della parte alta delle spalle.
+  - |-
+    Fai una pausa per una decisa contrazione dei dorsali, poi riporta fluidamente le braccia sopra la testa senza lasciarti strattonare dall'elastico.
+cues:
+  - Guida il movimento portando i gomiti in basso in linea con il busto.
+  - |-
+    Mantieni il petto leggermente aperto evitando di inarcare eccessivamente la schiena.
+  - |-
+    Controlla che entrambi i lati dell'elastico abbiano la stessa lunghezza prima di ogni serie.
+  - Rallenta nella parte bassa dove la tensione elastica raggiunge il picco.
+common_mistakes:
+  - |-
+    Posizionarsi troppo vicini o lontani dall'ancoraggio rendendo la traiettoria orizzontale anziché verticale.
+  - |-
+    Sollevare le spalle verso le orecchie all'inizio o alla fine di ogni ripetizione.
+  - Iperestendere la zona lombare per portare le mani più in basso.
+  - Risalire troppo velocemente perdendo il controllo della tensione elastica.
+search_terms:
+  - lat pulldown elastico
+  - lat machine con elastico
+  - pulldown banda elastica
+  - tirata verticale elastico
+  - home lat pulldown
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

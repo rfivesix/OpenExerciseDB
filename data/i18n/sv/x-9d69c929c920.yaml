@@ -1,0 +1,63 @@
+exercise_id: x-9d69c929c920
+language: sv
+status: ai_authored
+translated_from: en
+name: Latsdrag med gummiband
+description: |-
+  Ett vertikalt drag med böjda armar och ett gummiband förankrat ovanför huvudet som ger ökande motstånd mot maximal latssammandragning.
+instructions:
+  - |-
+    Förankra ett gummiband säkert i en stadig stång ovanför huvudet, dörrfäste eller balk och greppa det jämnt med båda händerna något bredare än axelbrett.
+  - |-
+    Placera dig stående, sittande eller knästående tillräckligt långt under fästet så att bandet har lätt spänning med armarna sträckta uppåt.
+  - |-
+    Spänn bålen så att bröstkorgen hålls nere och sänk sedan skulderbladen för att starta draget.
+  - |-
+    Driv armbågarna nedåt mot sidorna av revbenen tills händerna når bröst- eller övre axelhöjd.
+  - |-
+    Pausa med en stark anspänning i latsen och för sedan armarna mjukt tillbaka uppåt utan att låta fästet rycka dem upp.
+cues:
+  - Led draget med armbågarna som rör sig nedåt i linje med bålen.
+  - Håll bröstet lätt lyft men undvik att svanka kraftigt bakåt.
+  - Kontrollera att båda sidor av bandet är lika långa före varje set.
+  - Sakta ner nära bottenläget där det elastiska motståndet är som störst.
+common_mistakes:
+  - |-
+    Att stå eller sitta för nära fästpunkten så att rörelsen blir horisontell i stället för vertikal.
+  - Att dra upp axlarna mot öronen i början eller botten av varje repetition.
+  - Att svanka överdrivet i ländryggen för att få ner händerna längre.
+  - Att släppa tillbaka farten snabbt uppåt och tappa kontroll över bandet.
+search_terms:
+  - latsdrag gummiband
+  - träningsband latsdrag
+  - band pulldown
+  - hemmaträning rygg
+  - elastiskt latsdrag
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

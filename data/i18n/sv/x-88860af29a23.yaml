@@ -1,0 +1,62 @@
+exercise_id: x-88860af29a23
+language: sv
+status: ai_authored
+translated_from: en
+name: Liggande nackcurl med vikt
+description: |-
+  En ryggliggande isolationsövning för de främre nackböjarna utförd med en lätt viktskiva dämpad mot pannan. Den bygger styrka och muskulär uthållighet i nackens flexion på ett säkert sätt när den utförs långsamt.
+instructions:
+  - |-
+    Lägg dig på rygg på en plan bänk med axlarna nära kanten så att huvud och nacke hänger fritt utanför.
+  - |-
+    Vik en handduk över pannan och håll en lätt viktskiva stadigt men försiktigt mot den med båda händerna.
+  - |-
+    Sänk huvudet långsamt bakåt in i en bekväm, mild sträckning utan att tappa kontrollen.
+  - |-
+    För hakan mjukt mot övre bröstet tills du känner en tydlig anspänning i framsidan av nacken.
+  - Pausa kort i toppläget och sänk sedan långsamt tillbaka ner med jämn spänning.
+cues:
+  - Håll axlarna kvar mot bänken så att bara nacken böjs.
+  - Använd händerna enbart för att stabilisera viktskivan, aldrig för att lyfta den.
+  - Rör dig i ett långsamt, medvetet tempo genom varje repetition.
+  - Använd lätta viktskivor och öka volymen gradvis.
+common_mistakes:
+  - Att lasta alldeles för tungt och belasta halsryggen.
+  - Att dra upp viktskivan något med händerna i stället för att låta nacken arbeta.
+  - Att rycka upp hakan med fart eller lyfta övre ryggen från bänken.
+  - Att släppa huvudet för långt bakåt in i obekväm översträckning.
+search_terms:
+  - nackcurl med vikt
+  - viktskiva nackcurl
+  - liggande nackflexion vikt
+  - panna viktskiva nacke
+  - främre nackträning
+  - tung nackcurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

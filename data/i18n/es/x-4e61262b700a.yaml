@@ -1,0 +1,63 @@
+exercise_id: x-4e61262b700a
+language: es
+status: ai_authored
+translated_from: en
+name: Cargada colgante con barra (hang clean)
+description: |-
+  Una cargada olímpica iniciada desde posición colgante —justo encima de las rodillas o a mitad del muslo— en vez de desde el suelo. Acortar el primer tirón afila la extensión explosiva de cadera, el momento del encogimiento y la entrada rápida en sentadilla frontal.
+instructions:
+  - |-
+    Levanta la barra en peso muerto hasta ponerte de pie con agarre de cargada al ancho de los hombros (se recomienda agarre gancho) y pies al ancho de las caderas.
+  - |-
+    Lleva las caderas atrás con rodillas algo flexionadas y espalda plana y firme bajando la barra con suavidad a medio muslo o justo encima de las rodillas, con los hombros sobre la barra.
+  - |-
+    Empuja con explosividad contra el suelo hasta la triple extensión de tobillos, rodillas y caderas mientras encoges los hombros recto arriba con los brazos relajados hasta completar la extensión.
+  - |-
+    Guía la barra pegada hacia arriba por el torso, métete rápido debajo y gira velozmente los codos al frente y arriba para recibirla limpia sobre el deltoides anterior en una sentadilla frontal profunda.
+  - |-
+    Absorbe la recepción con torso erguido y codos altos, ponte de pie hasta extender y baja la barra de nuevo a posición colgante para la siguiente repetición.
+cues:
+  - |-
+    Mantén la barra pegada a los muslos al cargar y lanzar desde la posición colgante.
+  - Termina de empujar recto hacia arriba antes de tirarte debajo de la barra.
+  - |-
+    Mete los codos rápido hacia delante para que la barra descanse en los hombros y no en las muñecas.
+common_mistakes:
+  - |-
+    Proyectar la barra hacia delante lejos de los muslos en lugar de tirar en vertical.
+  - |-
+    Flexionar los codos pronto intentando hacer curl en vez de confiar en el golpe de cadera.
+  - Dejar caer los codos en la recepción volcando el torso hacia delante.
+search_terms:
+  - hang clean
+  - cargada colgante
+  - cargada desde medio muslo
+  - cargada de potencia colgante
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

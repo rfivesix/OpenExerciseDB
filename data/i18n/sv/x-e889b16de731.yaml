@@ -1,0 +1,60 @@
+exercise_id: x-e889b16de731
+language: sv
+status: ai_authored
+translated_from: en
+name: Thruster med två kettlebells
+description: |-
+  En krävande helkroppsövning som kopplar ihop en djup frontböj med två kettlebells direkt in i en explosiv press över huvudet för maximal styrka och flås.
+instructions:
+  - |-
+    Frivänd ett par matchande kettlebells mjukt upp i front rack-position med raka handleder, tummarna nära nyckelbenen och armbågarna nära framför kroppen.
+  - Ta en axelbred knäböjsställning med tårna lätt utåt och spänn bålen stadigt.
+  - |-
+    Sätt dig ned i en djup, upprätt frontböj med lyft bröst och hälarna i golvet tills höfterna når parallellt läge eller strax under.
+  - |-
+    Driv explosivt uppåt genom båda fötterna och för kraften rakt genom uppresningen för att pressa båda kettlebells över huvudet tills armarna låser ut bredvid öronen.
+  - |-
+    Sänk båda vikterna mjukt tillbaka till front rack-positionen och fånga direkt nedgången in i nästa knäböj.
+cues:
+  - |-
+    Håll armbågarna tight och bröstet uppe så att vikterna inte drar dig framåt i knäböjen.
+  - Tryck hårt genom benen så att axlarna bara surfar med kraften upp över huvudet.
+  - Andas ut skarpt i pressen och håll revbenen neddragna i utlåsningen.
+common_mistakes:
+  - |-
+    Att pausa i toppen av knäböjen och dela upp övningen i en knäböj och en strikt press.
+  - Att tappa armbågarna lågt i bottenläget så att övre ryggen rundas.
+  - Att svanka kraftigt i ländryggen när båda kettlebells pressas över huvudet.
+search_terms:
+  - dubbel kettlebell thruster
+  - KB thruster
+  - knäböj till press kettlebell
+  - kettlebell thrusters
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-2f8a99cf0b66
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación Lu con discos
+description: |-
+  Una elevación lateral hasta por encima de la cabeza de recorrido completo sosteniendo un disco en cada mano, entrenando deltoides, trapecios y rotación escapular superior en un arco continuo.
+instructions:
+  - |-
+    Ponte erguido con pies al ancho de las caderas sosteniendo un disco ligero en cada mano a los lados de los muslos con palmas hacia dentro.
+  - |-
+    Activa el abdomen y mantén los codos casi extendidos (una flexión muy leve y cómoda).
+  - |-
+    Eleva ambos brazos suavemente hacia los lados en un ligero plano escapular (15 a 20 grados delante de la lateral pura).
+  - |-
+    Continúa más allá de la altura de los hombros sin pausar, rotando naturalmente los pulgares hacia arriba hasta casi juntar los discos sobre la cabeza.
+  - |-
+    Desciende los discos despacio por exactamente el mismo arco amplio hasta los muslos.
+cues:
+  - Deja que los omóplatos asciendan de forma natural al superar la horizontal.
+  - |-
+    Empieza con discos muy ligeros: el recorrido largo hasta arriba hace muy exigentes incluso 2,5 kg.
+  - Mantén las costillas abajo arriba evitando hiperextender la zona lumbar.
+common_mistakes:
+  - Detenerse a la altura de los hombros en vez de completar el arco hasta arriba.
+  - |-
+    Forzar las palmas hacia abajo por encima de los hombros limitando el espacio articular natural.
+  - |-
+    Usar balanceo de cadera o demasiado peso convirtiéndolo en un encogimiento brusco.
+search_terms:
+  - elevación Lu con discos
+  - elevación Lu
+  - elevación lateral completa discos
+  - elevación lateral sobre la cabeza
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

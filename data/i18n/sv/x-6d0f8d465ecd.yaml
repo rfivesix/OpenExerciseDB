@@ -1,0 +1,63 @@
+exercise_id: x-6d0f8d465ecd
+language: sv
+status: ai_authored
+translated_from: en
+name: HIIT-pass
+description: |-
+  Allmänt högintensivt intervallträningspass som varvar korta, nästan maximala arbetsperioder med strukturerad lågintensiv vila för att förbättra kondition och metabol kapacitet.
+instructions:
+  - |-
+    Inled med 5 minuter lätt dynamisk rörelse för att höja pulsen och mjuka upp de leder du ska använda.
+  - |-
+    Välj ett förhållande mellan arbete och vila som passar din nivå, exempelvis 20 sekunder arbete / 40 sekunder vila eller 30 / 30.
+  - |-
+    Genomför varje arbetsintervall med hög, distinkt ansträngning samtidigt som du behåller säker teknik.
+  - |-
+    Använd viloperioderna till lätt gång, kontrollerad näsandning och att återställa hållningen inför nästa runda.
+  - |-
+    Avsluta med 3 till 5 minuter lågintensiv nedvarvning så att andning och puls gradvis sjunker.
+cues:
+  - |-
+    Arbetsintervallerna ska kännas rejält utmanande – känns varje runda lätt kan du korta vilan eller öka tempot.
+  - Prioritera ren teknik framför stressad fart när tröttheten slår till.
+  - Fokusera på att sakta ned utandningen under viloperioderna.
+common_mistakes:
+  - Att hoppa över uppvärmningen och gå rakt in i explosiva intervaller.
+  - |-
+    Att hålla igen för mycket i arbetsintervallerna så att passet blir medelintensiv distansträning.
+  - Att korta vilan så kraftigt att tekniken faller samman tidigt.
+search_terms:
+  - HIIT
+  - högintensiv intervallträning
+  - intervaller
+  - tabata
+  - metcon
+  - konditionsintervaller
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

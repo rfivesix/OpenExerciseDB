@@ -1,0 +1,57 @@
+exercise_id: x-84ae5d82fac7
+language: es
+status: ai_authored
+translated_from: en
+name: Abdominales en V (V-up)
+description: |-
+  Un exigente ejercicio de core con peso corporal que pliega piernas rectas y torso recto formando una V definida mientras se mantiene el equilibrio breve sobre los isquiones.
+instructions:
+  - |-
+    Túmbate boca arriba sobre una esterilla con las piernas juntas y estiradas y los brazos extendidos rectos por encima de la cabeza.
+  - |-
+    Aprieta el abdomen y levanta simultáneamente el torso recto y las piernas rectas del suelo.
+  - |-
+    Acerca los dedos de las manos hacia las puntas de los pies arriba manteniendo una posición alta y equilibrada en V sobre los isquiones un instante.
+  - |-
+    Baja suavemente bajo control sin golpear el suelo con los talones ni con los hombros.
+cues:
+  - Mantén ambas rodillas estiradas y el pecho abierto al subir.
+  - Haz una pausa mínima en la forma de V para que mande el control y no el impulso.
+common_mistakes:
+  - |-
+    Flexionar bruscamente las rodillas para acortar la palanca en vez de mantener el cuerpo largo.
+  - |-
+    Redondear la parte alta de la espalda y dejar caer las piernas de forma desigual al bajar.
+search_terms:
+  - V-up abdominales
+  - abdominales en V
+  - crunch en pica
+  - elevación en V peso corporal
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

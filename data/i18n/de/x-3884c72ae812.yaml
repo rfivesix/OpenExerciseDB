@@ -1,0 +1,56 @@
+exercise_id: x-3884c72ae812
+language: de
+status: ai_authored
+translated_from: en
+name: Klappmesser (Jackknife Sit-up)
+description: |-
+  Anspruchsvolle Bauchübung mit dem eigenen Körpergewicht, bei der Oberkörper und gestreckte Beine gleichzeitig nach oben zusammengeklappt werden.
+instructions:
+  - |-
+    Lege dich flach auf den Rücken, strecke die Beine geschlossen aus und führe die Arme gestreckt über den Kopf.
+  - |-
+    Spanne die Bauchmuskeln fest an und hebe gleichzeitig Oberkörper und gestreckte Beine vom Boden ab.
+  - |-
+    Führe die Hände am höchsten Punkt nach vorn in Richtung Schienbeine oder Knöchel.
+  - |-
+    Senke Arme, Oberkörper und Beine synchron und kontrolliert wieder ab, ohne sie zwischen den Wiederholungen abzulegen.
+cues:
+  - |-
+    Hebe Schultern und Fersen gleichmäßig an, damit die Faltbewegung sauber in der Körpermitte bleibt.
+  - Atme beim Zusammenklappen kraftvoll aus.
+common_mistakes:
+  - Starkes Reißen am Kopf oder Nacken während der Aufwärtsbewegung.
+  - Unkontrolliertes Fallenlassen der Beine zurück auf die Matte.
+search_terms:
+  - Klappmesser
+  - Jackknife Crunch
+  - Bauch Klappmesser
+  - Jackknife Bauchübung
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

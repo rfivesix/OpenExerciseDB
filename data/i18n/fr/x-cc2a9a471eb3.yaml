@@ -1,0 +1,68 @@
+exercise_id: x-cc2a9a471eb3
+language: fr
+status: ai_authored
+translated_from: en
+name: Kas Glute Bridge à la barre
+description: |-
+  Une variante d'extension de hanche à la barre en amplitude courte, réalisée strictement sur le quart supérieur du mouvement pour maintenir une tension continue sur les fessiers en limitant les quadriceps et les ischio-jambiers.
+instructions:
+  - |-
+    Installez-vous comme pour un hip thrust à la barre : omoplates inférieures calées contre un banc, barre protégée dans le pli des hanches et pieds placés pour avoir les tibias verticaux en haut.
+  - |-
+    Saisissez fermement la barre des deux mains et poussez les hanches jusqu'au verrouillage complet pour atteindre la position de départ.
+  - |-
+    En gardant les tibias totalement immobiles et le buste calé sur le rebord du banc, fléchissez lentement les hanches d'environ un quart seulement de l'amplitude totale.
+  - |-
+    Dès que les fessiers atteignent une tension maximale sans perdre la verticalité des tibias, contractez-les fluidement pour remonter directement jusqu'au verrouillage.
+  - |-
+    Marquez un court temps d'arrêt en haut de chaque répétition courte sans reposer ni laisser redescendre les hanches trop bas.
+cues:
+  - |-
+    Concentrez-vous uniquement sur la bascule du bassin par pure extension de hanche, en gardant les genoux presque immobiles.
+  - |-
+    Maintenez une tension constante sans jamais descendre au point où les quadriceps ou ischio-jambiers prennent le relais.
+  - Gardez le menton légèrement rentré et les côtes alignées au-dessus du bassin.
+  - |-
+    Utilisez une charge un peu plus légère et un tempo strictement contrôlé par rapport à un hip thrust complet.
+common_mistakes:
+  - |-
+    Descendre trop bas et transformer l'exercice en hip thrust classique en amplitude complète.
+  - |-
+    Avancer et reculer les tibias en faisant osciller les genoux pendant la descente.
+  - Cambrer le bas du dos pour monter plus haut au lieu de contracter les fessiers.
+  - |-
+    Rebondir rapidement sur la petite amplitude sans marquer de pause à la contraction maximale.
+search_terms:
+  - kas glute bridge
+  - kas bridge barre
+  - hip thrust amplitude courte
+  - pont fessier tension continue
+  - glute bridge partiel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

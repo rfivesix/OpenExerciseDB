@@ -1,0 +1,62 @@
+exercise_id: x-3b17294b391e
+language: es
+status: ai_authored
+translated_from: en
+name: Press de banca con barra agarre ancho
+description: |-
+  Un press de banca plano con barra utilizando una separación de manos notablemente más ancha de lo habitual. Ampliar el agarre acorta el recorrido y reduce el aporte del tríceps, imponiendo mayor demanda de aducción horizontal y estiramiento directo sobre el pectoral.
+instructions:
+  - |-
+    Túmbate en un banco plano con los ojos bajo la barra, los pies apoyados con firmeza y un arco dorsal estable con las escápulas juntas atrás y abajo.
+  - |-
+    Toma un agarre prono ancho —habitualmente colocando los dedos medios o índices cerca de las marcas exteriores olímpicas— asegurándote de que sea simétrico y con muñecas rectas.
+  - |-
+    Saca la barra directamente sobre las articulaciones de los hombros, respira hondo para activar el core y estabiliza antes de bajar.
+  - |-
+    Baja la barra bajo control hacia la mitad inferior del esternón manteniendo los antebrazos verticales bajo la barra en el fondo.
+  - |-
+    Toca suavemente el pecho sin rebotar y empuja la barra con fluidez arriba y ligeramente hacia los hombros hasta bloquear.
+cues:
+  - Mantén las escápulas bien clavadas en el banco durante toda la serie.
+  - Alinea los antebrazos justo por debajo de las muñecas al tocar el pecho.
+  - |-
+    Mantén la tensión abajo: haz un toque controlado en vez de rebotar en las costillas.
+common_mistakes:
+  - |-
+    Usar un agarre excesivamente ancho hasta pellizcar la parte anterior de los hombros.
+  - |-
+    Rebotar fuertemente la barra en el esternón para superar el estiramiento inferior.
+  - Dejar que las muñecas se doblen mucho hacia atrás bajo mayor carga externa.
+search_terms:
+  - press de banca agarre ancho
+  - banca agarre abierto
+  - press de pecho barra ancho
+  - press banca amplitud máxima
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

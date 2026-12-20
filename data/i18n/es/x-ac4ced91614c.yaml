@@ -1,0 +1,60 @@
+exercise_id: x-ac4ced91614c
+language: es
+status: ai_authored
+translated_from: en
+name: Press de hombros de pie con mancuernas
+description: |-
+  Un press de hombros bilateral básico de pie con mancuernas que desarrolla fuerza de empuje vertical, control escapular y estabilidad global del tronco.
+instructions:
+  - |-
+    Ponte erguido con pies al ancho de caderas u hombros sosteniendo un par de mancuernas a la altura de los hombros con palmas al frente (o algo giradas hacia dentro en el plano escapular).
+  - |-
+    Coloca los antebrazos verticales debajo de las mancuernas con los codos un poco adelantados respecto al torso.
+  - Aprieta firme cuádriceps, glúteos y abdomen para mantener neutra la zona lumbar.
+  - |-
+    Empuja ambas mancuernas suavemente sobre la cabeza hasta extender del todo los brazos sobre hombros y mediopié.
+  - |-
+    Baja las mancuernas bajo control hasta los hombros sin rebotar ni flexionar las rodillas.
+cues:
+  - |-
+    Mantén la caja torácica baja sobre las caderas sin proyectar el pecho hacia arriba.
+  - |-
+    Coloca los codos ligeramente adelantados (unos 30 grados) en vez de abrirlos en cruz.
+  - Termina el press con los bíceps junto a las orejas.
+common_mistakes:
+  - Hiperextender la columna lumbar convirtiéndolo en un press inclinado de pie.
+  - Dejar que las muñecas se doblen hacia atrás con mancuernas pesadas.
+  - Usar flexión e impulso de rodillas en lugar de fuerza estricta de hombros.
+search_terms:
+  - press de hombros de pie con mancuernas
+  - press militar con mancuernas
+  - press vertical mancuernas de pie
+  - press bilateral hombros mancuernas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

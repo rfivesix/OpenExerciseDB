@@ -1,0 +1,60 @@
+exercise_id: x-79292def1404
+language: it
+status: ai_authored
+translated_from: en
+name: Tirate al Mento con Bilanciere
+description: |-
+  Un esercizio di tirata verticale con bilanciere dritto per sviluppare simultaneamente deltoidi laterali e trapezio superiore.
+instructions:
+  - |-
+    Stai eretto con piedi alla larghezza delle anche tenendo un bilanciere dritto davanti alle cosce con presa prona leggermente più stretta delle spalle (o alla larghezza delle spalle per maggior comfort).
+  - Attiva il core, tieni le spalle leggermente basse e il petto alto.
+  - |-
+    Tira il bilanciere verticalmente vicino al busto guidando i gomiti verso l'esterno e l'alto finché la parte superiore delle braccia si avvicina al parallelo con il pavimento.
+  - |-
+    Fai una breve pausa quando la sbarra raggiunge la parte alta del petto senza piegare scomodamente i polsi.
+  - |-
+    Riabbassa lentamente il bilanciere lungo la parte anteriore del corpo fino alla completa estensione delle braccia.
+cues:
+  - |-
+    Allarga leggermente la presa verso la larghezza delle spalle se una presa stretta pizzica la parte anteriore della spalla.
+  - Pensa a sollevare i gomiti fuori e verso l'alto anziché tirare con le mani.
+  - Ferma la tirata quando i gomiti raggiungono grosso modo l'altezza delle spalle.
+common_mistakes:
+  - |-
+    Usare una presa troppo stretta tirando sopra il mento, stressando l'articolazione della spalla.
+  - Oscillare le anche avanti e indietro per slanciare la sbarra.
+  - Lasciare allontanare molto il bilanciere dal busto.
+search_terms:
+  - tirate al mento bilanciere
+  - upright row bilanciere
+  - barbell upright row
+  - tirate verticali bilanciere
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

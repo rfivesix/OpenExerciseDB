@@ -1,0 +1,58 @@
+exercise_id: x-0fc62fb4bed2
+language: it
+status: ai_authored
+translated_from: en
+name: Sollevamento ginocchia a terra
+description: |-
+  Un esercizio addominale a terra adatto ai principianti che sollecita la porzione inferiore del retto dell'addome e i flessori dell'anca portando le ginocchia flesse verso il petto.
+instructions:
+  - |-
+    Sdraiati supino su un tappetino con le braccia lungo i fianchi, palmi rivolti verso il basso e gambe tese e unite.
+  - |-
+    Premi delicatamente la zona lombare contro il pavimento contraendo il core prima di muovere le gambe.
+  - |-
+    Piega le ginocchia mentre sollevi entrambe le gambe verso il petto, lasciando che il bacino si arrotoli leggermente staccandosi dal tappetino in cima.
+  - |-
+    Riabbassa lentamente le gambe finché i talloni sfiorano il pavimento senza lasciare che la schiena si inarchi.
+cues:
+  - Mantieni la zona lombare incollata al tappetino mentre le gambe scendono.
+  - |-
+    Espira con costanza richiamando le ginocchia per intensificare la contrazione addominale.
+common_mistakes:
+  - |-
+    Lasciare che la zona lombare si inarchi staccandosi dal pavimento in fase di discesa.
+  - |-
+    Usare uno slancio veloce delle gambe invece di una retroversione controllata del bacino.
+search_terms:
+  - alzata ginocchia a terra
+  - knee tuck supino
+  - leg raise a ginocchia piegate
+  - sollevamento gambe piegate supino
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-4340f96ca6e7
+language: de
+status: ai_authored
+translated_from: en
+name: Einbeiniges Rumänisches Kreuzheben mit Langhantel
+description: |-
+  Eine anspruchsvolle einseitige Hüftbeuge-Übung mit der Langhantel im Einbeinstand, die Beinbeuger, Gesäß, Beckenstabilität und Gleichgewicht fordert.
+instructions:
+  - |-
+    Stehe aufrecht mit der Langhantel im hüftbreiten Obergriff und verlagere dein Gewicht stabil auf das Standbein.
+  - |-
+    Lass das Standknie minimal gebeugt, spanne den Rumpf an und löse das freie Bein leicht vom Boden.
+  - |-
+    Beuge dich sauber aus der Standhüfte nach vorn, während das freie Bein gestreckt nach hinten als Gegengewicht zieht und die Stange eng am Schienbein bleibt.
+  - |-
+    Senke den Oberkörper bei geradem Becken bis etwa in die Waagerechte oder bis du eine volle Dehnung im Standbeinbeuger spürst.
+  - |-
+    Drücke dich über den gesamten Standfuß kräftig nach oben in den aufrechten Stand zurück und wechsle nach allen Wiederholungen die Seite.
+cues:
+  - Verankere Großzeh, Kleinzeh und Ferse fest am Boden für sicheren Halt.
+  - |-
+    Zeige mit den Fußspitzen des hinteren Beins gerade nach unten, damit die Hüfte geschlossen bleibt.
+  - |-
+    Führe die Stange eng am Standbein entlang, ohne sie nach vorn wegschwingen zu lassen.
+  - Fixiere einen ruhigen Punkt etwa zwei Meter vor dir auf dem Boden.
+common_mistakes:
+  - Aufdrehen des Beckens zur Seite des angehobenen Beins.
+  - Einrunden des Rückens, um tiefer nach unten zu gelangen.
+  - Zu weiter Abstand zwischen Stange und Schienbein, was das Gleichgewicht raubt.
+  - Zu starkes Beugen des Standknies statt sauberer Hüftbeuge.
+search_terms:
+  - Einbeiniges RDL Langhantel
+  - Single Leg RDL Barbell
+  - SL RDL Langhantel
+  - einbeiniges Kreuzheben Langhantel
+  - unilaterales RDL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

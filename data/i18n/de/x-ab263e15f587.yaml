@@ -1,0 +1,55 @@
+exercise_id: x-ab263e15f587
+language: de
+status: ai_authored
+translated_from: en
+name: Scottcurl an der Maschine
+description: |-
+  Geführte Isolationsübung an der Bizepsmaschine mit schrägem Armpolster für gleichmäßigen Widerstand über den gesamten Bewegungsumfang.
+instructions:
+  - |-
+    Stelle die Sitzhöhe so ein, dass deine Achseln eng über dem oberen Polsterrand liegen und deine Ellbogen genau auf Höhe der Drehachse sitzen.
+  - |-
+    Greife die Griffe im Untergriff und lege beide Oberarmrückseiten flach auf das Polster.
+  - |-
+    Beuge die Arme gleichmäßig in Richtung Schultern und spanne den Bizeps am höchsten Punkt bewusst an.
+  - |-
+    Senke die Griffe langsam wieder ab, ohne das Gewicht dazwischen abzulegen oder aufschlagen zu lassen.
+cues:
+  - Achte auf eine exakte Ausrichtung von Ellbogengelenk und Maschinenachse.
+  - Halte die Handgelenke gerade und die Schultern entspannt tief.
+common_mistakes:
+  - Falsche Sitzhöhe, sodass die Ellbogen vom Polster abheben.
+  - Ruckartiges Durchstrecken der Ellbogen am tiefsten Punkt.
+search_terms:
+  - Bizepsmaschine
+  - Preacher Curl Maschine
+  - Scottbank Maschine
+  - geführter Bizepscurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

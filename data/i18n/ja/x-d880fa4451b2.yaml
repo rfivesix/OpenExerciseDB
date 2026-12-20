@@ -1,0 +1,50 @@
+exercise_id: x-d880fa4451b2
+language: ja
+status: ai_authored
+translated_from: en
+name: サイドライイング・オブリーククランチ
+description: 横向きに寝た姿勢で行うシンプルな片側性クランチ。コントロールされた体幹の側屈で腹斜筋を集中的に鍛える。
+instructions:
+  - マットに横向きに寝て膝を心地よく曲げて重ね、下の腕はバランスのため床にまっすぐ伸ばす。
+  - 上の手を頭の後ろに軽く添え、肘を天井へ向ける。
+  - 上側の腹斜筋を収縮させて上体を横上方へ起こし、肋骨を骨盤に近づける。
+  - コントロールしながら滑らかに下ろし、片側の目標回数を終えてから向きを入れ替える。
+cues:
+  - 床の手で押し返すのではなく、一番下の肋骨と上側の腰骨の距離を縮める意識で行う。
+  - セット中は重ねた骨盤が正面を向いた状態を保つ。
+common_mistakes:
+  - 上の手で頭を横向きに強く引っ張ってしまう。
+  - 動作を楽にするために仰向けやうつ伏せ側に体が転がってしまう。
+search_terms:
+  - サイドクランチ フロア
+  - 横向き 腹斜筋クランチ
+  - サイドライイング サイドベンド
+  - フロア オブリーククランチ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

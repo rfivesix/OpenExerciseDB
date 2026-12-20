@@ -1,0 +1,56 @@
+exercise_id: x-f1e7c79ee433
+language: es
+status: ai_authored
+translated_from: en
+name: Plancha Spiderman
+description: |-
+  Una variante dinámica y alterna de plancha que acerca cada rodilla por fuera hacia el codo del mismo lado, combinando estabilidad antiextensión, trabajo de oblicuos y movilidad de cadera.
+instructions:
+  - |-
+    Empieza en posición de plancha alta o sobre antebrazos con el cuerpo en línea recta desde la cabeza hasta los talones y el core firmemente activo.
+  - |-
+    Levanta ligeramente el pie derecho del suelo, abre la cadera lateralmente y lleva la rodilla derecha hacia delante en dirección al codo o tríceps derecho.
+  - |-
+    Mantén la contracción un breve instante sin dejar que las caderas se hundan ni se eleven.
+  - |-
+    Extiende con suavidad la pierna derecha de vuelta a la plancha y alterna hacia el lado izquierdo.
+cues:
+  - |-
+    Mantén los hombros alineados sobre las muñecas o los codos mientras avanza la pierna.
+  - Muévete de forma pausada para que el torso permanezca nivelado y evite girar.
+common_mistakes:
+  - Dejar que la zona lumbar se hunda hacia el suelo al abrir la cadera.
+  - Elevar las caderas en forma de pica para hacer hueco a la rodilla.
+search_terms:
+  - plancha rodilla al codo
+  - plancha araña
+  - plancha lagarto
+  - spiderman plank
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

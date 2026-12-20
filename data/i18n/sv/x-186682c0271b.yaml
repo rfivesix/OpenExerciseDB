@@ -1,0 +1,60 @@
+exercise_id: x-186682c0271b
+language: sv
+status: ai_authored
+translated_from: en
+name: Sissy squat med vikt
+description: |-
+  En krävande stående knästräckningsövning som utsätter framsida lår för en intensiv belastad stretch medan du håller en viktskiva eller hantel mot bröstet.
+instructions:
+  - |-
+    Stå rak med fötterna ungefär höftbrett isär och håll en viktskiva eller hantel tätt mot bröstet (eller håll den med ena armen medan den andra håller i en stadig stolpe för balans).
+  - Spänn säte och mage så att kroppen bildar en rak linje från axlar till knän.
+  - |-
+    Gå upp på framfoten medan du medvetet för knäna långt framåt och fäller bakåt i fotlederna så att den raka överkroppen sänks mot golvet.
+  - |-
+    Sänk bara så långt du kan behålla en rak höftlinje och smärtfri knäkontroll med djup stretch i framsida lår.
+  - |-
+    Tryck kraftfullt genom framfoten och sträck knäna för att dra dig tillbaka till det upprätta startläget.
+cues:
+  - Lås höften rak – sätt dig inte bakåt som i en vanlig knäböj.
+  - Rör dig långsamt in i stretchen och bygg rörelseomfånget gradvis över veckor.
+  - |-
+    Börja med en lätt viktskiva; även små vikter känns rejält i det utsträckta läget.
+common_mistakes:
+  - Att bryta i höften och förvandla rörelsen till en grund knäböj.
+  - Att falla snabbt ner i bottenläget i stället för att kontrollera sänkningen.
+  - |-
+    Att lägga på vikt innan du behärskar fulla, smärtfria sissy squats med kroppsvikt.
+search_terms:
+  - sissy squat med vikt
+  - viktskiva sissy squat
+  - belastad sissy squat
+  - sissy squat hantel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

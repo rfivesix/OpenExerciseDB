@@ -1,0 +1,58 @@
+exercise_id: x-4e61262b700a
+language: en
+status: ai_authored
+name: Barbell Hang Clean
+description: |-
+  An Olympic clean initiated from the hang position—either just above the knees or at mid-thigh—rather than the floor. By shortening the first pull, it sharpens explosive hip extension, shrug timing, and aggressive turnover into a full front-squat catch.
+instructions:
+  - |-
+    Deadlift the barbell to standing with a shoulder-width clean grip (hook grip recommended), feet hip-width apart.
+  - |-
+    Hinge hips back with slightly bent knees and a braced flat spine to lower the bar smoothly to mid-thigh or just above the knees, keeping shoulders over the bar.
+  - |-
+    Drive violently through the floor into full triple extension of ankles, knees, and hips while shrugging the shoulders straight up and keeping arms relaxed until extension peaks.
+  - |-
+    Guide the bar tightly upward along the torso, pull yourself fast underneath, and whip your elbows forward and high to catch the barbell cleanly across the front deltoids while dropping into a deep front squat.
+  - |-
+    Absorb the catch with an upright torso and high elbows, stand smoothly up to lockout, then lower the bar back to the hang position for the next repetition.
+cues:
+  - Keep the bar glued to your thighs as you load and launch from the hang.
+  - Finish pushing straight up before pulling yourself under the bar.
+  - Whip the elbows through fast so the bar lands on the shoulders, not the wrists.
+common_mistakes:
+  - Casting the barbell forward away from the thighs instead of pulling vertically.
+  - Bending the elbows early to curl the bar rather than relying on hip drive.
+  - Letting the elbows drop low on the catch, dumping the torso forward.
+search_terms:
+  - Hang Clean
+  - Hang Squat Clean
+  - Barbell Mid-Thigh Clean
+  - Olympic Hang Clean
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

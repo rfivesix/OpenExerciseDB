@@ -1,0 +1,57 @@
+exercise_id: x-ff86652b61ec
+language: sv
+status: ai_authored
+translated_from: en
+name: Knäindrag i slyngtränare
+description: |-
+  Ett hängande knäindrag i hög planka med fötterna i fotstropparna som utmanar djup bålstabilitet, raka bukmuskeln och axelkontroll.
+instructions:
+  - |-
+    Justera slyngtränaren så att fotstropparna hänger ungefär i vadhöjd över golvet och fäst båda fötterna med ryggen mot ankarpunkten.
+  - |-
+    Pressa upp i en stark hög planka med händerna rakt under axlarna, kroppen rak samt mage och säte spända.
+  - |-
+    Dra båda knäna rakt framåt mot bröstet i en mjuk rörelse medan axlarna hålls stilla ovanför händerna.
+  - |-
+    Sträck benen stadigt tillbaka till plankpositionen och stanna innan ländryggen hinner sjunka ned.
+cues:
+  - |-
+    Tryck stadigt ifrån mot golvet för att bredda skulderbladen och behålla stabiliteten.
+  - Andas ut när du drar in knäna och håll fötterna jämnt bredvid varandra.
+common_mistakes:
+  - Att låta ländryggen sjunka ned när benen sträcks ut helt i plankan.
+  - |-
+    Att gunga bakåt med axlarna i stället för att dra in benen rent med bål och höft.
+search_terms:
+  - TRX jackknife
+  - TRX knäindrag
+  - slyngtränare magcrunch
+  - suspension trainer knälyft
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

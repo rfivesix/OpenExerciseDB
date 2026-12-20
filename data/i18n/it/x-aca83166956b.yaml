@@ -1,0 +1,62 @@
+exercise_id: x-aca83166956b
+language: it
+status: ai_authored
+translated_from: en
+name: Tirate al Mento ai Cavi
+description: |-
+  Una tirata al mento verticale eseguita al cavo basso per ottenere una resistenza fluida e continua mirata a deltoidi laterali e trapezio superiore.
+instructions:
+  - |-
+    Collega una barra dritta, barra EZ o corda alla carrucola bassa e posizionati di fronte alla macchina.
+  - |-
+    Fai un piccolo passo indietro così da avere leggera tensione a braccia distese, impugnando poco più stretto delle spalle (o alla larghezza spalle / estremità della corda per maggior comfort).
+  - |-
+    Attiva il core, tieni il petto aperto e tira l'impugnatura verticalmente vicino al corpo guidando i gomiti verso l'esterno e verso l'alto.
+  - |-
+    Fermati quando i gomiti raggiungono circa l'altezza delle spalle e mantieni brevemente la contrazione.
+  - |-
+    Scendi lentamente fino alla posizione di partenza senza lasciare appoggiare il pacco pesi.
+cues:
+  - |-
+    Usare una corda consente alle mani di aprirsi naturalmente rendendo più confortevole la meccanica di spalla.
+  - Guida il movimento con i gomiti tenendo i polsi neutri.
+  - |-
+    Mantieni una postura stabile evitando di sporgerti indietro per facilitare il picco.
+common_mistakes:
+  - Impugnare troppo stretto tirando fino al mento e irritando la spalla.
+  - |-
+    Allontanarsi troppo dalla macchina trasformando l'esercizio in un face pull alto.
+  - Dare strappi col corpo indietro per avviare le ripetizioni pesanti.
+search_terms:
+  - tirate al mento ai cavi
+  - cable upright row
+  - tirate al mento corda cavo
+  - upright row cavo basso
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

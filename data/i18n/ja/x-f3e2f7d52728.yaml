@@ -1,0 +1,57 @@
+exercise_id: x-f3e2f7d52728
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・カーツィランジ
+description: 両手（または胸の前）にダンベルを持って後ろ脚を斜め後方へクロスさせて踏み出すリバースランジです。股関節のコントロールを鍛えつつ中臀筋と内転筋への刺激を高めます。
+instructions:
+  - 腰幅に立って両手にダンベルを体側で持つか、1つを胸の前で保持します。
+  - 胸と骨盤を真っ直ぐ正面に向けたまま、片足を軸足の斜め後方へ交差させて踏み出します。
+  - 前足のかかとを床にしっかり着けたまま、前腿が平行に近づくまで後ろ膝を床へ向けて滑らかに下ろします。
+  - 前膝に痛みが出るほど内側へねじらないよう、足裏中央の上に安定して保ちます。
+  - 前足で力強く床を押して立ち上がり、左右交互に行います。
+cues:
+  - 骨盤と肩を正面の壁に対して平行にスクエアへ保ちます。
+  - 前膝が強く快適に感じられる範囲だけクロスさせます。
+  - 働く前足のかかとと足裏中央で床を踏み込みます。
+  - 後ろ膝を床にぶつけず、コントロールしながら下ろします。
+common_mistakes:
+  - 後ろ脚をクロスさせすぎて、前膝が不自然にねじれてしまうこと。
+  - 上体や骨盤が踏み出した側へ回旋してしまうこと。
+  - 下降中に前足のかかとが床から浮いてしまうこと。
+  - 重すぎるダンベルを使い、斜めのステップが不安定になること。
+search_terms:
+  - カーツィランジダンベル
+  - DBカーツィランジ
+  - クロスオーバーリバースランジ
+  - 斜めバックランジ
+  - スケーターランジダンベル
+  - カーツィスクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

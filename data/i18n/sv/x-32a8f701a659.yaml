@@ -1,0 +1,56 @@
+exercise_id: x-32a8f701a659
+language: sv
+status: ai_authored
+translated_from: en
+name: Hollow rock
+description: |-
+  En dynamisk gymnastisk bålövning där kroppen hålls i en spänd, lätt bananformad båge medan du gungar mjukt fram och tillbaka för att träna anti-extension.
+instructions:
+  - |-
+    Ligg på rygg på en matta, pressa ned ländryggen stadigt i golvet och sträck armarna över huvudet med benen raka och ihop.
+  - |-
+    Lyft skulderbladen och de raka benen några centimeter från golvet för att skapa en jämn, lätt böjd bananform.
+  - |-
+    Håll höfter, knän och armbågar låsta i samma vinkel och starta en mjuk gungning från övre ryggen mot sätet.
+  - |-
+    Fortsätt gunga kontrollerat under angiven tid utan att ländryggen släpper från mattan eller att armar och ben böjs.
+cues:
+  - Pressa ihop lår och spänn sätet så att kroppen rör sig som en enda stel enhet.
+  - Dra ned revbenen mot bäckenet innan du påbörjar den första gungningen.
+common_mistakes:
+  - |-
+    Att tappa kontakten med ländryggen så att kroppen dunsar platt i stället för att rulla mjukt.
+  - Att vifta med armarna eller böja i höfterna för att skapa fart.
+search_terms:
+  - hollow body rock
+  - banangungning
+  - gymnastisk bålgungning
+  - hollow hold rock
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

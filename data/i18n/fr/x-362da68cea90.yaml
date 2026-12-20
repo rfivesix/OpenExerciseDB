@@ -1,0 +1,68 @@
+exercise_id: x-362da68cea90
+language: fr
+status: ai_authored
+translated_from: en
+name: Traction négative (excentrique)
+description: |-
+  Une progression de traction exclusivement excentrique : on démarre menton au-dessus de la barre et on descend lentement jusqu'à la suspension complète pour développer la force de tirage.
+instructions:
+  - |-
+    Placez un banc ou une caisse solide sous la barre si besoin, et saisissez-la un peu plus large que les épaules en prise pronation.
+  - |-
+    Montez ou sautez en douceur pour placer le menton au-dessus de la barre et la poitrine proche, dorsaux et biceps fortement contractés.
+  - |-
+    Décollez proprement les pieds du support et marquez une brève pause en haut sans hausser les épaules vers les oreilles.
+  - |-
+    Descendez aussi lentement et régulièrement que possible — en visant 3 à 5 secondes — jambes immobiles et sangle abdominale gainée.
+  - |-
+    Terminez en suspension complète bras tendus avant de remonter sur la caisse ou de sauter pour la répétition suivante.
+cues:
+  - |-
+    Gardez les épaules basses et les coudes légèrement en avant du buste pendant la descente.
+  - |-
+    Contrôlez uniformément la vitesse jusque dans le dernier tiers au lieu de lâcher en bas.
+  - |-
+    Contractez légèrement abdos et fessiers pour conserver un corps bien gainé en ligne hollow.
+  - Expirez régulièrement pendant toute la phase de descente.
+common_mistakes:
+  - |-
+    Chuter d'un coup une fois le menton passé sous la barre par relâchement de la poigne ou des dorsaux.
+  - |-
+    Enrouler les épaules vers l'avant et les hausser dans les oreilles en position haute.
+  - |-
+    Donner un grand coup de jambes en sautant, rendant difficile le contrôle de la tension.
+  - Écourter le mouvement sans tendre complètement les bras en bas.
+search_terms:
+  - traction négative
+  - traction excentrique
+  - descente lente traction
+  - progression traction débutant
+  - negative pull-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

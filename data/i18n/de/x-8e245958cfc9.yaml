@@ -1,0 +1,64 @@
+exercise_id: x-8e245958cfc9
+language: de
+status: ai_authored
+translated_from: en
+name: Skifahren
+description: |-
+  Wintersport im Freien – sowohl alpines Abfahrtsfahren als auch Langlauf –, der Herz-Kreislauf-Ausdauer mit Beinkraftausdauer, Balance und koordinierter Kantenführung verbindet.
+instructions:
+  - |-
+    Überprüfe vor dem Start Bindungen, Skischuhe, Stöcke, passende Funktionskleidung und Sicherheitsausrüstung inklusive Helm.
+  - |-
+    Beginne auf leichtem Gelände zum Einfahren, um Hüfte, Knie und Fußgelenke gezielt zu aktivieren.
+  - |-
+    Bleibe beim alpinen Skifahren mittig über den Ski mit gebeugten Fuß- und Kniegelenken, führe saubere Kantenschwünge aus und halte den Oberkörper talwärts orientiert.
+  - |-
+    Verbinde beim Langlauf einen rhythmischen Beinabdruck mit koordiniertem Stockeinsatz und aufrechter, entspannter Körperhaltung.
+  - |-
+    Plane regelmäßige Pausen und ausreichend Flüssigkeitszufuhr ein, um Reaktionsfähigkeit und Kontrolle bis zum Schluss zu erhalten.
+cues:
+  - |-
+    Halte leichten Druck der Schienbeine gegen die Skischuhzunge statt nach hinten zu hängen.
+  - Führe die Hände sichtbar vor dem Körper für bessere Balance.
+  - Blicke vorausschauend auf Piste oder Loipe.
+common_mistakes:
+  - |-
+    In Rücklage zu fahren, was die Oberschenkel schnell ermüdet und die Kontrolle mindert.
+  - Mit steifen Beinen zu fahren, statt Bodenwellen dynamisch abzufedern.
+  - |-
+    Bei starker Erschöpfung am Tagesende weiterzufahren und das Verletzungsrisiko zu erhöhen.
+search_terms:
+  - Ski
+  - Ski alpin
+  - Abfahrtski
+  - Langlauf
+  - Skilanglauf
+  - Wintersport
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

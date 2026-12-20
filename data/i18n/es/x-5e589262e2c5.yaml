@@ -1,0 +1,63 @@
+exercise_id: x-5e589262e2c5
+language: es
+status: ai_authored
+translated_from: en
+name: Subida al cajón con mancuernas
+description: |-
+  Un ejercicio ascendente a una pierna sobre un cajón, banco o escalón firme sosteniendo mancuernas a los lados. Desarrolla fuerza unilateral en cuádriceps y glúteos mientras corrige desequilibrios entre lados.
+instructions:
+  - |-
+    Colócate erguido frente a un cajón o banco estable aproximadamente a la altura de la rodilla sosteniendo una mancuerna en cada mano a los lados.
+  - |-
+    Apoya todo el pie adelantado en el centro de la superficie para que el talón nunca quede colgando fuera del borde.
+  - |-
+    Inclina ligeramente el torso hacia delante, activa el abdomen y empuja directamente hacia arriba con la pierna elevada sin impulsarte fuerte con el pie trasero.
+  - |-
+    Ponte completamente erguido arriba bloqueando cadera y rodilla, apoyando suavemente el pie trasero sobre la plataforma si lo deseas.
+  - |-
+    Baja de nuevo con control lento hasta el suelo y alterna piernas o termina todas las repeticiones de un lado antes de cambiar.
+cues:
+  - 'Haz que trabaje la pierna de arriba: mantén ligero el apoyo del pie trasero.'
+  - Alinea la rodilla delantera suavemente sobre la parte media del pie.
+  - Controla la bajada despacio en lugar de dejarte caer.
+  - Mantén los hombros atrás y las mancuernas estables a los lados.
+common_mistakes:
+  - Impulsarse hacia arriba con el pie trasero para hacer trampa en la subida.
+  - Dejar que la rodilla elevada se hunda hacia dentro al empujar.
+  - Caer bruscamente al suelo en vez de controlar el descenso.
+  - Elegir un cajón tan alto que la pelvis se inclina y se redondea la zona lumbar.
+search_terms:
+  - subida al cajón con mancuernas
+  - subida al banco con mancuernas
+  - subida con peso al cajón
+  - subida unilateral al cajón
+  - escalón con mancuernas
+  - subida pierna banco
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

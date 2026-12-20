@@ -1,0 +1,65 @@
+exercise_id: x-47b51d31c740
+language: fr
+status: ai_authored
+translated_from: en
+name: Sauts de grenouille (Frog Jumps)
+description: |-
+  Un exercice pliométrique explosif au poids du corps enchaînant des sauts vers l'avant et vers le haut depuis un squat large profond. Il développe la puissance du bas du corps, la qualité des réceptions et le cardio.
+instructions:
+  - |-
+    Placez les pieds un peu plus large que les épaules, orteils légèrement ouverts, et descendez en squat jusqu'à effleurer le sol du bout des doigts entre vos pieds.
+  - |-
+    Gardez la poitrine haute et le dos neutre pour charger les hanches, les quadriceps et les mollets.
+  - |-
+    Poussez explosivement dans les pieds en balançant les bras vers l'avant et le haut pour bondir en diagonale vers l'avant.
+  - |-
+    Réceptionnez en douceur sur l'avant-pied puis déroulez aussitôt vers les talons en absorbant l'impact dans un squat profond.
+  - |-
+    Effleurez brièvement le sol, retrouvez votre équilibre et enchaînez proprement le saut suivant.
+cues:
+  - |-
+    Réceptionnez silencieusement comme un ressort en fléchissant hanches et genoux ensemble.
+  - Gardez la poitrine orientée vers l'avant plutôt que de plonger vers le sol.
+  - Ouvrez les genoux vers l'extérieur au décollage comme à la réception.
+  - Privilégiez des réceptions propres avant la distance maximale.
+common_mistakes:
+  - Atterrir jambes raides en claquant bruyamment les talons au sol.
+  - Arrondir le dos pour toucher le sol des doigts au lieu d'abaisser les hanches.
+  - Laisser les genoux rentrer vers l'intérieur à la réception.
+  - |-
+    Accélérer les répétitions avec la fatigue au détriment de la posture d'atterrissage.
+search_terms:
+  - saut de grenouille
+  - sauts grenouille
+  - frog jump
+  - squat sauté en avant
+  - saut pliométrique
+  - saut grenouille poids du corps
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-2b7ffa78ab1c
+language: it
+status: ai_authored
+translated_from: en
+name: Estensione Tricipiti Overhead Monobraccio con Manubrio
+description: |-
+  Un'estensione unilaterale dei tricipiti sopra la testa che isola un braccio alla volta ponendo il capo lungo del tricipite in un profondo allungamento.
+instructions:
+  - |-
+    Stai eretto o siedi dritto su una panca impugnando un singolo manubrio sopra la testa con il braccio completamente disteso.
+  - |-
+    Tieni la parte superiore del braccio vicina all'orecchio e attiva il core per allineare costole e bacino.
+  - |-
+    Piega esclusivamente il gomito per abbassare con controllo il manubrio dietro la testa fino a un allungamento profondo e confortevole.
+  - |-
+    Estendi fluidamente il gomito per riportare il manubrio sopra la testa fino al blocco completo mantenendo ferma la parte superiore del braccio.
+  - |-
+    Completa tutte le ripetizioni previste su un braccio prima di passare al lato opposto.
+cues:
+  - Mantieni il gomito puntato verso il soffitto per tutto il movimento.
+  - |-
+    Appoggia leggermente la mano libera sulle costole — oppure sostieni delicatamente il gomito solo se necessario per comfort di spalla.
+  - Evita di abbassare il mento in avanti contro l'avambraccio.
+common_mistakes:
+  - |-
+    Aprire eccessivamente il gomito di lato riducendo l'allungamento del tricipite e stressando la spalla.
+  - |-
+    Inarcare aggressivamente la zona lombare per compensare rigidità di dorsali o spalle.
+  - Accorciare l'allungamento in basso usando un manubrio troppo pesante.
+search_terms:
+  - estensione tricipiti un braccio manubrio
+  - french press manubrio monobraccio
+  - tricipiti dietro la testa un braccio
+  - single arm overhead triceps extension
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

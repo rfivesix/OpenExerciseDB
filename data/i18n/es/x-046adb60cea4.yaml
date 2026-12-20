@@ -1,0 +1,58 @@
+exercise_id: x-046adb60cea4
+language: es
+status: ai_authored
+translated_from: en
+name: Curl de bíceps 21 con barra
+description: |-
+  Un protocolo de curl con barra de alto tiempo bajo tensión que combina dos rangos parciales de siete repeticiones con siete repeticiones completas para fatigar intensamente el bíceps.
+instructions:
+  - |-
+    Ponte erguido sujetando una barra recta con agarre supino al ancho de los hombros, los brazos extendidos frente a los muslos y los codos cerca de las costillas.
+  - |-
+    Completa 7 repeticiones en la mitad inferior subiendo la barra desde la extensión completa hasta un ángulo de 90 grados y bajando suavemente.
+  - |-
+    Sin descansar, haz 7 repeticiones en la mitad superior desde el punto medio de 90 grados hasta los hombros y volviendo a la mitad.
+  - |-
+    Termina la serie sin descanso haciendo 7 curls completos de abajo arriba manteniendo el torso inmóvil en todo momento.
+cues:
+  - |-
+    Deja fijos los brazos pegados a los costados para que solo pivoten los antebrazos.
+  - Elige menos peso que en tu curl habitual para ejecutar con limpieza cada fase.
+common_mistakes:
+  - |-
+    Balancear la cadera o inclinarse hacia atrás para terminar las siete repeticiones completas.
+  - |-
+    Acelerar las transiciones y desdibujar la parada en el ángulo medio de 90 grados.
+search_terms:
+  - curl 21 con barra
+  - 21s de bíceps
+  - curl 7-7-7 con barra
+  - curl de bíceps de 21 repeticiones
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

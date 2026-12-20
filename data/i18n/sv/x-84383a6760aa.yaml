@@ -1,0 +1,61 @@
+exercise_id: x-84383a6760aa
+language: sv
+status: ai_authored
+translated_from: en
+name: Vandring
+description: |-
+  Uthållig utomhusgång på stigar, backar och ojämnt underlag med höjdskillnader, vilket ger skonsam konditionsträning med större krav på säte, framsida lår och vader än plan promenad.
+instructions:
+  - |-
+    Välj skor med bra grepp och packa vatten, väderanpassade lager och enkel navigering efter rutten.
+  - |-
+    Starta i behagligt tempo de första 10 minuterna för att värma upp fotleder, knän och höfter inför brantare partier.
+  - |-
+    I uppförsbackar kortar du steglängden, lutar dig lätt framåt från fotlederna och driver stadigt genom säte och hela foten.
+  - |-
+    I nedförsbackar håller du lätt böjda knän, tar kortare kontrollerade steg och sätter ned fötterna noggrant på lösa stenar eller rötter.
+  - |-
+    Anpassa tempot efter lutning och terräng och håll en rytmisk andning under hela vandringen.
+cues:
+  - Korta stegen i branta backar för att behålla jämn rytm och skona vaderna.
+  - Håll blicken några steg framåt för att planera fotisättningen i ojämn terräng.
+  - Håll axlarna avslappnade även när du bär ryggsäck.
+common_mistakes:
+  - Att ta för långa steg uppför och trötta ut benen i förtid.
+  - Att låsa knäna i branta nedförsbackar, vilket ökar ledbelastning och halkrisk.
+  - Att gå ut för hårt och slarva med vätskeintag under längre turer.
+search_terms:
+  - hiking
+  - fjällvandring
+  - skogsvandring
+  - trekking
+  - kuperad promenad
+  - dagstur
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

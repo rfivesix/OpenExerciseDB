@@ -1,0 +1,69 @@
+exercise_id: x-b6acae5846f0
+language: it
+status: ai_authored
+translated_from: en
+name: Squat Bulgaro con Bilanciere
+description: |-
+  Uno split squat unilaterale ad alto carico con il piede posteriore rialzato, eseguito con un bilanciere sulla parte alta della schiena. Permette sovraccarichi importanti per costruire forza monopodalica, ipertrofia dei glutei e stabilità d'anca.
+instructions:
+  - |-
+    Posiziona una panca piana a qualche passo dietro il rack, stacca il bilanciere sul trapezio superiore e fai un passo pulito fuori.
+  - |-
+    Pianta saldamente il piede anteriore a terra e appoggia leggermente il dorso del piede posteriore (lacci in giù) sulla panca dietro di te.
+  - |-
+    Allinea le anche in avanti, attiva con forza il core e abbassa fluidamente il ginocchio posteriore verso il pavimento piegando ginocchio e anca anteriori.
+  - |-
+    Scendi finché la coscia anteriore raggiunge il parallelo o poco sotto senza scaricare molto peso sul piede posteriore.
+  - |-
+    Spingi con decisione attraverso tutta la pianta del piede anteriore per tornare in piedi, completa tutte le ripetizioni su una gamba e poi cambia lato.
+cues:
+  - |-
+    Mantieni il tallone anteriore ben piantato e il ginocchio allineato sopra le punte dei piedi.
+  - |-
+    Considera la panca solo un appoggio d'equilibrio: la maggior parte del peso resta sulla gamba anteriore.
+  - |-
+    Mantieni ben compatta la parte alta della schiena affinché il bilanciere non oscilli lateralmente.
+  - |-
+    Imposta i fermi di sicurezza del rack o le barre laterali per lavorare in sicurezza con carichi pesanti.
+common_mistakes:
+  - |-
+    Posizionarsi troppo vicini alla panca, causando eccessivo avanzamento del ginocchio e sollevamento del tallone.
+  - Ruotare le anche aprendole lateralmente invece di mantenerle frontali.
+  - Lasciare inclinare il bilanciere di lato quando l'equilibrio vacilla.
+  - |-
+    Spingere con forza dal piede posteriore rialzato invece che dalla gamba anteriore.
+search_terms:
+  - squat bulgaro bilanciere
+  - bulgarian split squat bilanciere
+  - affondo bulgaro bilanciere
+  - RFESS bilanciere
+  - split squat piede rialzato bilanciere
+  - barbell bulgarian split squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

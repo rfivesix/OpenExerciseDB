@@ -1,0 +1,62 @@
+exercise_id: x-97fc21feb069
+language: it
+status: ai_authored
+translated_from: en
+name: Sled pull (traino slitta)
+description: |-
+  Versatile esercizio con slitta carica eseguito tirandola o trascinandola lungo una corsia misurata mediante corda, cinghie o imbrago. Sia mano su mano di fronte alla slitta che camminando all'indietro in tensione, sviluppa capacità di lavoro total body, forza di trazione e resistenza delle gambe a basso stress articolare.
+instructions:
+  - |-
+    Carica la slitta in modo adatto alla superficie e fissa saldamente una corda spessa, maniglie a cinghia o un imbrago.
+  - |-
+    Per la tirata mano su mano con corda: abbassati in un quarto di squat atletico rivolto verso la slitta, contrai il core e alterna tirate decise con ciascuna mano fino a portare la slitta al segno.
+  - |-
+    Per la camminata all'indietro: impugna le cinghie a braccia tese, inclinati leggermente indietro con petto alto e glutei attivi e arretra con passi regolari tacco-punta o sull'avampiede.
+  - |-
+    Mantieni un ritmo pulito e respirazione costante fino a completare distanza o tempo obiettivo.
+  - |-
+    Riposizionati ordinatamente e lascia che la slitta si fermi completamente prima di posare le maniglie o invertire direzione.
+cues:
+  - |-
+    Resta basso e stabile con le anche caricate evitando di piegarti semplicemente dalla vita.
+  - |-
+    Mantieni tensione continua sulla corda o sulle cinghie evitando strappi improvvisi.
+  - Spingi con decisione a ogni passo o bracciata senza sacrificare l'equilibrio.
+common_mistakes:
+  - Arrotondare la zona lombare strattonando la corda con flessione della schiena.
+  - |-
+    Camminare troppo dritti nel traino all'indietro invece di appoggiarsi indietro contro il carico.
+  - Caricare eccessivamente la slitta bloccando la fluidità del movimento.
+search_terms:
+  - sled pull
+  - traino slitta con corda
+  - prowler pull
+  - tirata slitta all'indietro
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,54 @@
+exercise_id: x-a357758c51cc
+language: ja
+status: ai_authored
+translated_from: en
+name: レジスタンスバンド・チェストプレス
+description: 後ろに固定したバンドまたは背中上部に回したループバンドの漸増する弾性抵抗に対して行う水平チェストプレス。出張・自宅トレ・高レップの胸トレに最適。
+instructions:
+  - 胸の中央の高さで体の後ろにレジスタンスバンドを固定するか、ループバンドを肩甲骨の下あたりの背中上部に回す。
+  - 手首をニュートラルにして両端を握り、前後開脚スタンスで一歩前へ出て軽く張力がかかる位置を取る。
+  - 肘を体側から約45度に開き、胸を少し張ってお腹に力を入れる。
+  - 胸の前で腕が伸び切るまで両手をまっすぐ前に押し出し、ロックアウトで大胸筋を収縮させる。
+  - バンドに弾かれて肘が胴体の後ろへ飛び出さないよう、胸の外側横までコントロールして滑らかに戻す。
+cues:
+  - バンドがきれいに軌道を追えるよう、手首を前腕と一直線に保つ。
+  - 抵抗が増しても腰を反らせず、安定した胸郭を通して押す。
+  - 弾性抵抗が最大になる腕を伸ばした位置で一瞬静止する。
+common_mistakes:
+  - 背中に回したバンドが首元までずり上がってしまう。
+  - 肘を真横の90度に開いてしまい、肩を詰まらせる。
+  - 腕でしっかり押さず、上体ごと前へ倒れ込んでしまう。
+search_terms:
+  - バンド チェストプレス
+  - バンド ベンチプレス
+  - チューブ チェストプレス
+  - スタンディング バンドプレス
+  - レジスタンスバンド プッシュ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

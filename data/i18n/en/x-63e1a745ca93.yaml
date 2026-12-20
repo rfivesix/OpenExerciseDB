@@ -1,0 +1,54 @@
+exercise_id: x-63e1a745ca93
+language: en
+status: ai_authored
+name: Reverse-Grip Dumbbell Concentration Curl
+description: |-
+  A strictly braced unilateral dumbbell curl using a palms-down grip to isolate the brachioradialis, brachialis, and forearm extensors.
+instructions:
+  - |-
+    Sit on a flat bench with your feet planted wider than shoulder width and lean your torso slightly forward.
+  - |-
+    Hold a dumbbell in one hand with a pronated (palms-down) grip and brace the back of that upper arm firmly against your inner thigh.
+  - |-
+    Keep your wrist straight and curl the dumbbell upward toward your shoulder without twisting your forearm.
+  - |-
+    Lower the weight slowly to full arm extension; complete all target reps on one arm before switching sides.
+cues:
+  - Keep your knuckles pointing forward and up so the wrist stays neutral and firm.
+  - Press the back of your tricep gently into your thigh to block shoulder movement.
+common_mistakes:
+  - Rotating the palm inward mid-rep to turn it into a hammer or standard curl.
+  - Allowing the wrist to bend limply backward under load.
+search_terms:
+  - pronated concentration curl
+  - overhand concentration curl
+  - reverse concentration curl
+  - dumbbell reverse single-arm curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

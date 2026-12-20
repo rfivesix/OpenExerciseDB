@@ -1,0 +1,56 @@
+exercise_id: x-e8c7eab8416d
+language: ja
+status: ai_authored
+translated_from: en
+name: マシン・ラットプルダウン
+description: 太もも固定パッドを備えた着座式レバーアームマシンを使い、収束する垂直軌道に沿って上部胸部へ引き下ろす広背筋種目です。
+instructions:
+  - 脚が心地よく固定され、ほぼ伸ばした腕で頭上のハンドルに届くようシート高と太ももパッドを調整します。
+  - 胸を張って直立に座り、固定または収束型のレバーハンドルをしっかりと握ります。
+  - コントロールしたストレッチ状態から、肩甲骨を優しく引き下げることで毎レップを開始します。
+  - 肘を肋骨の脇へ引き下ろしながらハンドルを上部胸部へ引き、広背筋を絞って一瞬止めます。
+  - ウェイトが激突したり肩が跳ね上がったりしないよう、滑らかにフルストレッチまで腕を戻します。
+cues:
+  - 手首で後ろへ巻き込むのではなく、肘を体の横に沿って真っ直ぐ下へ動かします。
+  - 重い負荷を動かすために後ろへ揺らさず、わずかで安定した上体角度を保ちます。
+  - 左右の広背筋を対称に鍛えるため、両ハンドルへ均等に力をかけます。
+  - セット中は首をニュートラルに保ち、真っ直ぐ前を見ます。
+common_mistakes:
+  - 高重量レップで体幹の反動を使って大きく後方へ倒れること。
+  - 太ももパッドが緩すぎてお尻がシートから浮いてしまうこと。
+  - 最大収縮時に肩が耳の方へすくみ上がってしまうこと。
+  - 戻し動作をコントロールせず、トップのストレッチを一気に抜いてしまうこと。
+search_terms:
+  - ラットプルダウンマシン
+  - レバーラットプルダウン
+  - プレートロードラットプルダウン
+  - コンバージングラットプルダウン
+  - シーテッドプルダウン
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

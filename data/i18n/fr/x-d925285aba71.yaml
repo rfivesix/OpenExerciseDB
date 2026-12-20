@@ -1,0 +1,60 @@
+exercise_id: x-d925285aba71
+language: fr
+status: ai_authored
+translated_from: en
+name: Tour de taille au kettlebell (Around the World)
+description: |-
+  Un exercice fluide d'échauffement et de stabilité du tronc debout où un kettlebell orbite autour des hanches et du buste, sollicitant les épaules, la poigne et le gainage anti-rotation.
+instructions:
+  - |-
+    Tenez-vous droit, pieds largeur d'épaules, genoux souples, abdos et fessiers gainés, kettlebell tenu par la poignée devant les hanches.
+  - |-
+    Lancez fluidement le kettlebell d'un côté autour de la hanche en gardant les bras détendus et proches du corps.
+  - Passez proprement la poignée derrière le bas du dos dans l'autre main.
+  - |-
+    Ramenez le kettlebell autour de l'autre hanche vers l'avant et transférez-le à nouveau pour compléter un tour complet.
+  - Effectuez toutes vos répétitions dans un sens puis inversez le sens de rotation.
+cues:
+  - |-
+    Gardez le buste grand et parfaitement immobile : résistez à toute oscillation ou inclinaison.
+  - |-
+    Effectuez les passes près du corps afin de garder une inertie fluide et prévisible.
+  - |-
+    Utilisez un kettlebell léger tant que le transfert dans le dos n'est pas totalement naturel.
+common_mistakes:
+  - Faire tourner les hanches en rond au lieu de résister à la rotation.
+  - Choisir un kettlebell trop lourd et rater la prise derrière le dos.
+  - Crisper et hausser les épaules au lieu de laisser les bras pendre naturellement.
+search_terms:
+  - around the world kettlebell
+  - tour du monde kettlebell
+  - kettlebell slingshot
+  - gainage anti-rotation kettlebell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

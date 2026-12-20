@@ -1,0 +1,62 @@
+exercise_id: x-47b51d31c740
+language: nl
+status: ai_authored
+translated_from: en
+name: Frog Jumps
+description: |-
+  Een explosieve plyometrische bodyweight-oefening vanuit een diepe brede squat met voorwaartse en opwaartse sprongen. Bouwt explosieve beenkracht, landingscontrole en conditie op.
+instructions:
+  - |-
+    Zet je voeten iets breder dan schouderbreedte met tenen licht naar buiten en squat omlaag tot je vingertoppen de vloer tussen je voeten licht aantikken.
+  - |-
+    Houd je borst op en je rug neutraal terwijl je heupen, quadriceps en kuiten op spanning brengt.
+  - |-
+    Zet explosief af door je voeten en zwaai je armen naar voren en omhoog om schuin omhoog en vooruit te springen.
+  - |-
+    Land zacht op de ballen van je voeten, rol meteen door naar je hielen en vang de klap soepel op terug in een diepe squat.
+  - Tik kort de vloer aan, houd balans en ga vloeiend door naar de volgende sprong.
+cues:
+  - Land stil als een veer door heupen en knieën samen te buigen.
+  - Houd je borst naar voren gericht in plaats van naar de vloer te buigen.
+  - Duw je knieën zowel bij afzet als bij landing naar buiten.
+  - Geef voorrang aan strakke landingen boven maximale sprongafstand.
+common_mistakes:
+  - Met stijve benen landen en de hielen hard op de vloer laten klappen.
+  - De rug bollen om de grond aan te tikken in plaats van de heupen te laten zakken.
+  - De knieën bij de landing naar binnen laten zakken.
+  - Bij vermoeidheid blijven haasten waardoor de landingshouding verslechtert.
+search_terms:
+  - frog jumps
+  - kikkersprong
+  - frog hops
+  - plyometrische squat jump
+  - kikkersprongen
+  - voorwaartse squat jump
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

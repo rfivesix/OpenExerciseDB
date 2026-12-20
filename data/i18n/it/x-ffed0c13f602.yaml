@@ -1,0 +1,69 @@
+exercise_id: x-ffed0c13f602
+language: it
+status: ai_authored
+translated_from: en
+name: Kipping Pull-up
+description: |-
+  Una trazione verticale dinamica di derivazione ginnica che sfrutta oscillazioni coordinate tra arch e hollow e la spinta delle anche per concatenare ripetizioni ad alto volume sopra la sbarra.
+instructions:
+  - |-
+    Appenditi a una sbarra stabile con presa chiusa (pollice avvolto) leggermente più larga delle spalle, assicurandoti di avere spazio libero avanti e dietro.
+  - |-
+    Alterna fluidamente una posizione in arch (petto avanti, piedi leggermente indietro) e una in hollow (costole chiuse, piedi leggermente avanti), guidando il movimento dalle spalle e non dalle ginocchia.
+  - |-
+    Mentre esci dall'oscillazione indietro con le anche che salgono in avanti, estendi energicamente il bacino spingendo la sbarra verso il basso a braccia tese.
+  - |-
+    Tira rapidamente con dorsali e braccia portando il mento nettamente sopra la sbarra lungo un arco fluido.
+  - |-
+    Spingi leggermente il petto via dalla sbarra in cima per ricadere con fluidità attraverso l'arco nella ripetizione successiva.
+cues:
+  - |-
+    Costruisci prima una solida base di trazioni strette e kip swing controllati prima di concatenare ripetizioni complete.
+  - |-
+    Tieni le gambe unite e strette con le punte leggermente tese per trasmettere meglio la forza.
+  - |-
+    Genera l'oscillazione con flesso-estensione attiva delle spalle evitando di piegare le ginocchia in modo disordinato.
+  - |-
+    Allontanati fluidamente dalla sbarra in discesa per proteggere le articolazioni delle spalle.
+common_mistakes:
+  - |-
+    Tentare i kipping pull-up senza forza sufficiente nelle trazioni strette e adeguata stabilità di spalla.
+  - |-
+    Lasciarsi cadere dritti verso il basso in sospensione passiva anziché respingere la sbarra.
+  - |-
+    Scalciare o pedalare con le gambe invece di mantenere una linea unica arch-hollow.
+  - Usare una presa senza pollice rischiando di scivolare sotto la spinta dinamica.
+search_terms:
+  - kipping pull up
+  - trazioni kipping
+  - trazioni dinamiche
+  - pull up cross training
+  - trazioni con oscillazione
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,58 @@
+exercise_id: x-d3d03228f467
+language: sv
+status: ai_authored
+translated_from: en
+name: Framåtlyft med gummiband
+description: |-
+  Ett skonsamt framåtlyft där du står på ett gummiband, vilket ger främre axelmuskeln ökande motstånd som når sin topp mjukt i axelhöjd.
+instructions:
+  - |-
+    Ställ dig på mitten av ett gummiband med fötterna höftbrett isär och håll båda ändarna eller handtagen framför låren med handflatorna nedåt.
+  - |-
+    Skapa lätt startspänning, spänn bål och säte och behåll en lätt mjuk böjning i armbågarna.
+  - Lyft båda armarna mjukt framåt och uppåt framför kroppen tills de når axelhöjd.
+  - |-
+    Pausa kort vid maximal spänning medan axlarna hålls avslappnat sänkta bort från öronen.
+  - Sänk långsamt tillbaka till startläget utan att låta bandet snärta ner armarna.
+cues:
+  - |-
+    Stå på bandet med ena foten för lättare motstånd eller bredare med båda fötterna för tyngre.
+  - Håll överkroppen rakt staplad utan att luta bakåt i toppläget.
+  - Kontrollera sänkningen lika medvetet som lyftet.
+common_mistakes:
+  - Att luta bakåt och svanka i ländryggen när bandmotståndet ökar.
+  - Att dra upp axlarna mot öronen.
+  - Att släppa ner armarna snabbt i stället för att hålla emot bandet.
+search_terms:
+  - framåtlyft gummiband
+  - front raise gummiband
+  - axellyft framåt band
+  - hemmaträning framåtlyft
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

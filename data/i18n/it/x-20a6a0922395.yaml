@@ -1,0 +1,62 @@
+exercise_id: x-20a6a0922395
+language: it
+status: ai_authored
+translated_from: en
+name: Alzate Frontali al Suspension Trainer
+description: |-
+  Un esercizio a corpo libero per i deltoidi anteriori alle cinghie di sospensione in cui mantieni un plank rigido sollevando le braccia tese in avanti per far salire il busto.
+instructions:
+  - |-
+    Regola le cinghie a lunghezza media e posizionati di fronte all'ancoraggio afferrando entrambe le maniglie con presa prona.
+  - |-
+    Avanza leggermente con i piedi verso l'ancoraggio e inclinati indietro finché il corpo forma una linea retta con braccia tese avanti e cinghie in tensione.
+  - Contrai addome e glutei mantenendo una leggera micro-flessione ai gomiti.
+  - |-
+    Solleva entrambe le braccia avanti e in alto verso l'altezza delle spalle facendo salire fluidamente tutto il corpo verso l'alto e leggermente in avanti.
+  - |-
+    Fai una breve pausa in tensione, poi scendi lentamente tornando al plank inclinato senza lasciar cedere le anche né allentare le cinghie.
+cues:
+  - |-
+    Allontanati dall'ancoraggio per alleggerire il carico o avvicinati per aumentare la resistenza.
+  - Muovi il corpo come un unico blocco rigido dalla testa ai talloni.
+  - |-
+    Tira fluidamente senza piegare i gomiti trasformando il movimento in un rematore.
+common_mistakes:
+  - Piegare i gomiti trasformando l'esercizio in un rematore in sospensione.
+  - |-
+    Anticipare il movimento con le anche o inarcare la bassa schiena per prendere slancio.
+  - |-
+    Stare troppo vicini all'ancoraggio perdendo del tutto tensione sulle cinghie in cima.
+search_terms:
+  - alzate frontali trx
+  - alzate frontali suspension trainer
+  - trx front raise
+  - deltoidi anteriori cinghie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

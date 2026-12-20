@@ -1,0 +1,58 @@
+exercise_id: x-d5b68a581408
+language: sv
+status: ai_authored
+translated_from: en
+name: Around the world med hantlar
+description: |-
+  Ryggliggande isoleringsövning på plan bänk med lätta hantlar som förs i en bred halvcirkel från höfterna ut åt sidorna och över huvudet, vilket utmanar axelrörlighet samt bröst och främre axlar.
+instructions:
+  - |-
+    Ligg plant på en bänk med ett par lätta hantlar längs höfterna, handflatorna uppåt och fötterna stadigt i golvet.
+  - |-
+    Håll en mjuk, låst böjning i armbågarna, dra skulderbladen lätt tillbaka och spänn bålen så att ländryggen förblir lugn.
+  - |-
+    För båda armarna brett och parallellt med golvet i en mjuk halvcirkel förbi axlarna tills hantlarna möts lätt bakom huvudet.
+  - Pausa kort i den övre sträckningen utan att bröstkorgen skjuter uppåt.
+  - |-
+    Följ exakt samma vida båge mjukt tillbaka förbi axlarna tills hantlarna åter är vid höfterna.
+cues:
+  - Använd lätta vikter – den långa hävarmen belastar axlarna rejält.
+  - Låt händerna glida strax över bänkhöjd längs en jämn, kontrollerad cirkel.
+  - Håll revbenen neddragna när armarna rör sig över huvudet.
+common_mistakes:
+  - Att välja för tunga hantlar och överbelasta axelleden.
+  - Att svanka för kraftigt från bänken när armarna når över huvudet.
+  - Att stressa halvcirkeln eller böja och sträcka armbågarna för mycket.
+search_terms:
+  - around the world
+  - jorden runt hantlar
+  - bänk liggande cirkelfly
+  - bröst axlar svep
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

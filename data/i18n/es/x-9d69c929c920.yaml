@@ -1,0 +1,65 @@
+exercise_id: x-9d69c929c920
+language: es
+status: ai_authored
+translated_from: en
+name: Jalón al pecho con banda elástica
+description: |-
+  Un tirón vertical con flexión de codos usando una banda elástica anclada en alto, que ofrece tensión progresiva hacia la contracción máxima de los dorsales.
+instructions:
+  - |-
+    Ancla con seguridad una banda elástica a una barra alta, anclaje de puerta o viga y agárrala de forma simétrica algo más ancho que los hombros.
+  - |-
+    Sitúate de pie, sentado o de rodillas lo bastante lejos bajo el anclaje para que la banda mantenga ligera tensión con los brazos arriba.
+  - |-
+    Activa el abdomen para mantener las costillas bajas y luego deprime los omóplatos para iniciar el tirón.
+  - |-
+    Lleva los codos hacia abajo en dirección a los costados hasta que las manos lleguen a la altura del pecho o la parte superior de los hombros.
+  - |-
+    Haz una pausa apretando fuerte los dorsales y luego vuelve a elevar los brazos suavemente sin dejar que la banda los arrastre hacia arriba.
+cues:
+  - Dirige el tirón con los codos bajando alineados con el torso.
+  - Mantén el pecho ligeramente elevado evitando un arqueo lumbar excesivo.
+  - |-
+    Comprueba que ambos lados de la banda tengan la misma longitud antes de cada serie.
+  - Reduce la velocidad abajo donde la tensión elástica es máxima.
+common_mistakes:
+  - |-
+    Colocarse demasiado cerca del anclaje haciendo que el movimiento se vuelva horizontal en vez de vertical.
+  - Encoger los hombros hacia las orejas al inicio o al final de cada repetición.
+  - Arquear en exceso la zona lumbar para bajar más las manos.
+  - |-
+    Soltar la subida demasiado rápido perdiendo el control sobre el estiramiento de la banda.
+search_terms:
+  - jalón al pecho con banda
+  - jalón con goma elástica
+  - jalón dorsal en casa
+  - jalón con resistencia elástica
+  - jalón dorsal con banda
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

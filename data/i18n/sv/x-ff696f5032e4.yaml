@@ -1,0 +1,66 @@
+exercise_id: x-ff696f5032e4
+language: sv
+status: ai_authored
+translated_from: en
+name: Hip thrust i smithmaskin
+description: |-
+  En tung och styrd hip thrust under en smithstång med övre ryggen mot en bänk för snabb uppställning och låst lodrät rörelsebana.
+instructions:
+  - |-
+    Placera en stabil plan bänk tvärs bakom smithmaskinen och sätt ett tjockt skumskydd mitt på stången.
+  - |-
+    Sätt dig under stången så att den vilar rakt över höftvecket medan de nedre skulderbladen pressas stadigt mot bänkkanten.
+  - |-
+    Placera båda fötterna plant något bredare än höftbrett så att smalbenen står lodrätt i full utsträckning, och haka sedan av stången med båda händerna.
+  - |-
+    Spänn bålen, dra in hakan lätt och tryck rakt genom båda hälarna och mellanfötterna för att lyfta höften tills överkropp och lår ligger horisontellt.
+  - |-
+    Pausa för en stark sätesanspänning i toppläget, sänk mjukt under kontroll utan att tappa spänningen och vrid tillbaka stången säkert på krokarna när du är klar.
+cues:
+  - |-
+    Ställ in säkerhetsstoppen rent nedanför rörelsens bottenläge innan du lastar tungt.
+  - Stötta bänken mot en ställning eller vägg om den tenderar att glida bakåt.
+  - Led rörelsen mjukt över bänkkanten med blicken framåt i stället för rakt uppåt.
+  - |-
+    Tippa bäckenet lätt bakåt i toppläget för att isolera sätet i stället för att svanka.
+common_mistakes:
+  - Att låta bänken glida bakåt under tunga repetitioner.
+  - |-
+    Att ställa fötterna för nära eller för långt från bänken så att fram- eller baksida lår tar över.
+  - |-
+    Att översträcka ländryggen kraftigt i stället för att stanna i neutral höftsträckning.
+  - Att släppa ner vikten snabbt till bottenläget utan kontrollerat tempo.
+search_terms:
+  - hip thrust smithmaskin
+  - höftlyft smithmaskin
+  - smith hip thrust
+  - multipress hip thrust
+  - styrd hip thrust
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

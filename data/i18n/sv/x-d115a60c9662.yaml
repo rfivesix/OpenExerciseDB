@@ -1,0 +1,64 @@
+exercise_id: x-d115a60c9662
+language: sv
+status: ai_authored
+translated_from: en
+name: Sidoutfall med kroppsvikt
+description: |-
+  Ett dynamiskt sidoutfall där du kliver brett åt sidan, fångar belastningen i det klivande benets höft och trycker dig tillbaka till stående. Övningen bygger enbensstyrka, rörlighet på insida lår och atletisk riktningsförändring i sidled.
+instructions:
+  - |-
+    Stå rak med fötterna ihop eller höftbrett isär och händerna knäppta framför bröstet för balans.
+  - |-
+    Ta ett brett, medvetet kliv rakt ut åt ena sidan med båda fötterna riktade ungefär rakt framåt.
+  - |-
+    När den klivande foten landar plant, skjut höften bakåt och böj det knät medan det andra benet hålls helt rakt.
+  - |-
+    Sänk dig kontrollerat tills det böjda låret närmar sig parallellt läge med lyft överkropp och neutral rygg.
+  - |-
+    Tryck explosivt ifrån med det yttre benet tillbaka till startpositionen och växla sida.
+cues:
+  - Håll båda fötterna riktade framåt och stadigt förankrade i golvet.
+  - Sätt höften bakåt över hälen på det klivande benet.
+  - |-
+    Skjut ifrån kraftfullt med det klivande benet i stället för att dra tillbaka benet.
+  - Håll det raka benet helt utsträckt för att ge insida lår en bra stretch.
+common_mistakes:
+  - Att ta ett för kort steg eller vrida ut den klivande foten kraftigt åt sidan.
+  - Att låta det böjda knät falla inåt eller hälen lyfta.
+  - Att böja båda knäna i stället för att hålla det bakre benet långt.
+  - Att fälla bröstet framåt och runda ryggen i bottenläget.
+search_terms:
+  - sidoutfall kroppsvikt
+  - sidoutfall
+  - lateral lunge
+  - utfall åt sidan
+  - växlande sidoutfall
+  - side lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

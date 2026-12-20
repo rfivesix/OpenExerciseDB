@@ -1,0 +1,58 @@
+exercise_id: x-796c386460e3
+language: ja
+status: ai_authored
+translated_from: en
+name: オーバーヘッド・ダンベルランジ
+description: |-
+  1個または2個のダンベルを頭上で垂直にロックアウトしたまま行う交互ランジです。下半身の筋力に加えて、体幹のブレーシング、肩の安定性、胸椎の可動性に高い要求を課します。
+instructions:
+  - 肘を伸ばしきって上腕二頭筋が耳の近くに来るまで、片手または両手のダンベルを頭上へ真っ直ぐプレスします。
+  - 手首・肩・股関節を垂直に揃え、肋骨を下に引き込んで体幹を強く固めます。
+  - コントロールしながら前または後ろへランジスタンスに踏み出し、後ろ膝を床へ向けて滑らかに下ろします。
+  - 前腿が平行になるまで、ダンベルを完全に静止させて肩の真上に保ち続けます。
+  - 頭上のロックアウトを崩さず前足で床を押して立ち上がり、脚を交互に切り替えます。
+cues:
+  - 動作全体を通じてダンベルを天井へ突き上げる意識を保ちます。
+  - 腰をニュートラルに保つため、肋骨を骨盤の真上に重ねてキープします。
+  - スピードよりバランスを優先し、丁寧に動作します。
+  - 前膝がつま先の真上を通るようにコントロールします。
+common_mistakes:
+  - 肘が曲がったりダンベルが耳より前方へ流れたりすること。
+  - 疲労が溜まるにつれて肋骨が開き腰を過伸展させてしまうこと。
+  - 綱渡りのように狭い幅で踏んでしまい左右の安定性を失うこと。
+  - 頭上で安全に保持できないほど重すぎる重量を選ぶこと。
+search_terms:
+  - オーバーヘッドダンベルランジ
+  - DBオーバーヘッドランジ
+  - OHダンベルランジ
+  - ウェイターランジ
+  - オーバーヘッド交互ランジ
+  - 頭上保持ランジ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

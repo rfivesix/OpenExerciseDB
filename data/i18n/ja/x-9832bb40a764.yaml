@@ -1,0 +1,55 @@
+exercise_id: x-9832bb40a764
+language: ja
+status: ai_authored
+translated_from: en
+name: アシスト・チェストディップ（マシン）
+description: |-
+  カウンターウェイトの補助付きパラレルバーディップ。上体を前傾させ広めのグリップで握ることで、体重負荷を軽減しつつ大胸筋下部への刺激を高める。ピン重量が重いほど補助が強くなる。
+instructions:
+  - ウェイトスタックで補助重量を選ぶ（数値が大きいほど差し引かれる体重が増え、動作が軽くなる）。
+  - 可能であればハンドルを広めの位置に回転させてしっかり握り、アシストパッドの上に膝または足を慎重に乗せる。
+  - 上体を約20〜30度前傾させ、肩を耳から遠ざけるように引き下げて体幹を固める。
+  - 肘を適度に外へ開きながら、上腕が床とほぼ平行になり胸に心地よいストレッチを感じるまで滑らかに体を下ろす。
+  - 前傾角度を保ったままハンドルを力強く押し、肘を強くロックアウトする手前まで押し戻る。
+cues:
+  - 大胸筋への負荷を保つため、セット全体を通して軽い前傾姿勢を維持する。
+  - 首が長く保てるよう肩甲骨を押し下げておく。
+  - 上達の記録として、補助重量を少しずつ減らしていく。
+common_mistakes:
+  - 上体を立てたまま真下に下ろし、負荷が胸ではなく上腕三頭筋へ逃げてしまう。
+  - ボトムのストレッチ局面で肩が耳の方へすくんでしまう。
+  - 肩の快適な深さを超えて沈み込み、肩関節前部に負担をかける。
+search_terms:
+  - アシストディップ マシン
+  - マシン チェストディップ
+  - アシスト パラレルバー ディップ
+  - カウンターウェイト ディップ
+  - グラビトロン チェストディップ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

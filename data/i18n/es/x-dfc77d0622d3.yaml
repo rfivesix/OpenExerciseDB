@@ -1,0 +1,62 @@
+exercise_id: x-dfc77d0622d3
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación a front lever
+description: |-
+  Ejercicio avanzado de calistenia con brazos rectos realizado desde suspensión en barra de dominadas. Manteniendo codos bloqueados y todo el cuerpo rígido, se elevan caderas y piernas hasta la horizontal del front lever (o más arriba) y se baja con estricto control.
+instructions:
+  - |-
+    Sujeta una barra de dominadas ligeramente más ancho que los hombros con agarre prono completo (pulgares rodeando la barra) y adopta una suspensión activa con codos totalmente estirados.
+  - |-
+    Aprieta glúteos, junta las piernas, bloquea los cuádriceps y bascula ligeramente la pelvis en posición compacta.
+  - |-
+    Deprime los omóplatos hacia abajo y empuja los brazos rectos con fuerza contra la barra como en un pullover con brazos rígidos.
+  - |-
+    Pivota con fluidez desde los hombros elevando el cuerpo rígido hasta quedar paralelo al suelo (o algo por encima según tu progresión).
+  - |-
+    Mantén la horizontal un instante limpio y vuelve a bajar despacio contra la gravedad sin flexionar los brazos ni quebrar la cadera.
+cues:
+  - |-
+    Mantén los codos completamente rectos como barras de acero durante toda la elevación.
+  - |-
+    Empuja hacia abajo la barra con los dorsales en lugar de balancear los pies hacia delante.
+  - |-
+    Conserva una línea recta desde los hombros hasta los pies (recoge o abre piernas para adaptar dificultad).
+common_mistakes:
+  - Flexionar los codos para subir en vez de mantener los brazos estirados.
+  - Doblar las caderas subiendo solo las piernas mientras el torso sigue vertical.
+  - Dejarse caer rápido desde arriba en vez de controlar la bajada excéntrica.
+search_terms:
+  - front lever raise
+  - elevación front lever brazos rectos
+  - front lever calistenia
+  - tirón a front lever
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

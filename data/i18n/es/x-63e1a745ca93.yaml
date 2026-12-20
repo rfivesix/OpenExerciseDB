@@ -1,0 +1,58 @@
+exercise_id: x-63e1a745ca93
+language: es
+status: ai_authored
+translated_from: en
+name: Curl concentrado inverso con mancuerna
+description: |-
+  Un curl unilateral con mancuerna muy estable que emplea un agarre prono (palma hacia abajo) para aislar el braquiorradial, el braquial y los extensores del antebrazo.
+instructions:
+  - |-
+    Siéntate en un banco plano con los pies más separados que el ancho de los hombros e inclina ligeramente el torso hacia delante.
+  - |-
+    Sujeta una mancuerna con una mano en agarre prono (palma hacia abajo) y apoya con firmeza la parte posterior de ese brazo contra la cara interna del muslo.
+  - |-
+    Mantén la muñeca recta y sube la mancuerna hacia el hombro sin girar el antebrazo.
+  - |-
+    Baja el peso lentamente hasta extender del todo el brazo; termina todas las repeticiones previstas antes de cambiar de lado.
+cues:
+  - |-
+    Mantén los nudillos orientados hacia delante y arriba para que la muñeca siga neutra y firme.
+  - |-
+    Presiona suavemente la parte posterior del tríceps contra el muslo para bloquear el movimiento del hombro.
+common_mistakes:
+  - |-
+    Rotar la palma hacia dentro a mitad de la subida convirtiéndolo en un curl martillo o estándar.
+  - Permitir que la muñeca se doble flojamente hacia atrás bajo la carga.
+search_terms:
+  - curl concentrado prono
+  - curl concentrado inverso
+  - curl concentrado palma abajo
+  - curl inverso a una mano mancuerna
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

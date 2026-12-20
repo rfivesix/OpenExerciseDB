@@ -1,0 +1,55 @@
+exercise_id: x-32a8f701a659
+language: en
+status: ai_authored
+name: Hollow Rock
+description: |-
+  A dynamic gymnastic core drill that maintains a rigid hollow-body arch while rocking smoothly back and forth to train anti-extension strength.
+instructions:
+  - |-
+    Lie supine on a mat, press your lower back firmly into the floor, and extend your arms overhead with your legs straight together.
+  - |-
+    Lift your shoulder blades and straight legs several inches off the ground to form a smooth, curved banana shape.
+  - |-
+    Keeping your hips, knees, and elbows locked in the same angle, initiate a gentle rocking motion from your upper back to your glutes.
+  - |-
+    Continue rocking smoothly for the target duration without letting your lower back peel off the mat or your limbs bend.
+cues:
+  - |-
+    Squeeze your thighs and glutes together to keep the body moving as one rigid piece.
+  - Tuck your ribs down toward your pelvis before starting the first rock.
+common_mistakes:
+  - Losing lower-back contact so the torso clunks flat instead of rolling smoothly.
+  - Flailing the arms or bending at the hips to generate rocking momentum.
+search_terms:
+  - hollow body rock
+  - gymnastic hollow rock
+  - banana rock
+  - hollow hold rock
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

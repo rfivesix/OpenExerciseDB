@@ -1,0 +1,58 @@
+exercise_id: x-8914fdbf3196
+language: en
+status: ai_authored
+name: Single-Arm Cable Biceps Curl
+description: |-
+  Standing unilateral curl at a low cable pulley using a D-handle, maintaining smooth, uninterrupted tension across the biceps throughout the entire range of elbow flexion.
+instructions:
+  - Set a cable pulley to the lowest setting and attach a single D-handle.
+  - |-
+    Face the weight stack, grasp the handle with an underhand (supinated) grip, and step back slightly so the cable carries light tension with your arm straight.
+  - |-
+    Stand tall with your feet hip-width apart, core braced, free hand on your hip or at your side, and working elbow tucked near your ribs.
+  - |-
+    Curl the handle upward in a controlled arc toward your shoulder by bending only at the elbow, squeezing the biceps firmly at the top.
+  - |-
+    Lower the handle slowly until your elbow reaches full controlled extension while keeping tension on the cable, then complete all reps before switching arms.
+cues:
+  - Keep the upper arm pinned vertically by your side without drifting forward.
+  - Rotate your pinky slightly inward at the top to peak the biceps contraction.
+  - Never let the weight plates slam or slacken at the bottom.
+common_mistakes:
+  - Leaning back and twisting the torso to heave the handle upward.
+  - Letting the shoulder roll forward at the top of the rep.
+  - Standing too close to the pulley so tension drops off at full extension.
+search_terms:
+  - one-arm cable curl
+  - unilateral cable curl
+  - single-arm low pulley curl
+  - D-handle biceps curl
+  - cable arm curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

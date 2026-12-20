@@ -1,0 +1,60 @@
+exercise_id: x-c757c7b537df
+language: sv
+status: ai_authored
+translated_from: en
+name: Handledscurl bakom ryggen med skivstång
+description: |-
+  En stående underarmsövning där skivstången hålls bakom sätet med handflatorna bakåt. Att rulla ned stången i fingrarna innan du curlar handlederna uppåt tränar handledsböjarna utan bänk.
+instructions:
+  - |-
+    Stå rakt med en skivstång bakom lår och säte i axelbrett underhandsgrepp (handflatorna vända bakåt) och helt raka armar.
+  - |-
+    Håll överkroppen upprätt, axlarna avslappnat nedåt och armbågarna helt sträckta längs sidorna.
+  - |-
+    Öppna greppet långsamt en aning så att skivstången rullar kontrollerat ned längs handflatorna mot fingertopparna.
+  - |-
+    Knyt fingrarna stadigt runt stången och curla handlederna kraftfullt uppåt mot baksidan av underarmarna.
+  - |-
+    Pausa ett kort ögonblick i toppläget med hårt spända underarmar och sänk sedan ned under full kontroll.
+cues:
+  - Håll överkroppen helt stilla så att underarmarna gör hela arbetet.
+  - Använd en kontrollerad fingerrullning för maximalt och säkert rörelseomfång.
+  - Spänn hårt i toppen av varje repetition innan du öppnar händerna igen.
+common_mistakes:
+  - Att böja armbågarna och förvandla övningen till en halv shrug eller curl.
+  - |-
+    Att använda för tung vikt så att stången glider ur fingrarna eller studsar mot sätet.
+  - Att stressa repetitionerna med halvt rörelseomfång.
+search_terms:
+  - stående handledscurl
+  - underarmscurl bakom ryggen
+  - handledsböj skivstång
+  - wrist curl behind the back
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

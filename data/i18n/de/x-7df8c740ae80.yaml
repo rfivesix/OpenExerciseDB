@@ -1,0 +1,63 @@
+exercise_id: x-7df8c740ae80
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel Press Under
+description: |-
+  Eine Technik- und Kraftübung aus dem olympischen Gewichtheben, bei der du dich aktiv und zügig unter die Langhantel in eine stabile Überkopf-Position (Viertel- bis tiefe Überkopfkniebeuge) hineindrückst. Sie trainiert Geschwindigkeit im Umdrehen, Lockout-Sicherheit und Überkopfstabilität.
+instructions:
+  - |-
+    Nimm eine leichte bis mittelschwere Langhantel entweder im breiten Reißgriff in den Nacken oder im Stoßgriff in die Front-Rack-Position; stehe aufrecht im sicheren Fangstand und spanne den Rumpf an.
+  - |-
+    Leite die Bewegung ohne großen Beinimpuls ein, indem du dich aktiv gegen die Stange nach oben abdrückst und gleichzeitig die Hüfte gerade nach unten unter die Hantel fallen lässt.
+  - |-
+    Halte den Oberkörper aufrecht und strecke die Ellbogen blitzartig in einen stabilen Überkopf-Lockout genau über dem Mittelfuß durch.
+  - |-
+    Halte die Fangposition (je nach Trainingsziel Viertel-, halbe oder tiefe Überkopfkniebeuge) kurz ruhig, um Balance und Schulterspannung zu prüfen.
+  - |-
+    Richte dich mit gestreckten Armen sauber in den aufrechten Stand auf und lege die Hantel anschließend kontrolliert zurück in die Ausgangsposition.
+cues:
+  - |-
+    Stelle dir vor, du drückst dich selbst unter die Stange statt das Gewicht nur hochzupressen.
+  - |-
+    Halte den Blick nach vorne und den oberen Rücken fest, damit die Stange sauber über den Schultern ruht.
+  - Sperre die Ellbogen präzise in dem Moment, in dem du unten ankommst.
+common_mistakes:
+  - Die Hantel nach vorne aus der Schwerpunktsachse zu drücken.
+  - |-
+    Zu hohes Gewicht zu wählen, wodurch Schnelligkeit und saubere Technik verloren gehen.
+  - |-
+    Mit leicht gebeugten Ellbogen oder starkem Hohlkreuz in der Überkopfposition zu landen.
+search_terms:
+  - Press Under
+  - Barbell Press Under
+  - Snatch Press Under
+  - Drücken in die Hocke
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-5dc68ebcbbf3
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat latéral au poids du corps
+description: |-
+  Un squat au poids du corps dans le plan frontal réalisé depuis un écartement large fixe en transférant le poids d'un côté à l'autre. Il renforce les jambes en unilatéral, la stabilité des hanches et la souplesse des adducteurs sans déplacement.
+instructions:
+  - |-
+    Placez les pieds largement écartés — environ deux fois la largeur des épaules — pointes droites ou légèrement ouvertes.
+  - Gardez les deux pieds à plat et ancrés au sol pendant toute la série.
+  - |-
+    Déplacez les hanches en arrière et vers un côté, en fléchissant ce genou tout en gardant la jambe opposée parfaitement tendue.
+  - |-
+    Tendez les bras devant vous en contrepoids et gardez le buste droit pendant la descente contrôlée.
+  - |-
+    Poussez dans tout le pied de la jambe fléchie pour revenir fluidement au centre, puis répétez de l'autre côté.
+cues:
+  - |-
+    Reculez les hanches dans la jambe de travail au lieu d'avancer excessivement le genou.
+  - Gardez la jambe tendue et l'ensemble de son pied bien posés au sol.
+  - Glissez horizontalement au même niveau sans trop sautiller de haut en bas.
+  - Conservez une poitrine ouverte et un dos neutre tout du long.
+common_mistakes:
+  - Décoller le talon de la jambe fléchie ou laisser la voûte plantaire s'affaisser.
+  - Plier le genou de la jambe qui devrait rester tendue lors de la transition.
+  - Arrondir le bas du dos ou pencher excessivement le buste en avant.
+  - |-
+    Prendre un écartement trop étroit ne permettant ni étirement ni vrai transfert de hanche.
+search_terms:
+  - squat latéral
+  - lateral squat
+  - squat côté à côté
+  - préparation cossack squat
+  - fente latérale statique
+  - squat frontal poids du corps
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

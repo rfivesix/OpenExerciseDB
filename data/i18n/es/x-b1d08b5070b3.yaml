@@ -1,0 +1,67 @@
+exercise_id: x-b1d08b5070b3
+language: es
+status: ai_authored
+translated_from: en
+name: Dominada Gironda al esternón
+description: |-
+  Una variante exigente de dominada estricta en la que se inclina el torso hacia atrás y se arquea la parte alta de la espalda para llevar el pecho inferior hasta la barra.
+instructions:
+  - |-
+    Cuélgate de una barra de dominadas con un agarre prono o supino de ancho estrecho a medio, según la comodidad de tus hombros.
+  - |-
+    Mantén las piernas ligeramente adelantadas, inclina la cabeza un poco hacia atrás mirando al techo e inicia con una fuerte depresión escapular.
+  - |-
+    Mientras tiras hacia arriba, inclina progresivamente el torso hacia atrás y arquea la espalda alta hasta acercarte a un ángulo de 45 grados.
+  - |-
+    Lleva los codos hacia abajo y por detrás de las costillas hasta que la parte baja del esternón toque suavemente la barra, apretando toda la espalda alta y los dorsales.
+  - |-
+    Desciende con control estricto por la misma trayectoria curva hasta estirar los brazos con suavidad en posición colgada.
+cues:
+  - |-
+    Piensa en remar la parte baja del pecho hacia la barra en vez de llevar la barbilla en línea recta por encima.
+  - Junta con fuerza los omóplatos al acercar el esternón a la barra.
+  - |-
+    Realiza el tirón de forma estricta sin impulso de cadera ni patada con las piernas.
+  - |-
+    Construye la altura poco a poco: tocar primero la parte alta del pecho es normal al ganar fuerza.
+common_mistakes:
+  - |-
+    Redondear la espalda alta hacia delante y terminar como una dominada convencional.
+  - Balancear las piernas hacia arriba para lanzar el pecho contra la barra.
+  - |-
+    Usar un agarre demasiado ancho que limita el recorrido y la retracción de los hombros.
+  - Dejarse caer deprisa desde la posición arqueada superior.
+search_terms:
+  - dominada al esternón
+  - dominada Gironda
+  - dominada pecho a barra arqueada
+  - dominada espalda arqueada
+  - esternón en barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

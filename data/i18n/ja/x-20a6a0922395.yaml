@@ -1,0 +1,53 @@
+exercise_id: x-20a6a0922395
+language: ja
+status: ai_authored
+translated_from: en
+name: サスペンショントレーナー・フロントレイズ
+description: サスペンションストラップを使い、硬いプランク姿勢を保ったまま伸ばした腕を前方へ持ち上げて体を引き上げる、自重の三角筋前部トレーニングです。
+instructions:
+  - ストラップを中程度の長さに調整し、アンカーポイントの方を向いて両ハンドルをオーバーハンドグリップで握ります。
+  - アンカー側へ少し足を進め、腕が前へ伸びストラップに張力がかかる一直線の後方傾斜プランク姿勢を取ります。
+  - 腹筋と大臀筋を締め、肘にわずかな柔らかい曲げを保ちます。
+  - 体全体を前・上方へ滑らせるように、両腕を肩の高さまで弧を描いて持ち上げます。
+  - お尻を落としたりストラップを緩めたりせず、張力を保ったままゆっくり元の傾斜プランクへ戻ります。
+cues:
+  - 負荷を軽くしたいときはアンカーから離れ、重くしたいときは近づきます。
+  - 頭からかかとまで1枚の頑丈な板のように体を動かします。
+  - 肘を曲げてロウイングにならないよう、腕を伸ばしたまま滑らかに引きます。
+common_mistakes:
+  - 肘を曲げてサスペンションロウイングになってしまうこと。
+  - お尻から先に動かしたり腰を反らせたりして反動を使うこと。
+  - アンカーに近づきすぎてトップでストラップの張力が完全に抜けること。
+search_terms:
+  - サスペンショントレーナーフロントレイズ
+  - TRXフロントレイズ
+  - ストラップフロントレイズ
+  - 自重フロントレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

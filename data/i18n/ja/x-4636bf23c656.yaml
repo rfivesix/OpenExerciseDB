@@ -1,0 +1,54 @@
+exercise_id: x-4636bf23c656
+language: ja
+status: ai_authored
+translated_from: en
+name: レジスタンスバンド・チェストフライ
+description: 体の後ろに固定したレジスタンスバンドを使い、立位で大きな弧を描いて両手を合わせる大胸筋アイソレーション種目。収縮のトップで最大の弾性負荷を得られる。
+instructions:
+  - 胸の高さで体の後ろに1〜2本のレジスタンスバンドをしっかり固定し、手のひらを前に向けて両端を握る。
+  - 前後に足を開いたスタンスで一歩前へ出て、腕を横に大きく開き肘を軽く曲げた状態で軽く張力がかかる位置を取る。
+  - 腰が反らないよう胸を張り、肩甲骨を軽く寄せて体幹を固める。
+  - 大きな樽を抱えるような滑らかな弧を描いて両腕を前・内側へ運び、胸骨の前で手を合わせて大胸筋を力強く収縮させる。
+  - バンドの引きに逆らいながら同じ広い軌道でゆっくり腕を開き、胸に心地よいストレッチを感じるところまで戻す。
+cues:
+  - プレス動作にならないよう、一定の軽い肘角度を保って大きな樽を抱え込む。
+  - 内肘を先導させる意識で、最大張力位置で胸を強く絞る。
+  - バンドの抵抗が強まるにつれても、胸郭を骨盤の真上に保ち続ける。
+common_mistakes:
+  - 肘を曲げ伸ばししてしまい、フライではなくプレス動作になってしまう。
+  - フィニッシュで肩が前に丸まったりすくんだりする。
+  - アンカーに近すぎて、ストレッチ局面で張力が完全に抜けてしまう。
+search_terms:
+  - バンド チェストフライ
+  - バンド フライ
+  - レジスタンスバンド フライ
+  - バンド ペックフライ
+  - チューブ チェストフライ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

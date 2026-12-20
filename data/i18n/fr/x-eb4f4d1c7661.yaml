@@ -1,0 +1,62 @@
+exercise_id: x-eb4f4d1c7661
+language: fr
+status: ai_authored
+translated_from: en
+name: Tirage d'épaulé à la barre (Clean Pull)
+description: |-
+  Un exercice accessoire d'haltérophilie reproduisant les premier et second tirages de l'épaulé depuis le sol sans réceptionner la barre. Il permet de charger plus lourd que l'épaulé complet pour surcharger la triple extension explosive, la force du dos et le haussement des trapèzes.
+instructions:
+  - |-
+    Placez-vous devant la barre, pieds largeur des hanches, pointes légèrement ouvertes et prise d'épaulé largeur d'épaules (hook grip ou sangles pour les séries lourdes).
+  - |-
+    Adoptez un dos plat et gainé, poitrine sortie, épaules légèrement devant la barre, et engagez les grands dorsaux pour mettre la barre en tension.
+  - |-
+    Poussez avec fluidité dans le sol avec les jambes en gardant le même angle de dos jusqu'à ce que la barre dépasse les genoux.
+  - |-
+    Ramenez la barre près du haut des cuisses et explosez verticalement des chevilles, genoux et hanches en une triple extension complète.
+  - |-
+    Terminez par un haussement d'épaules explosif bras tendus droit vers les oreilles sans tirer avec les coudes fléchis, puis ramenez la barre au sol avec contrôle.
+cues:
+  - |-
+    Soyez patient sur la poussée des jambes depuis le sol : gardez le maximum de vitesse pour le haut des cuisses.
+  - |-
+    Montez strictement à la verticale ; ne vous penchez jamais violemment en arrière.
+  - Gardez les bras longs et tendus jusqu'au sommet du haussement d'épaules.
+common_mistakes:
+  - Plier les coudes trop tôt et transformer le tirage en un tirage menton imprécis.
+  - Monter les hanches en premier au décollage alors que la poitrine reste basse.
+  - |-
+    Frapper la barre vers l'avant avec les cuisses au lieu de la propulser droit vers le haut.
+search_terms:
+  - clean pull
+  - tirage d'épaulé
+  - tirage lourd haltérophilie
+  - extension épaulé barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

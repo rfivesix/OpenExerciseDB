@@ -1,0 +1,67 @@
+exercise_id: x-ff696f5032e4
+language: it
+status: ai_authored
+translated_from: en
+name: Hip Thrust al Multipower
+description: |-
+  Un hip thrust guidato ad alto carico eseguito sotto il bilanciere del Multipower con la parte alta della schiena su una panca, per una preparazione rapida e una traiettoria verticale stabile.
+instructions:
+  - |-
+    Posiziona una panca piana stabile perpendicolare dietro al Multipower e applica una spessa imbottitura al centro della sbarra.
+  - |-
+    Siediti sotto il bilanciere in modo che appoggi direttamente nella piega delle anche mentre la parte bassa delle scapole preme saldamente sul bordo della panca.
+  - |-
+    Appoggia entrambi i piedi piatti a una larghezza leggermente superiore a quella delle anche così che le tibie siano verticali in chiusura, poi sgancia il bilanciere con entrambe le mani.
+  - |-
+    Attiva il core, retrai leggermente il mento e spingi con decisione attraverso talloni e centro del piede per sollevare il bacino finché busto e cosce sono orizzontali.
+  - |-
+    Contrai forte i glutei in cima, scendi fluidamente sotto controllo senza perdere tensione e ruota il bilanciere sui ganci al termine della serie.
+cues:
+  - |-
+    Regola i fermi di sicurezza subito sotto il punto più basso del movimento prima di caricare dischi pesanti.
+  - Blocca la panca contro un rack o un muro se tende a scivolare indietro.
+  - |-
+    Ruota fluidamente sul bordo della panca mantenendo lo sguardo rivolto avanti anziché verso il soffitto.
+  - |-
+    Ruota leggermente il bacino in retroversione in cima per isolare i glutei evitando l'inarcamento lombare.
+common_mistakes:
+  - Lasciare che la panca scivoli indietro durante le ripetizioni pesanti.
+  - |-
+    Mettere i piedi troppo vicini o troppo lontani dalla panca, coinvolgendo eccessivamente quadricipiti o femorali.
+  - |-
+    Iperestendere aggressivamente la zona lombare invece di fermarsi all'estensione neutra d'anca.
+  - Scendere troppo velocemente verso il basso senza controllo del ritmo.
+search_terms:
+  - hip thrust multipower
+  - hip thrust smith machine
+  - spinte bacino multipower
+  - hip thrust guidato
+  - smith hip thrust
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

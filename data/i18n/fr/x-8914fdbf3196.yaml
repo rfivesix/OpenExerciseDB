@@ -1,0 +1,63 @@
+exercise_id: x-8914fdbf3196
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl biceps unilatéral à la poulie
+description: |-
+  Un curl unilatéral debout à la poulie basse avec poignée simple, maintenant une tension fluide et continue dans le biceps sur toute l'amplitude de la flexion du coude.
+instructions:
+  - |-
+    Réglez une poulie au cran le plus bas et fixez une poignée simple (poignée en D).
+  - |-
+    Placez-vous face à la colonne, saisissez la poignée en supination et reculez légèrement pour créer une tension légère bras tendu.
+  - |-
+    Tenez-vous droit, pieds largeur des hanches, sangle abdominale gainée, main libre sur la hanche ou le long du corps, et coude actif près des côtes.
+  - |-
+    Montez la poignée en arc contrôlé vers l'épaule en pliant uniquement le coude, puis contractez fermement le biceps en haut.
+  - |-
+    Redescendez lentement la poignée jusqu'à l'extension complète tout en conservant la tension sur le câble, puis terminez toutes les répétitions avant de changer de bras.
+cues:
+  - |-
+    Gardez le haut du bras collé verticalement contre le flanc sans le laisser avancer.
+  - |-
+    Tournez légèrement l'auriculaire vers l'intérieur en haut pour accentuer le pic de contraction.
+  - Ne laissez jamais les plaques claquer ni le câble se détendre en bas.
+common_mistakes:
+  - Se pencher en arrière et vriller le buste pour hisser la poignée.
+  - Laisser l'épaule partir vers l'avant en haut de la répétition.
+  - |-
+    Se placer trop près de la poulie, ce qui fait disparaître la tension en extension complète.
+search_terms:
+  - curl un bras poulie
+  - curl biceps unilatéral poulie basse
+  - curl poignée simple poulie
+  - curl câble unilatéral
+  - curl bras poulie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

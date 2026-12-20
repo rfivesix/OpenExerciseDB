@@ -1,0 +1,55 @@
+exercise_id: x-ab263e15f587
+language: sv
+status: ai_authored
+translated_from: en
+name: Scottcurl i maskin
+description: |-
+  En guidad armböjningsövning i maskin med vinklad armdyna som ger jämnt och konstant motstånd över biceps korta huvud och brachialis.
+instructions:
+  - |-
+    Ställ in sitthöjden så att armhålorna vilar bekvämt över den vinklade dynans övre kant och armbågarna ligger i linje med maskinens rotationspunkt.
+  - |-
+    Ta tag i handtagen med underhandsgrepp och vila baksidan av båda överarmarna plant mot dynan.
+  - Curla spaken uppåt mot axlarna i en jämn båge och spänn biceps i toppläget.
+  - |-
+    Sänk handtagen långsamt tillbaka mot full sträckning utan att viktmagasinet slår ihop mellan repetitionerna.
+cues:
+  - Linjera armbågslederna rakt med maskinens axel för bästa motståndskänsla.
+  - Håll handlederna raka och axlarna avslappnade nedåt bort från öronen.
+common_mistakes:
+  - |-
+    Att sitta för högt eller lågt så att armbågarna lyfter från dynan mitt i repetitionen.
+  - Att släppa ned armarna snabbt i full utlåsning med tung belastning.
+search_terms:
+  - preacher curl maskin
+  - bicepsmaskin scott
+  - maskin bicepscurl
+  - guidad scottcurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

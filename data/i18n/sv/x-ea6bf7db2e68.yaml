@@ -1,0 +1,62 @@
+exercise_id: x-ea6bf7db2e68
+language: sv
+status: ai_authored
+translated_from: en
+name: Assisterad pistol squat
+description: |-
+  En djup enbensknäböj där du håller lätt i ett stadigt stöd som en ställningsstolpe, dörrkarm eller räcke för balans och anpassad hjälp. Den är den idealiska progressionen mot en fri pistol squat samtidigt som den bygger enbensstyrka och fotledsrörlighet.
+instructions:
+  - |-
+    Ställ dig vänd mot en stadig stolpe, ställning eller dörrkarm och håll lätt i den med en eller båda händerna i brösthöjd.
+  - Sträck det fria benet rakt framåt ovanför golvet med tårna lätt uppdragna.
+  - |-
+    Håll stödbenets häl stadigt i golvet, sätt höften bakåt och böj stödbenets knä för att sänka dig mjukt ner i en djup enbensknäböj.
+  - |-
+    Använd bara så mycket handstöd som behövs för att behålla balansen och passera den tyngsta punkten rent.
+  - |-
+    Tryck stadigt genom stödfoten tillbaka till full utsträckning, gör klart dina repetitioner på ena sidan och byt sedan ben.
+cues:
+  - Använd stödet främst för balans – låt benet göra det tunga arbetet.
+  - Håll hela stödfoten, särskilt hälen, plant mot golvet.
+  - Håll det utsträckta benet aktivt och lyft fritt från underlaget.
+  - Sänk dig långsamt och undvik att falla ihop i bottenläget.
+common_mistakes:
+  - Att dra sig upp tungt med armarna i stället för att trycka med benet.
+  - Att låta hälen på stödbenet lyfta från golvet.
+  - Att låta stödbenets knä falla skarpt inåt.
+  - Att sjunka ner snabbt i bottenläget utan kontroll.
+search_terms:
+  - assisterad pistol squat
+  - enbensknäböj med stöd
+  - pistol squat stöd
+  - pistol squat progression
+  - enbenig knäböj assisterad
+  - pistol squat dörrkarm
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

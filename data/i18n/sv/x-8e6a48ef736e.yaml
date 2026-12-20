@@ -1,0 +1,60 @@
+exercise_id: x-8e6a48ef736e
+language: sv
+status: ai_authored
+translated_from: en
+name: Nedåtgående hund
+description: |-
+  En grundläggande yogaövning i omvänt V med händer och fötter förankrade i golvet och höften pressad högt och bakåt, som sträcker baksida lår, vader, axlar och ryggrad.
+instructions:
+  - |-
+    Börja på alla fyra på en matta med handlederna under axlarna, brett isär med fingrarna, knäna under höfterna och tårna i mattan.
+  - |-
+    Tryck stadigt genom handflator och pekfingerknogar, lyft knäna från golvet och pressa höfterna högt och bakåt till en omvänd V-form.
+  - |-
+    Sträck först ut ryggraden – behåll en lätt böjning i knäna om baksida lår eller ländrygg känns strama – och slappna av med huvudet mellan överarmarna.
+  - |-
+    Låt hälarna sjunka försiktigt nedåt mot mattan för att fördjupa sträckningen i vader och baksida lår utan att runda ländryggen.
+  - |-
+    Andas djupt och jämnt medan du håller positionen, med breda axlar lätt roterade bort från öronen.
+cues:
+  - Prioritera en lång, rak rygg framför att tvinga hälarna hela vägen i golvet.
+  - Tryck bort golvet genom händerna så att vikten flyttas bakåt mot benen.
+  - Slappna av i nacken och vila blicken mjukt mot lår eller smalben.
+common_mistakes:
+  - Att runda ländryggen för att tvinga ned raka ben och platta hälar.
+  - |-
+    Att sjunka ned i skulderbladen eller lägga för mycket vikt framåt över handlederna.
+  - Att hålla andan eller spänna nacken genom att titta rakt fram.
+search_terms:
+  - downward dog
+  - downward-facing dog
+  - adho mukha svanasana
+  - hunden yoga
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,60 @@
+exercise_id: x-99fd3a1a46f9
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat aux sangles de suspension
+description: |-
+  Un squat au poids du corps assisté par sangles de suspension apportant équilibre et soutien léger du haut du corps, idéal pour apprendre la mécanique du squat profond, s'échauffer ou en rééducation.
+instructions:
+  - |-
+    Réglez les sangles à mi-longueur et placez-vous face au point d'ancrage, pieds environ largeur d'épaules, pointes légèrement ouvertes.
+  - |-
+    Tenez les poignées légèrement devant vous, coudes fléchis, épaules détendues et légère tension dans les sangles.
+  - |-
+    Reculez les hanches et pliez les genoux pour descendre fluidement dans un squat profond et vertical en gardant les pieds entièrement à plat.
+  - |-
+    N'appliquez que la tension nécessaire sur les poignées pour rester équilibré et droit.
+  - |-
+    Poussez dans toute la plante des pieds pour vous redresser en contractant les fessiers en haut.
+cues:
+  - Utilisez les poignées comme aide légère, non comme un appareil de tirage.
+  - Gardez les genoux alignés confortablement dans l'axe des orteils.
+  - Recherchez un buste droit et fluide sur une amplitude complète confortable.
+common_mistakes:
+  - Tirer fort avec les bras au point de décharger nettement les jambes.
+  - Laisser les talons décoller du sol en descendant.
+  - |-
+    Laisser les sangles se détendre totalement avant de se pencher brusquement en arrière.
+search_terms:
+  - squat sangles de suspension
+  - squat TRX
+  - squat assisté sangles
+  - suspension trainer squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

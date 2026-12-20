@@ -1,0 +1,62 @@
+exercise_id: x-c5d1b599f25d
+language: it
+status: ai_authored
+translated_from: en
+name: Goblet Squat con Kettlebell
+description: |-
+  Uno squat a carico anteriore eseguito impugnando un singolo kettlebell al petto per le corna della maniglia. Il contrappeso anteriore favorisce naturalmente colonna eretta, squat profondo e forte attivazione del core.
+instructions:
+  - |-
+    Porta un kettlebell al petto afferrando i lati della maniglia (le corna) con i gomiti bassi e vicini alle costole.
+  - |-
+    Posizionati leggermente più largo delle spalle con le punte leggermente ruotate fuori.
+  - |-
+    Compatta il busto e scendi fluidamente dritto tra le gambe, lasciando scivolare i gomiti appena dentro le ginocchia in basso.
+  - Mantieni petto alto e talloni piatti raggiungendo una profondità controllata.
+  - |-
+    Spingi con tutta la pianta dei piedi per tornare in piedi mantenendo il kettlebell aderente al petto.
+cues:
+  - |-
+    Tieni il kettlebell incollato al petto affinché le braccia non si allontanino in avanti.
+  - Porta leggermente i gomiti dentro le ginocchia per aprire le anche.
+  - Mantieni il petto fiero e la colonna lunga per tutta la ripetizione.
+  - Allarga leggermente il pavimento con i piedi mentre risali.
+common_mistakes:
+  - Tenere il kettlebell lontano dal petto sovraccaricando spalle e zona lombare.
+  - Lasciare sollevare i talloni da terra nella posizione bassa.
+  - Arrotondare bruscamente la bassa schiena in basso (eccessivo butt wink).
+  - Far collassare le ginocchia verso l'interno nella risalita.
+search_terms:
+  - goblet squat kettlebell
+  - goblet squat
+  - squat kettlebell frontale
+  - kb goblet squat
+  - squat profondo kettlebell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

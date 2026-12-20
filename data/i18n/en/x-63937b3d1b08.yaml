@@ -1,0 +1,55 @@
+exercise_id: x-63937b3d1b08
+language: en
+status: ai_authored
+name: Barbell Spider Curl
+description: |-
+  A chest-supported barbell curl performed face down on an incline bench that removes body momentum and strongly emphasizes the biceps short head.
+instructions:
+  - |-
+    Set an incline bench to roughly 45 degrees and lie chest-down with your shoulders over the top edge and toes planted on the floor.
+  - |-
+    Hold a straight barbell with a shoulder-width underhand grip, letting your arms hang straight down vertically.
+  - |-
+    Curl the barbell upward toward your chin while keeping your upper arms perpendicular to the floor.
+  - |-
+    Pause for a beat at peak contraction, then lower the bar slowly back to full elbow extension.
+cues:
+  - Keep your chest pressed firmly against the pad throughout the entire set.
+  - |-
+    Think about driving your forearms straight up rather than swinging the elbows backward.
+common_mistakes:
+  - Lifting the chest off the bench to heave the weight upward.
+  - Cutting the bottom range short before your arms hang fully vertical.
+search_terms:
+  - spider curl
+  - chest-supported barbell curl
+  - prone incline barbell curl
+  - incline prone curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

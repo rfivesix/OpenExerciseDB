@@ -1,0 +1,59 @@
+exercise_id: x-c757c7b537df
+language: es
+status: ai_authored
+translated_from: en
+name: Curl de muñeca tras la espalda con barra
+description: |-
+  Un ejercicio de aislamiento de antebrazo de pie realizado sujetando una barra detrás de los glúteos con las palmas hacia atrás. Dejar rodar con cuidado la barra hasta los dedos antes de flexionar las muñecas trabaja los flexores sin necesitar banco.
+instructions:
+  - |-
+    Ponte erguido sujetando una barra detrás de los muslos o glúteos con agarre supino al ancho de los hombros (palmas mirando hacia atrás) y los brazos extendidos.
+  - |-
+    Mantén el torso derecho, los hombros relajados hacia abajo y los codos totalmente estirados junto a los costados.
+  - |-
+    Abre despacio ligeramente las manos para que la barra ruede con comodidad desde las palmas hacia las yemas de los dedos.
+  - |-
+    Cierra con seguridad los dedos sobre la barra y flexiona con firmeza las muñecas hacia arriba hacia la parte posterior de los antebrazos.
+  - |-
+    Haz una pausa un instante en la contracción máxima apretando los antebrazos y vuelve a bajar bajo total control.
+cues:
+  - Mantén el torso inmóvil para que los antebrazos hagan el 100 % del trabajo.
+  - Utiliza un rodado controlado de dedos para ampliar el recorrido de forma segura.
+  - Aprieta fuerte arriba en cada repetición antes de volver a abrir las manos.
+common_mistakes:
+  - Flexionar los codos convirtiendo el ejercicio en un encogimiento parcial o curl.
+  - Usar demasiado peso dejando que la barra se escurra o rebote contra los glúteos.
+  - Acelerar las repeticiones usando solo medio recorrido.
+search_terms:
+  - curl de muñeca tras espalda
+  - curl de antebrazo de pie con barra
+  - flexión de muñeca trasera con barra
+  - antebrazos con barra detrás
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

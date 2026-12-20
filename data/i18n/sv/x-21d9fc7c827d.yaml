@@ -1,0 +1,62 @@
+exercise_id: x-21d9fc7c827d
+language: sv
+status: ai_authored
+translated_from: en
+name: Sittande vadpress i maskin (raka ben)
+description: |-
+  Sittande vadisolering med raka ben i en horisontell eller roterande vadpressmaskin där du pressar med trampdynorna mot en ledad fotplatta utan belastning på ryggraden.
+instructions:
+  - |-
+    Justera sätet så att benen är nästan raka med lätt böjning i knäna när främre trampdynorna vilar stadigt på fotplattans nedre halva.
+  - |-
+    Sitt upprätt mot ryggstödet, greppa sidohandtagen stadigt för att förankra höfterna och frigör startläget.
+  - |-
+    Låt hälarna sjunka försiktigt mot kroppen tills du känner en full och behaglig sträckning i vaderna.
+  - |-
+    Pressa kraftfullt genom trampdynorna och stortårna för att trycka bort fotplattan och pausa kort i full sträckning.
+  - |-
+    Återgå långsamt under kontroll ned i den djupa sträckningen innan du påbörjar nästa repetition.
+cues:
+  - |-
+    Pressa jämnt genom trampdynan med fokus på stortåsidan så att fotlederna hålls neutrala.
+  - |-
+    Pausa ett helt slag både i det utsträckta bottenläget och det sammandragna toppläget.
+  - Håll knäna låsta i lätt sträckning så att vaderna gör allt arbete.
+common_mistakes:
+  - Att böja och sträcka knäna för att skjuta plattan framåt.
+  - Att studsa snabbt ur bottensträckningen och korta toppkontraktionen.
+  - Att låta fotlederna rulla utåt mot lilltåsidan.
+search_terms:
+  - rotary calf maskin
+  - horisontell vadpress
+  - sittande rakbens vadpress
+  - vadpressmaskin raka ben
+  - rotary calf press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-6e70c95014e2
+language: es
+status: ai_authored
+translated_from: en
+name: Peso muerto sumo con tirón alto con barra
+description: |-
+  Ejercicio dinámico de acondicionamiento de cuerpo completo que enlaza un peso muerto sumo amplio con un encogimiento explosivo y tirón alto. La potencia de caderas y piernas lleva la barra en vertical cerca del torso hasta subir los codos por encima de las muñecas junto a la clavícula.
+instructions:
+  - |-
+    Colócate en postura sumo amplia con las puntas hacia fuera unos 30-45 grados y la barra sobre el mediopié. Flexiona cadera con rodillas hacia las puntas y agarre estrecho (a un pulgar de distancia dentro de las rodillas).
+  - |-
+    Aplana la espalda, eleva el pecho, activa el core y estira los brazos por completo con los hombros alineados sobre la barra.
+  - |-
+    Empuja con fuerza contra el suelo con las piernas manteniendo la barra rozando las espinillas.
+  - |-
+    Cuando la barra supere las rodillas y las caderas estén casi extendidas, abre las caderas con explosividad, encoge fuerte los hombros y solo entonces tira los codos altos y abiertos hacia la clavícula o barbilla.
+  - |-
+    Haz una pausa mínima arriba con los codos más altos que las manos y la barra cerca del pecho; baja primero los codos para guiar la barra recta hasta los muslos y vuelve al suelo con la bisagra de cadera.
+cues:
+  - |-
+    Las caderas y las piernas acaban primero el trabajo; los brazos solo continúan cuando el cuerpo ya está erguido.
+  - Mantén la barra rozando el torso hacia arriba, nunca la separes por delante.
+  - Deja los codos apuntando más alto que las muñecas en la parte superior.
+common_mistakes:
+  - |-
+    Doblar los brazos demasiado pronto antes de extender las caderas, convirtiéndolo en un remo al mentón débil.
+  - Redondear la zona lumbar al preparar la salida o al bajar en series largas.
+  - |-
+    Dejar que las rodillas colapsen hacia dentro al empujar desde el suelo en postura amplia.
+search_terms:
+  - SDHP
+  - sumo deadlift high pull
+  - peso muerto sumo tirón alto
+  - tirón alto sumo con barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-fd202d3479f9
+language: sv
+status: ai_authored
+translated_from: en
+name: Gående utfall med sandsäck
+description: |-
+  Kontinuerliga gående utfall framåt där du bär en sandsäck över övre ryggen, på ena axeln eller i famnen framför bröstet. Den föränderliga yttre belastningen bygger robust enbensstyrka, bålstabilitet och funktionell kondition.
+instructions:
+  - |-
+    Lyft upp sandsäcken säkert på övre ryggen, över ena axeln eller hårt mot bröstet i en björnkram.
+  - Stå rak med hårt spänd bål och blicken rakt fram längs en fri gångsträcka.
+  - |-
+    Ta ett kontrollerat steg framåt, landa mjukt genom hela foten och sänk bakre knät försiktigt mot golvet.
+  - |-
+    Tryck kraftfullt genom främre foten för att resa dig upp och för bakre benet direkt framåt in i nästa steg.
+  - Andas rytmiskt och utför lika många repetitioner på båda benen.
+cues:
+  - Håll överkroppen upprätt mot sandsäckens föränderliga tyngdpunkt.
+  - |-
+    Kliv ungefär höftbrett i sidled i stället för rakt efter varandra som på en lina.
+  - Nudda bakre knät mjukt mot golvet i stället för att slå ner det.
+  - Om du bär säcken på ena axeln, byt axel halvvägs eller nästa set.
+common_mistakes:
+  - Att smälla ner bakre knät hårt i marken i varje steg.
+  - Att fälla ihop bröstet och runda ryggen under sandsäcken.
+  - Att låta främre knät falla inåt i frånskjutet.
+  - Att gå för smalt och tappa balansen i sidled.
+search_terms:
+  - gående utfall sandsäck
+  - sandsäck utfall
+  - sandbag lunge
+  - funktionella utfall sandsäck
+  - utfall med vikt sandsäck
+  - sandbag walking lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

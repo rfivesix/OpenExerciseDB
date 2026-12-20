@@ -1,0 +1,60 @@
+exercise_id: x-fb75f9afd36e
+language: de
+status: ai_authored
+translated_from: en
+name: Nackenbeugen liegend
+description: |-
+  Eine isolierende Körpergewichtsübung in Rückenlage, die die vordere Halsmuskulatur gegen die Schwerkraft kräftigt. Sie bietet einen sicheren Einstieg für mehr Kraft, Ausdauer und Stabilität im Hals- und Nackenbereich.
+instructions:
+  - |-
+    Lege dich rücklings auf eine Flachbank, sodass die Schultern an der Bankkante liegen und Kopf sowie Nacken frei überstehen.
+  - Lasse Oberkörper, Schultern und Arme entspannt flach auf der Bank ruhen.
+  - |-
+    Senke den Kopf langsam und kontrolliert in eine leichte, angenehme Überstreckung nach hinten ab.
+  - |-
+    Rolle das Kinn gleichmäßig nach oben in Richtung Brustbein, bis du eine klare Spannung an der Vorderseite des Halses spürst.
+  - Halte kurz an und senke den Kopf langsam wieder ab.
+cues:
+  - Die Schultern liegen ruhig auf—der obere Rücken bleibt unten
+  - Langsam und flüssig bewegen, komplett ohne Schwung
+  - Nur im angenehmen, schmerzfreien Bewegungsumfang arbeiten
+  - Gleichmäßig weiteratmen
+common_mistakes:
+  - Den Kopf ruckartig und zu schnell nach oben werfen
+  - Schultern und oberen Rücken wie bei einem Crunch mit anheben
+  - Den Kopf unkontrolliert zu weit nach hinten fallen lassen
+  - Den Kiefer fest zusammenbeißen oder die Luft anhalten
+search_terms:
+  - Nackenbeugen Rückenlage
+  - Lying Neck Curl
+  - Halsbeuger Körpergewicht
+  - Neck Flexion liegend
+  - Vordere Halsmuskulatur Übung
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

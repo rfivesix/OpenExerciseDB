@@ -1,0 +1,64 @@
+exercise_id: x-192262dfff01
+language: it
+status: ai_authored
+translated_from: en
+name: Squat con Fermo al Bilanciere
+description: |-
+  Un back squat bilaterale con bilanciere eseguito con una pausa netta e immobile nel punto più basso prima di risalire. Eliminare il riflesso miotatico sviluppa forza di partenza in buca, stabilità posturale e ipertrofia della parte inferiore del corpo.
+instructions:
+  - |-
+    Imposta il bilanciere all'altezza della parte alta del petto nel rack, staccalo saldamente sul dorso alto e fai un passo indietro nella tua posizione di squat abituale.
+  - |-
+    Inspira profondamente nell'addome, compatta il busto e scendi sotto controllo piegando insieme anche e ginocchia.
+  - |-
+    Raggiungi la piena profondità con le cosce al parallelo o sotto e blocca completamente il movimento per 1-3 secondi senza perdere tensione né appoggiarti sui polpacci.
+  - |-
+    Spingi con esplosività verso l'alto attraverso il centro del piede tenendo il petto alto e le ginocchia in linea con le punte.
+  - |-
+    Espira vicino alla cima, ricrea la pressione del core e ripeti per le ripetizioni previste.
+cues:
+  - 'Domina la buca: resta compatto e perfettamente immobile durante il conteggio.'
+  - Allarga il pavimento con i piedi mentre riparti dal fermo.
+  - Mantieni la traiettoria del bilanciere dritta sopra il centro del piede.
+  - Evita di affondare o rimbalzare nella transizione.
+common_mistakes:
+  - |-
+    Accorciare il fermo o continuare a muoversi lentamente invece di restare completamente immobili.
+  - Perdere tensione del core in basso lasciando curvare la zona lombare.
+  - Spostare il peso sulle punte o far salire le anche prima del petto.
+  - Usare carichi troppo alti per mantenere profondità pulita e tenuta del tronco.
+search_terms:
+  - squat con fermo
+  - squat con pausa
+  - pause squat bilanciere
+  - back squat con fermo
+  - squat fermo in buca
+  - squat isometrico basso
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

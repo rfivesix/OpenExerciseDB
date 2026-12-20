@@ -1,0 +1,66 @@
+exercise_id: x-34e3016faef1
+language: sv
+status: ai_authored
+translated_from: en
+name: Rumänskt marklyft i smithmaskin
+description: |-
+  Ett styrt höftfällningsmarklyft i smithmaskin där stången följer en fast lodrät bana för att fokusera på baksida lår och säte.
+instructions:
+  - |-
+    Ställ in säkerhetsstoppen strax under din djupaste kontrollerade fällningspunkt och ställ dig nära stången med fötterna höftbrett isär.
+  - |-
+    Greppa stången strax utanför låren med överhandsgrepp, spänn bålen och vrid stången för att haka av den i höfthöjd.
+  - |-
+    Behåll en lätt, fast böjning i knäna och skjut höften rakt bakåt medan stången glider ner längs framsidan av lår och smalben.
+  - |-
+    Sänk med kontroll tills du känner en djup stretch i baksida lår – vanligtvis runt mitten av smalbenet – utan att runda ländryggen.
+  - |-
+    Driv höften framåt för att resa dig upp och spänn sätet utan att luta bakåt; haka fast stången när setet är klart.
+cues:
+  - |-
+    Placera fötterna så att den styrda stången stryker nära låren utan att slå i knäna.
+  - Håll latsen aktiva och axlarna tillbakadragna under hela sänkningen.
+  - |-
+    Behåll samma lätta knävinkel uppifrån och ner så att spänningen stannar i baksida lår.
+  - Tänk på att skjuta höften bakåt mot väggen bakom dig.
+common_mistakes:
+  - |-
+    Att stå för långt fram eller bakom stångbanan, vilket flyttar belastning till ländryggen.
+  - Att runda ryggen för att sänka stången förbi din aktiva höftfällningsrörlighet.
+  - Att böja knäna mer och mer i bottenläget och göra om lyftet till en knäböj.
+  - |-
+    Att översträcka i toppläget i stället för att stanna i en neutral upprätt hållning.
+search_terms:
+  - rumänskt marklyft smith
+  - smith RDL
+  - multipress RDL
+  - raka marklyft smithmaskin
+  - styrt RDL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

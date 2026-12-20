@@ -1,0 +1,64 @@
+exercise_id: x-8e245958cfc9
+language: fr
+status: ai_authored
+translated_from: en
+name: Ski
+description: |-
+  Sport de neige en extérieur regroupant ski alpin et ski de fond nordique, associant effort cardiovasculaire soutenu, endurance des jambes, équilibre et maîtrise des carres.
+instructions:
+  - |-
+    Vérifiez fixations, chaussures, bâtons, couches de vêtements et équipement de protection comme le casque avant de partir.
+  - |-
+    Démarrez sur un terrain doux pour une première descente ou glisse facile afin de réveiller hanches, genoux et chevilles.
+  - |-
+    En ski alpin, restez équilibré au centre des skis, chevilles et genoux fléchis, en enchaînant des virages fluides sur les carres buste tourné vers la pente.
+  - |-
+    En ski de fond, liez des poussées rythmées des jambes à un planté de bâton coordonné et une posture haute et relâchée.
+  - |-
+    Gérez la fatigue grâce à des pauses régulières et une bonne hydratation pour conserver des appuis réactifs.
+cues:
+  - |-
+    Appuyez légèrement les tibias contre l'avant des chaussures plutôt que de vous asseoir en arrière.
+  - Gardez les mains visibles devant le buste pour un meilleur équilibre.
+  - Regardez loin devant sur la piste pour anticiper des transitions fluides.
+common_mistakes:
+  - |-
+    Rester en arrière (« sur les talons »), ce qui brûle rapidement les quadriceps et réduit le contrôle.
+  - Skier jambes raides au lieu d'absorber dynamiquement les reliefs.
+  - |-
+    Forcer en fin de journée alors que la fatigue augmente fortement le risque de blessure.
+search_terms:
+  - ski alpin
+  - ski de piste
+  - ski de fond
+  - ski nordique
+  - séance ski
+  - descente ski
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

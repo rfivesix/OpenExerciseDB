@@ -1,0 +1,60 @@
+exercise_id: x-dd459702b13e
+language: en
+status: ai_authored
+name: Flat Cable Bench Press
+description: |-
+  Bilateral flat bench press performed between two low-set cable pulleys with D-handles, combining the natural converging arc of dumbbell pressing with constant inward cable tension.
+instructions:
+  - |-
+    Center a flat bench evenly between a dual cable stack and set both pulleys to their lowest setting with single D-handles attached.
+  - |-
+    Grasp one handle at a time, lie back carefully on the bench with feet planted flat, pull shoulder blades down and back, and bring the handles beside your outer chest.
+  - Keep wrists neutral and elbows angled roughly 45 degrees from your torso.
+  - |-
+    Press both handles upward and slightly inward along a smooth arc until arms are extended over your mid-chest, squeezing the pectorals tightly against the inward pull.
+  - |-
+    Lower the handles under full control past chest level until you feel a comfortable stretch, keeping tension on both cables throughout.
+cues:
+  - Keep shoulder blades pinned down on the bench from start to finish.
+  - |-
+    Drive your hands slightly inward at the top to capitalize on the converging cable line.
+  - Confirm equal pin weights and pulley heights on both towers before starting.
+common_mistakes:
+  - |-
+    Positioning the bench off-center, creating uneven resistance between left and right arms.
+  - Flaring the elbows out to 90 degrees instead of keeping a comfortable tuck.
+  - Losing upper-back tightness and letting shoulders roll forward at lockout.
+search_terms:
+  - cable bench press
+  - flat cable chest press
+  - dual cable press
+  - lying cable press
+  - bench cable press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

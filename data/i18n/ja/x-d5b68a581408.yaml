@@ -1,0 +1,55 @@
+exercise_id: x-d5b68a581408
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・アラウンド・ザ・ワールド
+description: |-
+  フラットベンチで仰向けになり、軽いダンベルを腰横から外側を通って頭上まで広い半円軌道で動かすアイソレーション種目。肩の可動性を求めながら大胸筋と三角筋前部に刺激を入れる。
+instructions:
+  - フラットベンチに仰向けになり、軽いダンベルを手のひら上向きで腰の横に構え、足を床にしっかり固定する。
+  - 肘の角度を軽く固定して曲げ、肩を軽く後ろに引き、腰が反りすぎないよう体幹を固める。
+  - 両腕を広く床と平行に保ったまま滑らかな半円を描いて肩の外側を通り、頭上の後ろでダンベルが軽く出会う位置まで運ぶ。
+  - 肋骨を上へ開かないようにしながら、頭上のストレッチ位置で一瞬静止する。
+  - 全く同じ広い半円軌道を滑らかに逆戻りし、ダンベルを腰の横へ戻す。
+cues:
+  - レバーアームが長く肩に大きな負担がかかるため、必ず軽い重量を使う。
+  - ベンチの高さのすぐ上をなぞるように、滑らかでコントロールされた円を描く。
+  - 腕が頭上へ移動する間も、肋骨を締めて下げておく。
+common_mistakes:
+  - 重すぎるダンベルを選んでしまい、肩関節に負担をかける。
+  - 頭上へ伸ばす際に腰をベンチから大きく反らせてしまう。
+  - 半円動作を急ぎすぎたり、肘を大きく曲げ伸ばししたりする。
+search_terms:
+  - アラウンドザワールド
+  - ダンベル アークフライ
+  - 仰向け アラウンドザワールド
+  - フラットベンチ アラウンドザワールド
+  - チェストショルダースイープ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

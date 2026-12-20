@@ -1,0 +1,60 @@
+exercise_id: x-083ce90c8ec7
+language: it
+status: ai_authored
+translated_from: en
+name: Alzate Frontali con Bilanciere
+description: |-
+  Un esercizio di isolamento per le spalle in piedi che solleva un bilanciere dritto davanti al corpo per colpire i deltoidi anteriori con carico bilaterale uniforme.
+instructions:
+  - |-
+    Stai eretto con i piedi circa alla larghezza delle anche impugnando un bilanciere davanti alle cosce con presa prona alla larghezza delle spalle.
+  - |-
+    Attiva core, glutei e quadricipiti mantenendo una leggera micro-flessione dei gomiti.
+  - |-
+    Tenendo il busto fermo e le spalle basse, solleva fluidamente la sbarra avanti e verso l'alto descrivendo un arco fino all'altezza delle spalle.
+  - Fai una breve pausa in cima senza inarcare la zona lombare.
+  - |-
+    Abbassa lentamente il bilanciere lungo la stessa traiettoria verso le cosce, fermandoti appena prima di appoggiarlo per mantenere tensione.
+cues:
+  - Mantieni le costole allineate sul bacino evitando di inclinarti indietro.
+  - Guida la salita con i deltoidi anteriori senza sollevare i trapezi.
+  - Controlla la discesa per due o tre secondi.
+common_mistakes:
+  - |-
+    Usare la spinta delle anche o l'oscillazione del busto per slanciare il bilanciere.
+  - |-
+    Salire molto oltre la linea degli occhi, spostando lavoro sul trapezio superiore e aumentando il rischio di conflitto di spalla.
+  - Scegliere un carico troppo pesante per controllare la fase eccentrica.
+search_terms:
+  - alzate frontali bilanciere
+  - barbell front raise
+  - spinte frontali bilanciere
+  - deltoidi anteriori bilanciere
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

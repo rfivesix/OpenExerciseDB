@@ -1,0 +1,64 @@
+exercise_id: x-cc2a9a471eb3
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Kas-Glute-Bridge
+description: |-
+  Eine verkürzte Hip-Extension-Variante mit der Langhantel im oberen Viertel des Bewegungsumfangs für durchgehende Gesäßspannung bei minimaler Beteiligung von Oberschenkel und Beinbeuger.
+instructions:
+  - |-
+    Richte dich wie für einen Hip Thrust ein: untere Schulterblätter fest an der Bankkante, gepolsterte Langhantel in der Hüftbeuge und Füße so platziert, dass die Schienbeine oben senkrecht stehen.
+  - |-
+    Fixiere die Hantel mit beiden Händen und drücke die Hüfte zunächst vollständig in die Streckung nach oben.
+  - |-
+    Halte Schienbeine und Oberkörper völlig ruhig an der Bank und senke die Hüfte kontrolliert nur etwa ein Viertel des vollen Wegs ab.
+  - |-
+    Sobald du das obere Viertel sauber ausgereizt hast, drücke dich allein über die Gesäßspannung zurück in die vollständige Streckung.
+  - |-
+    Halte den obersten Punkt jeder Wiederholung kurz und verzichte auf jegliches Absetzen.
+cues:
+  - |-
+    Konzentriere dich rein auf die Beckenstreckung, während die Knie praktisch stillstehen.
+  - |-
+    Halte durchgehende Muskelspannung – sinke nicht so tief ab, dass Oberschenkel oder Beinbeuger übernehmen.
+  - Halte Kinn leicht eingezogen und Rippen sauber über dem Becken.
+  - Wähle etwas weniger Gewicht als beim vollen Hip Thrust für maximale Kontrolle.
+common_mistakes:
+  - Zu tiefes Absenken, sodass wieder ein normaler voller Hip Thrust entsteht.
+  - Vor- und Zurückwippen der Schienbeine während der Abwärtsbewegung.
+  - Überstrecken der Lendenwirbelsäule statt sauberer Gesäßkontraktion.
+  - Schnelles Federn durch den kurzen Bewegungsumfang ohne Endpause.
+search_terms:
+  - Kas Glute Bridge
+  - Barbell Kas Bridge
+  - verkürzter Hip Thrust
+  - Partial Hip Thrust
+  - Glute Isolation Langhantel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,58 @@
+exercise_id: x-c6ea20d7f36f
+language: es
+status: ai_authored
+translated_from: en
+name: Curl martillo inclinado con mancuernas
+description: |-
+  Un curl con agarre neutro apoyado en banco inclinado donde los brazos cuelgan detrás de la línea del torso, generando mayor estiramiento y tensión sobre el braquial, el braquiorradial y la cabeza larga del bíceps.
+instructions:
+  - |-
+    Ajusta un banco inclinado entre 45 y 60 grados y apóyate bien atrás con la cabeza y los hombros descansando contra el respaldo.
+  - |-
+    Sujeta un par de mancuernas con las palmas enfrentadas (agarre neutro) y deja que los brazos cuelguen verticales por detrás de la línea del torso.
+  - |-
+    Manteniendo los codos fijos justo bajo los hombros, sube ambas mancuernas hacia la parte frontal de los hombros.
+  - |-
+    Baja de manera fluida hasta extender por completo los brazos evitando que los codos se balanceen hacia delante.
+cues:
+  - |-
+    Mantén los hombros pegados atrás contra la almohadilla del banco durante toda la serie.
+  - Apunta los pulgares hacia los hombros conservando las muñecas neutras.
+common_mistakes:
+  - |-
+    Adelantar los codos al subir, eliminando el estiramiento propio del banco inclinado.
+  - |-
+    Despegar la cabeza o la parte alta de la espalda del respaldo para sacar repeticiones pesadas.
+search_terms:
+  - curl martillo en banco inclinado
+  - curl inclinado agarre neutro
+  - curl martillo sentado inclinado
+  - incline hammer curl mancuernas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

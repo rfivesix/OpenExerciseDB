@@ -1,0 +1,53 @@
+exercise_id: x-f1e7c79ee433
+language: en
+status: ai_authored
+name: Spiderman Plank
+description: |-
+  A dynamic alternating plank variation that draws each knee outward toward the same-side elbow, combining anti-extension stability with oblique engagement and hip mobility.
+instructions:
+  - |-
+    Start in a high or forearm plank position with your body in a straight line from head to heels and core braced firmly.
+  - |-
+    Lift your right foot slightly off the floor, open the hip laterally, and bring your right knee forward toward your right elbow or tricep.
+  - Hold the squeeze for a brief beat without letting your hips sag or hike upward.
+  - |-
+    Extend the right leg smoothly back to the plank position, then alternate to the left side.
+cues:
+  - Keep shoulders stacked firmly over wrists or elbows as the leg travels forward.
+  - Move deliberately so your torso stays level and resists twisting.
+common_mistakes:
+  - Letting the lower back sag toward the floor when opening the hip.
+  - Piking the hips high into the air to make room for the moving knee.
+search_terms:
+  - knee-to-elbow plank
+  - spider plank
+  - lizard plank
+  - plank knee drive
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

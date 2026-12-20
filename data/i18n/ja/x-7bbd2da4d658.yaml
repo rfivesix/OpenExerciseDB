@@ -1,0 +1,50 @@
+exercise_id: x-7bbd2da4d658
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・プリーチャーカール
+description: プリーチャーベンチのパッドに腕を乗せて行う厳格なシーテッドバーベルカール。肩の反動を防ぎ、上腕二頭筋短頭と上腕筋を集中的に鍛える。
+instructions:
+  - 脇の下が傾斜パッドの上端にぴったり収まり、胸が支えられるようにプリーチャーベンチのシート高さを調整する。
+  - ストレートバーベルを肩幅のアンダーハンドグリップで握り、両上腕の裏側をパッドに平らに乗せる。
+  - 肘をパッドに押しつけたまま、バーベルを肩の高さに向かって滑らかにカールする。
+  - 肘をロックアウトへ弾き戻す手前で止めながら、コントロールして腕がほぼ伸びる位置までゆっくり下ろす。
+cues:
+  - 胴体が動かないよう、両脇の下をパッドの上端にしっかり固定しておく。
+  - 肘と上腕二頭筋腱を守るため、ボトムのストレッチ局面を丁寧にコントロールする。
+common_mistakes:
+  - 重い重量を上げようとして、上体をパッドから後ろへ引き剥がす。
+  - 各レップのボトムで過伸展の位置まで勢いよく落としてしまう。
+search_terms:
+  - スコットベンチ バーベルカール
+  - ストレートバー プリーチャーカール
+  - プリーチャーベンチ カール
+  - バーベル スコットカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

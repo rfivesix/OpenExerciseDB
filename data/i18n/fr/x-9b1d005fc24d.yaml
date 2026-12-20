@@ -1,0 +1,60 @@
+exercise_id: x-9b1d005fc24d
+language: fr
+status: ai_authored
+translated_from: en
+name: Développé épaule unilatéral au kettlebell
+description: |-
+  Un développé vertical strict debout d'un seul bras depuis la position rack au kettlebell, renforçant l'épaule, la stabilité overhead et le gainage anti-inclinaison latérale.
+instructions:
+  - |-
+    Amenez un kettlebell en position rack d'un côté : poignet droit et neutre, poignée en diagonale dans la paume, boule posée sur l'avant-bras et le haut du bras, coude près des côtes.
+  - |-
+    Tenez-vous grand, pieds largeur de hanches à épaules, quadriceps, fessiers et abdos fortement contractés.
+  - |-
+    Poussez le kettlebell droit vers le haut et légèrement vers l'extérieur près de l'oreille sans aide des jambes, en pivotant fluidement jusqu'à avoir la paume vers l'avant en haut.
+  - Marquez un arrêt en haut, biceps près de l'oreille et côtes abaissées.
+  - |-
+    Ramenez le kettlebell avec contrôle en position rack nette, terminez toutes vos répétitions d'un bras puis changez de côté.
+cues:
+  - Serrez fort la poignée et gardez le poignet parfaitement droit.
+  - |-
+    Verrouillez genoux et fessiers pour éviter toute flexion transformant le geste en push press.
+  - |-
+    Créez une légère tension avec le bras libre sur le côté pour améliorer la stabilité.
+common_mistakes:
+  - Laisser le poignet se casser vers l'arrière sous le poids du kettlebell.
+  - Se pencher sur le côté ou cambrer le bas du dos pour verrouiller la répétition.
+  - Utiliser une impulsion des genoux au lieu d'un développé strict.
+search_terms:
+  - développé épaule unilatéral kettlebell
+  - développé militaire un bras kettlebell
+  - strict press kettlebell unilatéral
+  - single-arm kettlebell press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,66 @@
+exercise_id: x-bcf6bb20197b
+language: es
+status: ai_authored
+translated_from: en
+name: Tracción vertical en máquina
+description: |-
+  Una máquina guiada de tracción vertical sentada con brazos independientes superiores y soporte en pecho o muslos para entrenar los dorsales en un arco fijo.
+instructions:
+  - |-
+    Ajusta la altura del asiento para que las almohadillas de pecho o muslos te sostengan con firmeza y puedas agarrar ambas asas superiores con los brazos casi rectos.
+  - |-
+    Siéntate erguido apoyando ligeramente el pecho contra el soporte si dispone de él y coloca un agarre neutro o prono en las asas independientes.
+  - |-
+    Comienza bajando suavemente los omóplatos desde un estiramiento completo por encima de la cabeza.
+  - |-
+    Lleva ambos brazos de palanca hacia abajo siguiendo el arco guiado hasta situar las manos junto a hombros y pecho alto, apretando firme los dorsales.
+  - |-
+    Controla el regreso hacia arriba hasta extender por completo los codos manteniendo las pesas ligeramente elevadas sin apoyarlas.
+cues:
+  - |-
+    Mueve ambos brazos de manera simétrica para que el lado fuerte no domine el movimiento.
+  - |-
+    Piensa en dirigir los codos hacia las caderas en vez de tirar con los antebrazos.
+  - Mantén el cuello neutro y el pecho erguido contra la almohadilla de la máquina.
+  - Emplea una subida lenta y fluida para maximizar la tensión en el dorsal.
+common_mistakes:
+  - |-
+    Ajustar el asiento demasiado alto o bajo provocando molestias en los hombros o impidiendo el estiramiento completo.
+  - |-
+    Inclinarse muy atrás lejos de la almohadilla para convertir la tracción en un tirón con impulso corporal.
+  - Encoger los hombros hacia las orejas durante el tirón.
+  - Dejar que la columna de pesas golpee ruidosamente entre repeticiones.
+search_terms:
+  - tracción vertical
+  - máquina de tracción vertical
+  - máquina de jalón vertical
+  - jalón de palanca en máquina
+  - tracción vertical sentada
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

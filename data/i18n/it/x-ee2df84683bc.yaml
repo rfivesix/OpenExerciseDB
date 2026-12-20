@@ -1,0 +1,66 @@
+exercise_id: x-ee2df84683bc
+language: it
+status: ai_authored
+translated_from: en
+name: Lat Pulldown in Ginocchio con Elastico
+description: |-
+  Una tirata verticale in ginocchio o mezzo inginocchiato con una banda elastica ancorata sopra la testa che allena forza del dorsale e tenuta del core.
+instructions:
+  - |-
+    Ancora saldamente un elastico in alto e inginocchiati su un tappetino o un asciugamano piegato rivolto verso il punto di ancoraggio, a una distanza che mantenga leggera tensione a braccia distese.
+  - |-
+    Afferra l'elastico in modo simmetrico con entrambe le mani leggermente più larghe delle spalle e allinea orecchie, spalle, anche e ginocchia (oppure un piede avanti se mezzo inginocchiato).
+  - |-
+    Attiva con decisione addominali e glutei per evitare che la zona lombare si inarchi o oscilli indietro.
+  - |-
+    Deprimi le scapole e spingi i gomiti verso il basso lungo le costole finché le mani non arrivano vicino al petto o alle spalle.
+  - |-
+    Fai una breve pausa in massima tensione, poi lascia risalire fluidamente le braccia sopra la testa sotto pieno controllo.
+cues:
+  - |-
+    Contrai i glutei e mantieni le costole allineate sopra il bacino per tutta la serie.
+  - |-
+    Pensa di abbassare i gomiti lungo i fianchi anziché tirare le mani verso il viso.
+  - 'Tieni il busto completamente fermo: devono muoversi solo braccia e scapole.'
+  - Espira dolcemente durante la tirata e inspira tornando con le braccia in alto.
+common_mistakes:
+  - Sedersi indietro sui talloni o sporgersi molto indietro mentre si tira.
+  - Inarcare la zona lombare per ottenere leva contro l'elastico sempre più teso.
+  - |-
+    Inginocchiarsi troppo lontano dall'ancoraggio trasformando l'esercizio in un rematore orizzontale.
+  - |-
+    Sollevare le spalle verso le orecchie mentre l'elastico allunga le braccia verso l'alto.
+search_terms:
+  - lat pulldown in ginocchio elastico
+  - lat machine elastico in ginocchio
+  - kneeling band pulldown
+  - tirate verticali elastico
+  - pulldown elastico ginocchio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

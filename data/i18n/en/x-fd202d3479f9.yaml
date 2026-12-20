@@ -1,0 +1,61 @@
+exercise_id: x-fd202d3479f9
+language: en
+status: ai_authored
+name: Sandbag Walking Lunge
+description: |-
+  Continuous forward-walking alternating lunges performed while carrying a sandbag across the upper back, on one shoulder, or in a bear-hug hold. The shifting external load builds robust single-leg strength, core bracing, and real-world conditioning.
+instructions:
+  - |-
+    Lift the sandbag securely onto your upper back, over one shoulder, or tightly against your chest in a bear hug.
+  - |-
+    Stand tall with your core braced hard and look straight ahead along a clear walking lane.
+  - |-
+    Take a controlled step forward, landing smoothly through the whole foot, and lower your back knee gently toward the floor.
+  - |-
+    Push forcefully through the front foot to rise up and swing the trailing leg directly forward into the next alternating stride.
+  - Keep breathing rhythmically and complete an equal number of reps on both legs.
+cues:
+  - Keep your torso upright against the shifting pull of the sandbag
+  - Step slightly hip-width apart rather than straight along a tightrope
+  - Kiss the back knee softly to the floor instead of crashing down
+  - If holding the bag on one shoulder, switch shoulders halfway or next set
+common_mistakes:
+  - Banging the rear knee hard into the ground on every step
+  - Collapsing the chest forward and rounding the back under the sandbag
+  - Letting the front knee cave inward during the push-off
+  - Walking too narrowly and losing side-to-side balance
+search_terms:
+  - sandbag lunge
+  - walking sandbag lunges
+  - weighted sandbag lunge
+  - sandbag forward lunge
+  - sandbag carry lunge
+  - functional sandbag lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

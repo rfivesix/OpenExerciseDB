@@ -1,0 +1,53 @@
+exercise_id: x-aca83166956b
+language: ja
+status: ai_authored
+translated_from: en
+name: ケーブル・アップライトロウ
+description: ローケーブルプーリーを使って途切れない滑らかな負荷で引き上げ、三角筋中部と僧帽筋上部を鍛えるアップライトロウです。
+instructions:
+  - ローケーブルプーリーにストレートバー・EZバー・またはロープアタッチメントを取り付け、マシンに向かって立ちます。
+  - 腕を伸ばした状態で軽い張力がかかる位置まで少し下がり、肩幅よりやや狭い（または快適な肩幅・ロープの両端）グリップで握ります。
+  - 体幹を締めて胸を起こし、肘を外・上へ引き上げて体の近くを垂直にアタッチメントを引きます。
+  - 肘がほぼ肩の高さに来たら止め、収縮を一瞬保持します。
+  - ウェイトスタックを下まで触れさせないようにしながら、開始位置までゆっくり下ろします。
+cues:
+  - ロープを使うと手が自然に開くため、肩関節に優しい軌道で行えます。
+  - 手首をニュートラルに保ち、肘で動きをリードします。
+  - トップでごまかすために後ろへ反らないよう安定した姿勢を維持します。
+common_mistakes:
+  - 手幅が狭すぎるまま顎まで直線的に引き、肩関節を痛めること。
+  - マシンから離れすぎてしまい、高いフェイスプルのような動作になること。
+  - 重いレップを始めるために体を勢いよく後方へ引くこと。
+search_terms:
+  - ケーブルアップライトロウ
+  - ロープーリーアップライトロウ
+  - ロープアップライトロウ
+  - EZバーケーブルアップライトロウ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

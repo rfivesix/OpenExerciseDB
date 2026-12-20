@@ -1,0 +1,63 @@
+exercise_id: x-7d3f7ef94ef0
+language: de
+status: ai_authored
+translated_from: en
+name: Gesprungene Ausfallschritte
+description: |-
+  Ein dynamischer, alternierender plyometrischer Ausfallschritt, bei dem die Beine in der Luft kraftvoll gewechselt werden. Er verbessert Explosivkraft, Koordination, Gleichgewicht und Ausdauer.
+instructions:
+  - |-
+    Starte in einem stabilen Ausfallschritt: Beide Knie sind etwa im 90-Grad-Winkel gebeugt, das hintere Knie schwebt knapp über dem Boden.
+  - |-
+    Halte den Oberkörper aufrecht, den Rumpf fest angespannt und die Arme angewinkelt für den aktiven Armeinsatz.
+  - |-
+    Drücke dich explosiv mit beiden Beinen senkrecht nach oben ab und tausche die Beinpositionen sauber in der Luft.
+  - |-
+    Lande weich und kontrolliert im entgegengesetzten Ausfallschritt und federe die Landung über Vorderfuß, Oberschenkel und Gesäß ab.
+  - |-
+    Behalte die Kontrolle über Hüfte und Knie und wiederhole im gleichmäßigen Rhythmus.
+cues:
+  - Senkrecht nach oben abspringen, statt nur flach zu wechseln
+  - Leise landen und das vordere Knie sauber über dem Fuß halten
+  - Die Arme gegengleich für Schwung und Stabilität mitnehmen
+  - Das hintere Knie sanft vor dem Boden abbremsen
+common_mistakes:
+  - Das hintere Knie hart auf dem Boden aufschlagen lassen
+  - Das vordere Knie bei der Landung nach innen knicken lassen
+  - Zu weit nach vorne lehnen, statt vertikal zu springen
+  - Bei nachlassender Kraft unkontrolliert und unsauber weiterhüpfen
+search_terms:
+  - Jump Lunges
+  - Sprung-Ausfallschritte
+  - Split Squat Jumps
+  - Plyo Lunges
+  - Ausfallschritt Sprünge
+  - Jumping Lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

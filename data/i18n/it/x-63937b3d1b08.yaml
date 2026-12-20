@@ -1,0 +1,57 @@
+exercise_id: x-63937b3d1b08
+language: it
+status: ai_authored
+translated_from: en
+name: Spider curl con bilanciere
+description: |-
+  Un curl con bilanciere in appoggio toracico eseguito proni su panca inclinata che elimina ogni slancio del corpo e sollecita fortemente il capo breve del bicipite.
+instructions:
+  - |-
+    Imposta una panca inclinata a circa 45 gradi e sdraiati a pancia in giù con le spalle oltre il bordo superiore e le punte dei piedi puntate a terra.
+  - |-
+    Impugna un bilanciere dritto con presa supina alla larghezza delle spalle, lasciando le braccia pendere verticalmente verso il basso.
+  - |-
+    Porta il bilanciere verso il mento mantenendo la parte superiore delle braccia perpendicolare al pavimento.
+  - |-
+    Fai una breve pausa nel punto di massima contrazione, poi riabbassa lentamente il bilanciere fino alla completa estensione dei gomiti.
+cues:
+  - |-
+    Tieni il petto premuto saldamente contro lo schienale per tutta la durata della serie.
+  - |-
+    Pensa a portare gli avambracci dritti verso l'alto anziché oscillare i gomiti all'indietro.
+common_mistakes:
+  - Staccare il petto dalla panca per slanciare il carico verso l'alto.
+  - Accorciare la fase bassa prima che le braccia pendano completamente verticali.
+search_terms:
+  - spider curl
+  - curl prono su panca inclinata
+  - curl con supporto al petto bilanciere
+  - spider curl bicipiti
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

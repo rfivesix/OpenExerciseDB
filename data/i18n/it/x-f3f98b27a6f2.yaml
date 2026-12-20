@@ -1,0 +1,64 @@
+exercise_id: x-f3f98b27a6f2
+language: it
+status: ai_authored
+translated_from: en
+name: Arrampicata
+description: |-
+  Arrampicata indoor o outdoor — inclusi boulder, corda dall'alto e primo di cordata — che sviluppa resistenza della presa negli avambracci, forza di trazione del dorso, tenuta del core e lettura del movimento.
+instructions:
+  - |-
+    Riscaldati a fondo con mobilità delle spalle, sospensioni leggere o traversi facili aumentando gradualmente la difficoltà prima dei tiri impegnativi.
+  - |-
+    Esegui sempre i controlli di sicurezza previsti (imbrago, nodo, sistema di assicurazione o posizionamento dei crash pad a seconda della disciplina).
+  - |-
+    Tieni il bacino vicino alla parete e sali spingendo soprattutto con un lavoro preciso dei piedi mantenendo le braccia più distese possibile.
+  - |-
+    Muoviti con intenzione tra le prese conservando tensione nel core e approfittando dei punti di riposo per scrollare gli avambracci e respirare con calma.
+  - |-
+    Concludi con stretching leggero e mobilità per avambracci, spalle e flessori dell'anca.
+cues:
+  - |-
+    Fidati dei piedi e spingi con le gambe invece di tirare troppo con le braccia piegate.
+  - Distendi le braccia tra un movimento e l'altro per risparmiare presa e bicipiti.
+  - Espira con calma sui passaggi duri evitando l'apnea.
+common_mistakes:
+  - |-
+    Saltare le vie di riscaldamento stressando subito i tendini delle dita sulle tacche piccole.
+  - |-
+    Stringere ogni presa con forza massimale andando subito in affaticamento da pompaggio.
+  - Lasciare il bacino lontano dalla parete moltiplicando il carico sulle braccia.
+search_terms:
+  - arrampicata sportiva
+  - boulder
+  - bouldering
+  - arrampicata indoor
+  - top rope
+  - arrampicata lead
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

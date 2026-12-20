@@ -1,0 +1,61 @@
+exercise_id: x-10b7dfb315fb
+language: de
+status: ai_authored
+translated_from: en
+name: Seal Row mit Kurzhanteln
+description: |-
+  Eine strikte Ruderübung in Bauchlage auf einer erhöhten Flachbank, die den oberen und mittleren Rücken gezielt ohne Schwung oder Belastung für den unteren Rücken trainiert.
+instructions:
+  - |-
+    Stelle eine Flachbank sicher auf stabile Erhöhungen oder Scheiben, sodass deine Arme mit den Kurzhanteln vollständig aushängen können, ohne den Boden zu berühren.
+  - |-
+    Lege dich bäuchlings auf die Bank, strecke die Beine nach hinten aus und halte den Kopf in neutraler Verlängerung der Wirbelsäule.
+  - |-
+    Greife die Kurzhanteln unter der Bank im neutralen Griff oder Obergriff und lass die Schulterblätter unten kurz in eine saubere Dehnung sinken.
+  - |-
+    Ziehe beide Kurzhanteln zu den unteren Rippen bzw. zum Bauch nach oben, indem du die Ellbogen nach hinten führst und die Schulterblätter fest zusammenziehst.
+  - |-
+    Halte am höchsten Punkt kurz die Spannung und senke die Hanteln dann kontrolliert bis in die volle Streckung ab.
+cues:
+  - Das Brustbein bleibt während der gesamten Wiederholung fest auf der Bank.
+  - Leite jeden Zug über die Rückwärtsbewegung der Schulterblätter ein.
+  - Prüfe vor schweren Sätzen unbedingt den sicheren Stand der erhöhten Bank.
+common_mistakes:
+  - |-
+    Den Oberkörper von der Bank abheben, um mit Schwung die letzten Zentimeter zu erzwingen.
+  - Den Kopf in den Nacken legen statt neutral nach unten zu blicken.
+  - |-
+    Die Bank zu niedrig platzieren, sodass die Hanteln vor der vollen Dehnung den Boden berühren.
+search_terms:
+  - Seal Row mit Kurzhanteln
+  - Kurzhantel Seal Row
+  - Dumbbell Seal Row
+  - Rudern in Bauchlage Flachbank
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

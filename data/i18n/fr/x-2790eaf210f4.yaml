@@ -1,0 +1,65 @@
+exercise_id: x-2790eaf210f4
+language: fr
+status: ai_authored
+translated_from: en
+name: Zercher Squat à la barre
+description: |-
+  Un squat bilatéral chargé à l'avant, barre calée dans le creux des coudes. Cette charge antérieure impose un buste droit tout en sollicitant intensément les quadriceps, les fessiers, le haut du dos et la sangle abdominale.
+instructions:
+  - |-
+    Placez la barre à hauteur de taille ou du bas de la poitrine dans un rack et avancez dessous pour la poser dans le pli des deux coudes.
+  - |-
+    Croisez les mains ou serrez les poings devant la poitrine, tirez la barre fermement contre le buste et relevez-vous pour la décrocher.
+  - |-
+    Reculez dans un écartement largeur d'épaules ou légèrement plus large, pointes de pieds un peu ouvertes.
+  - |-
+    Gainez fortement les abdominaux et descendez profondément entre les genoux tout en gardant la poitrine sortie et les coudes près du corps.
+  - |-
+    Poussez fermement dans toute la plante des pieds pour remonter en gardant le haut du dos rigide jusqu'au verrouillage.
+cues:
+  - |-
+    Collez la barre fermement contre le buste pour qu'elle ne glisse jamais vers l'avant.
+  - Relevez légèrement les coudes pour rester bien droit en sortant du point bas.
+  - Gardez le haut du dos verrouillé et la poitrine haute tout du long.
+  - Utilisez des coudières ou un manchon si le creux du coude est inconfortable.
+common_mistakes:
+  - |-
+    Laisser les bras s'affaisser vers l'avant, ce qui arrondit fortement le haut du dos.
+  - Écourter la profondeur parce que les coudes heurtent le dessus des cuisses.
+  - Laisser les genoux rentrer vers l'intérieur à la remontée.
+  - Garder les mains relâchées au lieu de serrer activement la barre contre soi.
+search_terms:
+  - zercher squat
+  - squat zercher barre
+  - squat creux des coudes
+  - squat avant barre coudes
+  - barbell zercher squat
+  - zercher
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

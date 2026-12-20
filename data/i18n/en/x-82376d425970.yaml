@@ -1,0 +1,60 @@
+exercise_id: x-82376d425970
+language: en
+status: ai_authored
+name: Snowboarding
+description: |-
+  Outdoor winter endurance sport on snow demanding sustained isometric leg strength, core balance, dynamic knee-to-ankle flexion, and smooth edge transitions across terrain.
+instructions:
+  - |-
+    Ensure boots, bindings, board, and protective gear such as a helmet are properly adjusted and secured before riding.
+  - |-
+    Adopt a centered, stacked stance with knees bent, hips aligned over the board, shoulders parallel to the deck, and head turned toward your direction of travel.
+  - |-
+    Initiate turns by smoothly shifting pressure between your heel edge and toe edge using your ankles, knees, and hips together.
+  - |-
+    Absorb bumps and changing snow texture through flexible, active legs rather than locking your joints.
+  - |-
+    Take periodic rests on long descents and stay hydrated throughout the session to preserve control and balance.
+cues:
+  - |-
+    Keep your weight slightly forward over the center-to-lead foot when initiating turns.
+  - Move ankles, knees, and hips together instead of swinging only the upper body.
+  - Scan far ahead down the slope to anticipate terrain and other riders.
+common_mistakes:
+  - Leaning back onto the tail of the board, losing steering edge engagement.
+  - Counter-rotating the shoulders instead of steering smoothly from the lower body.
+  - Riding with stiff, locked legs on uneven snow.
+search_terms:
+  - snowboard
+  - boarding
+  - winter sports
+  - all-mountain snowboarding
+  - freeride snowboarding
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

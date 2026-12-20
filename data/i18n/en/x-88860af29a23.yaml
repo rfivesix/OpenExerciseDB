@@ -1,0 +1,61 @@
+exercise_id: x-88860af29a23
+language: en
+status: ai_authored
+name: Weighted Lying Neck Curl
+description: |-
+  A supine isolation exercise for the anterior neck flexors performed with a light weight plate cushioned on the forehead. It builds cervical flexion strength and muscular endurance safely when performed slowly.
+instructions:
+  - |-
+    Lie face up on a flat bench with your shoulders resting near the edge and your head and neck suspended freely past it.
+  - |-
+    Fold a towel onto your forehead and steady a light weight plate gently against it with both hands.
+  - |-
+    Lower your head backward slowly into a comfortable, mild extension without losing control.
+  - |-
+    Curl your chin smoothly toward your upper chest until you feel a strong contraction in the front of your neck.
+  - Pause briefly at the top, then return slowly back down with steady tension.
+cues:
+  - Keep the shoulders pinned to the bench so only the neck flexes
+  - Use steady hands only to stabilize the plate, never to lift it
+  - Move at a slow, deliberate tempo throughout every rep
+  - Use light plates and build volume gradually
+common_mistakes:
+  - Loading far too heavy and straining the cervical spine
+  - Pulling the plate up slightly with the hands instead of letting the neck work
+  - Jerking the chin upward with momentum or lifting the upper back off the bench
+  - Dropping the head too far backward into uncomfortable hyperextension
+search_terms:
+  - weighted neck curl
+  - plate neck curl
+  - supine weighted neck flexion
+  - lying forehead plate curl
+  - anterior neck training
+  - neck flexion plate
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

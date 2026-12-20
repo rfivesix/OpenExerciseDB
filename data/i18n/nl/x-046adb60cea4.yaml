@@ -1,0 +1,56 @@
+exercise_id: x-046adb60cea4
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell 21s Biceps Curl
+description: |-
+  Een barbell curl-protocol met veel tijd onder spanning, waarbij twee gedeeltelijke reeksen van zeven herhalingen worden gecombineerd met zeven volledige herhalingen om de biceps intensief te vermoeien.
+instructions:
+  - |-
+    Ga rechtop staan met een rechte barbell in een onderhandse greep op schouderbreedte, armen recht voor je bovenbenen en ellebogen dicht bij je ribben.
+  - |-
+    Doe 7 onderste halve herhalingen door de stang van volledig gestrekte armen op te curlen tot een hoek van 90 graden en beheerst weer te laten zakken.
+  - |-
+    Ga direct door met 7 bovenste halve herhalingen vanuit de 90-gradenpositie helemaal omhoog richting je schouders en terug tot halverwege.
+  - |-
+    Sluit de set zonder rust af met 7 volledige curls van onder naar boven terwijl je romp de hele tijd stil blijft.
+cues:
+  - Houd je bovenarmen vast langs je zij en laat alleen je onderarmen scharnieren.
+  - Kies een lichter gewicht dan bij je gewone curl zodat elke fase strak blijft.
+common_mistakes:
+  - |-
+    Met je heupen zwaaien of achterover leunen om de laatste zeven volledige herhalingen door te komen.
+  - Te snel door de overgangen gaan waardoor het rustpunt op 90 graden vervaagt.
+search_terms:
+  - barbell 21s
+  - biceps 21s curl
+  - zeven-zeven-zeven barbell curl
+  - 21 herhalingen biceps curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

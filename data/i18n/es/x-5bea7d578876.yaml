@@ -1,0 +1,58 @@
+exercise_id: x-5bea7d578876
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación lateral con banda elástica
+description: |-
+  Un ejercicio de aislamiento de hombros pisando una banda elástica que desafía a los deltoides laterales con resistencia progresivamente creciente hacia la altura del hombro.
+instructions:
+  - |-
+    Pisa el centro de una banda elástica con pies al ancho de caderas u hombros y sujeta asas o extremos a los lados con las palmas hacia dentro.
+  - |-
+    Establece tensión ligera inicial, activa el abdomen y mantén una suave flexión de codos.
+  - |-
+    Eleva ambos brazos hacia los lados (ligeramente adelantados en el plano escapular) hasta llegar aproximadamente a la altura de los hombros.
+  - Haz una breve pausa arriba con los hombros abajo y lejos de las orejas.
+  - |-
+    Desciende ambos brazos lentamente a los lados resistiendo la tracción elástica durante toda la bajada.
+cues:
+  - Pisa la banda con un pie para menos tensión o abre ambos para mayor dificultad.
+  - Empuja las manos hacia las paredes laterales en lugar de simplemente subirlas.
+  - Detente cerca de la altura del hombro para evitar que dominen los trapecios.
+common_mistakes:
+  - Encoger fuerte hacia las orejas cuando la banda se tensa más.
+  - Inclinarse adelante o impulsarse con las rodillas para forzar la parte alta.
+  - Bajar rápido dejando que la goma tire de los brazos sin control.
+search_terms:
+  - elevación lateral con banda
+  - laterales con goma elástica
+  - elevación hombro banda
+  - hombro lateral elástico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

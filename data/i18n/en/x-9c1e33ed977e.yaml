@@ -1,0 +1,54 @@
+exercise_id: x-9c1e33ed977e
+language: en
+status: ai_authored
+name: Resistance Band Hammer Curl
+description: |-
+  A joint-friendly neutral-grip curl performed against accommodating elastic band tension to target the brachialis, brachioradialis, and biceps.
+instructions:
+  - |-
+    Stand tall with both feet securely over the middle of a resistance band and grasp the ends with a neutral (palms-facing-inward) grip.
+  - |-
+    Pin your elbows against your sides and take out any slack in the band before starting the rep.
+  - |-
+    Curl your hands upward toward your shoulders while keeping your thumbs pointing up throughout the arc.
+  - |-
+    Lower back down smoothly against the band's pull until your arms are straight without losing tension completely.
+cues:
+  - Keep your upper arms pinned firmly to your ribs so the tension hits your elbows.
+  - Pause briefly at the top where elastic resistance peaks.
+common_mistakes:
+  - Snapping back downward too quickly as the band recoils.
+  - Standing with slack in the band so the lower half has no tension.
+search_terms:
+  - band hammer curl
+  - banded neutral-grip curl
+  - elastic band hammer curl
+  - tube band hammer curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

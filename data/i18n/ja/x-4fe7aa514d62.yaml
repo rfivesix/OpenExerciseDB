@@ -1,0 +1,52 @@
+exercise_id: x-4fe7aa514d62
+language: ja
+status: ai_authored
+translated_from: en
+name: ジェネラル・ウォーミングアップ・セッション
+description: メインセットに入る前の、軽い心拍上昇運動、動的な関節モビリティ、段階的な動作準備を組み合わせた自由時間の総合ウォーミングアップ。
+instructions:
+  - 体温と心拍数を上げるため、早歩き、軽いジョギング、サイクリング、ジャンピングジャックなどの楽でリズミカルな運動を2〜4分行う。
+  - 足首・膝・股関節・胸椎・肩・手首を対象に、コントロールされた動的ジョイントサークルを進める。
+  - レッグスイング、ワールドグレーテストストレッチ、スキャプラプッシュアップ、自重スクワットなど、これから行う種目に合った動的モビリティドリルを行う。
+  - 本番セットに入る前に、予定しているメイン動作パターンを軽くキレの良い活性化レップで数回確認して仕上げる。
+cues:
+  - 疲労や息切れを残さず、体が温まって動きやすくエネルギーが湧く感覚で終える。
+  - 痛みのない可動域で滑らかに動き、終始均等な呼吸を保つ。
+  - これから行う主要種目に合わせて時間とドリル内容を調整する。
+common_mistakes:
+  - 体温を上げずにいきなり高重量の本番セットに入ってしまう。
+  - ウォーミングアップを疲れ切るコンディショニングサーキットに変えてしまう。
+  - 爆発的なリフトの直前に、長時間の受動的な静的ストレッチだけを行ってしまう。
+search_terms:
+  - ウォーミングアップ
+  - ウォームアップ
+  - ダイナミック ウォーミングアップ
+  - トレーニング準備運動
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

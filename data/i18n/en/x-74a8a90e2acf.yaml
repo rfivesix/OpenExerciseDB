@@ -1,0 +1,55 @@
+exercise_id: x-74a8a90e2acf
+language: en
+status: ai_authored
+name: Double Kettlebell Biceps Curl
+description: |-
+  A standing bilateral biceps curl performed with a pair of kettlebells, challenging forearm grip stability and wrist control along with the biceps.
+instructions:
+  - |-
+    Stand tall with feet hip-width apart, holding a kettlebell in each hand at your sides with palms facing forward and arms straight.
+  - |-
+    Set your shoulders back and down while keeping your elbows tucked softly against your ribcage.
+  - |-
+    Curl both kettlebells upward smoothly until your forearms pass horizontal and your wrists sit just higher than your elbows.
+  - |-
+    Lower the bells slowly back down to straight arms without letting the handles flop or your torso sway.
+cues:
+  - |-
+    Grip the handles firmly and keep wrists neutral against the off-center weight of the bells.
+  - Stay upright by squeezing your glutes and bracing your abs.
+common_mistakes:
+  - Arching the lower back to swing the kettlebells past the sticking point.
+  - Letting the wrists cock backward as the kettlebell body pulls down.
+search_terms:
+  - dual kettlebell curl
+  - two-arm kettlebell biceps curl
+  - kettlebell arm curl
+  - standing kettlebell curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

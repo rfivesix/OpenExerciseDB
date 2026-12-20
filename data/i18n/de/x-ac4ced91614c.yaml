@@ -1,0 +1,59 @@
+exercise_id: x-ac4ced91614c
+language: de
+status: ai_authored
+translated_from: en
+name: Schulterdrücken stehend mit Kurzhanteln
+description: |-
+  Eine klassische Grundübung für die Schultern im Stehen mit Kurzhanteln, die vertikale Druckkraft, Schulterkontrolle und stabile Ganzkörperspannung aufbaut.
+instructions:
+  - |-
+    Stelle dich hüft- bis schulterbreit und aufrecht hin und halte zwei Kurzhanteln auf Schulterhöhe, die Handflächen zeigen nach vorne (oder leicht nach innen gedreht).
+  - |-
+    Richte die Unterarme senkrecht unter den Hanteln aus und bringe die Ellbogen leicht vor den Oberkörper.
+  - |-
+    Spanne Oberschenkel, Gesäß und Bauch fest an, um den unteren Rücken neutral zu stabilisieren.
+  - |-
+    Drücke beide Kurzhanteln gleichmäßig und ohne Beinschwung gerade über den Kopf nach oben, bis die Arme senkrecht über den Schultern gestreckt sind.
+  - Senke die Hanteln kontrolliert wieder auf Schulterhöhe ab.
+cues:
+  - Halte die Rippen tief über der Hüfte – falle oben nicht ins Hohlkreuz.
+  - |-
+    Führe die Ellbogen leicht nach vorne (etwa 30 Grad) statt exakt seitlich abgespreizt.
+  - Am obersten Punkt stehen die Oberarme nah neben den Ohren.
+common_mistakes:
+  - Starkes Hohlkreuz, wodurch die Übung zu einer stehenden Schrägbank-Presse wird.
+  - Die Handgelenke nach hinten wegknicken lassen.
+  - Mit den Knien nachfedern statt strikt aus den Schultern zu drücken.
+search_terms:
+  - Schulterdrücken stehend Kurzhanteln
+  - Kurzhantel Schulterdrücken stehend
+  - Standing Dumbbell Overhead Press
+  - DB Military Press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

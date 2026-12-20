@@ -1,0 +1,59 @@
+exercise_id: x-c347b10e781a
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension mollets debout aux haltères
+description: |-
+  Une extension bilatérale simple et accessible réalisée debout avec des haltères tenus le long du corps, développant la flexion plantaire et le volume des gastrocnémiens sans machine dédiée.
+instructions:
+  - |-
+    Prenez une paire d'haltères et laissez-les pendre confortablement le long du corps (ou tenez-les solidement au niveau des épaules si vous préférez).
+  - |-
+    Tenez-vous droit, pieds largeur des hanches sur sol plat ou l'avant des pieds posé sur le bord d'une marche stable.
+  - |-
+    Gardez les genoux souplement tendus, les épaules en arrière et le gainage légèrement actif.
+  - |-
+    Abaissez régulièrement les talons jusqu'à un étirement confortable des mollets, puis poussez droit vers le haut sur l'avant des pieds aussi haut que possible.
+  - |-
+    Marquez une pause au sommet pour contracter les mollets avant de redescendre lentement.
+cues:
+  - Poussez de façon fluide par la zone du gros orteil de chaque pied.
+  - Gardez les haltères immobiles sur les côtés sans les balancer.
+  - Marquez une courte pause en haut comme en bas pour une tension plus propre.
+common_mistakes:
+  - Rebondir rapidement en bas en profitant de l'élasticité tendineuse.
+  - Hausser les épaules pour aider à la montée.
+  - Laisser les pieds basculer vers l'extérieur au sommet de la répétition.
+search_terms:
+  - mollets debout haltères
+  - extension mollets haltères
+  - calf raise haltères
+  - mollets lestés haltères
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

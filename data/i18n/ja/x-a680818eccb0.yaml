@@ -1,0 +1,50 @@
+exercise_id: x-a680818eccb0
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・ドラッグカール
+description: バーを体に沿って引き上げながら肘を真後ろへ引くストレートバーベルカール。三角筋前部の関与を抑え、上腕二頭筋のピーク収縮を強調する。
+instructions:
+  - ストレートバーベルを肩幅のアンダーハンドグリップで持ち、太ももの前に当てて背筋を伸ばして立つ。
+  - バーを体の前方へ振り出す代わりに、肘を真後ろへ引きながらバーをお腹からみぞおち付近まで体に沿わせてスライドさせる。
+  - 前腕がおよそ水平になるまでバーを引き上げ、上腕二頭筋を力強く収縮させる。
+  - 同じように胴体のすぐ近くを通る垂直軌道で、腕が伸び切る位置までゆっくり下ろす。
+cues:
+  - 挙上・下降のどちらの局面でも、バーがシャツに軽く触れ続ける感覚を保つ。
+  - 肘が前へ流れないよう、肋骨の真後ろへ向けて引く。
+common_mistakes:
+  - バーが肋骨の前を通る際に肩を耳の方へすくめてしまう。
+  - 肘が前へ出てしまい、通常のバーベルカールと同じ軌道になってしまう。
+search_terms:
+  - ドラッグカール
+  - ボディドラッグ カール
+  - エルボーバック バーベルカール
+  - ストリクト ドラッグカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

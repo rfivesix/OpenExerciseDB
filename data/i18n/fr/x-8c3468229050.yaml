@@ -1,0 +1,63 @@
+exercise_id: x-8c3468229050
+language: fr
+status: ai_authored
+translated_from: en
+name: Arraché au kettlebell (Snatch)
+description: |-
+  Un mouvement balistique unilatéral qui amène un seul kettlebell du balancier entre les jambes jusqu'au verrouillage bras tendu au-dessus de la tête en un seul geste continu. Il exige puissance rapide de hanche, insertion fluide de la main, endurance de prise et gainage overhead.
+instructions:
+  - |-
+    Placez-vous un peu plus large que les épaules derrière un kettlebell au sol. Reculez les hanches dos neutre, saisissez fermement la poignée d'une main et gainez.
+  - |-
+    Lancez agressivement le kettlebell haut entre les jambes pour charger fessiers et ischio-jambiers.
+  - |-
+    Explosez avec les hanches jusqu'à l'extension complète pour accélérer le kettlebell sur une trajectoire verticale proche du corps — sans le projeter loin devant.
+  - |-
+    Lorsque le poids dépasse la poitrine en apesanteur, percez droit vers le plafond avec la main dans la poignée pour qu'il tourne doucement au-dessus du poignet jusqu'au verrouillage biceps près de l'oreille.
+  - |-
+    Stabilisez brièvement épaule basse et côtes gainées, puis basculez légèrement le kettlebell par-dessus l'avant-bras en descente verticale serrée vers l'entre-jambes pour enchaîner.
+cues:
+  - |-
+    Envoyez les doigts droit vers le plafond lorsque le poids passe le visage pour éviter le claquement sur l'avant-bras.
+  - |-
+    Gardez une trajectoire serrée proche d'un tirage haut avant le verrouillage au-dessus de la tête.
+  - Fixez l'épaule vers le bas et verrouillez fermement le coude en haut.
+common_mistakes:
+  - |-
+    Projeter le kettlebell loin vers l'avant, ce qui le fait frapper violemment le dos du poignet en haut.
+  - Tirer principalement avec le bras/épaule au lieu d'impulser avec les hanches.
+  - |-
+    Cambrer le bas du dos au verrouillage au lieu de garder les côtes gainées au-dessus du bassin.
+search_terms:
+  - KB snatch
+  - arraché un bras kettlebell
+  - snatch kettlebell
+  - arraché vertical kettlebell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

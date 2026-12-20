@@ -1,0 +1,66 @@
+exercise_id: x-bcf6bb20197b
+language: it
+status: ai_authored
+translated_from: en
+name: Vertical Traction alla Macchina
+description: |-
+  Una macchina guidata da seduti per trazione verticale con leve superiori indipendenti e stabilizzazione per petto o cosce, progettata per allenare i dorsali lungo un arco fisso.
+instructions:
+  - |-
+    Regola l'altezza del sedile in modo che il supporto pettorale o i rulli coscia ti trattengano saldamente e tu possa impugnare entrambe le maniglie con braccia quasi tese.
+  - |-
+    Siedi eretto appoggiando leggermente il petto al cuscino se presente e adotta una presa neutra o prona sulle maniglie indipendenti.
+  - |-
+    Inizia abbassando dolcemente le scapole da un allungamento completo sopra la testa.
+  - |-
+    Abbassa entrambi i bracci lungo l'arco guidato finché le mani arrivano accanto a spalle e parte alta del petto, contraendo con forza i dorsali.
+  - |-
+    Controlla la risalita fino alla completa distensione dei gomiti mantenendo il pacco pesi leggermente sollevato dai fermi.
+cues:
+  - |-
+    Muovi entrambi i bracci in modo simmetrico evitando che il lato più forte domini il pacco pesi.
+  - Pensa di spingere i gomiti verso le anche anziché tirare con gli avambracci.
+  - Mantieni il collo neutro e il petto alto appoggiato al supporto della macchina.
+  - |-
+    Adotta una fase di ritorno lenta e fluida per massimizzare la tensione sui dorsali.
+common_mistakes:
+  - |-
+    Impostare il sedile troppo alto o troppo basso pizzicando le spalle o limitando l'allungamento.
+  - |-
+    Inclinarsi molto indietro staccandosi dal cuscino per trasformare la tirata verticale in uno strappo di peso corporeo.
+  - Innalzare le spalle verso le orecchie durante la tirata.
+  - Lasciare sbattere rumorosamente il pacco pesi tra una ripetizione e l'altra.
+search_terms:
+  - vertical traction
+  - vertical traction technogym
+  - macchina trazione verticale
+  - vertical pull macchina
+  - pulldown verticale guidato
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

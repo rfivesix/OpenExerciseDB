@@ -1,0 +1,64 @@
+exercise_id: x-49f9b05de794
+language: sv
+status: ai_authored
+translated_from: en
+name: Pull-up i ringar
+description: |-
+  Ett vertikalt kroppsviktsdrag i fritt hängande gymnastikringar som tillåter naturlig rotation i handleder och axlar genom hela repetitionen.
+instructions:
+  - |-
+    Häng med fullt utsträckta armar i gymnastikringar som sitter tillräckligt högt för fri golvfrigång, med handflatorna framåt eller lätt vinklade.
+  - Spänn mage och säte till en stadig kroppslinje för att minimera gung i remmarna.
+  - |-
+    Starta draget genom att sänka skulderbladen och driv sedan armbågarna mot revbenen medan ringarna naturligt roterar mot neutralt eller lätt underhandsgrepp.
+  - |-
+    Dra mjukt tills hakan eller övre bröstet kommer i höjd med ringarna och håll handtagen nära axlarna.
+  - |-
+    Sänk dig under full kontroll tillbaka till raka armar medan handlederna mjukt roterar tillbaka till startläget.
+cues:
+  - |-
+    Låt ringarna följa armbågarnas naturliga rotationsbana i stället för att låsa handlederna stelt.
+  - Driv bröstet lätt uppåt mot mellanrummet mellan ringarna i toppläget.
+  - Håll axlarna nedpackade bort från öronen genom hela rörelsen.
+  - Pausa kort i bottenläget så att varje repetition startar utan studs.
+common_mistakes:
+  - |-
+    Att svinga ben eller höfter framåt för att kompensera för ringarnas instabilitet.
+  - Att dra upp axlarna och pressa hakan obekvämt över handtagen.
+  - Att korta av bottenläget i stället för att sträcka ut armbågarna helt.
+  - |-
+    Att låta ringarna driva för långt utanför bröstet, vilket ger extra vridning på axlarna.
+search_terms:
+  - pull-up ringar
+  - chins i ringar
+  - gymnastikringar pull-up
+  - roterande pull-up
+  - ring pull-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

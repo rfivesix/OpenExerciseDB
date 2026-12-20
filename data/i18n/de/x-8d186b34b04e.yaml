@@ -1,0 +1,55 @@
+exercise_id: x-8d186b34b04e
+language: de
+status: ai_authored
+translated_from: en
+name: Sit-up auf dem Boden
+description: |-
+  Der klassische Sit-up auf der Matte über den vollen Bewegungsradius, bei dem der gesamte Oberkörper durch Rumpf- und Hüftbeugung angehoben wird.
+instructions:
+  - |-
+    Lege dich rücklings auf eine Matte, stelle die Knie gebeugt an und setze die Füße flach auf den Boden (optional leicht fixiert).
+  - |-
+    Verschränke die Arme vor der Brust oder lege die Fingerspitzen locker an die Schläfen, ohne am Kopf zu ziehen.
+  - |-
+    Atme aus und rolle Kopf, Schultern und den gesamten Oberkörper kontrolliert nach oben Richtung Oberschenkel.
+  - |-
+    Atme ein, während du dich Wirbel für Wirbel langsam wieder auf die Matte zurückrollst.
+cues:
+  - Lass die Füße ruhig auf dem Boden und vermeide Schwung mit den Armen.
+  - Arbeite beim Absenken bewusst langsam für durchgehende Bauchspannung.
+common_mistakes:
+  - Festes Ziehen am Nacken mit verschränkten Händen.
+  - Ruckartiges Aufwerfen des Oberkörpers vom Boden.
+search_terms:
+  - klassischer Sit-up
+  - Sit-ups Matte
+  - Rumpfbeugen Boden
+  - Bauch Sit-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

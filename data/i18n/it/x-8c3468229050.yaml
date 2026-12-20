@@ -1,0 +1,63 @@
+exercise_id: x-8c3468229050
+language: it
+status: ai_authored
+translated_from: en
+name: Snatch con kettlebell (strappo)
+description: |-
+  Sollevamento balistico unilaterale con kettlebell che porta un singolo attrezzo dallo slancio tra le gambe fino al blocco sopra la testa in un unico gesto fluido. Richiede rapida potenza d'anca, inserimento pulito della mano, resistenza della presa e stabilità overhead del core.
+instructions:
+  - |-
+    Stai poco più largo delle spalle dietro un kettlebell appoggiato a terra. Piega le anche con schiena neutra, afferra saldamente la maniglia con una mano e contrai il core.
+  - |-
+    Richiama il kettlebell energicamente in alto tra le gambe caricando glutei e femorali.
+  - |-
+    Spingi esplosivamente le anche fino all'estensione verticale accelerando il kettlebell lungo una linea stretta e ravvicinata al corpo senza mai allontanarlo come in uno swing ampio.
+  - |-
+    Appena il peso supera il petto e risulta leggero, infila e spingi la mano dritta verso il soffitto così che ruoti fluidamente sopra il polso in un blocco overhead allineato con il bicipite vicino all'orecchio.
+  - |-
+    Stabilizza un istante con spalla depressa e costole basse, poi ribalta leggermente il kettlebell oltre l'avambraccio in discesa verticale guidandolo di nuovo tra le cosce per concatenare le ripetizioni prima di cambiare lato.
+cues:
+  - |-
+    Spingi le dita dritte verso il soffitto mentre il peso sale davanti al viso per evitare l'impatto sull'avambraccio.
+  - |-
+    Fai viaggiare il kettlebell vicino al corpo come una tirata alta prima di bloccare sopra la testa.
+  - Mantieni la spalla bassa e blocca saldamente il gomito nel punto più alto.
+common_mistakes:
+  - |-
+    Lanciare il kettlebell lontano in avanti facendolo sbattere dolorosamente sul polso in chiusura.
+  - Tirare soprattutto con braccio e spalla invece di spingere dalle anche.
+  - |-
+    Iperestendere la zona lombare sopra la testa anziché mantenere le costole compatte sul bacino.
+search_terms:
+  - KB snatch
+  - strappo kettlebell
+  - kettlebell snatch un braccio
+  - single-arm KB snatch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

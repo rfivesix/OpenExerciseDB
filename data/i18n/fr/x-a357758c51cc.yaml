@@ -1,0 +1,63 @@
+exercise_id: x-a357758c51cc
+language: fr
+status: ai_authored
+translated_from: en
+name: Développé pectoraux à l'élastique
+description: |-
+  Un développé horizontal des pectoraux face à une résistance élastique ascendante via un élastique ancré derrière vous ou passé autour du haut du dos, idéal à la maison, en voyage ou en séries longues.
+instructions:
+  - |-
+    Ancrez solidement un élastique derrière vous à hauteur de milieu de poitrine, ou passez une boucle autour du haut du dos sous les omoplates.
+  - |-
+    Saisissez les extrémités poignets neutres et avancez en position décalée pour démarrer avec une légère tension.
+  - |-
+    Placez les coudes à environ 45 degrés du buste, levez légèrement la poitrine et gainez l'abdomen.
+  - |-
+    Poussez les deux mains droit devant jusqu'à l'extension complète devant la poitrine en contractant les pectoraux.
+  - |-
+    Revenez doucement avec contrôle jusqu'aux mains de part et d'autre du buste sans laisser l'élastique tirer brutalement les coudes vers l'arrière.
+cues:
+  - |-
+    Gardez les poignets droits dans l'axe des avant-bras pour que l'élastique reste bien aligné.
+  - |-
+    Poussez avec une cage thoracique stable sans cambrer le bas du dos quand la tension augmente.
+  - |-
+    Marquez une courte pause bras tendus pour profiter du pic de résistance élastique.
+common_mistakes:
+  - Laisser l'élastique remonter sur la nuque lorsqu'il est passé derrière le dos.
+  - Écarter les coudes directement à 90 degrés, ce qui comprime les épaules.
+  - Se pencher en avant avec le buste au lieu de pousser strictement avec les bras.
+search_terms:
+  - développé pectoraux élastique
+  - band chest press
+  - développé debout élastique
+  - presse poitrine élastique
+  - poussée pectoraux élastique
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

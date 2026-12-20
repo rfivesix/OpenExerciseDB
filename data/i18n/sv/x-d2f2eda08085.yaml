@@ -1,0 +1,60 @@
+exercise_id: x-d2f2eda08085
+language: sv
+status: ai_authored
+translated_from: en
+name: Burpee över stång
+description: |-
+  En intensiv burpeevariant som utförs bredvid eller vänd mot en skivstång på golvet. Efter en hel burpee med bröstet i golvet hoppar du jämfota över stången och fortsätter direkt på andra sidan.
+instructions:
+  - |-
+    Lägg en lastad eller olastad skivstång på en öppen golvyta med gott om plats på båda sidor. Stå bredvid den (sidohopp) eller vänd mot den (framåthopp).
+  - |-
+    Sätt händerna i golvet, hoppa bakåt med fötterna till planka och sänk bröst och lår helt ned i marken.
+  - |-
+    Tryck dig upp bestämt medan du drar fötterna framåt nära händerna utan att slösa tid på att resa dig helt rak.
+  - |-
+    Skjut ifrån med båda fötterna samtidigt och hoppa rent över skivstången med god marginal, och landa mjukt på andra sidan.
+  - |-
+    Gå direkt ned i nästa burpee på den nya sidan i ett jämnt och hållbart andningstempo.
+cues:
+  - |-
+    Håll dig låg över stången i hoppet – klara den säkert utan att hoppa onödigt högt.
+  - Behåll ett distinkt jämfota avstamp och landa mjukt med lätt böjda knän.
+  - Anpassa andningen så att du kan hålla jämn fart under långa set.
+common_mistakes:
+  - Att hoppa över med en fot i taget när målet är ett jämfota hopp.
+  - Att slå i tån i stången på grund av stress under kraftig trötthet.
+  - Att svanka kraftigt i ländryggen när du pressar dig upp från golvet.
+search_terms:
+  - burpee over the bar
+  - bar-facing burpee
+  - burpee sidohopp över stång
+  - skivstångsburpee
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

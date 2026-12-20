@@ -1,0 +1,63 @@
+exercise_id: x-4636bf23c656
+language: fr
+status: ai_authored
+translated_from: en
+name: Écarté pectoraux à l'élastique
+description: |-
+  Un exercice d'isolation des pectoraux debout exécuté avec un élastique ancré derrière le buste, rapprochant les mains sur un grand arc pour charger les pectoraux avec une tension élastique maximale en fin de contraction.
+instructions:
+  - |-
+    Ancrez solidement un ou deux élastiques derrière vous à hauteur de poitrine et saisissez les extrémités paumes tournées vers l'avant.
+  - |-
+    Avancez en fente légère jusqu'à sentir une tension de départ modérée, bras largement ouverts sur les côtés et coudes souplement fléchis.
+  - |-
+    Gardez la poitrine sortie, les omoplates légèrement serrées et les abdominaux gainés pour ne pas cambrer le bas du dos.
+  - |-
+    Ramenez les deux bras vers l'avant et l'intérieur en un large arc enveloppant jusqu'à joindre les mains devant le sternum en contractant fort les pectoraux.
+  - |-
+    Rouvrez lentement les bras sur le même arc avec contrôle en résistant à la traction de l'élastique jusqu'à un étirement confortable.
+cues:
+  - |-
+    Gardez exactement le même léger angle aux coudes : imaginez enlacer un large tonneau plutôt que de pousser.
+  - |-
+    Guidez le mouvement par l'intérieur des coudes et serrez la poitrine au pic de tension.
+  - |-
+    Maintenez la cage thoracique alignée au-dessus des hanches à mesure que la tension monte.
+common_mistakes:
+  - Plier et tendre les coudes pour transformer l'écarté en développé.
+  - Laisser les épaules s'enrouler vers l'avant et se hausser en fin de mouvement.
+  - Rester trop près du point d'ancrage, annulant la tension pendant l'étirement.
+search_terms:
+  - écarté élastique pectoraux
+  - fly élastique
+  - band chest fly
+  - écarté debout bande élastique
+  - pectoraux élastique
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

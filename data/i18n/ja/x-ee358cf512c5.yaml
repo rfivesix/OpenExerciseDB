@@ -1,0 +1,55 @@
+exercise_id: x-ee358cf512c5
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・フロアプレス
+description: |-
+  床に仰向けになって行う水平バーベルプレス。毎レップ上腕が床に触れることでボトムの可動域を制限し、肩を守りながらロックアウト、上腕三頭筋、中間域のプレス筋力を強化する。
+instructions:
+  - パワーラック内で床に寝たままきれいにアンラックできる低い位置にJフックをセットする（または胸の高さ直上にセーフティピンを設定する）。
+  - 目の下にバーが来る位置で床に仰向けになり、脚は曲げて足裏をつくか真っ直ぐ伸ばし、肩甲骨を寄せて床にしっかり平らに固定する。
+  - 肩幅よりやや広めに真っ直ぐな手首で握り、胸の上でアンラックして上体を安定させる。
+  - 上腕の裏側と肘が床に優しく触れるまで、ドスンと落とさずコントロールしてバーを下ろす。
+  - 緊張を保ったまま一瞬静止し、力強くバーベルをロックアウトまで真上へ押し上げる。
+cues:
+  - 床に勢いよくバウンドさせず、「床に軽くキスする」感覚でそっと触れる。
+  - 手首を前腕の真上に保ち、肘は約45度の角度に収める。
+  - 背中上部全体を床にしっかり安定させて固定する。
+common_mistakes:
+  - 切り返しを楽にするために肘を床へ激しくバウンドさせてしまう。
+  - ラック調整なしに高すぎるまたは低すぎる位置からアンラックし、肩を痛める。
+  - 高重量の下で手首が後ろに折れ曲がってしまう。
+search_terms:
+  - フロアプレス
+  - BB フロアプレス
+  - 床 バーベルプレス
+  - デッドストップ フロアプレス
+  - トライセプス フロアプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

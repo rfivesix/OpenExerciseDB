@@ -1,0 +1,63 @@
+exercise_id: x-8f40fea79ed4
+language: sv
+status: ai_authored
+translated_from: en
+name: Sumoknäböj med kettlebell
+description: |-
+  En bredstående knäböj med en kettlebell som hålls mellan benen eller i brösthöjd. Den utåtvinklade fotställningen flyttar mer arbete till insida lår och säte samtidigt som överkroppen hålls upprätt.
+instructions:
+  - |-
+    Ställ dig brett, väl utanför axelbredd, med tårna vinklade utåt ungefär 35 till 45 grader.
+  - |-
+    Greppa kettlebellhandtaget med båda händerna så att vikten hänger rakt mellan benen med långa armar (eller håll den tätt mot bröstet).
+  - |-
+    Spänn bålen, dra axlarna nedåt och bakåt och sätt dig ner genom att böja höfter och knän samtidigt.
+  - |-
+    Sänk tills låren når parallellt läge eller strax under med knäna i linje över tårna.
+  - |-
+    Tryck stadigt genom båda fötterna för att resa dig upp och avsluta med en fast sätesanspänning.
+cues:
+  - Låt kettlebellen färdas rakt ner mellan hälarna.
+  - Pressa knäna utåt i linje med fötterna både ner och upp.
+  - Håll bröstet stolt i stället för att tippa framåt för att nudda vikten i golvet.
+  - Håll fotfästet stadigt genom häl, stortå och lilltå.
+common_mistakes:
+  - Att låta knäna falla inåt under belastning.
+  - Att böja sig i midjan och runda ryggen för att nå golvet.
+  - Att böja armarna och rycka upp kettlebellen mot axlarna i toppen.
+  - Att välja en fotställning som känns ostabil eller tvingar upp hälarna.
+search_terms:
+  - sumoknäböj kettlebell
+  - bred knäböj kettlebell
+  - kb sumo squat
+  - pliéknäböj kettlebell
+  - knäböj insida lår kettlebell
+  - sumo squat kb
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

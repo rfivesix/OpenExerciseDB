@@ -1,0 +1,56 @@
+exercise_id: x-39de6830907f
+language: ja
+status: ai_authored
+translated_from: en
+name: スケーティング
+description: |-
+  アイススケート、インラインスケート、ローラースケート、スケートボードなどの継続的なスケート運動。下半身の蹴り出し持久力、股関節側方の安定性、バランス、心肺持久力を鍛える。
+instructions:
+  - フィット感の良いスケート靴やシューズを確実に履き、路面に応じた適切な保護具を着用する。
+  - 膝を曲げ、腰を軽く後ろに引き、重心を中央に保ち、進行方向の前方を見るアスレチックスタンスを取る。
+  - 片足のブレードやウィールのエッジ全体を使って斜め横後ろへ蹴り出しながら、反対の脚で前方へ滑走する。
+  - 蹴り出した脚を腰の下へ滑らかに回収し、リズミカルなケイデンスとリラックスした腕振りで左右交互に進む。
+  - 道具に応じたコントロールされたターンやブレーキ技術で速度を調整し、最後は楽な滑走でクールダウンする。
+cues:
+  - エッジコントロールと蹴り出しパワーを高めるため、腰と膝を低く保つ。
+  - 足元を見ず、胸を起こして視線を遠く前方へ向ける。
+  - 滑走脚に体重を移す前に、1回ずつの横方向への蹴り出しをきれいに終える。
+common_mistakes:
+  - 膝を伸ばして直立しすぎ、安定性とストライド長が落ちる。
+  - かかと側へ後ろに傾きすぎて、後ろ向きに転倒するリスクが高まる。
+  - 蹴り出しの合間に効率よく滑らず、細かくバタバタしたステップになる。
+search_terms:
+  - アイススケート
+  - インラインスケート
+  - ローラーブレード
+  - ローラースケート
+  - スケートボード
+  - スケーティング 有酸素
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

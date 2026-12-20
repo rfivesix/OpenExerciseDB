@@ -1,0 +1,59 @@
+exercise_id: x-9b1d005fc24d
+language: de
+status: ai_authored
+translated_from: en
+name: Einarmiges Schulterdrücken mit Kettlebell
+description: |-
+  Striktes einarmiges Überkopfdrücken aus der Kettlebell-Rack-Position, das neben der Schulterkraft gezielt Überkopf-Stabilität und seitliche Rumpfspannung schult.
+instructions:
+  - |-
+    Bringe eine Kettlebell sauber in die Rack-Position: Das Handgelenk bleibt gerade, der Griff liegt diagonal in der Handfläche, die Kugel ruht am Unterarm und der Ellbogen bleibt dicht am Körper.
+  - |-
+    Stelle dich hüft- bis schulterbreit aufrecht hin und spanne Oberschenkel, Gesäß und Bauch fest an.
+  - |-
+    Drücke die Kettlebell ohne Beinschwung kraftvoll nach oben und leicht zur Seite über den Kopf durch, bis der Arm gestreckt ist und die Handfläche nach vorne zeigt.
+  - Halte oben kurz mit dem Bizeps nahe am Ohr und neutralem Rippenbogen.
+  - |-
+    Führe die Kettlebell kontrolliert zurück in die saubere Rack-Position und wechsle nach Abschluss des Satzes die Seite.
+cues:
+  - Greife den Griff fest und knicke das Handgelenk nicht nach hinten ab.
+  - Halte Knie und Gesäß fest angespannt, damit kein Beinschwung entsteht.
+  - |-
+    Der freie Arm kann seitlich etwas Gegenspannung aufbauen, um den Rumpf stabil zu halten.
+common_mistakes:
+  - Das Handgelenk unter dem Gewicht der Kugel nach hinten wegknicken lassen.
+  - Seitlich ausweichen oder stark ins Hohlkreuz fallen, um den Arm durchzustrecken.
+  - Mit den Knien nachfedern statt strikt aus der Schulter zu drücken.
+search_terms:
+  - einarmiges Schulterdrücken Kettlebell
+  - Kettlebell Strict Press einarmig
+  - Single-Arm KB Shoulder Press
+  - KB Overhead Press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

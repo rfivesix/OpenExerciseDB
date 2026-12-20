@@ -1,0 +1,68 @@
+exercise_id: x-7fb41619de66
+language: it
+status: ai_authored
+translated_from: en
+name: Stacco da Terra al Multipower
+description: |-
+  Uno stacco da terra bilaterale eseguito sulla traiettoria verticale guidata del Multipower (Smith machine) per allenare glutei, femorali, quadricipiti e schiena con maggiore stabilità.
+instructions:
+  - |-
+    Imposta il bilanciere e i fermi di sicurezza a metà tibia, oppure sali su una pedana bassa se il punto più basso della macchina risulta troppo alto.
+  - |-
+    Posizionati con le tibie vicine al bilanciere e i piedi alla larghezza delle anche, poi fletti anche e ginocchia per afferrare saldamente la sbarra appena fuori dalle cosce.
+  - |-
+    Ruota il bilanciere per sganciarlo, appiattisci la schiena, attiva i dorsali e prendi un respiro profondo compattando il core.
+  - |-
+    Spingi con tutta la pianta del piede per salire in modo fluido, estendendo insieme anche e ginocchia lungo le guide verticali.
+  - |-
+    Chiudi eretto contraendo i glutei, poi inverti il movimento di anca e ginocchia per riportare il bilanciere con controllo all'altezza iniziale.
+cues:
+  - |-
+    Posiziona i piedi leggermente dietro o direttamente sotto la traiettoria verticale affinché le tibie scorrano libere.
+  - |-
+    Mantieni le spalle abbassate e indietro per tenere il petto alto fin dalla partenza.
+  - |-
+    Estendi ginocchia e anche contemporaneamente evitando di sollevare solo il bacino.
+  - |-
+    Controlla la fase di discesa invece di lasciare cadere il bilanciere sui fermi di sicurezza.
+common_mistakes:
+  - |-
+    Stare così vicini alla sbarra che le ginocchia urtano la traiettoria verticale fissa.
+  - Incurvare la zona lombare cercando di raggiungere il fermo inferiore.
+  - |-
+    Partire con il bilanciere troppo alto o troppo basso senza adattare la pedana, alterando gli angoli.
+  - Inclinarsi all'indietro oltre la verticale nella chiusura.
+search_terms:
+  - stacco al multipower
+  - stacco smith machine
+  - deadlift multipower
+  - stacco guidato
+  - smith machine deadlift
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

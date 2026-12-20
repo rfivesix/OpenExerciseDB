@@ -1,0 +1,66 @@
+exercise_id: x-796c386460e3
+language: fr
+status: ai_authored
+translated_from: en
+name: Fente overhead aux haltères
+description: |-
+  Une fente alternée exécutée avec un ou deux haltères verrouillés verticalement au-dessus de la tête. Cette charge haute ajoute d'importantes exigences de gainage, de stabilité d'épaule et de mobilité thoracique.
+instructions:
+  - |-
+    Développez un ou deux haltères droit au-dessus de la tête jusqu'au verrouillage complet des coudes, biceps près des oreilles.
+  - |-
+    Alignez poignets, épaules et hanches à la verticale, abaissez les côtes et gainez fermement le tronc.
+  - |-
+    Faites un pas contrôlé vers l'avant ou vers l'arrière en position de fente en abaissant doucement le genou arrière vers le sol.
+  - |-
+    Gardez les haltères totalement immobiles juste au-dessus des épaules jusqu'à ce que la cuisse avant atteigne la parallèle.
+  - |-
+    Poussez dans le pied avant pour revenir debout et alternez les jambes tout en maintenant le verrouillage overhead.
+cues:
+  - Poussez activement les haltères vers le plafond pendant toute la durée du pas.
+  - |-
+    Gardez la cage thoracique empilée au-dessus du bassin pour garder les lombaires neutres.
+  - Avancez délibérément en privilégiant l'équilibre avant la vitesse.
+  - Assurez-vous que le genou avant reste aligné au-dessus des orteils.
+common_mistakes:
+  - |-
+    Laisser les coudes se fléchir ou les haltères dériver devant la ligne des oreilles.
+  - Cambrer excessivement le bas du dos et ouvrir les côtes avec la fatigue.
+  - Avancer sur une ligne trop étroite et perdre la stabilité latérale.
+  - |-
+    Choisir des charges trop lourdes pour être maintenues en sécurité au-dessus de la tête.
+search_terms:
+  - fente overhead haltères
+  - fente bras tendus haltères
+  - overhead lunge dumbbell
+  - fente serveur haltère
+  - fente alternée overhead
+  - fente stabilité épaule
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

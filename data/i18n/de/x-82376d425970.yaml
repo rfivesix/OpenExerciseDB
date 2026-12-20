@@ -1,0 +1,62 @@
+exercise_id: x-82376d425970
+language: de
+status: ai_authored
+translated_from: en
+name: Snowboarden
+description: |-
+  Outdoor-Wintersport auf Schnee mit hohen Anforderungen an isometrische Beinkraft, Rumpfstabilität, dynamische Gelenkkontrolle und flüssige Kantenwechsel im Gelände.
+instructions:
+  - |-
+    Prüfe vor der Abfahrt den sicheren Sitz von Boots, Bindungen, Board und Schutzausrüstung inklusive Helm.
+  - |-
+    Nimm eine zentrierte Grundposition mit gebeugten Knien, neutraler Hüfte, parallel zum Board ausgerichteten Schultern und Blick in Fahrtrichtung ein.
+  - |-
+    Leite Schwünge durch einen weichen Druckwechsel zwischen Fersen- und Zehenkante über Fußgelenke, Knie und Hüfte ein.
+  - |-
+    Federe Bodenwellen und wechselnde Schneebeschaffenheit aktiv mit lockeren, federnden Beinen ab.
+  - |-
+    Plane auf langen Abfahrten kurze Erholungspausen ein und trinke regelmäßig, um Balance und Kontrolle zu erhalten.
+cues:
+  - Halte den Körperschwerpunkt zentriert bis leicht vorne über dem vorderen Fuß.
+  - |-
+    Steuere Schwünge über Fußgelenke, Knie und Hüfte statt allein mit dem Oberkörper.
+  - Blicke vorausschauend die Piste hinab.
+common_mistakes:
+  - |-
+    Zu stark nach hinten auf das Tail zu lehnen und die Steuerkontrolle zu verlieren.
+  - Schwünge hektisch durch Gegendrehen der Schultern einzuleiten.
+  - Mit steifen, durchgestreckten Beinen über unebenen Schnee zu fahren.
+search_terms:
+  - Snowboard
+  - Snowboarding
+  - Wintersport
+  - Piste
+  - Snowboardfahren
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

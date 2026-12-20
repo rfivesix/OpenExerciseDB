@@ -1,0 +1,59 @@
+exercise_id: x-6bc2784a6afe
+language: fr
+status: ai_authored
+translated_from: en
+name: Shrug à la machine
+description: |-
+  Un exercice guidé d'élévation des épaules exécuté sur une machine dédiée aux shrugs pour charger lourdement les trapèzes supérieurs sur une trajectoire fixe et équilibrée.
+instructions:
+  - |-
+    Réglez la hauteur du siège ou du plateau pour saisir solidement les poignées bras tendus vers le bas.
+  - |-
+    Tenez-vous grand ou assis bien droit, poitrine relevée, nuque neutre et tronc gainé.
+  - |-
+    Coudes parfaitement tendus, haussez les épaules droit vers les oreilles (ou légèrement en haut et en arrière selon l'angle des poignées).
+  - Maintenez la contraction haute une bonne seconde sans avancer le menton.
+  - |-
+    Abaissez lentement les épaules jusqu'à un étirement contrôlé avant la répétition suivante.
+cues:
+  - 'Considérez vos bras comme de simples crochets tendus : ne pliez pas les coudes.'
+  - Laissez les trapèzes s'étirer complètement en bas avant de repartir.
+  - Utilisez des sangles de tirage si la poigne fatigue avant les trapèzes.
+common_mistakes:
+  - |-
+    Faire des cercles avec les épaules au lieu de monter proprement dans l'axe de traction.
+  - Avancer la tête ou rentrer excessivement le menton en haut.
+  - Rebondir avec des demi-répétitions et une charge beaucoup trop lourde.
+search_terms:
+  - shrug machine
+  - haussement d'épaules machine
+  - machine trapèzes
+  - shrug guidé
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,50 @@
+exercise_id: x-e1e55fdc56c5
+language: ja
+status: ai_authored
+translated_from: en
+name: ケーブル・ヒップアブダクション
+description: アンクルストラップを使って立位で行う片側性のケーブルエクササイズ。持続的な横方向の抵抗で中殿筋と股関節外転筋群を鍛える。
+instructions:
+  - 低い位置のケーブルプーリーにアンクルストラップを取り付け、マシンに対し横向きに立って外側の足首に装着する。
+  - 内側の手でフレームを軽く支え、軸足の膝をわずかに緩めて背筋を伸ばして立つ。
+  - つま先をまっすぐ前に向けたまま、ストラップをつけた脚を抵抗に逆らって真横に大きく開く。
+  - トップで一瞬静止してからコントロールして軸足の横までゆっくり戻し、セット終了後に左右を入れ替える。
+cues:
+  - 胴体を完全に垂直に保ち、脚を上げる方向と反対側へ体を傾けない。
+  - 中殿筋への刺激を保つため、外側のかかとをやや先導させて脚を上げる。
+common_mistakes:
+  - 脚を高く上げようとして上半身を横に倒してしまう。
+  - つま先が外向きになり、お尻ではなく股関節屈筋が主働になってしまう。
+search_terms:
+  - スタンディング ケーブル ヒップアブダクション
+  - アンクルストラップ サイドレッグレイズ
+  - ケーブル 中殿筋
+  - ケーブル サイドレッグリフト
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

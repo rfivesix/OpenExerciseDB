@@ -1,0 +1,69 @@
+exercise_id: x-25fa4899d27e
+language: es
+status: ai_authored
+translated_from: en
+name: Sesión de yoga
+description: |-
+  Una práctica de yoga de duración abierta que combina respiración controlada, movilidad articular, posturas estáticas y estiramientos de cuerpo completo.
+instructions:
+  - |-
+    Extiende una esterilla en un espacio tranquilo donde puedas estirar brazos y piernas con libertad en todas las direcciones.
+  - |-
+    Inicia el temporizador y comienza con unos minutos de respiración nasal lenta y transiciones suaves para calentar la columna.
+  - |-
+    Muévete con fluidez a través de la secuencia de posturas elegida, sincronizando cada transición con una inhalación o exhalación pausada.
+  - |-
+    Mantén las posturas activas de pie, de equilibrio o en el suelo con control constante y reduce la intensidad si notas algún pinzamiento articular.
+  - |-
+    Concluye con estiramientos restaurativos tranquilos y varios minutos de respiración relajada antes de detener el temporizador.
+cues:
+  - |-
+    Deja que una respiración suave y constante marque el ritmo en lugar de apresurarte entre posturas.
+  - |-
+    Distribuye el peso de forma uniforme entre palmas y pies para proteger muñecas y tobillos.
+  - |-
+    Mantén una ligera microflexión en rodillas o codos extendidos durante los estiramientos profundos.
+  - Busca una tensión suave y productiva, nunca un dolor agudo en ninguna postura.
+common_mistakes:
+  - Contener la respiración durante las posturas exigentes de equilibrio o abdomen.
+  - |-
+    Forzar la flexibilidad al límite redondeando la zona lumbar o encogiendo los hombros.
+  - |-
+    Saltarse el calentamiento inicial antes de intentar flexiones profundas o inversiones.
+  - |-
+    Salir bruscamente de la postura final en lugar de dedicar un momento a calmar la respiración.
+search_terms:
+  - yoga
+  - flujo de yoga
+  - vinyasa
+  - hatha yoga
+  - práctica de yoga
+  - flujo de movilidad
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

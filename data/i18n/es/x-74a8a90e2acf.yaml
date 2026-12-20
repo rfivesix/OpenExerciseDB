@@ -1,0 +1,58 @@
+exercise_id: x-74a8a90e2acf
+language: es
+status: ai_authored
+translated_from: en
+name: Curl de bíceps con dos pesas rusas
+description: |-
+  Un curl bilateral de bíceps de pie realizado con un par de pesas rusas, que desafía también el agarre del antebrazo y la estabilidad de la muñeca.
+instructions:
+  - |-
+    Ponte erguido con los pies al ancho de las caderas sujetando una pesa rusa en cada mano a los lados, con las palmas hacia delante y los brazos estirados.
+  - |-
+    Coloca los hombros atrás y abajo manteniendo los codos suavemente pegados a las costillas.
+  - |-
+    Flexiona ambos codos para subir las pesas rusas hasta que los antebrazos superen la horizontal y las muñecas queden ligeramente por encima de los codos.
+  - |-
+    Baja despacio hasta extender los brazos sin dejar que las asas oscilen ni que se balancee el torso.
+cues:
+  - |-
+    Sujeta las asas con firmeza y mantén las muñecas neutras frente al peso descentrado de las pesas.
+  - Permanece erguido apretando los glúteos y activando el abdomen.
+common_mistakes:
+  - |-
+    Arquear la zona lumbar para balancear las pesas rusas en el punto de estancamiento.
+  - |-
+    Dejar que las muñecas se flexionen hacia atrás por el peso del cuerpo de la pesa.
+search_terms:
+  - curl doble con pesas rusas
+  - curl de bíceps con kettlebells
+  - curl bilateral pesa rusa
+  - curl de pie con dos kettlebells
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,57 @@
+exercise_id: x-63937b3d1b08
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Spider Curl
+description: |-
+  Een borstondersteunde barbell curl voorover liggend op een incline bankje, die lichaamsmomentum wegneemt en sterk de korte kop van de biceps benadrukt.
+instructions:
+  - |-
+    Zet een verstelbaar bankje op ongeveer 45 graden en ga met je borst omlaag liggen, met je schouders over de bovenrand en je tenen stevig op de vloer.
+  - |-
+    Houd een rechte barbell met een onderhandse greep op schouderbreedte vast en laat je armen recht verticaal naar beneden hangen.
+  - |-
+    Curl de stang omhoog richting je kin terwijl je bovenarmen loodrecht op de vloer blijven.
+  - |-
+    Pauzeer kort bij de piekcontractie en laat de stang daarna langzaam zakken tot volledige armstrekking.
+cues:
+  - Houd je borst gedurende de hele set stevig tegen het kussen gedrukt.
+  - |-
+    Denk eraan je onderarmen recht omhoog te bewegen in plaats van je ellebogen naar achteren te zwaaien.
+common_mistakes:
+  - Je borst van het bankje optillen om het gewicht omhoog te slingeren.
+  - |-
+    De beweging onderaan te vroeg stoppen voordat je armen volledig verticaal hangen.
+search_terms:
+  - spider curl
+  - borstondersteunde barbell curl
+  - incline spider curl
+  - barbell spider curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

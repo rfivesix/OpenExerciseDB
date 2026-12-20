@@ -1,0 +1,59 @@
+exercise_id: x-e1e55fdc56c5
+language: fr
+status: ai_authored
+translated_from: en
+name: Abduction de hanche à la poulie
+description: |-
+  Un exercice unilatéral debout à la poulie utilisant une sangle de cheville pour cibler le moyen fessier et les abducteurs de la hanche avec une résistance latérale constante.
+instructions:
+  - |-
+    Fixez une sangle de cheville sur une poulie basse et attachez-la autour de votre cheville externe en vous plaçant de profil face à la colonne.
+  - |-
+    Tenez légèrement la structure avec la main intérieure pour l'équilibre, bien grand sur la jambe d'appui avec le genou légèrement déverrouillé.
+  - |-
+    Écartez la jambe sanglée droit sur le côté contre la résistance du câble en gardant les orteils pointés droit devant.
+  - |-
+    Marquez une brève pause en haut, puis ramenez lentement la jambe devant la jambe d'appui avec contrôle ; changez de côté après la série.
+cues:
+  - |-
+    Gardez le buste parfaitement vertical et résistez à l'envie de vous pencher à l'opposé du mouvement.
+  - |-
+    Amorcez le mouvement avec le talon externe légèrement orienté vers l'avant pour garder le moyen fessier actif.
+common_mistakes:
+  - |-
+    Incliner le haut du corps sur le côté pour lever la jambe artificiellement plus haut.
+  - |-
+    Tourner les orteils vers l'extérieur, laissant les fléchisseurs de la hanche prendre le relais sur les fessiers.
+search_terms:
+  - abduction hanche poulie debout
+  - élévation latérale jambe poulie
+  - moyen fessier à la poulie
+  - abduction fessiers cheville
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

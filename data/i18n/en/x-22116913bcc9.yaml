@@ -1,0 +1,65 @@
+exercise_id: x-22116913bcc9
+language: en
+status: ai_authored
+name: Barbell Good Morning
+description: |-
+  A loaded hip-hinge accessory with the barbell resting across the upper back to strengthen the hamstrings, glutes, and spinal erectors.
+instructions:
+  - |-
+    Unrack the barbell from a squat rack across your upper back or rear deltoids, gripping firmly to wedge the bar into place.
+  - |-
+    Step back into a hip-width stance, lock your ribs down over your pelvis, and keep a slight soft bend in your knees.
+  - |-
+    Initiate the movement by pushing your hips straight backward while keeping your back flat and the bar pinned tightly against you.
+  - |-
+    Lower your torso until you feel a strong stretch across the hamstrings or just before your lower back begins to lose neutrality.
+  - |-
+    Drive your hips forward forcefully to return to an upright stance, finishing with a firm glute squeeze.
+cues:
+  - |-
+    Keep the exact same slight knee angle from start to finish rather than squatting down.
+  - |-
+    Take a deep bracing breath before hinging and hold intra-abdominal pressure through the bottom.
+  - |-
+    Pull the barbell gently down into your upper back so it never rolls toward your neck.
+  - Stop the descent the moment your hips stop moving backward.
+common_mistakes:
+  - Bending the knees too deeply and turning the hinge into a shallow back squat.
+  - |-
+    Placing the bar too high on the bony base of the neck, causing it to slide forward at the bottom.
+  - Using excessive weight and allowing the lumbar spine to round under load.
+  - Chasing floor depth past active hamstring mobility.
+search_terms:
+  - good morning
+  - barbell hip hinge
+  - standing good morning
+  - posterior chain hinge
+  - BB good morning
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-5bea7d578876
+language: de
+status: ai_authored
+translated_from: en
+name: Seitheben mit Widerstandsband
+description: |-
+  Eine Isolationsübung für die seitliche Schulter mit einem Widerstandsband, bei der die Belastung zum obersten Punkt der Bewegung hin stetig ansteigt.
+instructions:
+  - |-
+    Stelle dich hüft- bis schulterbreit mittig auf ein Widerstandsband und halte die Enden oder Griffe seitlich neben den Oberschenkeln, Handflächen nach innen.
+  - |-
+    Sorge für leichte Grundspannung, spanne den Rumpf an und halte die Ellbogen leicht gebeugt.
+  - |-
+    Hebe beide Arme seitlich (etwa 15 bis 20 Grad vor der Körperebene) bis ungefähr auf Schulterhöhe an.
+  - Halte am oberen Punkt kurz inne und lass die Schultern dabei tief und entspannt.
+  - |-
+    Senke die Arme langsam und kontrolliert gegen den Bandzug zurück in die Ausgangsposition.
+cues:
+  - |-
+    Ein Fuß auf dem Band macht die Übung leichter, ein breiterer beidbeiniger Stand schwerer.
+  - Schiebe die Hände gedanklich weit nach außen Richtung Wände.
+  - Stoppe etwa auf Schulterhöhe, damit vor allem die seitliche Schulter arbeitet.
+common_mistakes:
+  - Die Schultern bei steigender Bandspannung reflexartig hochziehen.
+  - Aus den Knien wippen oder mit dem Oberkörper Schwung holen.
+  - Die Arme unkontrolliert nach unten zurückfallen lassen.
+search_terms:
+  - Seitheben mit Widerstandsband
+  - Band Seitheben
+  - Resistance Band Lateral Raise
+  - Fitnessband Seitheben
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

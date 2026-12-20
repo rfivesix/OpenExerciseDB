@@ -1,0 +1,64 @@
+exercise_id: x-d11d34995f7c
+language: sv
+status: ai_authored
+translated_from: en
+name: Sumoknäböj med skivstång
+description: |-
+  En bredstående knäböj med skivstång och utåtvridna tår för att öka aktiveringen av insida lår och säte tillsammans med framsida lår. Den tillåter tung benbelastning med en relativt upprätt överkropp.
+instructions:
+  - |-
+    Ställ in stången i en knäböjsställning, kliv in under den med stången stadigt över övre ryggen, lyft av och ta ett steg bakåt.
+  - |-
+    Ställ dig brett, klart bredare än axelbrett, och vinkla tårna utåt ungefär 35 till 45 grader.
+  - |-
+    Spänn magen hårt, pressa knäna aktivt utåt i linje med tårna och sänk dig med kontroll.
+  - |-
+    Sänk tills låren ligger parallellt eller strax under utan att tappa neutral ländrygg.
+  - |-
+    Tryck genom hela fötterna för att resa dig upp och avsluta raklång med sträckta höfter och knän.
+cues:
+  - Pressa knäna aktivt utåt genom hela ned- och uppgången.
+  - Håll stångbanan rakt ner över mitten av fötterna.
+  - Behåll stark spänning i övre ryggen mot skivstången.
+  - Välj en bred fotplacering som fortfarande låter dig nå bra djup bekvämt.
+common_mistakes:
+  - Att låta knäna falla inåt mot varandra på vägen upp.
+  - |-
+    Att stå bredare än höftrörligheten tillåter, vilket ger ljumsksträckning eller hällyft.
+  - Att runda ländryggen skarpt i botten av repetitionen.
+  - Att luta framåt på tårna i stället för att pressa jämnt genom hela foten.
+search_terms:
+  - sumoknäböj skivstång
+  - bred knäböj skivstång
+  - sumo squat barbell
+  - pliéknäböj skivstång
+  - knäböj insida lår
+  - bredstående knäböj
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

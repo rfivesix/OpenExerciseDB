@@ -1,0 +1,53 @@
+exercise_id: x-aaf461a453df
+language: ja
+status: ai_authored
+translated_from: en
+name: デュアルケーブル・サイドレイズ
+description: 2つのローケーブルプーリーの間で体の前に腕をクロスさせて行う両腕サイドレイズで、ボトムのストレッチ局面から三角筋中部に強い持続負荷を与えます。
+instructions:
+  - デュアルケーブルクロスオーバーの中央に立ち、両プーリーを最下段（ボトムの張力を最大化したい場合はスネ中央付近）に設定します。
+  - 太ももの前で腕を交差させ、反対側のハンドルを握ります（左手で右ケーブル、右手で左ケーブル）。
+  - ケーブルが太ももに擦れない位置へわずかに前または後ろへ移動し、体幹を締めて肘を軽く柔らかく曲げます。
+  - 両手がほぼ肩の高さに達するまで、やや前方（肩甲骨面）を意識して両腕を滑らかに横へ開いて持ち上げます。
+  - トップで一瞬止め、スタックを触れさせないように体の前へクロスさせながらゆっくり下ろします。
+cues:
+  - 伸展域での負荷をピークにしたい場合は、プーリーを手首や膝の高さへ調整しましょう。
+  - 上へすくめるのではなく、両手を反対の壁へ向かって遠くへ掃くように動かします。
+  - 胸を起こし続け、きついレップでも後ろへ揺れないようにします。
+common_mistakes:
+  - ケーブルの真間に立ってしまい、セット中ずっと脚に擦れてしまうこと。
+  - 肘を深く曲げて横へカールするような動きになってしまうこと。
+  - 体幹の反動を使ってケーブルを跳ね上げてしまうこと。
+search_terms:
+  - デュアルケーブルサイドレイズ
+  - クロスボディケーブルサイドレイズ
+  - ダブルケーブルラテラルレイズ
+  - 両手ケーブルサイドレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

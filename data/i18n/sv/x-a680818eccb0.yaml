@@ -1,0 +1,54 @@
+exercise_id: x-a680818eccb0
+language: sv
+status: ai_authored
+translated_from: en
+name: Drag curl med skivstång
+description: |-
+  En bicepscurl med rak skivstång där armbågarna dras rakt bakåt medan stången glider tätt längs överkroppen, vilket minskar främre axelns inblandning och förstärker toppkontraktionen i biceps.
+instructions:
+  - |-
+    Stå rakt med en skivstång i axelbrett underhandsgrepp vilande mot framsidan av låren.
+  - |-
+    I stället för att svinga ut stången framför dig drar du armbågarna rakt bakåt medan stången glider tätt uppför magen och nedre bröstet.
+  - Lyft stången tills underarmarna är ungefär vågräta och spänn biceps kraftfullt.
+  - |-
+    Följ samma nära vertikala bana tillbaka ned längs överkroppen tills armarna är helt utsträckta.
+cues:
+  - Låt stången snudda lätt mot tröjan genom både upp- och nedgång.
+  - Driv armbågarna rakt bakom revbenen i stället för att låta dem glida framåt.
+common_mistakes:
+  - Att dra upp axlarna mot öronen när stången passerar revbenen.
+  - Att skjuta fram armbågarna så att övningen blir en vanlig skivstångscurl.
+search_terms:
+  - drag curl
+  - skivstångs drag curl
+  - biceps drag curl
+  - strikt drag curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

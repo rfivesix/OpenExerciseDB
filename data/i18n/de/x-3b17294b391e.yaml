@@ -1,0 +1,60 @@
+exercise_id: x-3b17294b391e
+language: de
+status: ai_authored
+translated_from: en
+name: Breites Langhantel-Bankdrücken
+description: |-
+  Eine Variante des klassischen Flachbankdrückens mit deutlich breiterem Griff als üblich. Durch den weiten Griff verkürzt sich der Weg nach oben, der Trizeps wird etwas entlastet und die Brustmuskulatur erfährt stärkere Dehnung sowie mehr Horizontaladduktionsarbeit.
+instructions:
+  - |-
+    Lege dich so auf die Flachbank, dass die Augen unter der Hantelstange liegen. Stelle die Füße fest auf den Boden, ziehe die Schulterblätter nach hinten-unten zusammen und baue eine stabile Brücke im oberen Rücken auf.
+  - |-
+    Greife die Stange deutlich breiter als schulterbreit (häufig mit Zeige- oder Mittelfinger an den äußeren Markierungsringen) symmetrisch im Obergriff und halte die Handgelenke gerade.
+  - |-
+    Hebe die Stange sicher aus der Ablage über deine Schultergelenke, atme tief in den Rumpf ein und stabilisiere die Position.
+  - |-
+    Senke die Langhantel kontrolliert Richtung unteres bis mittleres Brustbein ab; die Unterarme stehen unten möglichst senkrecht unter der Stange.
+  - |-
+    Berühre die Brust sanft ohne Abprallen und drücke die Hantel kraftvoll leicht schräg nach hinten-oben zurück in die Ausgangsposition.
+cues:
+  - Halte die Schulterblätter über den gesamten Satz fest in die Bank gedrückt.
+  - Achte unten darauf, dass die Unterarme senkrecht unter den Handgelenken stehen.
+  - Bleibe in der untersten Position unter voller Spannung statt abzufedern.
+common_mistakes:
+  - |-
+    So extrem breit zu greifen, dass die vorderen Schultern unangenehm gestaucht werden.
+  - Die Stange auf dem Brustbein abprallen zu lassen.
+  - Die Handgelenke unter der Last stark nach hinten abzuknicken.
+search_terms:
+  - Breites Bankdrücken
+  - Wide-Grip Bench Press
+  - Weitgegriffenes Bankdrücken
+  - Langhantel Bankdrücken breit
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

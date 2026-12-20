@@ -1,0 +1,57 @@
+exercise_id: x-befae27ad7da
+language: ja
+status: ai_authored
+translated_from: en
+name: 全身ストレッチセッション
+description: 合計時間で記録する自由形式の全身ストレッチセッションです。トレーニング後のクールダウン、リカバリー習慣、日々のモビリティ改善の記録に最適です。
+instructions:
+  - 硬さや疲労のある筋群を選び、床での動作には必要に応じてマットを用意します。
+  - 鋭い痛みではなく、心地よい伸びを感じる位置まで各静的・動的ストレッチへ滑らかに入ります。
+  - 静的ストレッチでは鼻と口からゆっくり深く呼吸しながら、片側あたり20〜60秒キープします。
+  - 次の筋群へ移る前に、左右均等にバランスよく行います。
+  - 予定したルーティンが終わったらタイマーを停止します。
+cues:
+  - 筋肉がリラックスしてさらに伸びやすくなるよう、ゆっくり呼吸しましょう。
+  - 痛みや詰まりではなく、穏やかに引っ張られる適度な張りを目指します。
+  - 静的ホールドの限界付近で勢いよく反動をつけないようにします。
+  - トレーニング中に硬く感じた部位に少し多めの時間を使いましょう。
+common_mistakes:
+  - 呼吸を止めてしまい、伸ばしたい筋肉そのものを緊張させてしまうこと。
+  - 関節や腱に鋭い痛みが出るまで無理に押し込むこと。
+  - 深いパッシブストレッチで繰り返し反動（バウンド）をつけること。
+  - 筋肉が緩む前に数秒だけで急いで切り上げてしまうこと。
+search_terms:
+  - ストレッチ
+  - ストレッチセッション
+  - 全身ストレッチ
+  - クールダウンストレッチ
+  - 柔軟トレーニング
+  - リカバリーストレッチ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

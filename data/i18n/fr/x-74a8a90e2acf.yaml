@@ -1,0 +1,56 @@
+exercise_id: x-74a8a90e2acf
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl biceps avec deux kettlebells
+description: |-
+  Un curl biceps bilatéral debout réalisé avec une paire de kettlebells, mettant à l'épreuve la stabilité de la prise et le contrôle des poignets en plus des biceps.
+instructions:
+  - |-
+    Tenez-vous droit, pieds largeur des hanches, un kettlebell dans chaque main le long du corps, paumes vers l'avant et bras tendus.
+  - |-
+    Placez les épaules en arrière et vers le bas en gardant les coudes doucement collés aux côtes.
+  - |-
+    Montez les deux kettlebells avec fluidité jusqu'à ce que les avant-bras dépassent l'horizontale et que les poignets se situent juste au-dessus des coudes.
+  - |-
+    Redescendez lentement les charges jusqu'à tendre les bras sans laisser les poignées basculer ni le buste osciller.
+cues:
+  - |-
+    Serrez fermement les poignées et gardez les poignets neutres face au centre de gravité décalé des kettlebells.
+  - Restez bien droit en serrant les fessiers et en gainant les abdominaux.
+common_mistakes:
+  - Cambrer le bas du dos pour balancer les kettlebells au point difficile.
+  - Laisser les poignets casser vers l'arrière sous le poids des boules.
+search_terms:
+  - curl double kettlebell
+  - curl biceps kettlebells
+  - curl deux bras kettlebell
+  - curl debout kettlebell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

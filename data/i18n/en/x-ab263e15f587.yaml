@@ -1,0 +1,55 @@
+exercise_id: x-ab263e15f587
+language: en
+status: ai_authored
+name: Machine Preacher Curl
+description: |-
+  A guided machine elbow flexion exercise using an angled arm pad to provide smooth, consistent resistance across the biceps short head and brachialis.
+instructions:
+  - |-
+    Set the seat height so your armpits rest comfortably over the top edge of the angled pad and your elbows align with the machine's pivot point.
+  - |-
+    Grab the handles with an underhand grip and rest the backs of both upper arms squarely on the pad.
+  - |-
+    Curl the lever upward toward your shoulders in a steady arc, squeezing your biceps at the top.
+  - |-
+    Lower the handles slowly back toward full extension without clanking the weight stack between reps.
+cues:
+  - |-
+    Line your elbow joints directly up with the machine axis for clean resistance feel.
+  - Keep wrists straight and shoulders relaxed down away from your ears.
+common_mistakes:
+  - Sitting too high or too low so the elbows lift off the pad mid-rep.
+  - Snapping down into full elbow lockout under heavy load.
+search_terms:
+  - preacher curl machine
+  - machine Scott curl
+  - selectorized biceps curl
+  - guided preacher curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

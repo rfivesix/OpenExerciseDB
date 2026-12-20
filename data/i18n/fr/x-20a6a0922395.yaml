@@ -1,0 +1,60 @@
+exercise_id: x-20a6a0922395
+language: fr
+status: ai_authored
+translated_from: en
+name: Élévation frontale aux sangles de suspension
+description: |-
+  Un exercice pour les deltoïdes antérieurs au poids du corps sur sangles de suspension : en gardant le corps gainé comme une planche, on lève les bras tendus vers l'avant pour élever le buste.
+instructions:
+  - |-
+    Réglez les sangles à mi-longueur et placez-vous face à l'ancrage en saisissant les deux poignées en pronation.
+  - |-
+    Avancez légèrement les pieds vers l'ancrage et penchez-vous en arrière jusqu'à aligner tout le corps en planche, bras tendus devant vous et sangles sous tension.
+  - |-
+    Gainez abdos et fessiers tout en gardant une très légère flexion souple des coudes.
+  - |-
+    Levez les deux bras vers l'avant et le haut en arc vers la hauteur d'épaules pour faire glisser l'ensemble du corps vers le haut et légèrement vers l'avant.
+  - |-
+    Marquez un arrêt avec les sangles tendues puis redescendez lentement en planche inclinée sans creuser les hanches ni détendre les sangles.
+cues:
+  - |-
+    Reculez loin de l'ancrage pour alléger l'exercice, ou avancez pour augmenter la difficulté.
+  - Déplacez votre corps d'un seul bloc solide de la tête aux talons.
+  - Tirez fluidement sans plier les coudes comme dans un rowing.
+common_mistakes:
+  - Fléchir les coudes et transformer l'exercice en rowing aux sangles.
+  - Amener les hanches vers l'avant ou cambrer le bas du dos pour prendre de l'élan.
+  - Se tenir trop près de l'ancrage au point que la tension disparaisse en haut.
+search_terms:
+  - élévation frontale sangles suspension
+  - élévation frontale TRX
+  - front raise sangles
+  - suspension trainer front raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

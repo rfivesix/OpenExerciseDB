@@ -1,0 +1,64 @@
+exercise_id: x-ca5d15a157f0
+language: en
+status: ai_authored
+name: Bodyweight Hip Thrust
+description: |-
+  A bilateral glute exercise performed with the upper back elevated on a bench, driving the hips up to full extension using bodyweight.
+instructions:
+  - |-
+    Sit on the floor with your back against a sturdy bench so the edge sits just beneath your shoulder blades.
+  - |-
+    Plant both feet flat slightly wider than hip width, positioned so your shins stand vertically when the hips reach the top.
+  - |-
+    Rest your hands gently on your thighs or behind your head, tuck your chin lightly, and brace your core.
+  - |-
+    Drive evenly through both heels and mid-feet to lift your hips until torso and thighs form a straight horizontal line.
+  - |-
+    Pause for a firm glute squeeze without arching the lower back, then lower smoothly under control back down toward the floor.
+cues:
+  - Pivot cleanly against the bench edge while keeping your eyes angled forward.
+  - |-
+    Gently tilt the tailbone under at lockout to keep tension squarely on the glutes.
+  - Push knees slightly outward aligned with your toes throughout each repetition.
+  - |-
+    Move feet forward if you feel quad dominance, or slightly closer in if hamstrings take over.
+common_mistakes:
+  - |-
+    Hyperextending the lower back at the top instead of stopping at neutral hip lockout.
+  - Throwing the head backward onto the bench and flaring the ribcage upward.
+  - Letting the knees collapse inward as the hips drive upward.
+  - Rushing straight up and down without holding the top glute contraction.
+search_terms:
+  - BW hip thrust
+  - hip thrust no weight
+  - bench hip thrust
+  - bodyweight glute thrust
+  - unloaded hip thrust
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

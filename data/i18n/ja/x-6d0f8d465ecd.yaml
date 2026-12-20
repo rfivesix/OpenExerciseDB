@@ -1,0 +1,55 @@
+exercise_id: x-6d0f8d465ecd
+language: ja
+status: ai_authored
+translated_from: en
+name: HIITセッション
+description: 短時間の最大努力に近い運動と計画的な低強度リカバリーを交互に繰り返す高強度インターバルトレーニング。心肺機能と代謝コンディショニングを高める。
+instructions:
+  - 心拍数を上げ、使用する関節をほぐすため、まず5分間の軽い動的ムーブメントでウォーミングアップする。
+  - 20秒運動／40秒休息や30秒運動／30秒休息など、自分の体力レベルに合ったワーク・レスト比率を選ぶ。
+  - 安全なフォームを維持しながら、各運動インターバルを鋭く力強い全力に近い努力で行う。
+  - リカバリー期間は軽いウォーキングとコントロールされた鼻呼吸に使い、次のラウンドに向けて姿勢を整える。
+  - 最後に3〜5分間の低強度クールダウンを行い、呼吸と心拍数を徐々に落ち着かせる。
+cues:
+  - 運動インターバルはしっかりきつく感じる強度で行う。全ラウンド楽すぎる場合は休息を短くするか出力を上げる。
+  - 疲労が上がってきても、無茶なスピードよりきれいなフォームを優先する。
+  - リカバリー期間中は吐く息をゆっくり長くすることに集中する。
+common_mistakes:
+  - ウォーミングアップを飛ばしていきなり高衝撃のインターバルに入ってしまう。
+  - 運動区間の強度が低すぎて、単なる中強度の定常有酸素運動になってしまう。
+  - 休息を短く切りすぎて、序盤からフォームが崩れてしまう。
+search_terms:
+  - HIIT
+  - 高強度インターバルトレーニング
+  - インターバル コンディショニング
+  - タバタ式
+  - メトコン
+  - カーディオ インターバル
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

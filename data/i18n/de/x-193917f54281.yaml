@@ -1,0 +1,61 @@
+exercise_id: x-193917f54281
+language: de
+status: ai_authored
+translated_from: en
+name: Vorgebeugtes Rudern an der Multipresse
+description: |-
+  Vorgebeugtes horizontales Rudern auf der geführten Schiene der Multipresse, das durch die feste Bahn eine sehr stabile Belastung für Latissimus und oberen Rücken erlaubt.
+instructions:
+  - |-
+    Positioniere die Stange der Multipresse etwa auf Höhe knapp unter den Knien und stelle dich hüftbreit dicht an die Stange.
+  - |-
+    Beuge dich mit leicht angewinkelten Knien und geradem Rücken in der Hüfte vor und greife etwas breiter als schulterbreit im Ober- oder Untergriff.
+  - |-
+    Hake die Stange aus und halte einen stabilen Rumpfwinkel von ungefähr 30 bis 45 Grad über der Horizontalen.
+  - |-
+    Ziehe die Stange entlang der Führungsschiene in Richtung unterer Brust bzw. oberer Bauch nach oben, indem du die Ellbogen nach hinten führst und die Schulterblätter zusammenziehst.
+  - |-
+    Senke die Stange kontrolliert auf der Schiene bis zur vollständigen Armstreckung ab.
+cues:
+  - |-
+    Stelle dich so hin, dass die Schiene exakt zum Bauchnabel oder unteren Rippenbogen läuft.
+  - Halte deinen Oberkörperwinkel vom ersten bis zum letzten Zug konstant.
+  - Halte oben kurz die Kontraktion, statt die Stange abprallen zu lassen.
+common_mistakes:
+  - |-
+    Zu weit vor oder hinter der Schiene stehen, sodass die Zuglinie unnatürlich wird.
+  - Mit starkem Aufrichten des Oberkörpers nachhelfen.
+  - Den unteren Rücken unter höherer Last rund werden lassen.
+search_terms:
+  - Vorgebeugtes Rudern Multipresse
+  - Smith Machine Bent-Over Row
+  - Rudern Multipresse
+  - Smith Machine Row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

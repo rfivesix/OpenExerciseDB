@@ -1,0 +1,61 @@
+exercise_id: x-192262dfff01
+language: en
+status: ai_authored
+name: Barbell Pause Squat
+description: |-
+  A bilateral barbell back squat performed with a strict, motionless pause at the bottom before standing up. Eliminating the stretch reflex builds starting strength out of the hole, positional stability, and lower-body hypertrophy.
+instructions:
+  - |-
+    Set the barbell at upper-chest height in a squat rack, unrack it firmly across your upper back, and step back into your normal squat stance.
+  - |-
+    Take a deep breath into your abdomen, brace your torso tightly, and descend under control by bending the hips and knees together.
+  - |-
+    Reach full depth with your thighs at or below parallel and freeze completely for 1 to 3 seconds without relaxing tension or resting your calves on your hamstrings.
+  - |-
+    Drive explosively upward through the mid-foot while keeping your chest tall and knees tracking over your toes.
+  - Exhale near the top, reset your brace, and repeat for the target reps.
+cues:
+  - Own the bottom—stay tight and still during the count
+  - Spread the floor with your feet as you drive out of the pause
+  - Keep the bar path straight over your mid-foot
+  - Avoid sinking or bouncing at the transition
+common_mistakes:
+  - Cutting the pause short or drifting slowly instead of holding completely still
+  - Losing core tension in the bottom and allowing the lower back to round
+  - Shifting weight onto the toes or letting the hips shoot up before the chest
+  - Using loads that are too heavy to maintain crisp depth and bracing
+search_terms:
+  - pause squat
+  - paused back squat
+  - barbell paused squat
+  - tempo pause squat
+  - isometric bottom squat
+  - back squat pause
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

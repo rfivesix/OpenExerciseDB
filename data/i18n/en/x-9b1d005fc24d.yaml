@@ -1,0 +1,57 @@
+exercise_id: x-9b1d005fc24d
+language: en
+status: ai_authored
+name: Single-Arm Kettlebell Shoulder Press
+description: |-
+  A strict standing unilateral overhead press from the kettlebell rack position that builds shoulder strength, overhead stability, and anti-lateral trunk control.
+instructions:
+  - |-
+    Clean a kettlebell into the rack position on one side: wrist straight and neutral, handle resting diagonally across the palm, bell settled comfortably against the outer forearm and upper arm, elbow tucked near the ribs.
+  - |-
+    Stand tall with feet hip- to shoulder-width apart, squeezing your quads, glutes, and abs tightly.
+  - |-
+    Press the kettlebell straight upward and slightly outward along your ear without using leg drive, rotating smoothly until your palm faces forward at lockout.
+  - Pause overhead with your bicep near your ear and ribs pulled down.
+  - |-
+    Pull the kettlebell back down under control into the crisp rack position, completing all reps before switching sides.
+cues:
+  - Squeeze the handle hard and keep your wrist completely straight.
+  - Lock your knees and glutes so no hip dip turns this into a push press.
+  - Use your free hand to create gentle tension out to the side for extra stability.
+common_mistakes:
+  - Letting the wrist bend backward under the weight of the kettlebell.
+  - Leaning away sideways or arching the lower back to force the lockout.
+  - Using a knee dip instead of pressing strictly.
+search_terms:
+  - single-arm kettlebell shoulder press
+  - one-arm kettlebell strict press
+  - KB military press unilateral
+  - single-arm KB overhead press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

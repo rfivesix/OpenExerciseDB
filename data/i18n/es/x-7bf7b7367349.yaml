@@ -1,0 +1,65 @@
+exercise_id: x-7bf7b7367349
+language: es
+status: ai_authored
+translated_from: en
+name: Máquina de remo alto isolateral
+description: |-
+  Una máquina de tracción de placas con apoyo pectoral cuyos brazos independientes se desplazan hacia abajo y atrás en un arco diagonal para trabajar dorsales y espalda media.
+instructions:
+  - |-
+    Ajusta la altura del asiento para que la almohadilla pectoral se apoye cómodamente en el esternón y alcances ambas asas superiores con los brazos casi estirados.
+  - |-
+    Fija los muslos bajo los rodillos o apoya los pies planos, siéntate erguido y sujeta las asas independientes con firmeza.
+  - |-
+    Deja que los omóplatos suban ligeramente buscando un estiramiento suave antes de tirar.
+  - |-
+    Lleva los codos hacia abajo y atrás siguiendo el arco de la máquina hacia los lados de las costillas inferiores, apretando dorsales y espalda media en la contracción máxima.
+  - |-
+    Regresa los brazos con fluidez por la misma trayectoria guiada hasta estirarlos sin dejar que los discos golpeen.
+cues:
+  - |-
+    Piensa en guiar los codos hacia las caderas en vez de flexionar las asas con los bíceps.
+  - Mantén el pecho suavemente pegado a la almohadilla durante todo el recorrido.
+  - |-
+    Tira de forma pareja con ambos brazos independientes para que el lado dominante no absorba el esfuerzo.
+  - Haz una pausa nítida abajo para potenciar la contracción del dorsal.
+common_mistakes:
+  - Despegar el pecho del soporte e inclinarse hacia atrás para levantar más peso.
+  - |-
+    Encoger los hombros hacia arriba al final del tirón en vez de mantenerlos deprimidos.
+  - Acortar el estiramiento superior perdiendo la extensión escapular completa.
+  - Dejar que los brazos regresen bruscamente en la fase excéntrica.
+search_terms:
+  - remo alto isolateral
+  - máquina de remo alto
+  - remo alto con discos
+  - remo alto convergente
+  - jalón alto en máquina
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

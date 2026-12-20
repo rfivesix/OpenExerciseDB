@@ -1,0 +1,54 @@
+exercise_id: x-82376d425970
+language: ja
+status: ai_authored
+translated_from: en
+name: スノーボード
+description: 雪上で行う屋外ウィンタースポーツ。持続的な等尺性の脚力、体幹バランス、膝と足首の動的な屈曲、滑らかなエッジの切り替えが求められる。
+instructions:
+  - 滑走前にブーツ、ビンディング、ボード、ヘルメットなどの保護具が正しく調整・固定されていることを確認する。
+  - 膝を曲げ、骨盤をボードの上に揃え、肩をボードと平行にして頭を進行方向に向けたセンタースタンスを取る。
+  - 足首・膝・股関節を連動させ、ヒールエッジとトゥエッジの間で滑らかに圧を移動してターンを開始する。
+  - 関節を固めず、柔軟でアクティブな脚を使って凹凸や雪質の変化を吸収する。
+  - コントロールとバランスを保つため、長い滑走では適度に休憩を取り、水分補給を続ける。
+cues:
+  - ターン開始時は、ボード中央から前足側にわずかに重心を前寄りにする。
+  - 上半身だけを振らず、足首・膝・股関節を一体で動かす。
+  - 地形や他の滑走者を先読みするため、斜面のずっと先を見る。
+common_mistakes:
+  - ボードのテール側へ後傾になり、エッジのかみ合いを失う。
+  - 下半身から滑らかに操らず、肩を逆方向へ強くひねってしまう。
+  - 凸凹した雪面で脚を硬く突っ張って滑ってしまう。
+search_terms:
+  - スノボ
+  - スノーボーディング
+  - ウィンタースポーツ
+  - オールマウンテン スノーボード
+  - フリーライド スノーボード
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

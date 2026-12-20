@@ -1,0 +1,63 @@
+exercise_id: x-9832bb40a764
+language: nl
+status: ai_authored
+translated_from: en
+name: Assisted Chest Dip (Machine)
+description: |-
+  Dip op parallelle stangen met contragewichtondersteuning, uitgevoerd met een vooroverleunende romp en bredere greep om de nadruk naar de onderkant van de borst te verplaatsen. Een hoger pin-gewicht betekent meer hulp.
+instructions:
+  - |-
+    Kies het contragewicht op de stapel — onthoud dat een hoger getal meer lichaamsgewicht opvangt en elke herhaling lichter maakt.
+  - |-
+    Zet de diphandgrepen zo mogelijk in de bredere stand, pak ze stevig vast en kniel of stap voorzichtig op het ondersteuningskussen.
+  - |-
+    Leun met je romp ongeveer 20 tot 30 graden voorover, trek je schouders omlaag weg van je oren en span je core aan.
+  - |-
+    Laat jezelf vloeiend zakken door je ellebogen licht naar buiten te buigen tot je een comfortabele rek in de borst voelt en je bovenarmen ongeveer parallel aan de vloer zijn.
+  - |-
+    Druk stevig door de handgrepen omhoog naar de uitgangspositie terwijl je licht voorover blijft leunen, en stop net voor een harde ellebooglockout.
+cues:
+  - |-
+    Houd de lichte voorwaartse kanteling de hele set vast om spanning op de borstspieren te houden.
+  - Trek je schouderbladen omlaag zodat je nek lang blijft.
+  - Volg je vooruitgang door het ondersteuningsgewicht geleidelijk te verlagen.
+common_mistakes:
+  - |-
+    Recht op en neer bewegen, waardoor het meeste werk naar de triceps gaat in plaats van de borst.
+  - De schouders onderin bij de rek optrekken richting de oren.
+  - |-
+    Verder zakken dan comfortabel is voor je schouder en de voorkant van het gewricht overbelasten.
+search_terms:
+  - assisted dip machine
+  - machine chest dip
+  - geassisteerde borstdip
+  - contragewicht chest dip
+  - gravitron chest dip
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

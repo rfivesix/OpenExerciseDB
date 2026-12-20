@@ -1,0 +1,71 @@
+exercise_id: x-5515b08477f5
+language: it
+status: ai_authored
+translated_from: en
+name: Camminata Laterale con Elastico
+description: |-
+  Un esercizio di passi laterali con mini elastico eseguito in posizione atletica leggermente piegata per attivare e rinforzare gli abduttori dell'anca.
+instructions:
+  - |-
+    Posiziona una mini banda elastica intorno a entrambe le gambe appena sopra le ginocchia, sulle tibie o alle caviglie per aumentare la leva.
+  - |-
+    Scendi in un quarto di squat controllato con le anche indietro, il petto alto e i piedi abbastanza distanziati da creare leggera tensione nell'elastico.
+  - |-
+    Fai un passo laterale con il piede guida mantenendo le punte rivolte dritte in avanti e le ginocchia allineate sopra il centro del piede.
+  - |-
+    Avvicina l'altro piede di metà passo con controllo — mai abbastanza da far perdere tensione all'elastico — mantenendo costante l'altezza del bacino.
+  - |-
+    Completa tutti i passi previsti in una direzione prima di tornare al punto di partenza.
+cues:
+  - |-
+    Mantieni la testa alla stessa altezza per tutta la serie senza molleggiare su e giù.
+  - |-
+    Genera ogni passo laterale dall'esterno dell'anca e dal gluteo anziché inclinare il busto di lato.
+  - |-
+    Tieni entrambi i piedi rivolti dritti in avanti per evitare che i flessori dell'anca prendano il sopravvento.
+  - |-
+    Mantieni una pressione costante delle ginocchia verso l'esterno contro l'elastico a ogni singolo passo.
+common_mistakes:
+  - |-
+    Lasciare che l'elastico tiri le ginocchia verso l'interno o perda completamente tensione tra un passo e l'altro.
+  - |-
+    Oscillare la parte superiore del corpo da un lato all'altro per slanciare il passo.
+  - |-
+    Ruotare eccessivamente i piedi verso l'esterno reclutando i quadricipiti invece dei glutei.
+  - |-
+    Trascinare il piede posteriore sul pavimento anziché sollevarlo e appoggiarlo con precisione.
+search_terms:
+  - camminata laterale elastico
+  - monster walk
+  - band walk
+  - crab walk elastico
+  - passi laterali mini band
+  - camminata laterale glutei
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

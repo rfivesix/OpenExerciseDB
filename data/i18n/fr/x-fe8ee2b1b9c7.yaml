@@ -1,0 +1,66 @@
+exercise_id: x-fe8ee2b1b9c7
+language: fr
+status: ai_authored
+translated_from: en
+name: Hyperextension inversée à la machine (Reverse Hyper)
+description: |-
+  Un exercice de la chaîne postérieure à plat ventre sur machine, le buste stabilisé sur un coussin, en poussant les deux jambes vers l'arrière et le haut contre un bras pendulaire lesté.
+instructions:
+  - |-
+    Chargez le bras pendulaire prudemment, fixez vos chevilles dans la sangle ou derrière le boudin et allongez-vous à plat ventre avec le pli des hanches exactement au bord du coussin.
+  - |-
+    Saisissez fermement les poignées avant pour ancrer le haut du corps et maintenez la colonne neutre avec le regard vers le bas.
+  - |-
+    Partez avec le pendule lesté à la verticale sous les hanches et prenez une bonne inspiration de gainage.
+  - |-
+    Contractez les fessiers et les ischio-jambiers pour envoyer les deux jambes vers l'arrière et le haut jusqu'à les aligner dans le prolongement du buste.
+  - |-
+    Marquez une brève pause à l'extension de hanche sans hyperextension lombaire, puis freinez la redescente du pendule jusqu'au départ.
+cues:
+  - |-
+    Contrôlez le balancement en bas au lieu de laisser l'élan projeter la charge vers le haut.
+  - |-
+    Gardez le buste totalement plaqué au coussin avec une prise ferme sur les poignées.
+  - Arrêtez la montée dès que les jambes s'alignent avec les hanches et les épaules.
+  - |-
+    Gardez une légère flexion des genoux si nécessaire pour conserver la tension dans les fessiers.
+common_mistakes:
+  - Balancer fortement les jambes sous le coussin pour créer un élan incontrôlé.
+  - Cambrer agressivement les lombaires au-dessus de l'horizontale en haut.
+  - |-
+    Avancer trop les hanches sur le coussin, ce qui bloque la flexion et l'extension de hanche.
+  - Enchaîner trop vite au lieu de maîtriser la phase excentrique.
+search_terms:
+  - reverse hyper
+  - hyperextension inversée
+  - reverse hyper machine
+  - extension lombaire inversée
+  - machine chaîne postérieure
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

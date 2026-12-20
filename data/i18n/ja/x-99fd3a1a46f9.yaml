@@ -1,0 +1,53 @@
+exercise_id: x-99fd3a1a46f9
+language: ja
+status: ai_authored
+translated_from: en
+name: サスペンショントレーナー・スクワット
+description: ストラップの補助でバランスと軽い上半身サポートを得ながら行う自重スクワットで、深いスクワットフォームの習得・ウォームアップ・リハビリに最適です。
+instructions:
+  - ストラップを中程度の長さに調整し、アンカーポイントに向かって肩幅・つま先やや外向きで立ちます。
+  - 肘を曲げて肩をリラックスさせ、ストラップに軽い張力がかかる状態でハンドルを軽く握ります。
+  - 足裏全体を床に着けたまま、お尻を引いて膝を曲げ、上体を起こした深いスクワットへ滑らかに下ろします。
+  - バランス維持と直立姿勢を保つのに必要な最小限の力だけハンドルへかけます。
+  - 足裏全体で床を押して直立に戻り、トップで大臀筋を締めます。
+cues:
+  - ハンドルはロウイングマシンではなく、軽いバランス補助として使います。
+  - 膝をつま先の向きに沿って快適にコントロールします。
+  - 滑らかに上体を起こしたまま、無理のないフルデプスを目指します。
+common_mistakes:
+  - 腕で強く引っ張ってしまい、脚の負荷が大きく減ってしまうこと。
+  - 深さが増すにつれてかかとが床から浮いてしまうこと。
+  - ストラップが完全にたるんだ状態から急に後ろへもたれかかること。
+search_terms:
+  - サスペンショントレーナースクワット
+  - TRXスクワット
+  - ストラップアシストスクワット
+  - 自重サスペンションスクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

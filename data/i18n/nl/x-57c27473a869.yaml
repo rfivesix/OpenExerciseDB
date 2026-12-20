@@ -1,0 +1,60 @@
+exercise_id: x-57c27473a869
+language: nl
+status: ai_authored
+translated_from: en
+name: Single-Leg Dumbbell Standing Calf Raise
+description: |-
+  Unilaterale staande kuitoefening met een dumbbell aan de werkende zijde en eventueel lichte steun van de vrije hand, ideaal om krachtverschillen tussen links en rechts te corrigeren.
+instructions:
+  - |-
+    Houd een dumbbell in de hand aan dezelfde kant als je werkende been en plaats eventueel je vrije hand licht tegen een muur, rek of bankje voor balans.
+  - |-
+    Ga rechtop op je werkende voet staan op een vlakke vloer of met de bal van je voet op een stabiele verhoging, en haak je andere voet achter je enkel.
+  - |-
+    Laat de hiel van je werkende been langzaam zakken tot je een volledige rek in je kuit voelt zonder dat je knie knikt.
+  - |-
+    Druk vloeiend omhoog via de bal van je voet en grote teen om je hiel zo hoog mogelijk op te tillen en pauzeer kort bij piekcontractie.
+  - |-
+    Laat gecontroleerd terugzakken naar de onderste rek, maak alle herhalingen aan één been af en wissel dan van kant.
+cues:
+  - Gebruik je vrije hand alleen licht voor balans — trek jezelf niet omhoog.
+  - Houd je werkende knie bijna gestrekt met een lichte, stabiele vergrendeling.
+  - Pauzeer elke herhaling even bovenin én onderin.
+common_mistakes:
+  - Herhalingen afraffelen met enkelvering in plaats van gecontroleerde pauzes.
+  - |-
+    Het gewicht naar de buitenkant van de voet verplaatsen in plaats van via de grote teen te drukken.
+  - Je heupen laten draaien of zakken tijdens het omhoog gaan.
+search_terms:
+  - eenbenige dumbbell calf raise
+  - single-leg calf raise
+  - unilaterale dumbbell calf raise
+  - 1-leg standing calf raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

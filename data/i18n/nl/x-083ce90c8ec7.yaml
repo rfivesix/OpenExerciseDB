@@ -1,0 +1,60 @@
+exercise_id: x-083ce90c8ec7
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Front Raise
+description: |-
+  Een staande schouderisolatie-oefening waarbij je een barbell recht voor je omhoog heft om de voorste schouderspieren gelijkmatig bilateraal te belasten.
+instructions:
+  - |-
+    Ga rechtop staan met voeten op heupbreedte en houd een barbell voor je bovenbenen vast in een schouderbrede bovenhandse greep.
+  - |-
+    Span core, bilspieren en quadriceps aan en houd een lichte, zachte buiging in je ellebogen.
+  - |-
+    Houd je romp stil en schouders omlaag terwijl je de stang vloeiend naar voren en omhoog tilt in een boog tot je armen schouderhoogte bereiken.
+  - Pauzeer bovenaan kort zonder je onderrug hol te trekken.
+  - |-
+    Laat de barbell langzaam langs dezelfde baan zakken naar je dijen en stop net voordat hij rust om spanning vast te houden.
+cues:
+  - Houd je ribben recht boven je bekken om achterover leunen te voorkomen.
+  - |-
+    Stuur de beweging aan vanuit de voorste schouderkop in plaats van je traps op te trekken.
+  - Beheers de zakfase gedurende twee tot drie seconden.
+common_mistakes:
+  - Heupzwaai of rompmomentum gebruiken om de stang omhoog te slingeren.
+  - |-
+    Ver boven ooghoogte tillen, wat het werk naar de bovenste trapezius schuift en schouderinklemming vergroot.
+  - Te zwaar laden om de excentrische daling nog netjes te controleren.
+search_terms:
+  - barbell front raise
+  - bb front raise
+  - front raise stang
+  - voorste schouder raise barbell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

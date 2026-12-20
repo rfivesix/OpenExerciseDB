@@ -1,0 +1,65 @@
+exercise_id: x-9d69c929c920
+language: fr
+status: ai_authored
+translated_from: en
+name: Tirage vertical à l'élastique
+description: |-
+  Un tirage vertical bras fléchis réalisé avec un élastique ancré en hauteur, offrant une tension progressive qui atteint son pic lors de la contraction des dorsaux.
+instructions:
+  - |-
+    Fixez solidement un élastique à une barre haute, une poutre ou une ancre de porte, puis saisissez-le symétriquement un peu plus large que les épaules.
+  - |-
+    Placez-vous debout, assis ou à genoux assez loin sous l'ancrage pour conserver une légère tension bras tendus au-dessus de la tête.
+  - |-
+    Gainez les abdominaux pour garder les côtes basses, puis abaissez les omoplates pour déclencher le tirage.
+  - |-
+    Tirez les coudes vers le bas le long des côtes jusqu'à amener les mains à hauteur de la poitrine ou du haut des épaules.
+  - |-
+    Marquez une pause en serrant fort les dorsaux, puis remontez les bras avec contrôle sans laisser l'élastique les ramener brusquement.
+cues:
+  - Amorcez le tirage par les coudes qui descendent dans l'alignement du buste.
+  - |-
+    Gardez la poitrine légèrement sortie tout en évitant de cambrer excessivement le dos.
+  - |-
+    Vérifiez que les deux côtés de l'élastique ont exactement la même longueur avant chaque série.
+  - Ralentissez près du point bas où la tension élastique est maximale.
+common_mistakes:
+  - |-
+    Être trop proche de l'ancrage, ce qui rend le geste horizontal plutôt que vertical.
+  - Hausser les épaules vers les oreilles au départ ou en bas du mouvement.
+  - Cambrer le bas du dos pour tirer les mains plus bas.
+  - Remonter trop vite en perdant le contrôle de la tension élastique.
+search_terms:
+  - tirage vertical élastique
+  - lat pulldown élastique
+  - tirage dorsaux bande
+  - tirage haut élastique maison
+  - band pulldown
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

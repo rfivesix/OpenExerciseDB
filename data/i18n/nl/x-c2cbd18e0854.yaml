@@ -1,0 +1,64 @@
+exercise_id: x-c2cbd18e0854
+language: nl
+status: ai_authored
+translated_from: en
+name: Dumbbell Squat
+description: |-
+  Een fundamentele bilaterale squat waarbij je een paar dumbbells langs je zij of op je schouders houdt. Versterkt het hele onderlichaam en de core met minimale apparatuur en toegankelijke techniek.
+instructions:
+  - |-
+    Ga staan met je voeten ongeveer op schouderbreedte en tenen licht naar buiten, met een dumbbell in elke hand langs je zij in neutrale greep (of rustend op je schouders).
+  - |-
+    Trek je schouders naar achteren, til je borst op en neem een rustige ademteug om je core aan te spannen.
+  - |-
+    Buig heupen en knieën gelijktijdig om vloeiend te zakken tot je bovenbenen parallel of iets lager staan.
+  - |-
+    Houd beide dumbbells dicht langs de buitenkant van je dijen en beide voeten stevig plat op de vloer.
+  - |-
+    Duw gelijkmatig door je hele voeten terug omhoog en adem vlak bij het hoogste punt uit.
+cues:
+  - Houd de dumbbells rustig en dicht langs je benen.
+  - |-
+    Laat je knieën gedurende de hele beweging comfortabel in lijn met je tenen sporen.
+  - Zak omlaag tussen je heupen terwijl je borst opgericht blijft.
+  - Duw door je hele voet zonder naar voren op je tenen te kantelen.
+common_mistakes:
+  - De knieën tijdens het omhoogduwen naar binnen laten zakken.
+  - De boven- of onderrug onder het gewicht bollen.
+  - De dumbbells naar voren laten zwaaien waardoor je romp omlaag getrokken wordt.
+  - Te hoog stoppen in plaats van tot een comfortabele volledige diepte te squatten.
+search_terms:
+  - dumbbell squat
+  - db squat
+  - suitcase squat dumbbell
+  - squat met halters
+  - bilaterale dumbbell squat
+  - squat met twee dumbbells
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

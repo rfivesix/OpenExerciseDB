@@ -1,0 +1,60 @@
+exercise_id: x-79292def1404
+language: es
+status: ai_authored
+translated_from: en
+name: Remo al mentón con barra
+description: |-
+  Un ejercicio de tracción vertical con barra recta para desarrollar al mismo tiempo los deltoides laterales y el trapecio superior.
+instructions:
+  - |-
+    Ponte erguido con los pies al ancho de las caderas sosteniendo una barra recta frente a los muslos con agarre prono algo más estrecho que los hombros (o al ancho de hombros para mayor comodidad).
+  - Activa el abdomen, desciende suavemente los hombros y mantén el pecho alto.
+  - |-
+    Tira de la barra verticalmente cerca del torso llevando los codos hacia fuera y arriba hasta que los brazos superiores queden casi paralelos al suelo.
+  - |-
+    Haz una breve pausa cuando la barra llegue a la parte alta del pecho sin forzar las muñecas.
+  - Baja lentamente la barra pegada al frente del cuerpo hasta estirar los brazos.
+cues:
+  - |-
+    Abre un poco el agarre hacia el ancho de hombros si uno estrecho molesta delante del hombro.
+  - Piensa en elevar los codos hacia fuera y arriba en vez de tirar con las manos.
+  - |-
+    Deja de tirar cuando los codos lleguen aproximadamente a la altura de los hombros.
+common_mistakes:
+  - |-
+    Usar un agarre demasiado estrecho tirando por encima de la barbilla, aumentando el estrés de pinzamiento.
+  - Balancear las caderas adelante y atrás para lanzar la barra arriba.
+  - Dejar que la barra se separe mucho del torso.
+search_terms:
+  - remo al mentón con barra
+  - remo vertical con barra
+  - remo al cuello barra
+  - hombros y trapecios barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

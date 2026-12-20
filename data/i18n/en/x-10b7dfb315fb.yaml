@@ -1,0 +1,59 @@
+exercise_id: x-10b7dfb315fb
+language: en
+status: ai_authored
+name: Dumbbell Seal Row
+description: |-
+  A strictly chest-supported horizontal row performed lying face down on an elevated flat bench to load the upper and mid back without lower-back fatigue or momentum.
+instructions:
+  - |-
+    Elevate a flat bench securely on sturdy boxes or plates high enough that your arms can hang fully extended holding dumbbells without the weights touching the floor.
+  - |-
+    Lie face down along the bench with your chest supported, legs straight behind you, and head in a neutral line with your spine.
+  - |-
+    Grasp the dumbbells beneath the bench with a neutral or overhand grip and let your shoulder blades protract slightly into a gentle stretch.
+  - |-
+    Pull both dumbbells upward toward your lower ribs and abdomen by driving your elbows back and squeezing your shoulder blades together.
+  - |-
+    Pause briefly at the top, then lower the dumbbells under full control back to a dead hang.
+cues:
+  - Keep your sternum glued to the bench pad from start to finish.
+  - Initiate each rep by moving the shoulder blades back before bending the elbows.
+  - Make sure the bench risers are completely stable before loading heavy dumbbells.
+common_mistakes:
+  - Heaving the chest off the bench to cheat the last few inches of range.
+  - Craning the neck upward instead of looking straight down at the floor.
+  - |-
+    Setting the bench too low so the dumbbells hit the ground before full arm extension.
+search_terms:
+  - dumbbell seal row
+  - DB seal row
+  - prone flat bench dumbbell row
+  - elevated bench dumbbell row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

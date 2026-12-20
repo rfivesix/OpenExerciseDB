@@ -1,0 +1,65 @@
+exercise_id: x-9b60159f5362
+language: fr
+status: ai_authored
+translated_from: en
+name: Box Jump latéral
+description: |-
+  Un saut pliométrique effectué de profil sur une caisse plyométrique stable, décollage et réception à deux pieds joints. Il développe la puissance latérale, la stabilité de hanche et la maîtrise des réceptions.
+instructions:
+  - |-
+    Placez-vous de profil à une distance confortable d'une caisse stable, pieds à la largeur des hanches.
+  - |-
+    Fléchissez légèrement en quart de squat tout en reculant les bras pour armer les hanches et les jambes.
+  - |-
+    Balancez les bras vers le haut et sautez explosivement vers le haut et sur le côté pour atterrir au centre de la caisse.
+  - |-
+    Réceptionnez en douceur sur les deux pieds complets bien posés, en pliant hanches et genoux pour amortir.
+  - |-
+    Redressez-vous un instant pour valider la répétition, puis redescendez prudemment un pied après l'autre et équilibrez les deux côtés.
+cues:
+  - Visez une réception silencieuse et à plat au milieu de la caisse.
+  - Gardez les deux pieds parallèles au décollage comme à l'atterrissage.
+  - Redescendez toujours en marchant plutôt qu'en sautant en arrière de côté.
+  - Effectuez le même nombre de répétitions à gauche et à droite.
+common_mistakes:
+  - |-
+    Choisir une caisse trop haute obligeant à atterrir dans un squat trop profond et affaissé.
+  - Heurter le bord de la caisse en partant trop loin ou en allant trop vite.
+  - Laisser les genoux s'entrechoquer au décollage ou à l'atterrissage.
+  - |-
+    Sauter directement vers le bas de côté avec la fatigue, augmentant le risque d'entorse.
+search_terms:
+  - box jump latéral
+  - saut sur caisse latéral
+  - saut latéral plyo box
+  - lateral box jump
+  - saut de côté sur boîte
+  - pliométrie latérale
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

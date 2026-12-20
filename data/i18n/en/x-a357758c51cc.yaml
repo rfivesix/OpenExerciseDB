@@ -1,0 +1,60 @@
+exercise_id: x-a357758c51cc
+language: en
+status: ai_authored
+name: Resistance Band Chest Press
+description: |-
+  Horizontal chest press performed against ascending elastic resistance from an anchored resistance band or loop wrapped across the upper back, ideal for travel, home workouts, or high-rep chest work.
+instructions:
+  - |-
+    Anchor a resistance band securely behind you at mid-chest height, or wrap a loop band across your upper back beneath your shoulder blades.
+  - |-
+    Grasp the ends with wrists neutral and step forward into a staggered stance so the band starts under light tension.
+  - |-
+    Set your elbows about 45 degrees out from your sides, lift your chest slightly, and brace your abdomen.
+  - |-
+    Press both hands straight forward until your arms are extended in front of your chest, squeezing your pectorals at full lockout.
+  - |-
+    Return smoothly under control until your hands come back alongside your outer chest without letting the band snap your elbows behind your torso.
+cues:
+  - Keep wrists straight in line with your forearms so the band tracks cleanly.
+  - |-
+    Press through a stable ribcage—don't flare your lower back as resistance increases.
+  - Pause briefly with arms extended to maximize peak elastic tension.
+common_mistakes:
+  - Allowing the band to ride up onto the neck when looped across the back.
+  - Flaring the elbows directly outward to 90 degrees, crowding the shoulders.
+  - Leaning forward with the torso instead of pressing strictly with the arms.
+search_terms:
+  - band chest press
+  - banded bench press
+  - elastic band press
+  - standing band press
+  - resistance band push
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

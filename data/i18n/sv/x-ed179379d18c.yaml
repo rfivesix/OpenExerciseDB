@@ -1,0 +1,59 @@
+exercise_id: x-ed179379d18c
+language: sv
+status: ai_authored
+translated_from: en
+name: Sittande dips i maskin
+description: |-
+  En styrd sittande pressmaskin som efterliknar dips i barr med anpassningsbart yttre motstånd för triceps, nedre bröst och främre axlar.
+instructions:
+  - |-
+    Justera sitthöjden så att händerna greppar sidohandtagen bekvämt i höjd med nedre bröstet eller armhålorna i toppläget.
+  - |-
+    Sitt upprätt mot ryggstödet (fäst lårdyna eller bälte om det finns så att tunga vikter inte lyfter dig ur sitsen).
+  - Håll axlarna neddragna bort från öronen och spänn bålen.
+  - |-
+    Pressa handtagen mjukt nedåt genom att sträcka armbågarna och sänka axlarna tills armarna når full kontrollerad sträckning.
+  - |-
+    Pausa kort med stark anspänning i triceps och för sedan stadigt uppåt tills du känner en bekväm stretch utan att axlarna åker upp mot öronen.
+cues:
+  - |-
+    Sitt mer upprätt med armbågarna nära kroppen för mer tricepsfokus; luta lätt framåt för mer bröst.
+  - Håll skulderbladen nedåt och bakåt när handtagen rör sig uppåt.
+  - Låt bältet eller lårdynan hålla fast dig säkert när du lyfter tungt.
+common_mistakes:
+  - Att låta axlarna åka högt upp mot öronen i toppen av varje repetition.
+  - Att gå för djupt bortom bekväm sträckning i axelleden.
+  - Att låta höften lätta från sitsen när vikten överstiger kroppsvikten utan stöd.
+search_terms:
+  - sittande dips maskin
+  - dipsmaskin
+  - tricepsdips maskin
+  - bröstdips maskin
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

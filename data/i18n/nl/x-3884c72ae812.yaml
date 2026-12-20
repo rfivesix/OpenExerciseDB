@@ -1,0 +1,56 @@
+exercise_id: x-3884c72ae812
+language: nl
+status: ai_authored
+translated_from: en
+name: Jackknife Sit-up
+description: |-
+  Een gesynchroniseerde buikspieroefening met eigen lichaamsgewicht waarbij romp en gestrekte benen tegelijk omhoog komen om elkaar boven je lichaam te ontmoeten.
+instructions:
+  - |-
+    Ga plat op je rug liggen met gestrekte benen tegen elkaar en je armen uitgestrekt achter je hoofd.
+  - |-
+    Span je buikspieren aan en til tegelijkertijd je bovenlichaam en gestrekte benen van de vloer.
+  - |-
+    Reik met je handen naar voren om bovenin je schenen of enkels aan te tikken terwijl je borst omhoog blijft.
+  - |-
+    Laat romp en benen gecontroleerd terugzakken naar de vloer en stop net boven de grond voordat je de volgende herhaling inzet.
+cues:
+  - |-
+    Beweeg schouders en hielen in hetzelfde tempo zodat je recht door het midden vouwt.
+  - Adem krachtig uit terwijl je bovenin samenkomt.
+common_mistakes:
+  - Je nek schokkerig naar voren trekken met je kin op je borst.
+  - Je hielen tussen de herhalingen hard op de mat laten vallen.
+search_terms:
+  - jackknife crunch
+  - bodyweight jackknife
+  - knipmes sit-up
+  - dubbele sit-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

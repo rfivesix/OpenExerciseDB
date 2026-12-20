@@ -1,0 +1,65 @@
+exercise_id: x-82376d425970
+language: fr
+status: ai_authored
+translated_from: en
+name: Snowboard
+description: |-
+  Sport d'endurance hivernal sur neige exigeant une force isométrique soutenue des jambes, de l'équilibre du tronc, une flexion dynamique genoux-chevilles et des transitions fluides de carre.
+instructions:
+  - |-
+    Assurez-vous que boots, fixations, planche et protections comme le casque sont correctement réglés et attachés avant de partir.
+  - |-
+    Adoptez une posture centrée et alignée, genoux fléchis, hanches au-dessus de la planche, épaules parallèles à la deck et tête tournée vers la direction de glisse.
+  - |-
+    Initiez les virages en transférant progressivement la pression entre carre backside (talons) et carre frontside (orteils) grâce à l'ensemble chevilles, genoux et hanches.
+  - |-
+    Absorbez les bosses et les variations de neige avec des jambes souples et actives plutôt que verrouillées.
+  - |-
+    Prenez des pauses régulières lors des longues descentes et hydratez-vous tout au long de la session.
+cues:
+  - |-
+    Gardez le poids légèrement vers l'avant sur le pied avant pour amorcer les virages.
+  - |-
+    Mobilisez chevilles, genoux et hanches ensemble au lieu de balancer seulement le haut du corps.
+  - |-
+    Balayez la piste loin devant vous pour anticiper le relief et les autres pratiquants.
+common_mistakes:
+  - |-
+    Se pencher en arrière sur le tail de la planche, perdant l'accroche directionnelle.
+  - |-
+    Effectuer une contre-rotation des épaules au lieu de diriger en douceur avec le bas du corps.
+  - Glisser jambes tendues et rigides sur une neige irrégulière.
+search_terms:
+  - snowboard
+  - surf des neiges
+  - sports d'hiver
+  - snowboard all-mountain
+  - freeride snowboard
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

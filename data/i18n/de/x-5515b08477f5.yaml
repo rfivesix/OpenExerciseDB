@@ -1,0 +1,67 @@
+exercise_id: x-5515b08477f5
+language: de
+status: ai_authored
+translated_from: en
+name: Seitliche Miniband-Schritte
+description: |-
+  Eine seitliche Gehübung mit Miniband in leichter Kniebeuge zur gezielten Aktivierung und Kräftigung der seitlichen Hüftabduktoren.
+instructions:
+  - |-
+    Lege ein Miniband knapp oberhalb der Knie, um die Schienbeine oder – für mehr Hebelwirkung – um die Knöchel.
+  - |-
+    Gehe in eine stabile Viertel-Kniebeuge mit leicht zurückgeschobener Hüfte, aufrechtem Oberkörper und genug Standbreite für Grundspannung im Band.
+  - |-
+    Mache mit dem führenden Fuß einen kontrollierten Schritt zur Seite, wobei die Fußspitzen gerade nach vorn zeigen und die Knie stabil über dem Mittelfuß bleiben.
+  - |-
+    Ziehe den hinteren Fuß kontrolliert halb nach, ohne dass das Band jemals schlaff wird, und halte die Hüfthöhe konstant.
+  - |-
+    Absolviere erst alle Schritte in eine Richtung, bevor du auf demselben Weg zurückkehrst.
+cues:
+  - |-
+    Halte deinen Kopf während des gesamten Satzes auf derselben Höhe, ohne auf und ab zu wippen.
+  - |-
+    Schiebe den Schritt bewusst aus der seitlichen Gesäßmuskulatur statt über Rumpfschwung.
+  - Halte beide Füße gerade parallel ausgerichtet.
+  - Halte durchgängigen Druck nach außen gegen den Bandwiderstand aufrecht.
+common_mistakes:
+  - |-
+    Die Knie fallen nach innen oder das Band verliert zwischen den Schritten die Spannung.
+  - Starkes Hin- und Herschaukeln des Oberkörpers bei jedem Schritt.
+  - |-
+    Stark nach außen gedrehte Fußspitzen, wodurch die Hüftbeuger zu viel Arbeit übernehmen.
+  - Schleifenlassen des hinteren Fußes über den Boden.
+search_terms:
+  - Lateral Band Walk
+  - Monster Walk
+  - Crab Walk
+  - Miniband seitliche Schritte
+  - Seitwärtsgehen mit Band
+  - Glute Walk
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

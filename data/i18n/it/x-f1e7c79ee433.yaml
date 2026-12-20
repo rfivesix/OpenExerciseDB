@@ -1,0 +1,55 @@
+exercise_id: x-f1e7c79ee433
+language: it
+status: ai_authored
+translated_from: en
+name: Spiderman plank
+description: |-
+  Una variante dinamica e alternata del plank che porta ciascun ginocchio lateralmente verso il gomito dello stesso lato, unendo stabilità in anti-estensione, attivazione degli obliqui e mobilità dell'anca.
+instructions:
+  - |-
+    Parti dalla posizione di plank alto o sugli avambracci, con il corpo in linea retta dalla testa ai talloni e il core ben contratto.
+  - |-
+    Solleva leggermente il piede destro da terra, apri l'anca lateralmente e porta il ginocchio destro in avanti verso il gomito o il tricipite destro.
+  - |-
+    Mantieni la contrazione per un istante senza lasciare che i fianchi cedano o salgano verso l'alto.
+  - |-
+    Riporta fluidamente la gamba destra nella posizione di plank, poi ripeti alternando sul lato sinistro.
+cues:
+  - Mantieni le spalle ben allineate sopra polsi o gomiti mentre la gamba avanza.
+  - Muoviti con controllo affinché il busto resti stabile e resista alla rotazione.
+common_mistakes:
+  - Lasciare che la zona lombare si inarchi verso il pavimento aprendo l'anca.
+  - Alzare i fianchi a punta verso l'alto per fare spazio al ginocchio in movimento.
+search_terms:
+  - plank ginocchio al gomito
+  - spider plank
+  - lizard plank
+  - plank dinamico obliqui
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

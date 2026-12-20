@@ -1,0 +1,63 @@
+exercise_id: x-84383a6760aa
+language: nl
+status: ai_authored
+translated_from: en
+name: Wandelen (Hiking)
+description: |-
+  Langdurig buiten wandelen over paden, heuvels en oneffen terrein met hoogtemeters. Dit geeft aerobe training met lage impact en vraagt meer van bilspieren, quadriceps en kuiten dan vlak wandelen.
+instructions:
+  - |-
+    Kies schoenen met betrouwbare grip en neem water, kledinglagen en basisnavigatie mee passend bij de route.
+  - |-
+    Begin de eerste 10 minuten in een prettig tempo om enkels, knieën en heupen op te warmen vóór steilere beklimmingen.
+  - |-
+    Verkort bij klimmen je pas, leun licht voorover vanuit de enkels en zet gelijkmatig af vanuit je bilspieren en hele voet.
+  - |-
+    Houd bij afdalingen je knieën licht gebogen, neem kortere gecontroleerde stappen en plaats je voeten zorgvuldig op losse stenen of wortels.
+  - |-
+    Pas je tempo aan hoogteverschil en terrein aan en houd een ritmische ademhaling aan tijdens de hele wandeling.
+cues:
+  - |-
+    Verkort je pas bij steile klimmen om een stabiel ritme vast te houden en je kuiten te sparen.
+  - Let op oneffen paden steeds enkele stappen vooruit op je voetplaatsing.
+  - Houd je schouders ontspannen, ook als je een dagrugzak draagt.
+common_mistakes:
+  - Te grote passen nemen bergop en daardoor vroegtijdig vermoeid raken.
+  - |-
+    De knieën op slot zetten bij steile afdalingen, wat gewrichtsbelasting en uitglijgevaar vergroot.
+  - Te snel vertrekken en onvoldoende drinken tijdens langere tochten.
+search_terms:
+  - hiking
+  - hiken
+  - trekking
+  - bergwandelen
+  - trailwandeling
+  - dagtocht
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

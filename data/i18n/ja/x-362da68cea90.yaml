@@ -1,0 +1,56 @@
+exercise_id: x-362da68cea90
+language: ja
+status: ai_authored
+translated_from: en
+name: ネガティブ・プルアップ（懸垂）
+description: 顎をバーの上に乗せたトップ位置からゆっくりとデッドハングまで下ろす、エキセントリック特化型の懸垂プログレッション種目です。
+instructions:
+  - 必要に応じてバーの下に丈夫なボックスやベンチを置き、肩幅よりやや広くオーバーハンドグリップで握ります。
+  - ステップアップまたは軽くジャンプして顎をバーの上に出し、胸をバーに近づけて広背筋と上腕二頭筋を強く締めます。
+  - 足を台からきれいに離し、肩を耳へすくめずにトップで一瞬静止します。
+  - 脚を動かさず体幹を締めたまま、3〜5秒を目安にできる限り一定かつゆっくりと体を下ろします。
+  - ボックスに戻るか次のジャンプに入る前に、肘が真っ直ぐ伸びたコントロールされたハングでフィニッシュします。
+cues:
+  - 下降中は肩を下に保ち、肘が体幹よりわずかに前を通るように意識します。
+  - 途中で急に落ちず、最後の3分の1まで均等なスピードでコントロールします。
+  - 体が引き締まったホローラインになるよう、腹筋と大臀筋を軽く締めます。
+  - 下ろすテンポに合わせて一定に息を吐き続けます。
+common_mistakes:
+  - 顎がバーを過ぎた途端に握力や広背筋が抜けてストンと落ちてしまうこと。
+  - トップ位置で肩が前に巻き、耳の方へすくみ上がること。
+  - ジャンプで脚を振ってしまい、安定した緊張を保てなくなること。
+  - 腕を真っ直ぐ伸ばす手前でレップを切り上げてしまうこと。
+search_terms:
+  - ネガティブ懸垂
+  - エキセントリックプルアップ
+  - スローダウン懸垂
+  - 懸垂初心者練習
+  - ネガティブチンニング
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

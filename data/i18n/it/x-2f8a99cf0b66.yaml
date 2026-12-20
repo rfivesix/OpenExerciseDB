@@ -1,0 +1,63 @@
+exercise_id: x-2f8a99cf0b66
+language: it
+status: ai_authored
+translated_from: en
+name: Lu Raise con Dischi
+description: |-
+  Un'alzata laterale completa fino sopra la testa eseguita con un disco per mano, che allena deltoidi, trapezi e rotazione scapolare superiore lungo un arco continuo.
+instructions:
+  - |-
+    Stai eretto con piedi alla larghezza delle anche impugnando un disco leggero per mano accanto alle cosce con i palmi rivolti all'interno.
+  - |-
+    Attiva il core e mantieni i gomiti quasi distesi (con una leggerissima flessione naturale).
+  - |-
+    Solleva fluidamente entrambe le braccia lateralmente leggermente avanti sul piano scapolare (circa 15-20 gradi).
+  - |-
+    Prosegui oltre l'altezza delle spalle senza fermarti, ruotando naturalmente i pollici verso l'alto mentre arrivi fino sopra la testa facendo quasi toccare i dischi.
+  - |-
+    Abbassa lentamente i dischi lungo esattamente lo stesso arco ampio fino alle cosce.
+cues:
+  - |-
+    Lascia ruotare e salire naturalmente le scapole man mano che le braccia superano il parallelo.
+  - |-
+    Inizia con dischi molto leggeri: con le braccia completamente tese anche solo 2,5 kg risultano impegnativi.
+  - Mantieni basse le costole in cima evitando di iperestendere la zona lombare.
+common_mistakes:
+  - Fermarsi all'altezza delle spalle rinunciando all'arco completo sopra la testa.
+  - |-
+    Forzare i palmi rivolti verso il basso oltre le spalle limitando la naturale biomeccanica articolare.
+  - |-
+    Usare slancio d'anca o carichi eccessivi trasformando il movimento in una scrollata disordinata.
+search_terms:
+  - lu raise
+  - alzate lu dischi
+  - alzate laterali complete sopra testa
+  - weight plate lu raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

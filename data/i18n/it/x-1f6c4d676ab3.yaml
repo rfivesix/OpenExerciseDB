@@ -1,0 +1,63 @@
+exercise_id: x-1f6c4d676ab3
+language: it
+status: ai_authored
+translated_from: en
+name: Air bike
+description: |-
+  Condizionamento aerobico e anaerobico total body su bici a resistenza d'aria con manubri collegati, in cui la spinta e trazione delle braccia si uniscono alla pedalata continua contro la resistenza progressiva della ventola.
+instructions:
+  - |-
+    Regola l'altezza della sella in modo che il ginocchio conservi una leggera flessione nel punto più basso della pedalata e sistema la distanza per afferrare comodamente i manubri.
+  - |-
+    Sali sui pedali, impugna le maniglie verticali con polsi neutri e siediti dritto con il busto leggermente contratto.
+  - |-
+    Inizia a pedalare in modo fluido alternando spinte e trazioni attive sulle maniglie in sincrono con la gamba opposta.
+  - |-
+    Regola l'intensità solo con il tuo sforzo: una cadenza maggiore genera una resistenza dell'aria esponenzialmente più alta.
+  - |-
+    Mantieni una respirazione regolare durante lavori continui o intervalli intensi, poi pedala lentamente per defaticare.
+cues:
+  - |-
+    Distribuisci lo sforzo in modo uniforme tra gambe e parte superiore invece di far riposare le braccia.
+  - Mantieni il busto eretto evitando oscillazioni laterali eccessive.
+  - Spingi lungo tutto il cerchio della pedalata e non solo nella fase discendente.
+common_mistakes:
+  - |-
+    Regolare la sella troppo bassa sovraccaricando le ginocchia e riducendo la potenza.
+  - Stringere troppo forte le maniglie e alzare le spalle verso le orecchie.
+  - Partire negli intervalli a un ritmo insostenibile e crollare a metà prova.
+search_terms:
+  - assault bike
+  - echo bike
+  - bici a ventola
+  - airdyne
+  - dual action bike
+  - air bike cardio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

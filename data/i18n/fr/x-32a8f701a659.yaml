@@ -1,0 +1,57 @@
+exercise_id: x-32a8f701a659
+language: fr
+status: ai_authored
+translated_from: en
+name: Hollow rock
+description: |-
+  Un exercice dynamique de gainage inspiré de la gymnastique qui consiste à maintenir une posture creuse rigide tout en se balançant doucement d'avant en arrière pour développer la résistance à l'extension.
+instructions:
+  - |-
+    Allongez-vous sur le dos sur un tapis, plaquez fermement le bas du dos au sol et tendez les bras au-dessus de la tête avec les jambes tendues et serrées.
+  - |-
+    Décollez les omoplates et les jambes tendues de quelques centimètres du sol pour former une courbe harmonieuse en banane.
+  - |-
+    En gardant les hanches, les genoux et les coudes verrouillés dans le même angle, initiez un léger balancement du haut du dos vers les fessiers.
+  - |-
+    Poursuivez ce balancement fluide pendant la durée cible sans laisser le bas du dos se décoller du tapis ni les membres se fléchir.
+cues:
+  - |-
+    Serrez les cuisses et les fessiers l'un contre l'autre pour que le corps bouge d'un seul bloc.
+  - Ramenez les côtes vers le bassin avant d'amorcer le premier balancement.
+common_mistakes:
+  - |-
+    Perdre le contact du bas du dos avec le sol, ce qui fait claquer le buste au lieu de rouler en douceur.
+  - Agiter les bras ou fléchir les hanches pour générer de l'élan.
+search_terms:
+  - balancier hollow
+  - hollow body rock
+  - gainage banane dynamique
+  - hollow hold balancier
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

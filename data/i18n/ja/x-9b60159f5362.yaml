@@ -1,0 +1,57 @@
+exercise_id: x-9b60159f5362
+language: ja
+status: ai_authored
+translated_from: en
+name: ラテラル・ボックスジャンプ
+description: プライオボックスの横に立ち、両足で踏み切って両足で着地する横方向のボックスジャンプです。側方の爆発的パワー、股関節の安定性、アスレチックな着地技術を鍛えます。
+instructions:
+  - 安定したプライオボックスの横に立ち、無理のない距離を取って腰幅程度で構えます。
+  - 股関節を軽く引いてクォータースクワットになり、両腕を後ろへ引いてパワーを溜めます。
+  - 両腕を勢いよく振り上げ、爆発的に上方かつ横方向へジャンプしてボックスの中央へ飛び乗ります。
+  - 股関節と膝を曲げて衝撃を吸収しながら、両足の足裏全体をボックス中央に静かに着地させます。
+  - トップで一瞬直立してレップを終え、必ず片足ずつ安全に降りて左右均等な回数を行います。
+cues:
+  - ボックスの中央へ静かで足裏全体の着地を目指します。
+  - 踏切と着地で両足を揃えて平行に保ちます。
+  - 横向きにリバウンドして飛び降りず、必ず歩いて降ります。
+  - 左右どちらも同じ回数トレーニングしましょう。
+common_mistakes:
+  - 高すぎるボックスを選び、深く潰れたスクワットで着地してしまうこと。
+  - 距離が遠すぎたり焦ったりしてボックスの縁に引っかけること。
+  - 踏切または着地で膝同士がぶつかるほど内側へ入ること。
+  - 疲労時に横向きに飛び降り、足首をひねるリスクを高めること。
+search_terms:
+  - サイドボックスジャンプ
+  - ラテラルプライオボックスジャンプ
+  - 横ボックスジャンプ
+  - ラテラルボックスジャンプ
+  - プライオメトリックサイドジャンプ
+  - ボックスジャンプ横
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

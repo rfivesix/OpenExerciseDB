@@ -1,0 +1,69 @@
+exercise_id: x-d2253cd0c4b2
+language: es
+status: ai_authored
+translated_from: en
+name: Dominada asistida con banda elástica
+description: |-
+  Una progresión de dominada vertical realizada con una banda elástica cerrada sujeta a la barra bajo los pies o rodillas para aligerar la parte baja del movimiento.
+instructions:
+  - |-
+    Ata con seguridad una banda elástica resistente alrededor del centro de la barra de dominadas para que cuelgue pareja.
+  - |-
+    Con ayuda de un cajón o banco si es necesario, coloca un pie, ambos pies o las rodillas dentro del bucle inferior manteniendo siempre el control de la banda.
+  - |-
+    Toma un agarre prono ligeramente más ancho que los hombros y adopta una posición colgada con brazos rectos, hombros activos y abdomen firme.
+  - |-
+    Deprime los omóplatos y luego lleva los codos hacia las costillas para subir la barbilla limpiamente por encima de la barra.
+  - |-
+    Desciende con control suave hasta estirar por completo los brazos antes de la siguiente repetición y sal con cuidado de la banda al finalizar.
+cues:
+  - |-
+    Mantén las piernas juntas y estiradas hacia abajo para que la banda nunca se deslice del calzado.
+  - |-
+    No dependas del rebote elástico abajo: haz una breve pausa antes de tirar hacia arriba.
+  - |-
+    Inicia el tirón llevando los codos hacia abajo y el pecho ligeramente hacia la barra.
+  - |-
+    Pasa a una banda más ligera con el tiempo a medida que mejore tu fuerza estricta.
+common_mistakes:
+  - |-
+    Usar una banda demasiado gruesa que elimina casi todo el esfuerzo en la parte inicial.
+  - |-
+    Rebotar agresivamente desde el estiramiento de la banda en lugar de tirar con fluidez.
+  - |-
+    Dejar que la banda resbale por detrás del pie o la rodilla al relajar las piernas.
+  - Hacer repeticiones cortas sin extender por completo los codos abajo.
+search_terms:
+  - dominada asistida con banda
+  - dominada con goma
+  - dominada con banda elástica
+  - progresión dominadas banda
+  - dominadas asistidas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

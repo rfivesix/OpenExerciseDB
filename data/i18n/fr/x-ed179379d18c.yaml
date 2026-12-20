@@ -1,0 +1,62 @@
+exercise_id: x-ed179379d18c
+language: fr
+status: ai_authored
+translated_from: en
+name: Machine à dips assis
+description: |-
+  Une machine guidée reproduisant les dips aux barres parallèles avec une résistance modulable pour cibler les triceps, le bas des pectoraux et les deltoïdes antérieurs.
+instructions:
+  - |-
+    Réglez la hauteur du siège pour saisir confortablement les poignées latérales vers le bas de la poitrine ou les aisselles en position haute.
+  - |-
+    Asseyez-vous droit contre le dossier (en fixant le boudin de cuisses ou la sangle si disponible afin de ne pas être soulevé avec de lourdes charges).
+  - Gardez les épaules abaissées loin des oreilles et gainez le tronc.
+  - |-
+    Poussez les poignées fluidement vers le bas en tendant les coudes et en abaissant les épaules jusqu'à extension complète contrôlée.
+  - |-
+    Marquez un court arrêt avec une forte contraction des triceps puis remontez régulièrement jusqu'à un étirement confortable sans hausser les épaules.
+cues:
+  - |-
+    Gardez le buste droit et les coudes serrés pour cibler les triceps ; penchez-vous légèrement pour davantage les pectoraux.
+  - |-
+    Maintenez les omoplates abaissées et tirées en arrière quand les poignées montent.
+  - |-
+    Utilisez la ceinture ou le boudin de cuisses pour rester bien plaqué en chargeant lourd.
+common_mistakes:
+  - Laisser les épaules remonter vers les oreilles en haut de chaque répétition.
+  - Descendre trop bas au-delà d'une extension d'épaule confortable.
+  - |-
+    Laisser les hanches se soulever du siège quand la charge dépasse le poids du corps.
+search_terms:
+  - machine à dips assis
+  - dips assis triceps machine
+  - dips guidés machine
+  - seated dip machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

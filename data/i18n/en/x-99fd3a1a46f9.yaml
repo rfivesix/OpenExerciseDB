@@ -1,0 +1,57 @@
+exercise_id: x-99fd3a1a46f9
+language: en
+status: ai_authored
+name: Suspension Trainer Squat
+description: |-
+  A strap-assisted bodyweight squat that provides balance and gentle upper-body support, making it ideal for learning deep squat mechanics, warm-ups, or rehab.
+instructions:
+  - |-
+    Set suspension straps to mid-length and stand facing the anchor point with feet roughly shoulder-width apart and toes turned slightly outward.
+  - |-
+    Hold the handles lightly in front of you with bent elbows, shoulders relaxed down, and light tension in the straps.
+  - |-
+    Sit your hips back and bend your knees to descend smoothly into a deep, upright squat while keeping your entire foot planted.
+  - Use only as much tension on the handles as needed to stay balanced and upright.
+  - |-
+    Drive through your whole foot to stand back up tall, squeezing your glutes at the top.
+cues:
+  - Treat the handles as light assistance, not a rowing machine.
+  - Keep your knees tracking comfortably in line with your toes.
+  - Aim for a smooth, upright torso and full comfortable depth.
+common_mistakes:
+  - Pulling hard with the arms so the legs do far less work.
+  - Allowing the heels to pop off the floor as depth increases.
+  - Letting the straps go completely slack before leaning back suddenly.
+search_terms:
+  - suspension trainer squat
+  - TRX squat
+  - assisted strap squat
+  - bodyweight suspension squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,50 @@
+exercise_id: x-3884c72ae812
+language: ja
+status: ai_authored
+translated_from: en
+name: ジャックナイフ・シットアップ
+description: 上体と伸ばした両脚を同時に折りたたみ、体の上で近づける自重腹筋エクササイズ。
+instructions:
+  - 仰向けになり、両脚を揃えて伸ばし、両腕も頭上にまっすぐ伸ばす。
+  - 腹筋に力を入れ、上半身と伸ばした両脚を同時に床から持ち上げる。
+  - 胸を起こしたまま両手を前へ伸ばし、折り曲がったトップですねまたは足首に軽くタッチする。
+  - 上体と脚をコントロールしながら床に向かって滑らかに下ろし、レップ間は床につけきる直前で止める。
+cues:
+  - 肩とかかとを同じペースで動かし、体の中心でまっすぐ折りたたむ。
+  - トップで体を折りたたむ際に力強く息を吐く。
+common_mistakes:
+  - 顎を胸に押しつけ、首を勢いよく前へ振り出してしまう。
+  - 各レップの間にかかとをマットへドスンと落としてしまう。
+search_terms:
+  - ジャックナイフ クランチ
+  - 自重 ジャックナイフ
+  - ジャックナイフ腹筋
+  - 折りたたみ腹筋
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

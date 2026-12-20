@@ -1,0 +1,53 @@
+exercise_id: x-849c5e7c8812
+language: ja
+status: ai_authored
+translated_from: en
+name: リバースグリップ・ケーブルトライセプスプッシュダウン
+description: アンダーハンド（逆手）グリップで行うハイケーブルの上腕三頭筋種目です。厳密な肘のトラッキングと適度な前腕の働きを要求します。
+instructions:
+  - ハイケーブルプーリーにストレートバーまたはEZバーを取り付け、マシンに向かって前後開脚または腰幅で立ちます。
+  - 肩幅のアンダーハンド（手のひら上向き）でバーを握り、肘を肋骨の横にピタッと寄せます。
+  - 上体を安定させるため股関節からわずかに前傾し、腹筋を締め、手首を真っ直ぐロックします。
+  - 腕が完全に伸びきるまで肘を下へ伸展させてバーを太もも側へ押し下げ、上腕三頭筋を強く収縮させます。
+  - 上腕を動かさず肘だけを曲げて、前腕が水平よりやや上に来る位置まで滑らかに戻します。
+cues:
+  - 動作の開始から終了まで上腕を体側にピタッと固定します。
+  - 手首をニュートラルに保てるよう、順手のプッシュダウンより軽めの重量を使います。
+  - 両手の小指側を滑らかに真下へ押し込む意識で行います。
+common_mistakes:
+  - 肘が前へ流れてしまい、下方へのプレス動作になってしまうこと。
+  - ケーブルの張力に負けて手首が後ろへ折れてしまうこと。
+  - 負荷が重すぎて、ロックアウト時に肩が前へ丸まり込んでしまうこと。
+search_terms:
+  - リバースグリッププッシュダウン
+  - 逆手トライセプスプッシュダウン
+  - アンダーハンドプッシュダウン
+  - ケーブル上腕三頭筋逆手
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

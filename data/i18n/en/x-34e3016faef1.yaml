@@ -1,0 +1,64 @@
+exercise_id: x-34e3016faef1
+language: en
+status: ai_authored
+name: Smith Machine Romanian Deadlift
+description: |-
+  A guided hip-hinge deadlift performed on a Smith machine that tracks the bar along a fixed vertical path to target the hamstrings and glutes.
+instructions:
+  - |-
+    Set the safety stops just below your deepest controlled hinge point and stand close to the bar with feet hip-width apart.
+  - |-
+    Grasp the bar just outside your thighs with an overhand grip, brace your trunk, and rotate the bar to unhook it at hip height.
+  - |-
+    Keep a soft, fixed bend in your knees and push your hips straight back as the bar glides down along the fronts of your thighs and shins.
+  - |-
+    Lower under control until you feel a deep hamstring stretch—usually around mid-shin—without rounding your lower back.
+  - |-
+    Drive your hips forward to stand tall and squeeze your glutes without leaning back, then re-hook the bar when the set is complete.
+cues:
+  - |-
+    Set the feet so the guided bar skims close to your thighs without bumping your knees.
+  - Keep the lats engaged and shoulders pulled back throughout the lowering phase.
+  - |-
+    Maintain the same mild knee angle from top to bottom so tension stays in the hamstrings.
+  - Think of sliding your hips back toward the wall behind you.
+common_mistakes:
+  - |-
+    Standing too far forward or behind the bar path, shifting strain into the lower back.
+  - Rounding the spine to lower the bar past your active hip-hinge range.
+  - Bending the knees increasingly at the bottom and turning the lift into a squat.
+  - Over-arching at the top instead of stopping at a neutral upright posture.
+search_terms:
+  - smith RDL
+  - smith machine RDL
+  - guided romanian deadlift
+  - smith stiff leg deadlift
+  - multipress RDL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

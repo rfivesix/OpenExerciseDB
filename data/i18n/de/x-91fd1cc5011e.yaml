@@ -1,0 +1,61 @@
+exercise_id: x-91fd1cc5011e
+language: de
+status: ai_authored
+translated_from: en
+name: Aerobic-Einheit
+description: |-
+  Rhythmisches, fortlaufendes Ausdauertraining mit geringer bis mittlerer Stoßbelastung aus Schrittkombinationen, Armbewegungen und Ganzkörperkoordination zur Förderung von Kondition und Beweglichkeit.
+instructions:
+  - |-
+    Sorge für ausreichend freien Platz um dich herum und trage gut gedämpfte Sportschuhe für seitliche Schrittbewegungen.
+  - |-
+    Wärme dich 3 bis 5 Minuten mit lockerem Marschieren, Schulterkreisen und einfachen Seitwärtsschritten auf.
+  - |-
+    Führe rhythmische Schrittfolgen, Knieheber, seitliche Schritte und koordinierte Armbewegungen in einem gleichmäßigen Tempo aus.
+  - Lande weich und federnd mit leicht gebeugten Knien, um Gelenke zu schonen.
+  - |-
+    Lasse die Einheit in den letzten Minuten mit langsameren Schritten, ruhiger Atmung und leichter Mobilisation ausklingen.
+cues:
+  - Bleibe leichtfüßig und richte die Knie sauber in Richtung der Fußspitzen aus.
+  - |-
+    Reduziere Sprünge oder Schrittweite jederzeit für eine gelenkschonendere Variante.
+  - Atme ruhig und gleichmäßig im Rhythmus der Bewegung.
+common_mistakes:
+  - Hart auf gestreckten, unnachgiebigen Beinen zu landen.
+  - Nacken und Schultern während der Armbewegungen zu verspannen.
+  - Direkt zu intensiv einzusteigen, statt die Belastung schrittweise aufzubauen.
+search_terms:
+  - Aerobic
+  - Aerobics
+  - Step Aerobic
+  - Fitnesskurs Cardio
+  - Ausdauergymnastik
+  - Cardio Workout
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

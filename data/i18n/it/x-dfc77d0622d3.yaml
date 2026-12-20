@@ -1,0 +1,62 @@
+exercise_id: x-dfc77d0622d3
+language: it
+status: ai_authored
+translated_from: en
+name: Front lever raise
+description: |-
+  Esercizio avanzato di calisthenics a braccia tese eseguito da una sospensione alla sbarra per trazioni. Mantenendo i gomiti bloccati e l'intero corpo rigido si portano bacino e gambe fino alla linea orizzontale del front lever (o oltre) scendendo poi sotto stretto controllo.
+instructions:
+  - |-
+    Afferra una sbarra per trazioni poco più larga delle spalle con presa prona completa (pollici avvolti per sicurezza) e posizionati in dead hang attivo con gomiti completamente dritti.
+  - |-
+    Contrai i glutei, premi insieme le gambe, attiva i quadricipiti e porta il bacino in leggera retroversione in posizione hollow.
+  - |-
+    Deprimi le scapole verso il basso e spingi con forza le braccia tese contro la sbarra come in un pulldown a braccia tese.
+  - |-
+    Ruota fluidamente dalle spalle sollevando il corpo rigido finché si trova parallelo al pavimento (o leggermente sopra a seconda della progressione).
+  - |-
+    Mantieni un istante pulito la linea orizzontale, poi scendi lentamente contro gravità senza piegare le braccia né spezzare la linea delle anche.
+cues:
+  - Tieni i gomiti bloccati dritti come barre d'acciaio per l'intero movimento.
+  - |-
+    Spingi verso il basso sulla sbarra con i dorsali invece di slanciare avanti i piedi.
+  - |-
+    Mantieni un'unica linea dritta da spalle a punte dei piedi (scala in tuck o straddle se necessario).
+common_mistakes:
+  - Piegare i gomiti per tirarsi su invece di mantenere le braccia tese.
+  - Chiudere le anche sollevando solo le gambe mentre il busto rimane verticale.
+  - |-
+    Lasciarsi cadere rapidamente dall'alto invece di controllare la discesa eccentrica.
+search_terms:
+  - front lever raise
+  - sollevamento front lever braccia tese
+  - front lever pull
+  - calisthenics front lever
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

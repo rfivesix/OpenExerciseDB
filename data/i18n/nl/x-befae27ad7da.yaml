@@ -1,0 +1,63 @@
+exercise_id: x-befae27ad7da
+language: nl
+status: ai_authored
+translated_from: en
+name: Algemene Stretchsessie
+description: |-
+  Een vrij in te delen full-body stretchsessie bijgehouden op totale duur. Ideaal voor het loggen van cooling-downs, herstelroutines of dagelijkse mobiliteit.
+instructions:
+  - |-
+    Kies de strakke of zwaar belaste spiergroepen die je wilt aanpakken, eventueel met een matje voor grondoefeningen.
+  - |-
+    Zak rustig in elke statische of lichte dynamische stretch tot je een milde, prettige spanning voelt — nooit scherpe pijn.
+  - |-
+    Houd statische stretches 20 tot 60 seconden per kant vast terwijl je langzaam en diep in- en uitademt.
+  - |-
+    Houd linker- en rechterkant in balans voordat je doorgaat naar de volgende spiergroep.
+  - Stop de timer zodra je je geplande routine hebt afgerond.
+cues:
+  - Adem rustig door zodat je spieren dieper in de stretch kunnen ontspannen.
+  - Zoek naar lichte trekspanning, niet naar ongemak of beknelling.
+  - Vermijd krachtig veren op het eindpunt van een statische stretch.
+  - Besteed extra tijd aan zones die tijdens je training stijf aanvoelden.
+common_mistakes:
+  - De adem inhouden en precies de spier aanspannen die je probeert te rekken.
+  - Agressief doorduwen tot in scherpe gewrichts- of peespijn.
+  - Herhaaldelijk veren in diepe passieve stretches.
+  - |-
+    Stretches na een paar seconden alweer loslaten zonder dat het weefsel kan ontspannen.
+search_terms:
+  - stretchen
+  - rekken en strekken
+  - stretchsessie
+  - full body stretch
+  - cooling-down stretch
+  - flexibiliteitssessie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

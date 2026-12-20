@@ -1,0 +1,55 @@
+exercise_id: x-0fc62fb4bed2
+language: de
+status: ai_authored
+translated_from: en
+name: Knieheben im Liegen
+description: |-
+  Einsteigerfreundliche Bauchübung auf der Matte, die durch kontrolliertes Heranziehen der angewinkelten Knie vor allem die gerade Bauchmuskulatur und die Hüftbeuger trainiert.
+instructions:
+  - |-
+    Lege dich rücklings auf eine Matte, die Arme ruhen mit den Handflächen nach unten seitlich neben dem Körper und die Beine sind geschlossen.
+  - |-
+    Spanne den Rumpf an und drücke den unteren Rücken sanft gegen den Boden, bevor du die Bewegung startest.
+  - |-
+    Winkle die Knie an und ziehe beide Beine kontrolliert zur Brust; am höchsten Punkt rollt das Becken leicht von der Matte ab.
+  - |-
+    Senke die Beine langsam wieder ab, bis die Fersen kurz über dem Boden schweben, ohne ins Hohlkreuz zu fallen.
+cues:
+  - Halte die Lendenwirbelsäule während der Abwärtsbewegung fest auf der Matte.
+  - Atme beim Heranziehen der Knie aus, um die Bauchspannung zu verstärken.
+common_mistakes:
+  - Ausweichen ins Hohlkreuz beim Absenken der Beine.
+  - Schwungvolles Reißen der Beine statt bewusstem Einrollen des Beckens.
+search_terms:
+  - Beinheben angewinkelt
+  - Knieanziehen im Liegen
+  - Knee Raises Boden
+  - untere Bauchmuskeln Matte
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

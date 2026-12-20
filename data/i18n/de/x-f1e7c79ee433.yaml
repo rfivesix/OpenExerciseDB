@@ -1,0 +1,55 @@
+exercise_id: x-f1e7c79ee433
+language: de
+status: ai_authored
+translated_from: en
+name: Spiderman-Plank mit Kniezug
+description: |-
+  Dynamische Plank-Variante im Wechsel, bei der das Knie seitlich zum gleichseitigen Ellbogen gezogen wird – für Rumpfstabilität, schräge Bauchmuskeln und Hüftmobilität.
+instructions:
+  - |-
+    Begib dich in eine hohe Stützposition oder den Unterarmstütz mit gerader Körperlinie und fest angespanntem Rumpf.
+  - |-
+    Hebe einen Fuß leicht an, öffne die Hüfte seitlich und ziehe das Knie nach vorn in Richtung gleichseitigem Ellbogen oder Oberarm.
+  - |-
+    Halte die Position kurz unter Spannung, ohne dass die Hüfte durchhängt oder ausweicht.
+  - |-
+    Stelle den Fuß kontrolliert zurück in die Ausgangsposition und wiederhole die Bewegung auf der anderen Seite.
+cues:
+  - Halte die Schultern stabil über den Händen beziehungsweise Ellbogen.
+  - Bewege das Bein ruhig, damit das Becken möglichst waagerecht bleibt.
+common_mistakes:
+  - Durchhängen im unteren Rücken beim Vorführen des Beins.
+  - Starkes Hochschieben des Gesäßes, um dem Knie Platz zu machen.
+search_terms:
+  - Spiderman Plank
+  - Plank Knie zum Ellbogen
+  - Unterarmstütz seitliches Knieheben
+  - Spider Plank
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-796c386460e3
+language: de
+status: ai_authored
+translated_from: en
+name: Kurzhantel-Ausfallschritt über Kopf
+description: |-
+  Ein alternierender Ausfallschritt, bei dem eine oder zwei Kurzhanteln mit gestreckten Armen stabil über dem Kopf gehalten werden. Die Überkopf-Position verlangt neben Beinkraft auch hohe Schulterstabilität, Brustwirbel-Mobilität und feste Rumpfspannung.
+instructions:
+  - |-
+    Drücke eine oder beide Kurzhanteln senkrecht über den Kopf, bis die Ellbogen gestreckt sind und die Oberarme nahe bei den Ohren stehen.
+  - |-
+    Richte Handgelenke, Schultern und Hüfte in einer Linie aus, ziehe die Rippen nach unten und spanne den Rumpf fest an.
+  - |-
+    Mache einen kontrollierten Ausfallschritt nach vorne oder hinten und senke das hintere Knie ruhig in Richtung Boden.
+  - |-
+    Halte die Kurzhanteln dabei absolut ruhig senkrecht über den Schultern, bis der vordere Oberschenkel etwa parallel zum Boden steht.
+  - |-
+    Drücke dich über den vorderen Fuß zurück in den Stand und wechsle das Bein, ohne die Spannung in Armen und Rumpf zu verlieren.
+cues:
+  - Die Hanteln aktiv Richtung Decke drücken
+  - Rippenbogen über dem Becken halten, kein Hohlkreuz zulassen
+  - Langsam und kontrolliert bewegen, Gleichgewicht geht vor Tempo
+  - Das vordere Knie stabil über den Fußspitzen führen
+common_mistakes:
+  - Die Ellbogen einknicken oder die Hanteln nach vorne abwandern lassen
+  - Bei Ermüdung ins Hohlkreuz ausweichen
+  - Zu schmal auf einer Linie treten und dadurch die Balance verlieren
+  - Zu schwere Hanteln wählen, die sich über Kopf nicht sauber fixieren lassen
+search_terms:
+  - Overhead Lunge Kurzhantel
+  - Ausfallschritt über Kopf
+  - DB Overhead Lunge
+  - Waiter Lunge
+  - Überkopf Ausfallschritt
+  - Kurzhantel OH Lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

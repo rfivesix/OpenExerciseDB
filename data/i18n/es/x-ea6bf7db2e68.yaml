@@ -1,0 +1,64 @@
+exercise_id: x-ea6bf7db2e68
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla pistol asistida
+description: |-
+  Una sentadilla profunda a una pierna realizada sujetando ligeramente un soporte firme como un poste, marco de puerta o columna para equilibrarte y regular la ayuda. Es la progresión ideal hacia la sentadilla pistol sin ayuda mientras desarrolla fuerza unilateral y movilidad de tobillo.
+instructions:
+  - |-
+    Ponte frente a un soporte sólido, columna o marco de puerta y agárralo suavemente con una o ambas manos a la altura del pecho.
+  - |-
+    Extiende la pierna libre recta hacia delante fuera del suelo con los dedos ligeramente apuntando hacia arriba.
+  - |-
+    Con el talón de apoyo bien pegado, lleva las caderas atrás y flexiona la rodilla de apoyo para bajar suavemente a una sentadilla profunda a una pierna.
+  - |-
+    Usa solo la ayuda necesaria de las manos para mantener el equilibrio y superar con limpieza el punto crítico.
+  - |-
+    Empuja con firmeza con el pie de apoyo hasta extenderte por completo, completa las repeticiones de un lado y luego cambia de pierna.
+cues:
+  - |-
+    Usa el apoyo sobre todo para el equilibrio: deja que la pierna haga el trabajo principal.
+  - Mantén todo el pie de apoyo, especialmente el talón, pegado al suelo.
+  - Conserva la pierna extendida activa y separada del suelo.
+  - Baja despacio y evita desplomarte en el punto más bajo.
+common_mistakes:
+  - Tirar mucho hacia arriba con los brazos en vez de empujar con la pierna.
+  - Dejar que el talón de apoyo se despegue del suelo.
+  - Permitir que la rodilla de apoyo se hunda bruscamente hacia dentro.
+  - Bajar deprisa hacia el fondo sin control.
+search_terms:
+  - sentadilla pistol asistida
+  - sentadilla a una pierna asistida
+  - sentadilla pistol con apoyo
+  - sentadilla pistol en marco
+  - progresión sentadilla pistol
+  - sentadilla unilateral asistida
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

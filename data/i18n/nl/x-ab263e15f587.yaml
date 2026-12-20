@@ -1,0 +1,57 @@
+exercise_id: x-ab263e15f587
+language: nl
+status: ai_authored
+translated_from: en
+name: Machine Preacher Curl
+description: |-
+  Een geleide machine-oefening voor elleboogflexie op een schuin armkussen die soepele, gelijkmatige weerstand geeft aan de korte kop van de biceps en de brachialis.
+instructions:
+  - |-
+    Stel de zithoogte zo in dat je oksels comfortabel over de bovenrand van het schuine kussen rusten en je ellebogen op één lijn liggen met het draaipunt van de machine.
+  - |-
+    Pak de handgrepen met een onderhandse greep en leg de achterkant van beide bovenarmen plat op het kussen.
+  - |-
+    Curl de hendel in een gelijkmatige boog omhoog richting je schouders en knijp bovenin je biceps samen.
+  - |-
+    Laat de handgrepen langzaam zakken richting volledige strekking zonder dat de gewichtsblokken tussen herhalingen tegen elkaar klappen.
+cues:
+  - |-
+    Lijn je ellebooggewrichten precies uit met de draaias van de machine voor het beste weerstandsgevoel.
+  - Houd je polsen recht en je schouders ontspannen weg van je oren.
+common_mistakes:
+  - |-
+    Te hoog of te laag zitten waardoor je ellebogen halverwege loskomen van het kussen.
+  - Onder zwaar gewicht abrupt doorschieten naar volledige elleboogstrekking.
+search_terms:
+  - preacher curl machine
+  - machine Scott curl
+  - geleide preacher curl
+  - biceps curl machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

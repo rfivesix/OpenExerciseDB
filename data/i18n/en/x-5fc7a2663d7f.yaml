@@ -1,0 +1,59 @@
+exercise_id: x-5fc7a2663d7f
+language: en
+status: ai_authored
+name: Smith Machine Decline Bench Press
+description: |-
+  A guided decline bench press executed inside a Smith machine along its fixed track. The downward torso angle emphasizes the mid-to-lower (sternocostal) pectoral fibers while reducing anterior shoulder stress and eliminating bar-balancing demands.
+instructions:
+  - |-
+    Position a decline bench centered inside the Smith machine so the bar path aligns smoothly with your lower chest/upper abdomen. Lock in the safety stops just beneath your bottom range.
+  - |-
+    Hook your ankles securely under the roller pads, lie back, retract and depress your shoulder blades, and take a slightly wider-than-shoulder-width grip.
+  - |-
+    Rotate the bar to unhook it from the track catches and stabilize above the lower chest.
+  - |-
+    Lower the barbell slowly with elbows angled around 45 degrees from your sides until it lightly touches or sits just above the lower pectoral line.
+  - |-
+    Press strongly straight upward along the rail to just short of full lockout, squeezing the lower chest, and securely rotate the bar back onto the catches at the end of the set.
+cues:
+  - Verify the touch point with an unloaded bar before adding plates.
+  - Keep shoulder blades pinned down so your chest stays proud throughout the press.
+  - Control the descent smoothly and avoid bouncing off the lower ribcage.
+common_mistakes:
+  - |-
+    Placing the bench so the bar tracks over the upper neck instead of the lower sternum.
+  - Neglecting to lock the safety pins before training heavy on a decline angle.
+  - Using excessive momentum or rushing the eccentric phase.
+search_terms:
+  - Smith Decline Bench Press
+  - Decline Smith Chest Press
+  - Lower Chest Smith Press
+  - Guided Decline Bench
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

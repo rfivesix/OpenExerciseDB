@@ -1,0 +1,63 @@
+exercise_id: x-796c386460e3
+language: sv
+status: ai_authored
+translated_from: en
+name: Utfall med hantlar över huvudet
+description: |-
+  Ett alternerande utfall med en eller två hantlar låsta rakt ovanför huvudet. Belastningen över huvudet ställer höga krav på bålspänning, axelstabilitet och bröstryggsrörlighet utöver benträningen.
+instructions:
+  - |-
+    Pressa en eller båda hantlarna rakt upp över huvudet tills armbågarna är låsta och överarmarna ligger nära öronen.
+  - |-
+    Rada upp handleder, axlar och höfter lodrätt, dra ner revbenen och spänn bålen hårt.
+  - |-
+    Ta ett kontrollerat kliv framåt eller bakåt in i ett utfall och sänk bakre knät mjukt mot golvet.
+  - |-
+    Håll hantlarna helt stilla och rakt ovanför axlarna tills främre låret når parallellt läge.
+  - |-
+    Tryck genom främre foten tillbaka till stående och växla ben med bibehållen kontroll över huvudet.
+cues:
+  - Pressa hantlarna aktivt mot taket genom hela steget.
+  - Håll bröstkorgen rakt ovanför bäckenet så att ländryggen förblir neutral.
+  - Rör dig metodiskt och prioritera balans före fart.
+  - Se till att främre knät spårar rakt över tårna.
+common_mistakes:
+  - Att låta armbågarna böjas eller hantlarna glida framför öronen.
+  - Att svanka överdrivet i ländryggen och skjuta ut revbenen när tröttheten kommer.
+  - Att kliva för smalt som på en lina och tappa balansen i sidled.
+  - Att välja för tunga vikter för att hålla säkert över huvudet.
+search_terms:
+  - utfall hantlar över huvudet
+  - overhead lunge hantlar
+  - axelutfall hantlar
+  - oh lunge db
+  - växlande overhead utfall
+  - waiter lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

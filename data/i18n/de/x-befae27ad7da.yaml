@@ -1,0 +1,61 @@
+exercise_id: x-befae27ad7da
+language: de
+status: ai_authored
+translated_from: en
+name: Allgemeine Dehneinheit
+description: |-
+  Eine freie Ganzkörper-Dehneinheit, die einfach über die Gesamtdauer erfasst wird. Ideal für das Cool-down nach dem Training, gezielte Regenerationsphasen oder flexible Dehnroutinen zwischendurch.
+instructions:
+  - |-
+    Wähle die Muskelgruppen aus, die du dehnen möchtest—bei Bedarf mit einer Matte als Unterlage.
+  - |-
+    Gehe langsam in jede Dehnposition, bis du ein deutliches, aber angenehmes Zuggefühl spürst (keinen stechenden Schmerz).
+  - |-
+    Halte statische Dehnungen etwa 20 bis 60 Sekunden pro Seite und atme dabei ruhig und tief ein und aus.
+  - Dehne beide Körperseiten gleichmäßig, bevor du zur nächsten Übung wechselst.
+  - Beende die Zeitmessung, sobald deine gewählte Routine abgeschlossen ist.
+cues:
+  - Ruhig und tief weiteratmen, damit die Muskulatur nachgeben kann
+  - Nur bis in eine angenehme Spannung gehen, nicht darüber hinaus
+  - Bei statischen Dehnungen nicht ruckartig nachfedern
+  - Verspannten Bereichen nach intensiven Einheiten etwas mehr Zeit widmen
+common_mistakes:
+  - Die Luft anhalten und die gedehnte Muskulatur weiter anspannen
+  - Ehrgeizig über Schmerzpunkte in Gelenken oder Sehnen hinwegdehnen
+  - Hektisch nachfedern statt ruhig in der Dehnung zu bleiben
+  - Einzelne Dehnungen nach wenigen Sekunden abbrechen
+search_terms:
+  - Dehnen
+  - Stretching
+  - Dehneinheit
+  - Ganzkörper Stretching
+  - Cool-down Dehnung
+  - Beweglichkeitstraining
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

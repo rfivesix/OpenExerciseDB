@@ -1,0 +1,57 @@
+exercise_id: x-d880fa4451b2
+language: es
+status: ai_authored
+translated_from: en
+name: Crunch lateral de oblicuos tumbado
+description: |-
+  Un crunch unilateral sencillo en el suelo realizado tumbado de lado para aislar los oblicuos mediante flexión lateral controlada del tronco.
+instructions:
+  - |-
+    Túmbate de lado sobre una esterilla con las rodillas flexionadas y apoyadas cómodamente una sobre otra, extendiendo el brazo inferior sobre el suelo para mantener el equilibrio.
+  - |-
+    Coloca la mano superior suavemente detrás de la cabeza con el codo apuntando hacia el techo.
+  - |-
+    Contrae el oblicuo superior para elevar el torso lateralmente, acercando la caja torácica hacia la cadera.
+  - |-
+    Vuelve a bajar con fluidez y control; realiza todas las repeticiones previstas de un lado antes de girarte y cambiar.
+cues:
+  - |-
+    Cierra la distancia entre la costilla inferior y la cadera superior en vez de empujar con la mano del suelo.
+  - |-
+    Mantén las caderas apiladas y orientadas directamente hacia delante durante toda la serie.
+common_mistakes:
+  - Dar tirones laterales a la cabeza con la mano de arriba.
+  - Rodar hacia la espalda o el abdomen para facilitar la elevación.
+search_terms:
+  - crunch lateral en el suelo
+  - crunch oblicuo tumbado de lado
+  - inclinación lateral tumbado
+  - abdominales laterales suelo
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

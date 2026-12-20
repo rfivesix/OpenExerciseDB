@@ -1,0 +1,63 @@
+exercise_id: x-5dc68ebcbbf3
+language: de
+status: ai_authored
+translated_from: en
+name: Seitliche Kniebeuge ohne Gewicht
+description: |-
+  Eine seitliche Kniebeuge in der Frontalebene aus einem festen, breiten Stand ohne Ausfallschritt. Sie schult einseitige Beinkraft, Hüftstabilität und die Beweglichkeit der Adduktoren.
+instructions:
+  - |-
+    Stelle dich deutlich breitbeinig auf—etwa doppelt so breit wie schulterbreit—und richte die Fußspitzen nach vorne oder leicht auswärts aus.
+  - |-
+    Lasse beide Füße während des gesamten Satzes flach und fest auf dem Boden stehen.
+  - |-
+    Verlage dein Gewicht zur Seite, schiebe die Hüfte nach hinten und beuge das Arbeitsbein, während das andere Bein gestreckt bleibt.
+  - |-
+    Strecke die Arme für besseres Gleichgewicht nach vorne und halte den Oberkörper möglichst aufrecht.
+  - |-
+    Drücke dich über den ganzen Fuß des gebeugten Beins zurück in die Mitte und wechsle anschließend fließend die Seite.
+cues:
+  - Die Hüfte aktiv nach hinten in das gebeugte Bein setzen
+  - Das gestreckte Bein samt Fußkante am Boden halten
+  - Gleichmäßig auf derselben Höhe von Seite zu Seite gleiten
+  - Brustkorb geöffnet und Wirbelsäule neutral halten
+common_mistakes:
+  - Die Ferse des Arbeitsbeins anheben oder den Fuß nach innen einknicken lassen
+  - Das gestreckte Bein beim Absenken leicht anbeugen
+  - Den unteren Rücken runden oder den Oberkörper zu weit nach vorne fallen lassen
+  - Zu schmal stehen, sodass kein sauberer Seitwärts-Shift entsteht
+search_terms:
+  - Lateral Squat
+  - Side Squat
+  - Seitliche Kniebeuge
+  - Cossack Squat Vorbereitung
+  - Standbreite Wechsel Kniebeuge
+  - Adduktoren Kniebeuge Körpergewicht
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

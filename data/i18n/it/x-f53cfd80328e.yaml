@@ -1,0 +1,64 @@
+exercise_id: x-f53cfd80328e
+language: it
+status: ai_authored
+translated_from: en
+name: Squat con Elastico
+description: |-
+  Uno squat bilaterale eseguito in piedi su una banda elastica chiusa passata sopra le spalle o tenuta all'altezza delle spalle. La tensione elastica aumenta progressivamente durante la salita, ideale come variante delicata sulle articolazioni, in viaggio o accessoria.
+instructions:
+  - |-
+    Sali stabilmente su una banda elastica ad anello con i piedi circa alla larghezza delle spalle e le punte leggermente ruotate fuori.
+  - |-
+    Porta con cautela la parte superiore dell'elastico dietro le spalle oppure tienila saldamente davanti alle spalle.
+  - |-
+    Attiva il core, mantieni il petto alto e scendi fluidamente in squat finché le cosce arrivano al parallelo o poco sotto.
+  - |-
+    Controlla la trazione dell'elastico nella discesa senza lasciarti tirare verso il basso di scatto.
+  - |-
+    Spingi con forza da tutta la pianta dei piedi risalendo contro la tensione crescente e contrai i glutei in cima.
+cues:
+  - Resisti fluidamente alla trazione dell'elastico sia in discesa sia in salita.
+  - Tieni il petto alto senza lasciare che la banda chiuda in avanti il dorso.
+  - Spingi le ginocchia in fuori allineate alle punte dei piedi.
+  - |-
+    Usa un elastico più spesso o allarga leggermente i piedi per aumentare la resistenza.
+common_mistakes:
+  - Scendere di fretta facendosi tirare bruscamente in basso dall'elastico.
+  - |-
+    Incurvare le spalle o la zona lombare sotto la pressione verso il basso della banda.
+  - Appoggiarsi in modo asimmetrico sull'elastico creando resistenza diseguale.
+  - Tagliare la profondità invece di mantenere controllo costante fino al parallelo.
+search_terms:
+  - squat con elastico
+  - squat banda elastica
+  - band squat
+  - squat elastico casa
+  - resistance band squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

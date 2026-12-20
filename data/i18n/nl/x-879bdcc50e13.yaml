@@ -1,0 +1,60 @@
+exercise_id: x-879bdcc50e13
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Jump Shrug
+description: |-
+  Een explosieve hangoefening halverwege het bovenbeen waarbij een felle verticale triple extension en kleine sprong worden gecombineerd met een krachtige shrug met gestrekte armen. Ideaal voor timing van beenafzet en piekvermogen bij olympische lifts en sprongkracht.
+instructions:
+  - |-
+    Ga rechtop staan met een barbell tegen je bovenbenen in een bovenhandse clean-greep (straps optioneel bij zwaarder gewicht) en voeten op heupbreedte.
+  - |-
+    Scharnier je heupen licht naar achteren met losse knieën en een rechte, strakke rug zodat de barbell naar halverwege je bovenbenen zakt.
+  - |-
+    Explodeer zo hard mogelijk verticaal omhoog door enkels, knieën en heupen in een korte sprong van de vloer.
+  - |-
+    Trek op het hoogste punt van de beenstrekking je schouders krachtig recht omhoog richting je oren terwijl je ellebogen volledig gestrekt blijven — trek niet met je armen.
+  - |-
+    Land zacht met gebogen knieën om de kracht soepel op te vangen en zet de stang direct weer tegen je bovenbenen voor de volgende explosieve herhaling.
+cues:
+  - 'Denk: spring recht omhoog richting het plafond terwijl je de barbell vasthoudt.'
+  - |-
+    Houd je ellebogen recht als touwen zodat alle kracht uit heupen, benen en traps komt.
+  - Land rustig op de middenvoet en reset volledig tussen elke herhaling.
+common_mistakes:
+  - De ellebogen buigen om de stang vroegtijdig omhoog te rukken.
+  - Te ver voorover buigen in plaats van de verticale sprongpositie op te laden.
+  - Met stijve benen landen of de heupstrekking te vroeg afkappen.
+search_terms:
+  - jump shrug
+  - hang jump shrug
+  - barbell power shrug
+  - explosieve shrug barbell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

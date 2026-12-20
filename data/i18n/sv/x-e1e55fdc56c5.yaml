@@ -1,0 +1,56 @@
+exercise_id: x-e1e55fdc56c5
+language: sv
+status: ai_authored
+translated_from: en
+name: Höftabduktion i kabelmaskin
+description: |-
+  En stående ensidig kabelövning med vristrem som tränar mellersta sätesmuskeln (gluteus medius) och höftens utåtförare med konstant motstånd i sidled.
+instructions:
+  - |-
+    Fäst en vristrem i en låg kabeltrissa och spänn fast den runt den yttre fotleden medan du står med sidan mot tornet.
+  - |-
+    Håll lätt i maskinens ram med den inre handen för balans och stå stadigt på det inre benet med lätt böjt knä.
+  - |-
+    För det fastspända benet rakt ut åt sidan mot kabelns motstånd och håll tårna pekande rakt framåt.
+  - |-
+    Pausa kort i toppläget och för sedan benet långsamt tillbaka förbi stödbenet under kontroll; byt sida efter setet.
+cues:
+  - Håll överkroppen helt upprätt och motstå att luta dig bort från det lyfta benet.
+  - |-
+    Led rörelsen med utsidan av hälen lätt vinklad framåt för att aktivera mellersta sätesmuskeln.
+common_mistakes:
+  - Att tippa överkroppen i sidled för att konstlat lyfta benet högre.
+  - Att vrida ut tårna så att höftböjarna tar över arbetet från sätet.
+search_terms:
+  - stående höftabduktion kabel
+  - sidolyft ben kabel
+  - gluteus medius kabel
+  - vristrem benlyft åt sidan
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

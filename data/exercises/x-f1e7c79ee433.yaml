@@ -1,0 +1,81 @@
+id: x-f1e7c79ee433
+slug: spiderman-plank
+status: active
+modality: strength
+mechanic: compound
+movement_pattern: anti_extension
+laterality: alternating
+difficulty: intermediate
+usage_tags:
+  - accessory
+  - activation
+  - conditioning
+tracking_type: bodyweight_reps
+load_mode: bodyweight
+supports_added_weight: false
+primary_equipment: bodyweight
+setup:
+  - mat
+muscles:
+  - {id: rectus_abdominis, role: primary}
+  - {id: obliques, role: primary}
+  - {id: transversus_abdominis, role: secondary}
+  - {id: hip_flexors, role: secondary}
+  - {id: deltoid, role: secondary}
+  - {id: gluteus_medius, role: secondary}
+provenance:
+  id:
+    source: derived
+    at: '2026-12-20'
+  slug:
+    source: derived
+    at: '2026-12-20'
+  modality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  mechanic:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  movement_pattern:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  laterality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  difficulty:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  usage_tags:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  tracking_type:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  load_mode:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  supports_added_weight:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  primary_equipment:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  setup:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  muscles:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream: null

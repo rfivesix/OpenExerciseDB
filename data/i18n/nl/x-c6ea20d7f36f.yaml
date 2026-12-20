@@ -1,0 +1,56 @@
+exercise_id: x-c6ea20d7f36f
+language: nl
+status: ai_authored
+translated_from: en
+name: Seated Incline Dumbbell Hammer Curl
+description: |-
+  Een zittende hammer curl op een incline bankje waarbij de armen achter het lichaam hangen, wat zorgt voor extra rekspanning op de brachialis, brachioradialis en lange kop van de biceps.
+instructions:
+  - |-
+    Stel een incline bankje in op ongeveer 45 tot 60 graden en leun stevig achterover met je hoofd en schouders tegen de leuning.
+  - |-
+    Houd een paar dumbbells met de handpalmen naar elkaar toe (neutrale greep) en laat je armen verticaal recht achter de lijn van je romp hangen.
+  - |-
+    Houd je ellebogen recht onder je schouders op hun plek en curl beide dumbbells omhoog richting de voorkant van je schouders.
+  - |-
+    Laat ze vloeiend terugzakken tot volledige armstrekking zonder je ellebogen naar voren te laten zwaaien.
+cues:
+  - Houd je schouders de hele set tegen de rugleuning gedrukt.
+  - Richt je duimen omhoog naar je schouders met neutrale polsen.
+common_mistakes:
+  - |-
+    De ellebogen op de weg naar boven naar voren laten schuiven, waardoor de rek van de schuine hoek wegvalt.
+  - Met je hoofd of bovenrug van het bankje komen om zware herhalingen af te maken.
+search_terms:
+  - incline hammer curl
+  - zittende incline hammer curl
+  - incline dumbbell hammer curl
+  - schuine bank hammer curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

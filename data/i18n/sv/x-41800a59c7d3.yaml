@@ -1,0 +1,57 @@
+exercise_id: x-41800a59c7d3
+language: sv
+status: ai_authored
+translated_from: en
+name: Knälyft i dipsställning
+description: |-
+  Ett stött vertikalt knälyft som utförs i en dipsställning eller magställning för att stärka raka bukmuskeln och höftböjarna utan att belasta greppet.
+instructions:
+  - |-
+    Stöd kroppsvikten i en dipsställning eller magställning med underarmarna på dynorna (eller händerna om parallella räcken) och benen hängande rakt ned.
+  - |-
+    Pressa axlarna nedåt bort från öronen och spänn bålen mot ryggstödet om ett sådant finns.
+  - |-
+    Böj knäna och rulla dem uppåt mot bröstet samtidigt som du aktivt vinklar upp bäckenet i toppläget.
+  - |-
+    Sänk benen långsamt tillbaka till den hängande startpositionen utan att låta kroppen börja gunga.
+cues:
+  - |-
+    Rulla svanskotan framåt i toppläget så att magmusklerna dras ihop och inte bara höftböjarna.
+  - Håll axlarna aktivt nedtryckta i stället för att sjunka ned i nacken.
+common_mistakes:
+  - Att svinga benen fram och tillbaka för att få fart.
+  - Att stanna i höfthöjd utan att rulla upp bäckenet.
+search_terms:
+  - knälyft i magställning
+  - benlyft i dipsställning
+  - vertikala knälyft
+  - knälyft kaptenstol
+  - mage dipsställning
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

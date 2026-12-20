@@ -1,0 +1,66 @@
+exercise_id: x-c5d1b599f25d
+language: fr
+status: ai_authored
+translated_from: en
+name: Goblet Squat au kettlebell
+description: |-
+  Un squat chargé à l'avant en tenant un seul kettlebell solidement contre la poitrine par les côtés de la poignée. Ce contrepoids antérieur favorise naturellement un dos droit, une grande profondeur et un fort gainage.
+instructions:
+  - |-
+    Amenez un kettlebell à hauteur de poitrine en saisissant les côtés de la poignée (« cornes »), coudes pointés vers le bas près des côtes.
+  - Placez les pieds légèrement plus large que les épaules, orteils un peu ouverts.
+  - |-
+    Gainez fermement le tronc et descendez en squat bien droit entre vos jambes en glissant les coudes juste à l'intérieur des genoux en bas.
+  - |-
+    Conservez une poitrine haute et les talons à plat pour atteindre une belle profondeur contrôlée.
+  - |-
+    Poussez dans toute la plante des pieds pour remonter en gardant le kettlebell collé à la poitrine.
+cues:
+  - |-
+    Gardez le kettlebell plaqué contre la poitrine pour éviter que les bras ne fatiguent devant.
+  - |-
+    Posez doucement l'intérieur des coudes contre les genoux en bas pour ouvrir les hanches.
+  - Gardez la poitrine sortie et la colonne longue durant toute la répétition.
+  - Écartez légèrement le sol avec les pieds en remontant.
+common_mistakes:
+  - |-
+    Tenir le kettlebell trop loin de la poitrine, ce qui surcharge les épaules et les lombaires.
+  - Laisser les talons décoller en position basse.
+  - |-
+    Arrondir nettement le bas du dos tout en bas (rétroversion excessive / butt wink).
+  - Laisser les genoux s'effondrer vers l'intérieur au moment de se relever.
+search_terms:
+  - goblet squat kettlebell
+  - squat gobelet kettlebell
+  - squat avant kettlebell
+  - kb goblet squat
+  - squat profond kettlebell
+  - goblet squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

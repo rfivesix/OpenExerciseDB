@@ -1,0 +1,62 @@
+exercise_id: x-dd459702b13e
+language: it
+status: ai_authored
+translated_from: en
+name: Distensioni su panca piana ai cavi
+description: |-
+  Distensione bilaterale su panca piana eseguita tra due pulegge basse con maniglie a D, che combina la naturale traiettoria convergente dei manubri con la tensione costante verso l'interno dei cavi.
+instructions:
+  - |-
+    Centra perfettamente una panca piana tra una coppia di cavi e imposta entrambe le pulegge nella posizione più bassa con maniglie singole a D.
+  - |-
+    Afferra una maniglia per volta, sdraiati con cautela sulla panca con i piedi piatti a terra, porta scapole indietro e in basso e sistema le maniglie ai lati del petto.
+  - Mantieni polsi neutri e gomiti inclinati a circa 45 gradi rispetto al busto.
+  - |-
+    Spingi entrambe le maniglie verso l'alto e leggermente verso l'interno lungo un arco fluido fino a distendere le braccia sopra la metà del petto, contraendo forte i pettorali contro la trazione verso l'esterno.
+  - |-
+    Abbassa le maniglie con pieno controllo oltre la linea del petto fino a sentire un comodo allungamento mantenendo tensione continua su entrambi i cavi.
+cues:
+  - Mantieni le scapole bloccate contro la panca dall'inizio alla fine.
+  - |-
+    Avvicina leggermente le mani in cima per sfruttare al meglio la linea convergente dei cavi.
+  - |-
+    Controlla che carichi e altezze delle pulegge siano identici su entrambe le torri prima di iniziare.
+common_mistakes:
+  - |-
+    Posizionare la panca decentrata creando una resistenza sbilanciata tra braccio destro e sinistro.
+  - Aprire i gomiti a 90 gradi invece di mantenerli leggermente raccolti.
+  - Perdere compattezza dorsale lasciando avanzare le spalle in chiusura.
+search_terms:
+  - panca piana ai cavi
+  - chest press ai cavi su panca
+  - distensioni ai doppi cavi
+  - flat cable bench press
+  - spinte petto cavi bassi
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

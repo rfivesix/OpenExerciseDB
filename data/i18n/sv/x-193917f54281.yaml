@@ -1,0 +1,59 @@
+exercise_id: x-193917f54281
+language: sv
+status: ai_authored
+translated_from: en
+name: Framåtlutad rodd i smithmaskin
+description: |-
+  En framåtlutad horisontell rodd i smithmaskinens styrda skenor som låser stångbanan så att du kan fokusera tungt på övre rygg och lats.
+instructions:
+  - |-
+    Ställ in smithstången strax under knähöjd (eller något lägre) och ställ dig nära stången med fötterna höftbrett isär.
+  - |-
+    Fäll i höfterna med lätt böjda knän och rak rygg och greppa stången något bredare än axelbrett med överhands- eller underhandsgrepp.
+  - |-
+    Haka av stången och inta din framåtlutade överkroppsvinkel – vanligtvis cirka 30 till 45 grader över horisontalplanet.
+  - |-
+    Dra stången rakt upp längs den fasta banan mot nedre bröstet eller övre magen genom att driva armbågarna bakåt och dra ihop skulderbladen.
+  - |-
+    Sänk stången mjukt längs skenorna tillbaka till fullt utsträckta armar innan nästa repetition.
+cues:
+  - Stå så att den lodräta banan rör sig rakt mot naveln eller nedre revbenen.
+  - Håll överkroppens vinkel helt fast från första till sista repetitionen.
+  - Pausa kort i toppläget i stället för att studsa stången mot stoppen.
+common_mistakes:
+  - Att stå för långt fram eller bak, vilket ger en obekväm dragbana mot skenorna.
+  - Att gunga överkroppen kraftigt för att få fart på stången.
+  - Att runda ländryggen under tung vikt.
+search_terms:
+  - framåtlutad rodd smithmaskin
+  - smith rodd
+  - multipress rodd
+  - styrd skivstångsrodd
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

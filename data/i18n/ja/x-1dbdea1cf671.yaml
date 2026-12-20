@@ -1,0 +1,56 @@
+exercise_id: x-1dbdea1cf671
+language: ja
+status: ai_authored
+translated_from: en
+name: 自重ファイヤーハイドラント
+description: 四つん這いから膝を曲げたまま脚を横へ開く股関節外転エクササイズで、骨盤の安定性を高めつつ臀部外側（中臀筋）をピンポイントで刺激します。
+instructions:
+  - マットの上で四つん這いになり、手首を肩の真下、膝を股関節の真下にセットします。
+  - 背骨をニュートラルに保ち頭を体幹と一直線にし、体幹を軽く引き締めます。
+  - 膝を約90度に曲げたまま、片側の太ももが股関節の高さに近づくまで真横へ持ち上げます。
+  - 骨盤をひねらずにトップで1拍止め、働く側の臀部外側をギュッと引き締めます。
+  - 膝が床につく直前まで滑らかに下ろして次のレップへ移り、規定回数終えたら反対側を行います。
+cues:
+  - 両肘を伸ばし、肩甲骨の間が落ちないように床を軽く押し返します。
+  - へその正面（ベルトのバックル）をマットへ向けたまま、股関節だけから動かします。
+  - 足先を振り上げるのではなく、外膝とスネで動きをリードします。
+  - 脚を開くときに息を吐き、コントロールして戻すときに吸います。
+common_mistakes:
+  - 軸足側の股関節に大きく体重を逃がし、体を横に傾けて高さを偽ること。
+  - 脚を上げる際に腰を反らせたり骨盤をひねったりすること。
+  - 動作中に膝を伸ばしたり、足先を膝より高く蹴り上げたりすること。
+  - 中臀筋の緊張を保たず、反動で速く繰り返してしまうこと。
+search_terms:
+  - ファイヤーハイドラント
+  - 四つん這い股関節外転
+  - ベントニーヒップレイズ
+  - 中臀筋アクティベーション
+  - ヒップアブダクション自重
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

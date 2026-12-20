@@ -1,0 +1,59 @@
+exercise_id: x-2b7ffa78ab1c
+language: en
+status: ai_authored
+name: Single-Arm Overhead Dumbbell Triceps Extension
+description: |-
+  A unilateral overhead triceps extension that isolates one arm at a time and places the long head of the triceps under a deep overhead stretch.
+instructions:
+  - |-
+    Stand tall or sit upright on a bench holding a single dumbbell overhead in one hand with your arm fully extended.
+  - |-
+    Keep your upper arm close beside your ear and brace your core to keep your ribs stacked over your hips.
+  - |-
+    Steadily bend only at the elbow to lower the dumbbell behind your head until your forearm reaches a deep, comfortable stretch.
+  - |-
+    Extend your elbow smoothly to press the dumbbell back overhead to full lockout while keeping the upper arm still.
+  - Complete all target reps on one arm before switching to the opposite side.
+cues:
+  - Point your elbow upward toward the ceiling throughout the movement.
+  - |-
+    Use your free hand lightly on your ribs—or support the elbow gently only if shoulder comfort requires it.
+  - Avoid letting your chin drop forward into the forearm.
+common_mistakes:
+  - |-
+    Flaring the working elbow far out to the side, reducing triceps stretch and stressing the shoulder.
+  - Arching the lower back aggressively to compensate for tight lats or shoulders.
+  - Cutting the bottom stretch short with an overly heavy dumbbell.
+search_terms:
+  - single-arm overhead dumbbell triceps extension
+  - one-arm overhead triceps extension
+  - unilateral dumbbell French press
+  - single-arm DB skull crusher overhead
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

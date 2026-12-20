@@ -1,0 +1,62 @@
+exercise_id: x-49f9b05de794
+language: en
+status: ai_authored
+name: Ring Pull-up
+description: |-
+  A vertical bodyweight pull performed on freely suspended gymnastic rings that allow natural wrist and shoulder rotation throughout the rep.
+instructions:
+  - |-
+    Hang at full arm extension from gymnastic rings set high enough to clear the floor, with palms starting forward or slightly angled.
+  - Tighten your abs and glutes into a steady body line to minimize strap sway.
+  - |-
+    Initiate the pull by drawing your shoulder blades downward, then drive your elbows toward your ribs as the rings naturally rotate toward neutral or slightly supinated.
+  - |-
+    Pull smoothly until your chin or upper chest rises level with the rings, keeping the handles close to your shoulders.
+  - |-
+    Lower under full control back to straight arms while allowing the wrists to unwind gently to the starting position.
+cues:
+  - |-
+    Let the rings follow your elbows' natural rotation path rather than locking your wrists stiffly.
+  - Drive the chest slightly upward toward the space between the rings at the top.
+  - Keep the shoulders packed down away from your ears throughout the transition.
+  - Pause briefly at the bottom dead hang so every rep starts without bounce.
+common_mistakes:
+  - Swinging the legs or hips forward to compensate for ring instability.
+  - Shrugging the shoulders upward and pulling the chin awkwardly over the handles.
+  - Cutting the bottom range short instead of reaching full elbow extension.
+  - |-
+    Letting the rings drift too far outside the chest, placing extra torque on the shoulders.
+search_terms:
+  - gymnastic ring pull-up
+  - rings pull-up
+  - rotating pull-up
+  - ring chin-up
+  - suspension ring pull-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-dd459702b13e
+language: de
+status: ai_authored
+translated_from: en
+name: Flachbankdrücken am Kabelzug
+description: |-
+  Beidarmiges Bankdrücken auf der Flachbank zwischen zwei tief eingestellten Kabelzügen mit Einhandgriffen – vereint die natürliche, leicht nach innen führende Druckbahn von Kurzhanteln mit konstanter Kabelspannung.
+instructions:
+  - |-
+    Stelle eine Flachbank mittig zwischen zwei Kabeltürme, stelle beide Rollen ganz nach unten und befestige jeweils einen D-Griff.
+  - |-
+    Greife beide Griffe nacheinander, lege dich vorsichtig rücklings auf die Bank, stelle die Füße fest ab, fixiere die Schulterblätter nach hinten unten und halte die Griffe seitlich neben der Brust.
+  - |-
+    Halte die Handgelenke neutral und die Ellbogen im Winkel von etwa 45 Grad zum Oberkörper.
+  - |-
+    Drücke beide Griffe in einem leichten Bogen nach oben und leicht zusammen über die Brustmitte und spanne die Brust gegen den seitlichen Kabelzug bewusst an.
+  - |-
+    Senke die Griffe kontrolliert zurück bis in eine angenehme Brustdehnung, ohne die Spannung auf den Kabeln zu verlieren.
+cues:
+  - Lasse die Schulterblätter über den gesamten Satz fest auf der Bank fixiert.
+  - |-
+    Führe die Hände oben leicht zueinander, um den seitlichen Kabelzug optimal zu nutzen.
+  - |-
+    Prüfe vor Beginn, dass Gewicht und Rollenhöhe auf beiden Seiten exakt gleich sind.
+common_mistakes:
+  - |-
+    Die Bank nicht mittig zu platzieren, wodurch beide Seiten ungleich belastet werden.
+  - Die Ellbogen im 90-Grad-Winkel nach außen abzuspreizen.
+  - Am oberen Punkt die Schultern von der Bank zu lösen und nach vorne einzurunden.
+search_terms:
+  - Kabelzug Bankdrücken
+  - Flat Cable Bench Press
+  - Bankdrücken Kabel
+  - liegendes Kabeldrücken
+  - Flachbank Kabelzug
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

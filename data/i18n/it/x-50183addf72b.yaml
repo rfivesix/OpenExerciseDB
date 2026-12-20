@@ -1,0 +1,58 @@
+exercise_id: x-50183addf72b
+language: it
+status: ai_authored
+translated_from: en
+name: Rematore a Busto Flesso con Manubri
+description: |-
+  Un rematore orizzontale bilaterale a pesi liberi eseguito in hip hinge stabile con un manubrio per mano, che consente posizione naturale dei polsi e controllo indipendente delle braccia.
+instructions:
+  - |-
+    Stai eretto con piedi alla larghezza di anche o spalle impugnando un manubrio per mano.
+  - |-
+    Porta le anche indietro, ammorbidisci le ginocchia e inclina il busto piatto avanti a circa 30-45 gradi sopra l'orizzontale lasciando i manubri direttamente sotto le spalle.
+  - |-
+    Mantieni il core attivo e tira simultaneamente entrambi i manubri verso le costole inferiori e le anche in presa neutra o prona.
+  - Fai una breve pausa avvicinando le scapole in cima.
+  - |-
+    Riabbassa i manubri con controllo fino alla completa estensione sotto di te mantenendo fisso l'angolo del busto per tutta la serie.
+cues:
+  - Pensa di spingere i gomiti indietro verso le tasche dei pantaloni.
+  - Mantieni il collo neutro guardando un punto sul pavimento qualche metro avanti.
+  - Attiva addome e glutei come per sostenere un solido hip hinge.
+common_mistakes:
+  - Incurvare la zona lombare anziché mantenere un hip hinge rigido.
+  - Raddrizzare progressivamente il busto man mano che le ripetizioni si fanno dure.
+  - Sollevare le spalle verso le orecchie invece di contrarre il centro schiena.
+search_terms:
+  - rematore busto flesso manubri
+  - rematore due manubri
+  - dumbbell bent over row
+  - rematore doppio manubri
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

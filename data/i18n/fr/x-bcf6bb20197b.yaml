@@ -1,0 +1,65 @@
+exercise_id: x-bcf6bb20197b
+language: fr
+status: ai_authored
+translated_from: en
+name: Traction verticale à la machine (Vertical Traction)
+description: |-
+  Une machine de tirage vertical guidé assis avec bras de levier indépendants et appui thoracique ou cuisses pour entraîner les grands dorsaux sur une trajectoire fixe.
+instructions:
+  - |-
+    Réglez la hauteur du siège pour que les coussins de poitrine ou de cuisses vous maintiennent fermement et que vous saisissiez les deux poignées hautes bras presque tendus.
+  - |-
+    Asseyez-vous bien droit, buste posé légèrement contre le dossier si la machine en dispose, en prise neutre ou pronation.
+  - |-
+    Démarrez en abaissant doucement les omoplates depuis un étirement complet au-dessus de la tête.
+  - |-
+    Tirez les deux leviers vers le bas le long de l'arc guidé jusqu'à ce que vos mains arrivent à hauteur des épaules et du haut de la poitrine, en serrant les dorsaux.
+  - |-
+    Contrôlez la remontée jusqu'à extension complète des coudes tout en maintenant la pile de poids juste au-dessus du repos.
+cues:
+  - Bougez les deux bras de façon symétrique pour que le côté fort ne domine pas.
+  - |-
+    Pensez à abaisser les coudes vers les hanches plutôt qu'à tirer avec les avant-bras.
+  - Gardez la nuque neutre et la poitrine haute contre le coussin de la machine.
+  - Utilisez une remontée lente et fluide pour maximiser la tension sur les dorsaux.
+common_mistakes:
+  - |-
+    Régler le siège trop haut ou trop bas, ce qui pince les épaules ou réduit l'étirement.
+  - |-
+    Se pencher fortement loin du coussin pour transformer le tirage vertical en mouvement de poids du corps.
+  - Hausser les épaules vers les oreilles pendant la phase de tirage.
+  - Laisser la pile de poids claquer bruyamment entre les répétitions.
+search_terms:
+  - vertical traction
+  - technogym vertical traction
+  - machine tirage vertical
+  - tirage dorsaux indépendant
+  - traction assise machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

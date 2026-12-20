@@ -1,0 +1,63 @@
+exercise_id: x-9d69c929c920
+language: de
+status: ai_authored
+translated_from: en
+name: Latzug mit Widerstandsband
+description: |-
+  Eine vertikale Zugübung mit über Kopf befestigtem Widerstandsband, deren Spannung bis zur maximalen Kontraktion des Latissimus ansteigt.
+instructions:
+  - |-
+    Befestige ein Widerstandsband sicher über Kopf an einer Stange, einem Türanker oder Balken und greife es gleichmäßig etwas breiter als schulterbreit.
+  - |-
+    Wähle eine stehende, sitzende oder kniende Position mit genügend Abstand zum Ankerpunkt, sodass bei gestreckten Armen bereits leichte Grundspannung herrscht.
+  - |-
+    Spanne den Rumpf an, halte den Brustkorb stabil und ziehe zuerst die Schulterblätter aktiv nach unten.
+  - |-
+    Führe die Ellbogen seitlich Richtung Rippen abwärts, bis deine Hände auf Höhe von Brust oder oberer Schulter ankommen.
+  - |-
+    Halte die Spannung kurz im Latissimus und führe die Arme kontrolliert zurück nach oben, ohne dich vom Band zurückschnellen zu lassen.
+cues:
+  - Führe die Bewegung aktiv über die Ellbogen nach unten.
+  - Lass das Brustbein leicht gehoben, ohne ins Hohlkreuz zu kippen.
+  - Achte vor jedem Satz auf exakt gleiche Bandlängen auf beiden Seiten.
+  - Arbeite im unteren Bereich besonders kontrolliert gegen den maximalen Bandzug.
+common_mistakes:
+  - |-
+    Ungünstiger Abstand zum Ankerpunkt, sodass eher waagerecht als senkrecht gezogen wird.
+  - Hochgezogene Schultern statt aktiv gesenktem Schultergürtel.
+  - Starkes Hohlkreuz in der Lendenwirbelsäule, um die Hände tiefer zu bringen.
+  - Ruckartiges Zurückgleiten der Arme in der Rückwärtsbewegung.
+search_terms:
+  - Band Lat Pulldown
+  - Latzug mit Band
+  - Widerstandsband Latzug
+  - Home Latzug
+  - Gummiband Latziehen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

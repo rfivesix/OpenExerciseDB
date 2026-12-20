@@ -1,0 +1,61 @@
+exercise_id: x-10b7dfb315fb
+language: es
+status: ai_authored
+translated_from: en
+name: Remo foca con mancuernas
+description: |-
+  Un remo horizontal estrictamente apoyado en el pecho realizado boca abajo sobre un banco plano elevado para trabajar la espalda alta y media sin fatiga lumbar ni impulso.
+instructions:
+  - |-
+    Eleva con seguridad un banco plano sobre cajones o discos estables lo bastante alto para que los brazos cuelguen estirados con mancuernas sin tocar el suelo.
+  - |-
+    Túmbate boca abajo sobre el banco con el pecho apoyado, piernas rectas atrás y cabeza alineada con la columna.
+  - |-
+    Agarra las mancuernas debajo del banco con agarre neutro o prono y deja que los omóplatos se separen suavemente.
+  - |-
+    Tira de ambas mancuernas hacia arriba rumbo a costillas inferiores y abdomen llevando los codos atrás y apretando omóplatos.
+  - |-
+    Pausa brevemente arriba y baja las mancuernas con control total hasta quedar colgando.
+cues:
+  - Mantén el esternón pegado al banco de principio a fin.
+  - Inicia cada repetición retrayendo los omóplatos antes de doblar los codos.
+  - |-
+    Comprueba que los soportes del banco sean completamente estables antes de usar peso alto.
+common_mistakes:
+  - Despegar el pecho del banco para ganar los últimos centímetros con impulso.
+  - Levantar demasiado el cuello en vez de mirar directo al suelo.
+  - |-
+    Dejar el banco demasiado bajo haciendo que las mancuernas toquen el suelo antes de estirar del todo.
+search_terms:
+  - remo foca con mancuernas
+  - remo tumbado banco elevado
+  - remo prono con mancuernas
+  - remo pecho apoyado plano
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

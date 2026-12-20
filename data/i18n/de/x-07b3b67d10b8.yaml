@@ -1,0 +1,61 @@
+exercise_id: x-07b3b67d10b8
+language: de
+status: ai_authored
+translated_from: en
+name: Einarmiges Kabelzug-Crossover
+description: |-
+  Eine einarmige Fliegende-Bewegung am Kabelzug mit Einzelgriff, bei der der Arm über die Körpermittellinie geführt wird. Durch die unilaterale Ausführung lässt sich die Brustmuskulatur weiter verkürzen als bei beidseitigen Varianten, während der Rumpf aktiv gegen Rotation stabilisiert.
+instructions:
+  - |-
+    Stelle den Kabelzug etwa auf Schulterhöhe ein (höher oder tiefer, um gezielt andere Brustanteile zu betonen) und befestige einen Einzelgriff.
+  - |-
+    Stelle dich seitlich oder leicht vom Turm abgewandt in einen stabilen Ausfallschritt, greife den Griff mit der näheren Hand und bringe das Kabel unter leichte Grundspannung.
+  - |-
+    Spanne den Rumpf fest an und halte eine leichte, konstante Beugung im Ellbogen, während du den Arm in einem weiten Bogen vor die Brust und über die Mittellinie führst.
+  - |-
+    Halte am Punkt der maximalen Verkürzung kurz inne und spanne den großen Brustmuskel bewusst an.
+  - |-
+    Führe den Arm kontrolliert auf demselben Bogen zurück in eine angenehme Dehnung der Brust und absolviere alle Wiederholungen, bevor du die Seite wechselst.
+cues:
+  - Führe den Ellbogen Richtung Brustbeinmitte statt nur mit der Hand zu ziehen.
+  - Halte den Oberkörper ruhig und vermeide ein Verdrehen zum Kabelturm.
+  - Behalte den leichten Ellbogenwinkel über den gesamten Bewegungsumfang bei.
+common_mistakes:
+  - |-
+    Den Ellbogen stark zu beugen und zu strecken, sodass die Übung zu einer Druckbewegung wird.
+  - Den Brustkorb mitzudrehen, um zu hohes Gewicht mit Schwung zu bewegen.
+  - |-
+    Die arbeitende Schulter hochzuziehen oder in der Enddehnung unkontrolliert nach vorne fallen zu lassen.
+search_terms:
+  - Einarmiges Cable Crossover
+  - Single-Arm Cable Crossover
+  - Einarmige Fliegende am Kabelzug
+  - Unilaterales Kabel-Butterfly
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

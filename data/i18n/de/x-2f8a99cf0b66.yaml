@@ -1,0 +1,61 @@
+exercise_id: x-2f8a99cf0b66
+language: de
+status: ai_authored
+translated_from: en
+name: Lu Raise mit Hantelscheiben
+description: |-
+  Ein Seitheben über den vollen Bewegungsradius mit je einer Hantelscheibe pro Hand, bei dem die Arme seitlich durchgehend bis über den Kopf geführt werden.
+instructions:
+  - |-
+    Stelle dich aufrecht und hüftbreit hin und halte je eine leichte Hantelscheibe seitlich neben den Oberschenkeln, die Handflächen zeigen nach innen.
+  - Spanne den Rumpf an und halte die Ellbogen nahezu gestreckt.
+  - |-
+    Hebe beide Arme flüssig seitlich leicht vor der Körperebene (etwa 15 bis 20 Grad nach vorne) nach oben.
+  - |-
+    Führe die Bewegung ohne Pause über Schulterhöhe hinaus fort, drehe dabei die Daumen natürlich leicht nach oben und bringe die Scheiben bis über den Kopf zusammen.
+  - |-
+    Senke die Arme langsam und kontrolliert auf demselben weiten Bogen zurück zu den Oberschenkeln.
+cues:
+  - Lass die Schulterblätter ab Schulterhöhe natürlich mit nach oben rotieren.
+  - |-
+    Beginne mit sehr leichten Scheiben – der lange Hebel bis über den Kopf ist überraschend fordernd.
+  - |-
+    Halte den unteren Rücken neutral und drücke den Brustkorb oben nicht übermäßig heraus.
+common_mistakes:
+  - Auf Schulterhöhe stoppen statt die volle Überkopf-Bewegung auszuführen.
+  - |-
+    Die Handflächen oben mit Gewalt nach unten drehen, was im Schultergelenk unangenehm einengt.
+  - Mit Hüftschwung oder zu schweren Scheiben arbeiten.
+search_terms:
+  - Lu Raise
+  - Lu Raise Hantelscheiben
+  - Seitheben über Kopf
+  - Weight Plate Lu Raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

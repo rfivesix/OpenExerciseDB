@@ -1,0 +1,61 @@
+exercise_id: x-ee358cf512c5
+language: fr
+status: ai_authored
+translated_from: en
+name: Floor press à la barre
+description: |-
+  Un développé horizontal à la barre exécuté allongé à plat au sol afin que le haut des bras touche le sol à chaque répétition, raccourcissant le bas de l'amplitude pour protéger les épaules et surcharger le verrouillage, les triceps et le milieu de poussée.
+instructions:
+  - |-
+    Réglez les crochets (J-hooks) bas dans un rack à squat afin de pouvoir décrocher proprement la barre allongé au sol (ou placez les butées de sécurité juste au-dessus de la poitrine).
+  - |-
+    Allongez-vous à plat au sol, yeux sous la barre, jambes fléchies pieds à plat ou tendues, et resserrez fermement les omoplates sous vous.
+  - |-
+    Saisissez la barre légèrement plus large que les épaules avec les poignets droits, décrochez-la au-dessus de la poitrine et stabilisez le buste.
+  - |-
+    Abaissez la barre avec contrôle jusqu'à ce que l'arrière des bras et les coudes reposent doucement sur le sol sans choc.
+  - |-
+    Marquez une brève pause en gardant la tension, puis poussez la barre puissamment droit vers le haut jusqu'au verrouillage.
+cues:
+  - Effleurez le sol en douceur plutôt que de laisser tomber et rebondir.
+  - |-
+    Gardez les poignets empilés directement au-dessus des avant-bras et les coudes à environ 45 degrés.
+  - Maintenez tout le haut du dos solidement ancré au sol.
+common_mistakes:
+  - Faire rebondir durement les coudes au sol pour tricher sur la reprise.
+  - Décrocher trop haut ou trop bas sans rack adapté, sollicitant mal les épaules.
+  - Laisser les poignets casser vers l'arrière sous une charge lourde.
+search_terms:
+  - floor press
+  - développé au sol barre
+  - développé couché au sol
+  - floor press dead-stop
+  - floor press triceps
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

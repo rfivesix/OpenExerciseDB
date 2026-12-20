@@ -1,0 +1,56 @@
+exercise_id: x-f1e7c79ee433
+language: sv
+status: ai_authored
+translated_from: en
+name: Spidermanplanka
+description: |-
+  En dynamisk alternerande plankvariant där varje knä förs utåt mot armbågen på samma sida, vilket kombinerar bålstabilitet med aktivering av sneda bukmuskler och höftrörlighet.
+instructions:
+  - |-
+    Börja i en hög planka eller underarmsplanka med kroppen i en rak linje från huvud till hälar och bålen stadigt spänd.
+  - |-
+    Lyft höger fot lätt från golvet, öppna höften utåt och för höger knä framåt mot höger armbåge eller triceps.
+  - |-
+    Håll sammandragningen ett kort ögonblick utan att höfterna sjunker eller skjuter uppåt.
+  - |-
+    Sträck höger ben mjukt tillbaka till plankpositionen och växla sedan till vänster sida.
+cues:
+  - |-
+    Håll axlarna stadigt staplade över handlederna eller armbågarna när benet förs fram.
+  - Rör dig medvetet och lugnt så att bålen förblir plan och motstår rotation.
+common_mistakes:
+  - Att låta ländryggen sjunka mot golvet när höften öppnas.
+  - Att skjuta upp höfterna högt i luften för att ge plats åt det arbetande knäet.
+search_terms:
+  - knä till armbåge planka
+  - spider plank
+  - ödla planka
+  - dynamisk planka knädrag
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

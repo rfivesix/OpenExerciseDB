@@ -1,27 +1,55 @@
-# Localized text translated from the English catalog entry.
+# Repaired corrupted Barbell Calf Raise text to match recumbent-bike metadata and fr/it/ja entries.
 exercise_id: '1376'
 language: nl
 status: ai_authored
 translated_from: en
-name: Kuitheffen met halterstang
-description: 'Beginpositie:
-
-  Leg een halterstang op je bovenste trapeziusspieren zoals bij een back squat. Sta rechtop met je voeten
-  op heupbreedte. Je kunt de bal van je voeten op een kuitblok of gewichtsschijf plaatsen voor een grotere
-  rek.
-
-
-  Beweging:
-
-  Duw via de bal van je voeten en til je hielen zo hoog mogelijk op om je kuiten maximaal aan te spannen.
-  Pauzeer kort bovenaan en laat je hielen daarna langzaam en gecontroleerd zakken totdat je een lichte
-  rek in je kuiten voelt.
-
-
-  Opmerkingen:
-
-  Houd je knieën licht gebogen maar stil. Veer onderaan niet en gebruik geen momentum vanuit je heupen.'
+name: Ligfiets-ergometer
+description: |-
+  Gewrichtsvriendelijke cardiotraining zittend in een achteroverleunende houding met volledige onderrugsteun. Belast vooral de quadriceps en bilspieren met minder druk op rug en gewrichten.
+instructions:
+  - |-
+    Stel de zitting zo af dat je knieën licht gebogen blijven op het verst weg gelegen punt van de trapbeweging.
+  - |-
+    Leun stevig tegen de rugleuning, zet je voeten vast in de pedaalriempjes en pak de zijhandgrepen vast.
+  - Kies de gewenste weerstand en trap in een gelijkmatig, gecontroleerd tempo.
+  - Houd je onderrug gedurende de hele training ontspannen tegen de leuning.
+cues:
+  - Maak soepele, ronde trapbewegingen.
+  - Houd je schouders en nek ontspannen.
+common_mistakes:
+  - De zitting te ver naar achteren zetten waardoor de knieën op slot gaan.
+  - De zitting te dichtbij zetten waardoor de knieën te scherp buigen.
+search_terms:
+  - Ligfiets
+  - Ligfiets-ergometer
+  - Recumbent bike
+  - Liggende hometrainer
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
 upstream:
-  license: "CC-BY-SA-4.0"
-  license_author: "pera_perkan"
-  source_id: "2342"
+  license: CC-BY-SA-4.0
+  license_author: pera_perkan
+  source_id: '2342'

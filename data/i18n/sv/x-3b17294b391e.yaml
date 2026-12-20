@@ -1,0 +1,59 @@
+exercise_id: x-3b17294b391e
+language: sv
+status: ai_authored
+translated_from: en
+name: Bänkpress med brett grepp
+description: |-
+  En plan skivstångsbänkpress med tydligt bredare handplacering än normalt. Det bredare greppet kortar pressvägen, minskar triceps inblandning och ökar sträckningen och arbetet direkt i bröstmusklerna.
+instructions:
+  - |-
+    Ligg på en plan bänk med ögonen under stången, fötterna stadigt i golvet och en stadig brygga i övre ryggen med skulderbladen indragna och sänkta.
+  - |-
+    Ta ett brett överhandsgrepp – oftast med lång- eller pekfingrarna nära de yttre styrkelyftsringarna – och se till att båda händerna sitter symmetriskt med raka handleder.
+  - |-
+    Lyft av stången rakt över axellederna, ta ett stadigt andetag och stabilisera innan du sänker.
+  - |-
+    Sänk stången under kontroll mot nedre till mellersta bröstbenet medan underarmarna hålls vertikala rakt under stången i bottenläget.
+  - |-
+    Nudda bröstet lätt utan studs och pressa sedan stången mjukt uppåt och något tillbaka mot axlarna till utlåsning.
+cues:
+  - Håll skulderbladen hårt förankrade i bänken genom hela setet.
+  - Stapla underarmarna rakt under handlederna när stången når bröstet.
+  - Behåll anspänningen i bottenläget med kontrollerad beröring i stället för studs.
+common_mistakes:
+  - Att greppa extremt brett så att främre axlarna kläms.
+  - Att studsa stången tungt mot bröstbenet för att klara bottensträckningen.
+  - Att låta handlederna vikas kraftigt bakåt under den tyngre yttre belastningen.
+search_terms:
+  - bred bänkpress
+  - wide grip bench
+  - bänkpress skivstång brett grepp
+  - bröstpress brett grepp
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

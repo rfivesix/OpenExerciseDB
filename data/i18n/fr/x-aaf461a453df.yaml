@@ -1,0 +1,62 @@
+exercise_id: x-aaf461a453df
+language: fr
+status: ai_authored
+translated_from: en
+name: Élévations latérales croisées aux poulies basses
+description: |-
+  Une élévation latérale bilatérale croisée entre deux poulies basses, chargeant les deltoïdes latéraux avec une forte tension continue dès la position basse étirée.
+instructions:
+  - |-
+    Placez-vous au centre d'un vis-à-vis de poulies, les deux poulies réglées au plus bas (ou légèrement plus haut à mi-tibia pour maximiser la tension en bas).
+  - |-
+    Croisez les bras devant les cuisses pour saisir la poignée opposée (main gauche sur câble droit, main droite sur câble gauche).
+  - |-
+    Faites un petit pas vers l'avant ou l'arrière pour que les câbles ne frottent pas contre vos cuisses, gainez le tronc et gardez les coudes légèrement fléchis.
+  - |-
+    Levez les deux bras fluidement sur les côtés (légèrement vers l'avant dans le plan scapulaire) jusqu'à hauteur d'épaules.
+  - |-
+    Marquez un court arrêt en haut puis redescendez lentement en recroisant devant le corps sans laisser les piles se toucher.
+cues:
+  - |-
+    Réglez les poulies à hauteur de poignet ou de genou pour obtenir un pic de tension en position étirée.
+  - Éloignez vos mains vers les murs opposés au lieu de hausser les épaules.
+  - |-
+    Gardez la poitrine haute sans vous balancer vers l'arrière sur les répétitions difficiles.
+common_mistakes:
+  - Se tenir directement entre les câbles, qui raclent alors contre les jambes.
+  - |-
+    Plier fortement les coudes et ramener la charge par un mouvement de curl latéral.
+  - Utiliser l'élan du buste pour projeter les câbles vers le haut.
+search_terms:
+  - élévations latérales poulies croisées
+  - dual cable lateral raise
+  - élévation latérale double poulie
+  - deltoïde latéral câbles croisés
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

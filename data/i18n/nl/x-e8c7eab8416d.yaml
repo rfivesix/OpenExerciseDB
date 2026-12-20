@@ -1,0 +1,64 @@
+exercise_id: x-e8c7eab8416d
+language: nl
+status: ai_authored
+translated_from: en
+name: Machine Lat Pulldown
+description: |-
+  Een zittende lat-pulldownmachine met hefboomarmen en beenkussens die de handen langs een convergerende verticale boog richting de bovenborst begeleidt.
+instructions:
+  - |-
+    Stel zithoogte en beenkussens zo af dat je bovenbenen stevig vastzitten en je de bovenste handgrepen met bijna gestrekte armen kunt vastpakken.
+  - |-
+    Zit rechtop met opgeheven borst en pak de vaste of convergerende hefboomgrepen stevig vast.
+  - |-
+    Zet elke herhaling in door je schouderbladen rustig omlaag te trekken vanuit een gecontroleerde rek.
+  - |-
+    Trek de grepen omlaag richting je bovenborst terwijl je je ellebogen langs de zijkant van je ribben omlaag stuurt en pauzeer om de lats aan te spannen.
+  - |-
+    Laat je armen vloeiend omhoog terugkeren naar volledige rek zonder de stapel te laten klappen of je schouders omhoog te laten schieten.
+cues:
+  - |-
+    Stuur je ellebogen recht langs je zij omlaag in plaats van achterover te krullen met je polsen.
+  - |-
+    Houd een lichte, stabiele romphoek vast in plaats van achterover te zwiepen bij zwaarder gewicht.
+  - Trek gelijkmatig door beide grepen om beide lats symmetrisch te trainen.
+  - Houd je blik recht vooruit met een neutrale nek tijdens de hele set.
+common_mistakes:
+  - Ver achterover zwaaien met rompmomentum tijdens zware herhalingen.
+  - De beenkussens te los zetten waardoor je heupen van het zitje loskomen.
+  - De schouders op piekcontractie optrekken richting de oren.
+  - De rek bovenin abrupt loslaten in plaats van de terugweg te beheersen.
+search_terms:
+  - machine lat pulldown
+  - lat pulldown machine
+  - plate-loaded lat pulldown
+  - lever lat pulldown
+  - zittende pulldown machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

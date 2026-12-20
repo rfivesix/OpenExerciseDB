@@ -1,0 +1,54 @@
+exercise_id: x-f91da39ba00e
+language: ja
+status: ai_authored
+translated_from: en
+name: バーピー・ブロードジャンプ
+description: |-
+  胸を床につけるフルバーピーと前方への両足立ち幅跳びを組み合わせた高強度コンディショニング＆パワー種目。測定レーンでの距離やタイム計測で行われ、下半身の瞬発力、上半身の押し持久力、心肺の粘りを鍛える。
+instructions:
+  - 前方に十分なクリアランスのある平坦なレーンのスタートラインに立つ。
+  - 床に手をついて足を後ろへステップまたはキックしてプランクに入り、胸と太ももを完全に床につける。
+  - きれいに押し上げ、足裏中央に安定した重心で手の近くへ足をステップまたはジャンプで引き戻す。
+  - 股関節を軽く溜めて腕を前へ振り、コントロールされた両足ブロードジャンプで水平方向へ跳び出す。
+  - 膝をつま先方向に向けたまま両足で柔らかく着地し、すぐに次のバーピーのため前方に手をついて目標距離まで繰り返す。
+cues:
+  - レーン全体を通して維持できる、再現性のある跳躍距離を見つける。
+  - 関節を守って次のレップへ滑らかにつなぐため、膝を曲げて柔らかく着地する。
+  - 序盤でバテないよう、床に伏せる局面でリズミカルな呼吸を保つ。
+common_mistakes:
+  - 序盤から全力距離で跳びすぎて途中でガス欠になる。
+  - 膝を伸ばしたままかかとから重く着地してしまう。
+  - 床から押し上げる際に腰が反り落ちてしまう。
+search_terms:
+  - BBJ
+  - バーピー ブロードジャンプ
+  - 立ち幅跳び バーピー
+  - HYROX バーピー ブロードジャンプ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

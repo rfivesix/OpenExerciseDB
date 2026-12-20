@@ -1,0 +1,62 @@
+exercise_id: x-ee358cf512c5
+language: de
+status: ai_authored
+translated_from: en
+name: Floor Press mit Langhantel
+description: |-
+  Horizontales Langhantel-Drücken im Liegen auf dem Boden, bei dem die Oberarme bei jeder Wiederholung kontrolliert den Boden berühren – reduziert den unteren Bewegungsumfang, schont die Schulter und betont Lockout, Trizeps sowie mittlere Druckkraft.
+instructions:
+  - |-
+    Hänge die Ablagehaken niedrig in einem Power Rack ein, sodass du die Langhantel liegend vom Boden sauber herausheben kannst (nutze zusätzlich Sicherheitsablagen).
+  - |-
+    Lege dich rücklings mit den Augen unter der Stange auf den Boden, stelle die Beine angewinkelt ab oder strecke sie aus und ziehe die Schulterblätter fest nach unten.
+  - |-
+    Greife die Stange etwas breiter als schulterbreit mit geraden Handgelenken, hebe sie heraus und stabilisiere sie über der Brust.
+  - |-
+    Senke die Langhantel kontrolliert ab, bis Rückseite der Oberarme und Ellbogen sanft den Boden berühren.
+  - |-
+    Pausiere kurz bei erhaltener Körperspannung und drücke die Stange kraftvoll senkrecht zurück in die Streckung.
+cues:
+  - Berühre den Boden sanft – nicht hart abprallen lassen.
+  - |-
+    Halte die Handgelenke gerade über den Unterarmen und die Ellbogen im ca. 45-Grad-Winkel.
+  - Lasse den gesamten oberen Rücken fest im Boden verankert.
+common_mistakes:
+  - Die Ellbogen ruckartig auf den Boden aufschlagen und abfedern zu lassen.
+  - |-
+    Eine unpassende Ablagehöhe zu verwenden, die die Schultern beim Herausheben belastet.
+  - Die Handgelenke unter Last nach hinten abknicken zu lassen.
+search_terms:
+  - Floor Press
+  - Langhantel Floor Press
+  - Bankdrücken auf dem Boden
+  - LH Floor Press
+  - Bodendrücken Langhantel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

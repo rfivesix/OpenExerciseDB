@@ -1,0 +1,64 @@
+exercise_id: x-6d0f8d465ecd
+language: nl
+status: ai_authored
+translated_from: en
+name: HIIT-sessie
+description: |-
+  Algemene high-intensity intervaltraining waarbij korte, bijna maximale inspanningen worden afgewisseld met gestructureerde lichte herstelperiodes om conditie en metabole belastbaarheid te verbeteren.
+instructions:
+  - |-
+    Start met 5 minuten rustige dynamische beweging om je hartslag te verhogen en de betrokken gewrichten los te maken.
+  - |-
+    Kies een werk-rustverhouding die past bij jouw niveau, zoals 20 seconden werken / 40 seconden rust of 30 seconden werken / 30 seconden rust.
+  - |-
+    Voer elk werkinterval met hoge, strakke inspanning uit terwijl je een veilige techniek blijft bewaken.
+  - |-
+    Gebruik herstelintervallen voor rustig wandelen, gecontroleerde neusademhaling en het resetten van je houding voor de volgende ronde.
+  - |-
+    Sluit af met 3 tot 5 minuten cooling-down op lage intensiteit om ademhaling en hartslag geleidelijk te laten dalen.
+cues:
+  - |-
+    Werkintervallen horen echt zwaar aan te voelen — als elke ronde makkelijk gaat, verkort de rust of verhoog de output.
+  - |-
+    Geef bij toenemende vermoeidheid altijd voorrang aan nette techniek boven gejaagde snelheid.
+  - Richt je tijdens herstelintervallen op het vertragen van je uitademing.
+common_mistakes:
+  - De warming-up overslaan en direct in explosieve intervallen springen.
+  - |-
+    Te licht werken tijdens de werkintervallen waardoor het gewone matige duurcardio wordt.
+  - De rust zo kort maken dat de techniek al vroeg inzakt.
+search_terms:
+  - HIIT
+  - high intensity interval training
+  - intervaltraining
+  - tabata
+  - metcon
+  - cardio intervallen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

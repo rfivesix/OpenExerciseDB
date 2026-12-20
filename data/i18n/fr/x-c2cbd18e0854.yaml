@@ -1,0 +1,63 @@
+exercise_id: x-c2cbd18e0854
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat aux haltères
+description: |-
+  Un squat bilatéral fondamental effectué avec une paire d'haltères le long du corps ou sur les épaules. Il renforce l'ensemble du bas du corps et le tronc avec un matériel minimal et une mécanique accessible.
+instructions:
+  - |-
+    Tenez-vous debout, pieds environ à la largeur des épaules et pointes légèrement ouvertes, un haltère dans chaque main le long du corps en prise neutre (ou posés sur les épaules).
+  - |-
+    Tirez les épaules en arrière, sortez la poitrine et prenez une bonne inspiration pour gainer le tronc.
+  - |-
+    Fléchissez hanches et genoux ensemble pour descendre fluidement jusqu'à ce que les cuisses atteignent la parallèle ou légèrement en dessous.
+  - |-
+    Gardez les haltères proches de l'extérieur des cuisses et les deux pieds bien à plat au sol.
+  - |-
+    Poussez uniformément dans la plante des pieds pour remonter en expirant près du haut.
+cues:
+  - Gardez les haltères immobiles et proches le long des jambes.
+  - Alignez vos genoux confortablement dans la direction des orteils.
+  - Descendez entre vos hanches tout en gardant la poitrine redressée.
+  - Poussez dans tout le pied sans basculer sur les pointes.
+common_mistakes:
+  - Laisser les genoux rentrer vers l'intérieur en remontant.
+  - Arrondir le haut ou le bas du dos sous la charge.
+  - Laisser les haltères se balancer vers l'avant et entraîner le buste vers le bas.
+  - S'arrêter trop haut au lieu de descendre à une profondeur complète confortable.
+search_terms:
+  - squat haltères
+  - dumbbell squat
+  - squat valise haltères
+  - squat deux haltères
+  - squat jambes haltères
+  - squat bilatéral haltères
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

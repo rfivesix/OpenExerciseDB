@@ -1,0 +1,61 @@
+exercise_id: x-fc6662956a2b
+language: nl
+status: ai_authored
+translated_from: en
+name: Smith Machine Standing Calf Raise
+description: |-
+  Tweebenige staande kuitoefening met de geleide stang van een Smith machine over de bovenste traps, voor stabiele zware belasting zonder beperkingen door balans.
+instructions:
+  - |-
+    Plaats eventueel een stevig kuitblok of vlakke halterschijven onder de Smith machine-stang voor extra rek en zorg dat de rand niet kan kantelen.
+  - |-
+    Zet de stang net onder schouderhoogte, stap eronder zodat hij op je bovenste traps rust, draai de veiligheidshaken los en zet de ballen van je voeten stevig op het blok of de vloer.
+  - |-
+    Sta rechtop met licht gestrekte knieën, voeten op heupbreedte en aangespannen core.
+  - |-
+    Laat je hielen rustig zakken tot je een volledige gecontroleerde rek in je kuiten voelt, pauzeer kort en druk je dan verticaal zo hoog mogelijk omhoog via de bal van je voeten.
+  - |-
+    Knijp bovenin stevig aan, laat langzaam zakken en draai de stang aan het eind van de set veilig terug op de haken.
+cues:
+  - Houd je romp verticaal langs de geleide rail — leun niet naar voren of achteren.
+  - Pauzeer kort onderin om veren te voorkomen.
+  - Duw gelijkmatig door de bal van je voet met focus op de grote-teenlijn.
+common_mistakes:
+  - |-
+    De rand van een dunne schijf zo ver uit het midden gebruiken dat deze onder belasting kantelt.
+  - |-
+    De knieën buigen om de stang omhoog te veren in plaats van alleen de enkel te gebruiken.
+  - Ruim voor volledige hoogte of diepe rek stoppen.
+search_terms:
+  - Smith calf raise
+  - Smith machine calf press
+  - geleide barbell calf raise
+  - staande calf raise Smith
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

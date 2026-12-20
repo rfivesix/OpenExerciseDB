@@ -1,0 +1,63 @@
+exercise_id: x-36de57a66d9e
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla sumo con mancuerna
+description: |-
+  Una sentadilla de postura amplia sosteniendo una mancuerna en vertical entre las piernas o a la altura del pecho. Girar las puntas hacia fuera enfatiza los muslos internos y glúteos junto con un intenso trabajo de cuádriceps.
+instructions:
+  - |-
+    Coloca los pies bastante más abiertos que los hombros y gira las puntas unos 35 a 45 grados hacia fuera.
+  - |-
+    Sujeta una mancuerna pesada en vertical por el disco superior con ambas manos colgando recta entre las piernas (o recogida frente al pecho).
+  - |-
+    Mantén el pecho erguido, activa el abdomen y baja las caderas en línea recta empujando las rodillas hacia fuera sobre las puntas.
+  - |-
+    Desciende hasta que los muslos queden al menos paralelos al suelo sin dejar balancear la mancuerna.
+  - Empuja parejo con ambos pies para incorporarte apretando los glúteos arriba.
+cues:
+  - Alinea las rodillas exactamente con la dirección de las puntas abiertas.
+  - Conserva el torso erguido en vez de doblarte hacia delante.
+  - Deja que la mancuerna suba y baje recta sobre el centro de tu base.
+  - Separa el suelo con los pies al levantarte.
+common_mistakes:
+  - Dejar que las rodillas se junten hacia la línea media.
+  - |-
+    Redondear la zona lumbar o inclinarse demasiado intentando tocar el suelo con la mancuerna.
+  - Adoptar una postura tan ancha que impida bajar cómodo a buena profundidad.
+  - Permitir que los talones se despeguen del suelo.
+search_terms:
+  - sentadilla sumo con mancuerna
+  - sentadilla abierta mancuerna
+  - sumo con mancuerna
+  - sentadilla plié mancuerna
+  - sentadilla aductores mancuerna
+  - sentadilla copa sumo
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

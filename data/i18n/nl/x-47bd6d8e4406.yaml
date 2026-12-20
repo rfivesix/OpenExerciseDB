@@ -1,0 +1,62 @@
+exercise_id: x-47bd6d8e4406
+language: nl
+status: ai_authored
+translated_from: en
+name: Weight Plate Biceps Curl
+description: |-
+  Staande biceps curl waarbij je één halterschijf aan de buitenranden vasthoudt (of één schijf per hand), wat elleboogflexie combineert met extra belasting voor de onderarmen en knijpkracht.
+instructions:
+  - |-
+    Ga rechtop staan met je voeten op heupbreedte, je core aangespannen, en pak een gewichtsschijf stevig vast op 3 en 9 uur (of houd in elke hand één schijf).
+  - |-
+    Start met gestrekte armen voor je bovenbenen en je ellebogen dicht bij je ribben.
+  - |-
+    Curl de schijf in een vloeiende boog omhoog door uitsluitend vanuit de ellebogen te buigen tot deze bij borsthoogte komt.
+  - |-
+    Pauzeer kort bovenin terwijl je je biceps aanspant en stevig in de schijf blijft knijpen.
+  - |-
+    Laat de schijf langzaam zakken naar de uitgangspositie zonder je ellebogen naar achteren te laten schuiven of je schouders te laten hangen.
+cues:
+  - Houd je bovenarmen de hele herhaling strak langs je zij.
+  - |-
+    Knijp actief in de randen van de schijf zodat je polsen neutraal en je onderarmen gespannen blijven.
+  - Laat het gewicht gecontroleerd in twee tot drie seconden zakken.
+common_mistakes:
+  - Met je romp zwaaien of de heupen gebruiken om de schijf omhoog te gooien.
+  - |-
+    De ellebogen ver naar voren laten komen om hulp van de voorste schouders te pakken.
+  - De schijf tijdens de excentrische fase snel laten vallen.
+search_terms:
+  - plate curl
+  - halterschijf curl
+  - gewichtsschijf biceps curl
+  - bumper plate curl
+  - grip plate curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

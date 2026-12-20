@@ -1,0 +1,63 @@
+exercise_id: x-ca5d15a157f0
+language: de
+status: ai_authored
+translated_from: en
+name: Hip Thrust mit Körpergewicht
+description: |-
+  Beidseitige Gesäßübung mit den Schulterblättern auf einer Bank, bei der die Hüfte kontrolliert bis in die volle Streckung gedrückt wird.
+instructions:
+  - |-
+    Setze dich mit dem Rücken an eine stabile Flachbank, sodass die Kante knapp unterhalb der Schulterblätter anliegt.
+  - |-
+    Stelle beide Füße etwas breiter als hüftbreit flach auf, damit die Schienbeine oben senkrecht stehen.
+  - |-
+    Lege die Hände locker auf die Oberschenkel oder hinter den Kopf, ziehe das Kinn leicht ein und spanne den Rumpf an.
+  - |-
+    Drücke dich gleichmäßig über Fersen und Mittelfuß nach oben, bis Oberkörper und Oberschenkel eine gerade waagerechte Linie bilden.
+  - |-
+    Halte die oberste Position kurz mit fest angespanntem Gesäß und senke die Hüfte kontrolliert wieder ab.
+cues:
+  - Lass den Blick leicht nach vorn gerichtet und drehe sauber über die Bankkante.
+  - Kippe das Becken oben leicht nach hinten ein, um den Fokus im Gesäß zu halten.
+  - Halte die Knie während der gesamten Bewegung stabil in Linie mit den Fußspitzen.
+  - |-
+    Justiere den Fußabstand nach vorn bei zu viel Druck im Oberschenkel vorn oder leicht heran bei starker Beinbeuger-Belastung.
+common_mistakes:
+  - Überstrecken der Lendenwirbelsäule statt neutraler Hüftstreckung.
+  - In den Nacken fallen gelassener Kopf mit nach oben aufklappendem Brustkorb.
+  - Nach innen fallende Knie während der Aufwärtsbewegung.
+  - Hektisches Durchfedern ohne bewusste Spannung am oberen Punkt.
+search_terms:
+  - Bodyweight Hip Thrust
+  - Hip Thrust ohne Gewicht
+  - Beckenheben Bank
+  - Gesäßdrücken Körpergewicht
+  - BW Hip Thrust
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

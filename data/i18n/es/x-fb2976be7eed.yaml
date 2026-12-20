@@ -1,0 +1,59 @@
+exercise_id: x-fb2976be7eed
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación de gemelos a una pierna en máquina
+description: |-
+  Elevación unilateral de gemelos de pie realizada de una pierna en una máquina específica, que ofrece resistencia guiada pesada con estiramiento completo mientras corrige desequilibrios izquierdo-derecho.
+instructions:
+  - |-
+    Selecciona una carga notablemente menor que tu peso bilateral habitual y ajusta las almohadillas de los hombros para que apoyen cómodamente estando ligeramente flexionado.
+  - |-
+    Colócate bajo las almohadillas, activa el core, ponte erguido para levantar la carga y sitúa el metatarso del pie de trabajo en la plataforma recogiendo el pie libre detrás del tobillo.
+  - |-
+    Mantén el torso alineado verticalmente y la rodilla de trabajo casi recta con una ligera flexión suave.
+  - |-
+    Baja lentamente el talón por debajo de la plataforma hasta un estiramiento profundo y controlado, pausa un momento y sube con fluidez a máxima flexión plantar.
+  - |-
+    Aprieta firme arriba, baja bajo control, termina las repeticiones de la primera pierna y apoya ambos pies antes de cambiar de lado.
+cues:
+  - Pausa un segundo completo en el estiramiento inferior para eliminar el impulso.
+  - Empuja directamente a través del metatarso y el dedo gordo.
+  - Mantén las caderas niveladas bajo las almohadillas de los hombros.
+common_mistakes:
+  - Usar demasiado peso y rebotar deprisa en un recorrido muy corto.
+  - Arquear en exceso la zona lumbar debajo de las almohadillas.
+  - Flexionar la rodilla de trabajo al empujar para ganar palanca.
+search_terms:
+  - gemelos a una pierna en máquina
+  - máquina de gemelos unilateral
+  - pantorrilla a una pierna en máquina
+  - gemelos de pie unilateral máquina
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

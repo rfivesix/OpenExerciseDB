@@ -1,0 +1,55 @@
+exercise_id: x-84ae5d82fac7
+language: de
+status: ai_authored
+translated_from: en
+name: V-Up (Gestrecktes Klappmesser)
+description: |-
+  Fordernde Bauchübung mit dem Körpergewicht, bei der gestreckter Oberkörper und gestreckte Beine zu einer klaren V-Form zusammengeführt werden.
+instructions:
+  - |-
+    Lege dich rücklings auf eine Matte, strecke die Beine geschlossen aus und führe die Arme gerade über den Kopf.
+  - |-
+    Spanne den Rumpf fest an und hebe Oberkörper und gestreckte Beine gleichzeitig vom Boden ab.
+  - |-
+    Führe die Hände am oberen Punkt zu den Zehenspitzen und balanciere kurz in einer stabilen V-Position auf den Sitzbeinhöckern.
+  - |-
+    Senke Arme und Beine langsam und kontrolliert ab, ohne sie hart auf der Matte aufschlagen zu lassen.
+cues:
+  - Halte die Knie gestreckt und den Brustkorb aufrecht.
+  - Halte den höchsten Punkt ganz kurz an, um Schwung zu vermeiden.
+common_mistakes:
+  - Starkes Anwinkeln der Knie, um den Hebel zu verkürzen.
+  - Unkontrolliertes Zurückfallen oder Rundwerden im oberen Rücken.
+search_terms:
+  - V-Ups
+  - gestrecktes Klappmesser
+  - V-Sit Up
+  - Pike Crunch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,69 @@
+exercise_id: x-5515b08477f5
+language: fr
+status: ai_authored
+translated_from: en
+name: Marche latérale avec élastique
+description: |-
+  Un exercice de pas latéraux avec mini-élastique réalisé en légère posture athlétique pour activer et renforcer les abducteurs latéraux de la hanche.
+instructions:
+  - |-
+    Placez un mini-élastique bien à plat autour des deux jambes juste au-dessus des genoux, autour des tibias ou aux chevilles pour plus de résistance.
+  - |-
+    Descendez en quart de squat contrôlé, hanches en arrière, poitrine haute et pieds assez écartés pour créer une légère tension dans la bande.
+  - |-
+    Faites un pas de côté avec le pied meneur tout en gardant les orteils droits devant et les genoux alignés vers l'extérieur au-dessus du milieu du pied.
+  - |-
+    Ramenez l'autre pied à mi-chemin avec contrôle — sans jamais détendre complètement l'élastique — en conservant une hauteur de hanches constante.
+  - |-
+    Effectuez tous les pas prévus dans une direction avant de revenir au point de départ.
+cues:
+  - |-
+    Gardez la tête exactement à la même hauteur pendant toute la série sans sautiller.
+  - |-
+    Déclenchez chaque pas latéral depuis l'extérieur de la hanche et du fessier au lieu d'incliner le buste.
+  - |-
+    Maintenez les deux pieds bien parallèles et orientés vers l'avant pour éviter que les fléchisseurs de hanche ne dominent.
+  - |-
+    Conservez une poussée régulière des genoux vers l'extérieur contre l'élastique à chaque pas.
+common_mistakes:
+  - |-
+    Laisser l'élastique ramener les genoux vers l'intérieur ou se détendre complètement entre les pas.
+  - Balancer le haut du corps d'un côté à l'autre pour projeter les pas.
+  - |-
+    Ouvrir fortement les pointes de pieds vers l'extérieur et recruter l'avant des cuisses plutôt que les fessiers.
+  - Traîner le pied arrière au sol au lieu de le lever et le reposer proprement.
+search_terms:
+  - marche latérale élastique
+  - monster walk
+  - crab walk élastique
+  - pas chassés mini-bande
+  - band walk fessiers
+  - abduction hanche élastique
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

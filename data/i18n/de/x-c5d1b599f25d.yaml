@@ -1,0 +1,62 @@
+exercise_id: x-c5d1b599f25d
+language: de
+status: ai_authored
+translated_from: en
+name: Kettlebell-Goblet-Kniebeuge
+description: |-
+  Eine frontal beladene Kniebeuge, bei der eine Kettlebell dicht vor der Brust an den seitlichen Griffen gehalten wird. Das vordere Gegengewicht erleichtert einen aufrechten Oberkörper, tiefe Kniebeugemechanik und aktive Rumpfspannung.
+instructions:
+  - |-
+    Nimm eine Kettlebell vor die Brust und greife den Griff seitlich an den sogenannten Hörnern; die Ellbogen zeigen nach unten und liegen eng am Körper.
+  - |-
+    Stelle die Füße etwas breiter als schulterbreit auf und drehe die Fußspitzen leicht nach außen.
+  - |-
+    Spanne den Rumpf fest an und beuge kontrolliert tief zwischen die Beine ab; die Ellbogen wandern dabei leicht innen an den Knien vorbei.
+  - Halte Brustkorb und Rücken aufrecht und beide Fersen sicher auf dem Boden.
+  - |-
+    Drücke dich kraftvoll über den ganzen Fuß zurück nach oben und halte die Kugel dabei durchgehend nah an der Brust.
+cues:
+  - Die Kettlebell dicht am Brustbein fixieren
+  - Mit den Ellbogen innen sanft die Hüfte öffnen
+  - Brust stolz und Wirbelsäule über die gesamte Bewegung lang halten
+  - Beim Aufstehen den Boden leicht mit den Füßen nach außen drücken
+common_mistakes:
+  - |-
+    Die Kugel zu weit vor dem Körper halten und Schultern sowie unteren Rücken belasten
+  - In der tiefen Position die Fersen vom Boden abheben
+  - Unten stark im unteren Rücken einrunden
+  - Beim Hochdrücken die Knie nach innen zusammenfallen lassen
+search_terms:
+  - Goblet Squat Kettlebell
+  - KB Goblet Squat
+  - Kelchkniebeuge Kettlebell
+  - Kettlebell Kniebeuge vor der Brust
+  - Goblet Kniebeuge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

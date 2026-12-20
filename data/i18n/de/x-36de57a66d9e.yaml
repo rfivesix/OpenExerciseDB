@@ -1,0 +1,63 @@
+exercise_id: x-36de57a66d9e
+language: de
+status: ai_authored
+translated_from: en
+name: Kurzhantel-Sumo-Kniebeuge
+description: |-
+  Eine breitbeinige Kniebeuge mit nach außen gedrehten Fußspitzen, bei der eine Kurzhantel senkrecht zwischen den Beinen oder vor der Brust gehalten wird. Sie betont neben dem Quadrizeps besonders die Oberschenkelinnenseite und das Gesäß.
+instructions:
+  - |-
+    Stelle dich deutlich breiter als schulterbreit hin und drehe die Fußspitzen etwa 35 bis 45 Grad nach außen.
+  - |-
+    Halte eine Kurzhantel mit beiden Händen senkrecht an der oberen Seite direkt zwischen deinen Beinen oder vor der Brust.
+  - |-
+    Halte den Brustkorb aufrecht, spanne den Rumpf an und senke die Hüfte gerade nach unten ab.
+  - |-
+    Gehe so tief, dass die Oberschenkel mindestens parallel zum Boden stehen, und halte die Knie nach außen geöffnet.
+  - |-
+    Drücke dich gleichmäßig über beide Füße zurück in den Stand und spanne oben das Gesäß an.
+cues:
+  - Die Knie konsequent über den nach außen zeigenden Fußspitzen führen
+  - Den Oberkörper möglichst aufrecht halten
+  - Die Kurzhantel senkrecht auf und ab bewegen
+  - Den Boden mit beiden Füßen aktiv auseinanderdrücken
+common_mistakes:
+  - Die Knie während der Beuge oder beim Aufstehen nach innen kippen lassen
+  - Zu weit nach vorne beugen oder den unteren Rücken runden
+  - Einen so breiten Stand wählen, dass die Beweglichkeit eingeschränkt wird
+  - Die Fersen vom Boden abheben
+search_terms:
+  - Sumo Squat Kurzhantel
+  - Breite Kniebeuge Kurzhantel
+  - DB Sumo Squat
+  - Plie Squat Kurzhantel
+  - Sumo Kniebeuge
+  - Adduktoren Kniebeuge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-1f6c4d676ab3
+language: fr
+status: ai_authored
+translated_from: en
+name: Air bike
+description: |-
+  Un entraînement aérobie et anaérobie complet sur vélo à résistance par ventilateur muni de bras articulés, où la poussée et le tirage des bras s'associent au pédalage face à une résistance de l'air proportionnelle à la vitesse.
+instructions:
+  - |-
+    Réglez la hauteur de selle pour conserver une légère flexion du genou en bas du coup de pédale, et ajustez l'avance pour atteindre confortablement les poignées.
+  - |-
+    Posez les pieds sur les pédales, saisissez les poignées verticales avec les poignets neutres et redressez le buste en gainant légèrement.
+  - |-
+    Commencez à pédaler de façon fluide tout en alternant poussées et tirages actifs sur les poignées en synchronisation avec la jambe opposée.
+  - |-
+    Modulez l'intensité uniquement par l'effort : une cadence plus rapide crée une résistance d'air exponentiellement plus forte.
+  - |-
+    Maintenez une respiration régulière et rythmée pendant les blocs continus ou les intervalles intenses, puis pédalez tranquillement pour récupérer.
+cues:
+  - |-
+    Répartissez l'effort uniformément entre les jambes et le haut du corps au lieu de laisser les bras se reposer.
+  - |-
+    Gardez le buste droit et évitez de vous balancer excessivement de gauche à droite.
+  - |-
+    Poussez sur l'ensemble du cycle de pédalage, pas seulement sur la phase descendante.
+common_mistakes:
+  - Régler la selle trop basse, ce qui surcharge les genoux et réduit la puissance.
+  - Serrer excessivement les poignées et hausser les épaules vers les oreilles.
+  - Démarrer les intervalles beaucoup trop vite et s'épuiser à mi-effort.
+search_terms:
+  - assault bike
+  - echo bike
+  - vélo à air
+  - airdyne
+  - vélo ventilateur
+  - cardio air bike
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

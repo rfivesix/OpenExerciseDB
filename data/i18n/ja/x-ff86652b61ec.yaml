@@ -1,0 +1,50 @@
+exercise_id: x-ff86652b61ec
+language: ja
+status: ai_authored
+translated_from: en
+name: サスペンショントレーナー・ジャックナイフ
+description: フットストラップを使って行うサスペンション式のハイプランク・ニータック。深部体幹の安定性、腹直筋の筋力、肩周りのコントロールを強く鍛える。
+instructions:
+  - フットクレードルが床からふくらはぎほどの高さになるようサスペンショントレーナーを調整し、アンカーに背を向けて両足をストラップに入れる。
+  - 手を肩の真下に置いた力強いハイプランク姿勢を作り、体を一直線にして腹筋とお尻を締める。
+  - 肩を手の上で動かさないように保ちながら、両膝を胸の方へまっすぐ引き込んで滑らかに丸める。
+  - 腰が落ちる直前でしっかり止めつつ、両脚を一定のペースで開始のプランク姿勢へ伸ばし戻す。
+cues:
+  - 床を力強く押して肩甲骨を外転させ、上半身を安定させる。
+  - 膝を引き込む際に息を吐き、両足を揃えて均等に動かす。
+common_mistakes:
+  - フルプランクへ戻す際に腰が下へ反り落ちてしまう。
+  - 体幹と股関節からきれいに折りたたまず、肩が後ろへ揺れてしまう。
+search_terms:
+  - TRX ジャックナイフ
+  - TRX ニータック
+  - サスペンション ニータック
+  - サスペンデッド クランチ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

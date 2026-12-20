@@ -1,0 +1,67 @@
+exercise_id: x-1fce11d23476
+language: nl
+status: ai_authored
+translated_from: en
+name: Trap Bar Deadlift
+description: |-
+  Een bilaterale deadlift waarbij je in het midden van een zeshoekige trap bar staat met neutrale zijgrepen, waardoor de belasting gelijkmatiger over heupen en benen wordt verdeeld.
+instructions:
+  - |-
+    Stap in het midden van de trap bar met je voeten ongeveer op heupbreedte en je tenen licht naar buiten.
+  - |-
+    Scharnier vanuit de heupen, buig je knieën en pak het midden van beide neutrale zijgrepen stevig vast.
+  - |-
+    Haal de speling uit het frame door je borst op te tillen, je schouders omlaag te trekken en je core keihard aan te spannen.
+  - |-
+    Duw recht door je hele voet om vloeiend op te staan waarbij je romphoek gelijk blijft tot de stang voorbij kniehoogte is.
+  - |-
+    Eindig rechtop met aangespannen bilspieren zonder achterover te leunen en zet de schijven via dezelfde heup- en kniebuiging rustig terug op de grond.
+cues:
+  - |-
+    Zet je scheenbenen en hielen precies op één lijn met het midden van de handgrepen voordat je trekt.
+  - |-
+    Denk eraan om de vloer weg te duwen met je benen in plaats van met je armen omhoog te rukken.
+  - Trek je lats omlaag alsof je je schouderbladen in je achterzakken wilt steken.
+  - |-
+    Kijk neutraal een paar meter voor je op de grond in plaats van je nek omhoog te knikken.
+common_mistakes:
+  - |-
+    De grepen te ver naar voren of achteren vastpakken waardoor de stang in de lucht kantelt.
+  - De onderrug vanaf de vloer bollen omdat de core niet eerst is aangespannen.
+  - |-
+    De heupen eerst omhoog schieten waardoor de lift in een stiff-legged pull verandert.
+  - Bovenaan de rug overstrekken door voorbij verticaal achterover te leunen.
+search_terms:
+  - trap bar deadlift
+  - hex bar deadlift
+  - zeshoekige deadlift
+  - neutrale greep deadlift
+  - trap bar DL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

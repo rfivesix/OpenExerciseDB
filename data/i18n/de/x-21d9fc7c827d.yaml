@@ -1,0 +1,60 @@
+exercise_id: x-21d9fc7c827d
+language: de
+status: ai_authored
+translated_from: en
+name: Wadenstrecken an der Maschine (rotierend)
+description: |-
+  Sitzendes Waden-Isolationstraining mit gestreckten Beinen an einer horizontalen bzw. rotierenden Wadenmaschine, ganz ohne axiale Belastung der Wirbelsäule.
+instructions:
+  - |-
+    Stelle den Sitz so ein, dass deine Beine fast gestreckt sind (mit minimaler Kniebeuge), wenn die Fußballen sicher auf dem unteren Teil der Fußplatte liegen.
+  - |-
+    Lehne dich aufrecht an die Rückenlehne, greife die seitlichen Haltegriffe fest zur Fixierung der Hüfte und übernimm die Last kontrolliert.
+  - |-
+    Führe die Fersen langsam Richtung Körper zurück, bis eine deutliche, angenehme Dehnung in den Waden spürbar ist.
+  - |-
+    Drücke die Fußplatte kraftvoll über die Fußballen und Großzehen weg und halte die Endspannung am oberen Punkt kurz.
+  - |-
+    Lasse die Platte anschließend langsam und kontrolliert zurück in die volle Dehnung gleiten.
+cues:
+  - Drücke gleichmäßig über den Fußballen und besonders den Großzehenballen.
+  - Halte sowohl die Dehnung als auch die Spitzenkontraktion kurz pausiert.
+  - Lasse die Knie in einer festen, leicht gebeugten Position.
+common_mistakes:
+  - Die Knie aktiv zu beugen und zu strecken, um mit Schwung zu drücken.
+  - Aus der Dehnung herauszufedern und den vollen Bewegungsumfang zu verkürzen.
+  - Mit den Fußgelenken nach außen auf die Fußaußenkanten abzukippen.
+search_terms:
+  - Wadenmaschine horizontal
+  - Wadenpresse
+  - rotierende Wadenmaschine
+  - Wadenstrecken sitzend
+  - Rotary Calf
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

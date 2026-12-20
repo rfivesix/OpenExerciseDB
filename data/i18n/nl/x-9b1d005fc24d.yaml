@@ -1,0 +1,58 @@
+exercise_id: x-9b1d005fc24d
+language: nl
+status: ai_authored
+translated_from: en
+name: Eenarmige Kettlebell Shoulder Press
+description: |-
+  Een strikte staande unilaterale overhead press vanuit de kettlebell rackpositie die schouderkracht, stabiliteit boven het hoofd en zijdelingse rompcontrole opbouwt.
+instructions:
+  - |-
+    Breng een kettlebell via een clean in de rackpositie aan één kant: rechte neutrale pols, handvat diagonaal in de handpalm, de bel prettig tegen buitenkant onder- en bovenarm, elleboog dicht bij je ribben.
+  - |-
+    Ga rechtop staan met voeten op heup- tot schouderbreedte en span quadriceps, bilspieren en buik stevig aan.
+  - |-
+    Druk de kettlebell recht omhoog en licht opzij langs je oor zonder beendrive, waarbij je pols vloeiend draait tot je handpalm bovenaan naar voren wijst.
+  - Pauzeer boven je hoofd met je biceps bij je oor en je ribben laag.
+  - |-
+    Trek de kettlebell gecontroleerd terug in de strakke rackpositie; maak alle herhalingen af voordat je van kant wisselt.
+cues:
+  - Knijp stevig in het handvat en houd je pols helemaal recht.
+  - Zet knieën en bilspieren vast zodat er geen heupdip ontstaat (geen push press).
+  - Maak met je vrije arm lichte spanning opzij voor extra stabiliteit.
+common_mistakes:
+  - De pols onder het gewicht van de kettlebell achterover laten klappen.
+  - Opzij hangen of de onderrug hol trekken om volledige strekking te forceren.
+  - Door de knieën zakken in plaats van strikt uit de schouder te drukken.
+search_terms:
+  - eenarmige kettlebell press
+  - single-arm kettlebell shoulder press
+  - unilaterale KB press
+  - one-arm kettlebell overhead press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

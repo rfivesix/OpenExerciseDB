@@ -1,0 +1,62 @@
+exercise_id: x-91fd1cc5011e
+language: it
+status: ai_authored
+translated_from: en
+name: Sessione di aerobica
+description: |-
+  Attività cardiovascolare ritmica e continua a basso o medio impatto che combina sequenze di passi, coreografie di braccia e coordinazione globale per innalzare la frequenza cardiaca e migliorare la resistenza.
+instructions:
+  - |-
+    Libera uno spazio adeguato sul pavimento e indossa scarpe sportive con buon supporto laterale.
+  - |-
+    Riscaldati per 3–5 minuti con marcia leggera, circonduzioni delle spalle e passi laterali facili.
+  - |-
+    Muoviti in modo continuo alternando passi ritmici, ginocchiate alte, spostamenti laterali e movimenti coordinati delle braccia a un ritmo sostenibile.
+  - |-
+    Atterra morbidamente dal mesopiede al tallone con ginocchia rilassate per assorbire bene l'impatto.
+  - |-
+    Rallenta negli ultimi minuti con passi più lenti, respirazione profonda e controllata e leggera mobilità.
+cues:
+  - Rimani leggero sui piedi mantenendo le ginocchia allineate sulle punte.
+  - |-
+    Riduci l'altezza dei movimenti o elimina i saltelli se preferisci un impatto più basso.
+  - Respira con regolarità seguendo il ritmo della sessione.
+common_mistakes:
+  - Atterrare pesantemente con gambe rigide e bloccate durante passi o saltelli.
+  - Dimenticare di muovere attivamente le braccia o irrigidire il collo.
+  - Partire a un ritmo insostenibile invece di aumentare gradualmente l'intensità.
+search_terms:
+  - aerobica
+  - corso di aerobica
+  - cardio aerobico
+  - fitness musicale
+  - step aerobico
+  - cardio a basso impatto
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

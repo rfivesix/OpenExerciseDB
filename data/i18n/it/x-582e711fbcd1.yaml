@@ -1,0 +1,58 @@
+exercise_id: x-582e711fbcd1
+language: it
+status: ai_authored
+translated_from: en
+name: Curl alto ai doppi cavi sopra la testa
+description: |-
+  Un curl ai cavi in posizione doppio bicipite eseguito con le braccia parallele al pavimento per garantire tensione costante e un forte picco di contrazione.
+instructions:
+  - |-
+    Imposta entrambe le pulegge di un doppio cavo all'altezza delle spalle o leggermente più in alto e aggancia due maniglie singole a D.
+  - |-
+    Posizionati al centro tra le torri, afferra una maniglia per mano con palmi in su e solleva le braccia lateralmente parallele al pavimento.
+  - |-
+    Mantenendo i gomiti alti e fermi, piega entrambe le braccia portando le maniglie verso i lati della testa e contrai forte.
+  - |-
+    Distendi lentamente le braccia tornando alla posizione a croce senza lasciare che i gomiti si abbassino.
+cues:
+  - |-
+    Blocca la parte superiore delle braccia come in una posa frontale di doppio bicipite.
+  - |-
+    Guida leggermente il movimento con i mignoli verso l'interno al picco di contrazione.
+common_mistakes:
+  - Abbassare i gomiti mentre le maniglie si avvicinano alla testa.
+  - |-
+    Usare un carico eccessivo che costringe le spalle a sollevarsi o chiudersi in avanti.
+search_terms:
+  - curl a croce ai cavi
+  - curl doppio bicipite ai cavi
+  - curl ai cavi alti
+  - overhead cable biceps curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

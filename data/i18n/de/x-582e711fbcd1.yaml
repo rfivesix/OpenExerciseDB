@@ -1,0 +1,56 @@
+exercise_id: x-582e711fbcd1
+language: de
+status: ai_authored
+translated_from: en
+name: Doppel-Kabelzug-Bizepscurl (von oben)
+description: |-
+  Isolationsübung zwischen zwei hohen Kabelzügen mit seitlich erhobenen Armen für konstante Spannung und starke Spitzenkontraktion im Bizeps.
+instructions:
+  - |-
+    Stelle beide Rollen eines Kabelturms etwa auf Schulterhöhe oder leicht darüber ein und befestige jeweils einen Einhandgriff.
+  - |-
+    Stelle dich mittig zwischen die Türme, greife die Griffe im Untergriff und strecke beide Arme seitlich parallel zum Boden aus.
+  - |-
+    Halte die Ellbogen hoch und fixiert, während du beide Griffe in Richtung Kopfseiten einrollst und den Bizeps fest anspannst.
+  - |-
+    Strecke die Arme langsam wieder seitlich aus, ohne die Oberarme absinken zu lassen.
+cues:
+  - Fixiere die Oberarme wie bei einer Doppelbizeps-Pose.
+  - |-
+    Drehe den kleinen Finger am Ende leicht nach innen für eine stärkere Kontraktion.
+common_mistakes:
+  - Absenken der Ellbogen während des Beugens.
+  - Zu hohes Gewicht, wodurch die Schultern nach vorn oder oben ausweichen.
+search_terms:
+  - Doppelbizeps Kabelzug
+  - Cable Crucifix Curl
+  - High Cable Curl
+  - Kabelzug Bizeps seitlich
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

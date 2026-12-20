@@ -1,0 +1,65 @@
+exercise_id: x-d115a60c9662
+language: it
+status: ai_authored
+translated_from: en
+name: Affondo Laterale a Corpo Libero
+description: |-
+  Un affondo dinamico sul piano frontale eseguito con un ampio passo laterale, assorbendo il carico sull'anca del lato attivo e rispingendo fino in piedi. Sviluppa forza monopodalica, mobilità dell'interno coscia e cambio di direzione laterale.
+instructions:
+  - |-
+    Parti in piedi con i piedi uniti o alla larghezza delle anche e le mani intrecciate davanti al petto per equilibrio.
+  - |-
+    Fai un passo ampio e deciso dritto di lato con entrambi i piedi rivolti grosso modo in avanti.
+  - |-
+    Mentre il piede esterno appoggia piatto, spingi le anche indietro e piega quel ginocchio tenendo ben tesa la gamba opposta.
+  - |-
+    Scendi sotto controllo finché la coscia piegata si avvicina al parallelo mantenendo il busto alto e la colonna neutra.
+  - |-
+    Spingi con energia dal piede esterno per tornare alla posizione iniziale e alterna i lati.
+cues:
+  - |-
+    Mantieni entrambi i piedi rivolti avanti e ben piantati a terra durante l'appoggio.
+  - |-
+    Siediti con le anche indietro sopra il tallone della gamba che effettua il passo.
+  - Spingi forte con la gamba attiva anziché trascinarti indietro.
+  - Tieni completamente tesa la gamba ferma per allungare gli adduttori.
+common_mistakes:
+  - Fare un passo troppo corto o ruotare bruscamente di lato il piede che si muove.
+  - Lasciare collassare il ginocchio attivo verso l'interno o sollevare il tallone.
+  - Piegare entrambe le ginocchia anziché tenere distesa la gamba posteriore.
+  - Far cadere il petto in avanti incurvando la schiena in basso.
+search_terms:
+  - affondo laterale
+  - affondi laterali corpo libero
+  - side lunge
+  - lateral lunge
+  - affondo laterale alternato
+  - affondo piano frontale
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

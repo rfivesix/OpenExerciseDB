@@ -1,0 +1,57 @@
+exercise_id: x-0fc62fb4bed2
+language: nl
+status: ai_authored
+translated_from: en
+name: Lying Knee Raise
+description: |-
+  Een toegankelijke core-oefening op de vloer voor het onderste deel van de rechte buikspier en de heupbuigers, waarbij je gebogen knieën richting je borst trekt.
+instructions:
+  - |-
+    Ga plat op je rug op een matje liggen met je armen langs je zij, handpalmen omlaag, en je benen gestrekt tegen elkaar.
+  - |-
+    Druk je onderrug zachtjes in de vloer door je core aan te spannen voordat je je benen beweegt.
+  - |-
+    Buig je knieën terwijl je beide benen richting je borst tilt, waarbij je bekken bovenin licht van de mat rolt.
+  - |-
+    Laat je benen langzaam terugzakken tot je hielen net boven de vloer zweven, zonder dat je onderrug hol trekt.
+cues:
+  - Houd je onderrug als het ware aan de mat geplakt terwijl je benen omlaag gaan.
+  - |-
+    Adem rustig uit terwijl je je knieën intrekt om de buikspierspanning te verdiepen.
+common_mistakes:
+  - Je onderrug van de vloer laten komen tijdens het laten zakken van de benen.
+  - |-
+    Te veel snelheid en momentum uit de benen gebruiken in plaats van een gecontroleerde bekkenkanteling.
+search_terms:
+  - floor knee raise
+  - liggende knee raise
+  - bent-knee leg raise
+  - knieën optrekken liggend
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

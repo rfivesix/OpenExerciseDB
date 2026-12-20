@@ -1,0 +1,62 @@
+exercise_id: x-1f6c4d676ab3
+language: sv
+status: ai_authored
+translated_from: en
+name: Air bike
+description: |-
+  Helkroppskondition för både aerob och anaerob träning på en fläktcykel med sammankopplade handtag, där press och drag med armarna kombineras med trampning mot hastighetsstyrt luftmotstånd.
+instructions:
+  - |-
+    Justera sadelhöjden så att knäet behåller en lätt böjning i botten av tramptaget och ställ in avståndet framåt-bakåt för bekväm räckvidd till handtagen.
+  - |-
+    Sätt fötterna på pedalerna, greppa handtagen med neutrala handleder och sitt upprätt med lätt spänd bål.
+  - |-
+    Börja trampa mjukt medan du växlar mellan att pressa och dra aktivt i handtagen i takt med motsatt ben.
+  - |-
+    Styr intensiteten enbart med din ansträngning – högre kadens skapar exponentiellt större luftmotstånd från fläkthjulet.
+  - |-
+    Behåll jämn, rytmisk andning genom längre pass eller hårda intervaller och trampa sedan lätt för att varva ned.
+cues:
+  - |-
+    Fördela arbetet jämnt mellan ben och överkropp i stället för att låta armarna bara följa med.
+  - Håll överkroppen upprätt och undvik att gunga för mycket från sida till sida.
+  - Driv genom hela pedalvarvet, inte bara det nedåtgående trycket.
+common_mistakes:
+  - |-
+    Att sätta sadeln för lågt, vilket överbelastar knäna och minskar kraftutvecklingen.
+  - Att krampaktigt greppa handtagen och dra upp axlarna mot öronen.
+  - Att öppna intervaller i ett ohållbart tempo och stumna halvvägs.
+search_terms:
+  - assault bike
+  - echo bike
+  - fläktcykel
+  - airdyne
+  - airbike kondition
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-413e1048cbaa
+language: en
+status: ai_authored
+name: Indoor Cycling (Spinning)
+description: |-
+  Time-based cardiovascular workout on a weighted-flywheel indoor bike combining variable resistance levels, seated cadences, interval surges, and standing climbs.
+instructions:
+  - |-
+    Set the saddle height near hip crest level so your knee keeps a slight bend at the bottom of the stroke, then position the handlebar height and fore-aft reach comfortably.
+  - |-
+    Clip in or fasten the toe cages securely, turn the resistance knob slightly on for safety, and begin with a gentle 5-minute warm-up spin.
+  - |-
+    Progress through your planned session of steady pacing, seated speed pushes, or higher-resistance out-of-the-saddle climbs.
+  - |-
+    When standing to climb, keep sufficient resistance on the flywheel, hinge lightly over the pedals, and maintain relaxed hands on the bars.
+  - |-
+    Gradually reduce resistance and pedal easily for a few minutes to lower your heart rate before stopping the flywheel.
+cues:
+  - |-
+    Keep shoulders relaxed and elbows softly bent rather than locking out on the handlebars.
+  - Pedal smoothly through both the push down and the pull back.
+  - Always add enough resistance before lifting out of the saddle.
+common_mistakes:
+  - |-
+    Riding with minimal resistance at uncontrolled high cadence, causing bouncing in the saddle.
+  - Supporting excessive bodyweight on the wrists and hunched shoulders.
+  - Setting the saddle too high or too low, leading to knee or hip discomfort.
+search_terms:
+  - spinning
+  - spin class
+  - spin bike
+  - indoor cycle
+  - flywheel bike
+  - cycling class
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

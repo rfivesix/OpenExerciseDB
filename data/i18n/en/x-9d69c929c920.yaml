@@ -1,0 +1,62 @@
+exercise_id: x-9d69c929c920
+language: en
+status: ai_authored
+name: Resistance Band Lat Pulldown
+description: |-
+  A bent-arm vertical pull performed with an overhead-anchored resistance band, providing escalating tension toward peak lat contraction.
+instructions:
+  - |-
+    Anchor a resistance band securely to a sturdy overhead bar, door anchor, or beam, then grip it symmetrically with both hands slightly wider than shoulder width.
+  - |-
+    Position yourself standing, seated, or kneeling far enough beneath the anchor that the band holds light tension with your arms extended overhead.
+  - |-
+    Brace your core so your ribcage stays tucked down, then depress your shoulder blades to begin the pull.
+  - |-
+    Drive your elbows downward toward the sides of your ribs until your hands reach chest or upper-shoulder level.
+  - |-
+    Pause for a strong squeeze across your lats, then raise your arms smoothly back overhead without letting the anchor snap them upward.
+cues:
+  - Lead the pull with your elbows traveling down in line with the torso.
+  - Keep the chest lifted slightly while avoiding heavy backward arching.
+  - Check that both sides of the band are equal in length before every set.
+  - Slow down near the bottom where elastic tension peaks.
+common_mistakes:
+  - |-
+    Standing or sitting too close to the anchor so the movement becomes horizontal rather than vertical.
+  - Shrugging the shoulders toward the ears at the start or bottom of each rep.
+  - Over-arching the lower back to pull the hands down further.
+  - Releasing upward speed rapidly and losing control of the band stretch.
+search_terms:
+  - band lat pulldown
+  - resistance band pulldown
+  - banded pulldown
+  - home lat pulldown
+  - elastic lat pulldown
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

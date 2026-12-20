@@ -1,0 +1,64 @@
+exercise_id: x-6e70c95014e2
+language: it
+status: ai_authored
+translated_from: en
+name: Stacco sumo con tirata alta al bilanciere (SDHP)
+description: |-
+  Esercizio dinamico total body di condizionamento che collega uno stacco sumo a stance largo direttamente a una scrollata esplosiva e tirata alta. La potenza generata da anche e gambe trasporta il bilanciere verticalmente vicino al busto finché i gomiti salgono alti sopra i polsi vicino alle clavicole.
+instructions:
+  - |-
+    Imposta una posizione sumo larga con punte extraruotate di 30–45 gradi e bilanciere centrato sul mesopiede. Piega le anche con ginocchia in linea sulle punte e afferra la barra con presa stretta (circa un pollice di distanza tra le mani dentro le ginocchia).
+  - |-
+    Appiattisci la schiena, alza il petto, contrai il core e blocca le braccia tese con le spalle sopra l'asta.
+  - |-
+    Spingi forte contro il pavimento con le gambe facendo scorrere il bilanciere aderente alle tibie.
+  - |-
+    Appena la barra supera le ginocchia e le anche si avvicinano all'estensione completa, apri con esplosività le anche, scrolla con forza e solo allora tira i gomiti alti e larghi verso clavicole/mento.
+  - |-
+    Fermati un istante in alto con gomiti più alti delle mani e barra vicina al petto, poi abbassa prima i gomiti per guidare la barra dritta verso le cosce e ritorna in sicurezza a terra.
+cues:
+  - |-
+    Anche e gambe finiscono prima il lavoro: le braccia seguono solo quando il corpo è completamente disteso.
+  - |-
+    Fai sfiorare al bilanciere il busto in salita senza mai farlo oscillare in avanti.
+  - Mantieni i gomiti più alti dei polsi nel punto finale.
+common_mistakes:
+  - |-
+    Piegare troppo presto i gomiti prima che le anche si aprano, trasformando l'esercizio in una debole tirata al mento.
+  - |-
+    Arrotondare la zona lombare in partenza o nel ritorno durante serie ad alte ripetizioni.
+  - |-
+    Far collassare le ginocchia verso l'interno spingendo da terra nella posizione larga.
+search_terms:
+  - SDHP
+  - sumo deadlift high pull
+  - stacco sumo tirata alta
+  - tirata alta sumo bilanciere
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

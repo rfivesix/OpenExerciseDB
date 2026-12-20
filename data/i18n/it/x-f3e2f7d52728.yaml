@@ -1,0 +1,65 @@
+exercise_id: x-f3e2f7d52728
+language: it
+status: ai_authored
+translated_from: en
+name: Affondo Incrociato con Manubri
+description: |-
+  Un affondo posteriore diagonale alternato eseguito con i manubri lungo i fianchi o in posizione goblet. Incrociare la gamba posteriore dietro quella anteriore aumenta l'attivazione di medio gluteo e adduttori sfidando il controllo dell'anca.
+instructions:
+  - |-
+    Stai eretto con i piedi alla larghezza delle anche impugnando un manubrio per mano lungo i fianchi (oppure uno al petto).
+  - |-
+    Mantieni petto e bacino rivolti dritti in avanti mentre porti un piede diagonalmente indietro e oltre la gamba d'appoggio.
+  - |-
+    Abbassa fluidamente il ginocchio posteriore verso terra finché la coscia anteriore si avvicina al parallelo con il tallone anteriore ben saldo a terra.
+  - |-
+    Mantieni un allineamento stabile del ginocchio anteriore sopra il centro del piede evitando torsioni interne fastidiose.
+  - |-
+    Spingi con forza attraverso il piede anteriore per tornare in piedi, poi alterna sul lato opposto.
+cues:
+  - Mantieni anche e spalle quadrate verso la parete davanti a te.
+  - |-
+    Incrocia il piede posteriore solo quel tanto che consente al ginocchio anteriore di restare stabile e senza fastidi.
+  - Spingi attraverso tallone e centro del piede della gamba anteriore attiva.
+  - Scendi con controllo anziché battere il ginocchio posteriore sul pavimento.
+common_mistakes:
+  - |-
+    Incrociare troppo la gamba posteriore torcendo scomodamente il ginocchio anteriore.
+  - Ruotare busto e bacino verso il lato del passo.
+  - Lasciare sollevare il tallone anteriore durante la discesa.
+  - Usare un carico eccessivo che destabilizza il passo diagonale.
+search_terms:
+  - affondo incrociato manubri
+  - curtsy lunge manubri
+  - affondo incrociato glutei
+  - affondo diagonale manubri
+  - dumbbell curtsy lunge
+  - affondo alla reverenza
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

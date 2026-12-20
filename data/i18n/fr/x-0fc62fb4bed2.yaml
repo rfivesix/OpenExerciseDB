@@ -1,0 +1,56 @@
+exercise_id: x-0fc62fb4bed2
+language: fr
+status: ai_authored
+translated_from: en
+name: Relevé de genoux allongé
+description: |-
+  Un exercice de gainage au sol accessible aux débutants qui cible la partie inférieure du grand droit et les fléchisseurs de la hanche en ramenant les genoux fléchis vers la poitrine.
+instructions:
+  - |-
+    Allongez-vous sur le dos sur un tapis, bras le long du corps, paumes vers le sol, et jambes tendues jointes.
+  - |-
+    Plaquez doucement le bas du dos au sol en gainant la sangle abdominale avant de bouger les jambes.
+  - |-
+    Fléchissez les genoux en remontant les deux jambes vers la poitrine, en laissant le bassin s'enrouler légèrement hors du tapis en haut.
+  - |-
+    Redescendez lentement les jambes jusqu'à ce que les talons effleurent le sol sans laisser le bas du dos se cambrer.
+cues:
+  - Gardez les lombaires collées au tapis lorsque les jambes redescendent.
+  - |-
+    Expirez régulièrement en ramenant les genoux pour accentuer la contraction abdominale.
+common_mistakes:
+  - Laisser le bas du dos se cambrer et décoller du sol pendant la descente.
+  - Utiliser un élan rapide des jambes au lieu d'enrouler le bassin avec contrôle.
+search_terms:
+  - relevé de genoux au sol
+  - relevé de jambes fléchies allongé
+  - tuck de genoux allongé
+  - relevé de genoux sur le dos
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

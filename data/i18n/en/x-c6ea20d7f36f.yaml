@@ -1,0 +1,54 @@
+exercise_id: x-c6ea20d7f36f
+language: en
+status: ai_authored
+name: Seated Incline Dumbbell Hammer Curl
+description: |-
+  A bench-supported neutral-grip curl performed on an incline bench so the arms hang behind the torso, creating extended-shoulder tension on the brachialis, brachioradialis, and biceps long head.
+instructions:
+  - |-
+    Set an incline bench to roughly 45 to 60 degrees and sit back firmly with your head and shoulders resting against the pad.
+  - |-
+    Hold a pair of dumbbells with palms facing inward (neutral grip) and let your arms hang vertically straight down behind your torso line.
+  - |-
+    Keeping your elbows anchored straight beneath your shoulders, curl both dumbbells up toward the fronts of your shoulders.
+  - |-
+    Lower smoothly back down to full arm extension without letting your elbows swing forward.
+cues:
+  - Keep the shoulders pinned back against the bench pad for the whole set.
+  - Point your thumbs up toward your shoulders with neutral wrists.
+common_mistakes:
+  - Drifting the elbows forward on the way up, which removes the incline stretch.
+  - Leaning the head or upper back off the bench to finish heavy reps.
+search_terms:
+  - incline hammer curl
+  - seated incline neutral-grip curl
+  - incline bench hammer curl
+  - incline dumbbell hammer curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

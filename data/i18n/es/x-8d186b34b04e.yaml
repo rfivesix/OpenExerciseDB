@@ -1,0 +1,57 @@
+exercise_id: x-8d186b34b04e
+language: es
+status: ai_authored
+translated_from: en
+name: Abdominales completos en el suelo
+description: |-
+  El ejercicio clásico de abdominales de recorrido completo en el suelo, elevando todo el torso hacia los muslos mediante la flexión de la columna y la cadera.
+instructions:
+  - |-
+    Túmbate boca arriba sobre una esterilla con las rodillas flexionadas y los pies apoyados planos en el suelo (opcionalmente sujetos bajo un soporte).
+  - |-
+    Cruza los brazos sobre el pecho o coloca las yemas de los dedos suavemente a los lados de las sienes sin tirar de la cabeza.
+  - |-
+    Exhala y eleva de forma fluida la cabeza, los hombros y todo el torso hasta que el pecho se acerque a los muslos.
+  - |-
+    Inhala mientras vuelves a desenrollar la espalda vértebra a vértebra hasta la esterilla con total control.
+cues:
+  - |-
+    Mantén los pies pegados al suelo y evita lanzar los brazos hacia delante para hacer trampa.
+  - |-
+    Desciende enrollando la espalda despacio en lugar de dejarte caer sobre los hombros.
+common_mistakes:
+  - Entrelazar los dedos detrás de la cabeza y tirar con fuerza del cuello.
+  - Usar un impulso brusco para despegar la espalda del suelo en cada repetición.
+search_terms:
+  - sit-up clásico
+  - abdominales sit-up
+  - abdominales en el suelo
+  - abdominales con pies sujetos
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

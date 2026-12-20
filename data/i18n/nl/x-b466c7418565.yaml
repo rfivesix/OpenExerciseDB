@@ -1,0 +1,60 @@
+exercise_id: x-b466c7418565
+language: nl
+status: ai_authored
+translated_from: en
+name: Single-Leg Barbell Standing Calf Raise
+description: |-
+  Uitdagende eenbenige staande kuitoefening met een barbell op de bovenste traps, waarbij hoge kuitspanning wordt gecombineerd met stevige enkel- en core-stabilisatie.
+instructions:
+  - |-
+    Leg een barbell op bovenborsthoogte in een squatrek en kies een voorzichtig gewicht waarmee je veilig op één been kunt balanceren.
+  - |-
+    Plaats de stang op je bovenste traps, pak stevig vast, haal hem soepel uit het rek en verplaats je gewicht naar één voet terwijl je de andere voet losjes achter je enkel haakt.
+  - |-
+    Houd je romp rechtop, je heupen recht naast elkaar en je standknie bijna gestrekt met een lichte speling.
+  - |-
+    Laat je werkende hiel vloeiend zakken in een gecontroleerde rek, pauzeer kort en druk omhoog via de bal van je voet tot maximale hoogte.
+  - |-
+    Laat langzaam zakken, rond alle herhalingen aan die kant af, zet beide voeten stevig neer voordat je wisselt en leg de stang veilig terug.
+cues:
+  - Houd beide heupen tijdens de hele set op gelijke hoogte en naar voren gericht.
+  - |-
+    Blijf op een vlakke vloer totdat je balans rotsvast is voordat je een lage schijf overweegt.
+  - Beheers de pauze onderin om vering te voorkomen.
+common_mistakes:
+  - Te zwaar laden en halverwege de herhaling je balans verliezen.
+  - De knie buigen en strekken om de stang omhoog te duwen.
+  - Je bekken verdraaien of de niet-werkende heup laten zakken.
+search_terms:
+  - eenbenige barbell calf raise
+  - unilaterale barbell calf raise
+  - single-leg standing BB calf raise
+  - 1-leg barbell calf raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

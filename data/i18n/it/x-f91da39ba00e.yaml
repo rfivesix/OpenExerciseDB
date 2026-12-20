@@ -1,0 +1,61 @@
+exercise_id: x-f91da39ba00e
+language: it
+status: ai_authored
+translated_from: en
+name: Burpee broad jump
+description: |-
+  Impegnativo esercizio di potenza e condizionamento che unisce un burpee completo con petto a terra a un salto in lungo in avanti a piedi pari. Eseguito solitamente su una corsia misurata per distanza o tempo, mette rapidamente alla prova esplosività delle gambe, resistenza di spinta superiore e tenuta cardiovascolare.
+instructions:
+  - |-
+    Posizionati sulla linea di partenza di una corsia piana e libera con ampio spazio in avanti.
+  - |-
+    Appoggia le mani a terra, porta o slancia indietro i piedi in plank e scendi con petto e cosce completamente al pavimento.
+  - |-
+    Spingi su con decisione e riporta i piedi vicini alle mani con il peso ben centrato sul mesopiede.
+  - |-
+    Carica leggermente le anche, slancia le braccia in avanti e staccati orizzontalmente in un salto in lungo controllato a piedi pari.
+  - |-
+    Atterra morbidamente su entrambi i piedi con ginocchia allineate sulle punte appoggiando subito le mani avanti per il burpee successivo fino a coprire la distanza prevista.
+cues:
+  - Trova una lunghezza di salto regolare e sostenibile lungo tutta la corsia.
+  - |-
+    Atterra dolcemente con ginocchia piegate per proteggere le articolazioni e fluire nella ripetizione successiva.
+  - Respira con ritmo durante la fase a terra per non esaurirti prematuramente.
+common_mistakes:
+  - Saltare al massimo nelle prime ripetizioni e andare in affanno a metà percorso.
+  - Atterrare pesantemente a gambe rigide battendo i talloni a terra.
+  - |-
+    Lasciare cadere i fianchi inarcando la zona lombare quando ci si spinge su dal pavimento.
+search_terms:
+  - BBJ
+  - burpee salto in lungo
+  - burpee broad jumps
+  - HYROX burpee broad jumps
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

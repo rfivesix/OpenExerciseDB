@@ -1,0 +1,65 @@
+exercise_id: x-796c386460e3
+language: es
+status: ai_authored
+translated_from: en
+name: Zancada con mancuernas sobre la cabeza
+description: |-
+  Una zancada alterna realizada con una o dos mancuernas bloqueadas verticalmente sobre la cabeza. Sostener el peso arriba añade una exigencia seria de estabilidad abdominal, control de hombros y movilidad torácica al trabajo de piernas.
+instructions:
+  - |-
+    Empuja una o ambas mancuernas rectas por encima de la cabeza hasta extender los codos y situar los bíceps cerca de las orejas.
+  - |-
+    Alinea muñecas, hombros y caderas en vertical, recoge las costillas hacia abajo y activa firme el abdomen.
+  - |-
+    Da un paso controlado hacia delante o hacia atrás en zancada bajando suavemente la rodilla trasera hacia el suelo.
+  - |-
+    Mantén las mancuernas completamente quietas justo encima de los hombros hasta que el muslo delantero quede paralelo.
+  - |-
+    Empuja con el pie delantero para volver erguido y alterna las piernas conservando el bloqueo arriba.
+cues:
+  - Empuja activamente las mancuernas hacia el techo durante todo el paso.
+  - |-
+    Mantén las costillas alineadas sobre la pelvis para que la zona lumbar siga neutra.
+  - Muévete con calma y prioriza el equilibrio antes que la velocidad.
+  - Asegúrate de que la rodilla delantera siga la dirección de las puntas.
+common_mistakes:
+  - |-
+    Dejar que los codos se doblen o que las mancuernas se adelanten respecto a las orejas.
+  - Hiperextender la zona lumbar y abrir las costillas cuando aparece la fatiga.
+  - Estrechar demasiado la postura en línea recta perdiendo estabilidad lateral.
+  - Elegir pesos demasiado altos para sostener arriba con seguridad.
+search_terms:
+  - zancada sobre la cabeza mancuernas
+  - zancada aérea con mancuernas
+  - estocada sobre la cabeza
+  - zancada camarero
+  - zancada alterna brazo arriba
+  - zancada estabilidad hombro
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

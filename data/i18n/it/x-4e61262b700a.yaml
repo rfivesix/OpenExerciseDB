@@ -1,0 +1,62 @@
+exercise_id: x-4e61262b700a
+language: it
+status: ai_authored
+translated_from: en
+name: Hang clean con bilanciere (girata dalla sospensione)
+description: |-
+  Variante olimpica del clean avviata in sospensione — appena sopra le ginocchia o a metà coscia — invece che da terra. Riducendo la prima tirata affina l'estensione esplosiva delle anche, il tempismo della scrollata e l'incastro rapido in front squat completo.
+instructions:
+  - |-
+    Stacca il bilanciere fino in piedi con presa da clean alla larghezza delle spalle (consigliato hook grip) e piedi alla larghezza delle anche.
+  - |-
+    Porta indietro le anche con ginocchia leggermente piegate e schiena piatta contratta facendo scorrere il bilanciere a metà coscia o appena sopra le ginocchia con le spalle sopra l'asta.
+  - |-
+    Spingi esplosivamente a terra in tripla estensione completa di caviglie, ginocchia e anche scrollando le spalle dritte verso l'alto con braccia rilassate fino al picco dell'estensione.
+  - |-
+    Guida la barra aderente lungo il busto, tirati velocemente sotto e ruota rapidamente i gomiti avanti e in alto per ricevere il bilanciere pulitamente sui deltoidi anteriori scendendo in un front squat profondo.
+  - |-
+    Assorbi la ricezione con busto eretto e gomiti alti, risali fluidamente in piedi e poi riabbassa la barra in sospensione per la ripetizione successiva.
+cues:
+  - |-
+    Tieni il bilanciere incollato alle cosce mentre carichi ed esplodi dalla sospensione.
+  - |-
+    Completa la spinta verticale verso l'alto prima di infilarti sotto il bilanciere.
+  - |-
+    Porta i gomiti sotto velocemente così che il bilanciere poggi sulle spalle e non sui polsi.
+common_mistakes:
+  - Allontanare il bilanciere dalle cosce in avanti invece di tirare verticalmente.
+  - Piegare presto i gomiti per fare un curl anziché usare la spinta delle anche.
+  - Lasciar cadere i gomiti nella ricezione portando il busto in avanti.
+search_terms:
+  - hang clean
+  - hang squat clean
+  - girata al petto dalla sospensione
+  - clean da metà coscia
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

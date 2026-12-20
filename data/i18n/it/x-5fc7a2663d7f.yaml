@@ -1,0 +1,63 @@
+exercise_id: x-5fc7a2663d7f
+language: it
+status: ai_authored
+translated_from: en
+name: Panca declinata al multipower
+description: |-
+  Distensione su panca declinata guidata eseguita al multipower (Smith machine) lungo la guida fissa. L'inclinazione verso il basso enfatizza i fasci medio-inferiori (sternocostali) del pettorale riducendo lo stress sulla spalla anteriore ed eliminando la necessità di bilanciare il bilanciere.
+instructions:
+  - |-
+    Posiziona una panca declinata centrata nel multipower in modo che la traiettoria della barra si allinei fluidamente con la parte bassa del petto/parte alta dell'addome. Imposta i fermi di sicurezza appena sotto il punto più basso.
+  - |-
+    Aggancia saldamente le caviglie sotto i rulli, sdraiati, adduci e deprimi le scapole e assumi una presa poco più larga delle spalle.
+  - |-
+    Ruota la barra per sganciarla dai fermi della guida e stabilizzala sopra il petto inferiore.
+  - |-
+    Abbassa lentamente il bilanciere con i gomiti a circa 45 gradi dai fianchi finché sfiora o si ferma appena sopra la linea inferiore del pettorale.
+  - |-
+    Spingi con decisione dritto verso l'alto fino appena prima del blocco completo contraendo il petto basso, poi riaggancia in sicurezza la barra sui fermi al termine della serie.
+cues:
+  - Verifica il punto di contatto con la barra scarica prima di aggiungere dischi.
+  - |-
+    Mantieni le scapole ancorate in basso affinché il petto resti aperto durante tutta la spinta.
+  - |-
+    Controlla fluidamente la discesa evitando di rimbalzare sulla parte bassa della gabbia toracica.
+common_mistakes:
+  - |-
+    Posizionare la panca in modo che la barra scenda sul collo alto invece che sullo sterno inferiore.
+  - |-
+    Dimenticare di regolare i fermi di sicurezza prima di lavorare pesante in declinazione.
+  - Usare slancio eccessivo o affrettare la fase eccentrica.
+search_terms:
+  - panca declinata Smith machine
+  - distensioni declinate multipower
+  - chest press declinata multipower
+  - petto basso multipower
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

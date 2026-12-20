@@ -1,0 +1,60 @@
+exercise_id: x-d3d03228f467
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación frontal con banda elástica
+description: |-
+  Una elevación frontal amable con las articulaciones pisando una banda elástica, ofreciendo resistencia ascendente al deltoides anterior que alcanza su punto máximo a la altura del hombro.
+instructions:
+  - |-
+    Pisa el centro de una banda elástica con los pies al ancho de las caderas y agarra ambos extremos o asas frente a los muslos con palmas abajo.
+  - |-
+    Crea tensión inicial suave, activa abdomen y glúteos y mantén una ligera flexión de codos.
+  - |-
+    Eleva ambos brazos suavemente adelante y arriba hasta llegar a la altura de los hombros.
+  - |-
+    Haz una breve pausa arriba manteniendo los hombros relajados abajo y lejos de las orejas.
+  - |-
+    Baja despacio a la posición inicial sin dejar que la banda arrastre los brazos hacia abajo.
+cues:
+  - Pisa la banda con un pie para reducir tensión o abre ambos pies para aumentarla.
+  - Mantén el torso recto sin inclinarte atrás arriba.
+  - Controla la bajada con la misma calma que la subida.
+common_mistakes:
+  - |-
+    Inclinarse atrás y arquear la zona lumbar cuando la resistencia elástica llega al máximo.
+  - Encoger los hombros hacia las orejas.
+  - Soltar los brazos rápido en vez de resistir la goma.
+search_terms:
+  - elevación frontal con banda
+  - frontal hombro goma elástica
+  - elevación anterior banda
+  - hombro frontal elástico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

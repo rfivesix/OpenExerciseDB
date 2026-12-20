@@ -1,0 +1,62 @@
+exercise_id: x-4cbe84f7cec5
+language: en
+status: ai_authored
+name: Smith Machine Flat Bench Press
+description: |-
+  A flat bench press performed along the guided rail of a Smith machine. The fixed bar path removes lateral balancing demands, letting lifters focus purely on pushing strength and controlled pectoral tension, often with integrated safety stops.
+instructions:
+  - |-
+    Center a flat bench beneath the Smith machine bar so the rail tracks directly over your mid-to-lower chest when you lie down. Set the safety catches just beneath chest level.
+  - |-
+    Plant your feet firmly, squeeze your shoulder blades back and down against the bench, and grip the bar slightly wider than shoulder width.
+  - |-
+    Rotate the bar forward or back to unhook it from the catches and hold it steady over your chest.
+  - |-
+    Lower the bar under control along the fixed guide until it lightly touches or comes just above your mid-chest with elbows angled roughly 45 degrees from the torso.
+  - |-
+    Press forcefully back up until your elbows are just short of locking out, keeping chest tension active, then re-hook securely when finished.
+cues:
+  - |-
+    Check bench placement with an empty bar so the fixed rail hits the sweet spot on your chest.
+  - |-
+    Drive your upper back firmly into the pad and feet into the floor throughout each rep.
+  - Use steady tempo on the way down rather than dropping quickly onto the catches.
+common_mistakes:
+  - |-
+    Positioning the bench too far forward or back so the bar lands near the throat or stomach.
+  - |-
+    Flaring the elbows wide to 90 degrees, causing shoulder discomfort on the rigid track.
+  - Skipping the safety stop setup when training alone close to failure.
+search_terms:
+  - Smith Flat Bench
+  - Smith Machine Bench Press
+  - Guided Flat Bench Press
+  - Smith Chest Press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

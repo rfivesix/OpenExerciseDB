@@ -1,0 +1,65 @@
+exercise_id: x-413e1048cbaa
+language: es
+status: ai_authored
+translated_from: en
+name: Ciclismo indoor (spinning)
+description: |-
+  Entrenamiento cardiovascular por tiempo en bicicleta fija de volante pesado que combina distintos niveles de resistencia, cadencias sentado, cambios de ritmo e intervalos de pie.
+instructions:
+  - |-
+    Ajusta la altura del sillín a la altura de la cresta ilíaca para que la rodilla mantenga una ligera flexión en el punto bajo del pedaleo, y coloca el manillar a una distancia cómoda.
+  - |-
+    Engancha los pedales o asegura los calapiés, gira ligeramente la rueda de resistencia por seguridad y empieza con un calentamiento suave de 5 minutos.
+  - |-
+    Avanza según tu sesión planificada alternando ritmo constante, aceleraciones sentado o subidas de pie con mayor resistencia.
+  - |-
+    Al pedalear de pie en subida, mantén suficiente carga en el volante, inclínate ligeramente sobre los pedales y apoya las manos relajadas en el manillar.
+  - |-
+    Reduce poco a poco la resistencia y pedalea suave unos minutos para bajar las pulsaciones antes de frenar el volante.
+cues:
+  - |-
+    Mantén los hombros relajados y los codos algo flexionados en vez de bloquearlos sobre el manillar.
+  - |-
+    Pedalea de forma fluida tanto en la fase de empuje hacia abajo como en el arrastre hacia atrás.
+  - Añade siempre resistencia suficiente antes de levantarte del sillín.
+common_mistakes:
+  - |-
+    Pedalear sin apenas resistencia a cadencias descontroladas provocando rebotes en el sillín.
+  - Descargar demasiado peso sobre las muñecas y encorvar los hombros.
+  - |-
+    Colocar el sillín demasiado alto o bajo generando molestias en rodillas o caderas.
+search_terms:
+  - spinning
+  - clase de spinning
+  - bicicleta de spinning
+  - ciclo indoor
+  - bicicleta de volante de inercia
+  - ciclismo en interior
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

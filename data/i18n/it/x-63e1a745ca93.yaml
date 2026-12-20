@@ -1,0 +1,57 @@
+exercise_id: x-63e1a745ca93
+language: it
+status: ai_authored
+translated_from: en
+name: Curl concentrato con manubrio in presa inversa
+description: |-
+  Un curl unilaterale con manubrio ben bloccato eseguito in presa prona per isolare brachioradiale, brachiale ed estensori dell'avambraccio.
+instructions:
+  - |-
+    Siediti su una panca piana con i piedi più larghi delle spalle e inclina leggermente il busto in avanti.
+  - |-
+    Impugna un manubrio con una mano in presa prona (palmo verso il basso) e appoggia saldamente la parte posteriore del braccio contro l'interno coscia.
+  - |-
+    Mantieni il polso dritto e solleva il manubrio verso la spalla senza ruotare l'avambraccio.
+  - |-
+    Riabbassa lentamente il peso fino alla completa estensione; completa tutte le ripetizioni su un braccio prima di cambiare lato.
+cues:
+  - Mantieni le nocche rivolte avanti e in alto così il polso resta neutro e saldo.
+  - |-
+    Premi delicatamente il retro del tricipite contro la coscia per bloccare movimenti della spalla.
+common_mistakes:
+  - |-
+    Ruotare il palmo verso l'interno a metà movimento trasformandolo in un hammer curl o curl classico.
+  - Lasciare che il polso si pieghi mollemente all'indietro sotto il carico.
+search_terms:
+  - curl concentrato presa prona
+  - reverse concentration curl
+  - curl concentrato inverso manubrio
+  - curl unilaterale presa inversa
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

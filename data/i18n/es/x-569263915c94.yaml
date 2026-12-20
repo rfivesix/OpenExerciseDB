@@ -1,0 +1,58 @@
+exercise_id: x-569263915c94
+language: es
+status: ai_authored
+translated_from: en
+name: Remo inclinado con banda elástica
+description: |-
+  Un remo bilateral con bisagra de cadera pisando una banda elástica que proporciona tensión creciente alcanzando su pico justo en la retracción escapular máxima.
+instructions:
+  - |-
+    Coloca el centro de una banda elástica plano bajo ambos pies al ancho de hombros y sujeta firme extremos o asas.
+  - |-
+    Ajusta el largo del agarre para que la banda ya tenga tensión suave al inclinarte adelante con espalda plana y rodillas semiflexionadas.
+  - Conserva el abdomen activo y el torso inclinado firme cerca de 45 grados.
+  - |-
+    Tira de ambas manos hacia costillas inferiores y caderas llevando los codos atrás y juntando los omóplatos en tensión máxima.
+  - |-
+    Sostén un instante y extiende los brazos lentamente abajo contra la resistencia sin dejar aflojar la banda.
+cues:
+  - Agarra más abajo o separa los pies para incrementar la resistencia.
+  - Aprovecha la pausa de un segundo arriba donde la tensión es mayor.
+  - Mantén los hombros bajos y lejos de las orejas.
+common_mistakes:
+  - Dejar que la banda empuje los brazos rápidamente adelante al regresar.
+  - Empezar sin tensión haciendo que la mitad inferior no trabaje.
+  - Redondear la espalda o balancear el torso arriba y abajo.
+search_terms:
+  - remo inclinado con banda
+  - remo con goma elástica
+  - remo espalda en casa banda
+  - remo resistencia elástica
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

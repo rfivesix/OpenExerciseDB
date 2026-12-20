@@ -1,0 +1,62 @@
+exercise_id: x-2790eaf210f4
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Zercher-Kniebeuge
+description: |-
+  Eine frontal beladene Kniebeuge, bei der die Langhantel sicher in den Ellbogenbeugen gehalten wird. Der vordere Schwerpunkt fördert einen aufrechten Oberkörper und fordert neben Quadrizeps und Gesäß intensiv den Rumpf und oberen Rücken.
+instructions:
+  - |-
+    Stelle die Langhantel im Rack etwa auf Hüft- bis unterer Brusthöhe ein und positioniere sie fest in beiden Ellbogenbeugen.
+  - |-
+    Greife die Hände vor dem Körper ineinander, ziehe die Stange dicht an den Oberkörper und hebe sie aus der Halterung.
+  - |-
+    Tritt in einen schulterbreiten oder leicht breiteren Stand mit sanft nach außen gedrehten Fußspitzen zurück.
+  - |-
+    Spanne den Rumpf kräftig an und beuge tief zwischen die Knie ab, während Brustkorb und Ellbogen stabil oben bleiben.
+  - |-
+    Drücke dich über den gesamten Fuß kraftvoll nach oben, bis Hüfte und Knie vollständig gestreckt sind.
+cues:
+  - Die Stange nah am Körper fixieren, damit sie nicht nach vorne zieht
+  - Den Brustkorb hoch und den oberen Rücken fest halten
+  - Die Knie sauber nach außen in Richtung Fußspitzen führen
+  - Bei Druckempfindlichkeit in den Armbeugen Ärmel oder Polster nutzen
+common_mistakes:
+  - Die Arme absinken lassen, sodass der obere Rücken stark einrundet
+  - Zu flach beugen, weil die Ellbogen auf den Oberschenkeln aufsetzen
+  - Die Knie beim Aufstehen nach innen fallen lassen
+  - Die Hände locker halten statt die Stange aktiv heranzuziehen
+search_terms:
+  - Zercher Squat
+  - Zercher Kniebeuge
+  - Langhantel Zercher
+  - Kniebeuge in den Armbeugen
+  - Zercher Beuge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

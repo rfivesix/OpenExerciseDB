@@ -1,0 +1,62 @@
+exercise_id: x-47bd6d8e4406
+language: it
+status: ai_authored
+translated_from: en
+name: Curl bicipiti con disco
+description: |-
+  Curl bicipiti in piedi eseguito afferrando un singolo disco per i bordi esterni (oppure un disco per mano), combinando la flessione del gomito con un lavoro extra su avambracci e forza di presa a pinza.
+instructions:
+  - |-
+    Stai dritto con i piedi alla larghezza delle anche, core contratto, e impugna saldamente un disco alle posizioni delle 3 e delle 9 (oppure tieni un disco in ciascuna mano).
+  - Parti con le braccia distese davanti alle cosce e i gomiti vicini alle costole.
+  - |-
+    Solleva il disco con un arco fluido flettendo esclusivamente i gomiti finché si avvicina all'altezza del petto.
+  - |-
+    Fai una breve pausa in cima contraendo i bicipiti e mantenendo una presa salda sul disco.
+  - |-
+    Riabbassa lentamente il disco alla posizione iniziale senza lasciare che i gomiti vadano indietro o che le spalle si incurvino in avanti.
+cues:
+  - |-
+    Tieni la parte superiore delle braccia incollata ai fianchi per ogni ripetizione.
+  - |-
+    Stringi attivamente i bordi del disco per mantenere polsi neutri e avambracci attivi.
+  - Controlla la fase di discesa per due o tre secondi.
+common_mistakes:
+  - |-
+    Oscillare il busto o usare la spinta delle anche per lanciare il disco verso l'alto.
+  - Portare i gomiti troppo in avanti rubando lavoro con i deltoidi anteriori.
+  - Lasciar cadere velocemente il disco nella fase eccentrica.
+search_terms:
+  - plate curl
+  - curl con disco
+  - bicipiti con bumper plate
+  - curl presa disco
+  - weight plate curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

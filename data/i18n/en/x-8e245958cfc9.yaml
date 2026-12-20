@@ -1,0 +1,61 @@
+exercise_id: x-8e245958cfc9
+language: en
+status: ai_authored
+name: Skiing
+description: |-
+  Outdoor snow sport encompassing both alpine downhill skiing and cross-country Nordic skiing, combining sustained cardiovascular work with leg endurance, balance, and edge coordination.
+instructions:
+  - |-
+    Check ski bindings, boots, poles, clothing layers, and protective equipment such as a helmet before heading onto snow.
+  - |-
+    Start on gentle terrain for a brief warm-up run or easy glide to wake up your hips, knees, and ankles.
+  - |-
+    For alpine runs, stay balanced over the middle of the skis with flexed ankles and knees, initiating smooth edge turns while keeping the torso facing downhill.
+  - |-
+    For cross-country skiing, link rhythmic leg push-offs with coordinated pole plants and tall, relaxed posture.
+  - |-
+    Manage fatigue with scheduled breaks and steady hydration to keep reactions sharp throughout your session.
+cues:
+  - Press shins lightly into the front of the boots rather than sitting back.
+  - Keep hands visible in front of your torso for better balance.
+  - Look ahead down the trail or slope to plan smooth transitions.
+common_mistakes:
+  - |-
+    Leaning backward into the 'backseat,' causing quads to burn rapidly and reducing ski control.
+  - Skiing with stiff legs instead of absorbing terrain variations dynamically.
+  - Pushing past heavy fatigue at the end of the day when injury risk spikes.
+search_terms:
+  - alpine skiing
+  - downhill skiing
+  - cross-country skiing
+  - nordic skiing
+  - ski session
+  - snow skiing
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

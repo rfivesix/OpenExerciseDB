@@ -1,0 +1,68 @@
+exercise_id: x-4340f96ca6e7
+language: es
+status: ai_authored
+translated_from: en
+name: Peso muerto rumano a una pierna con barra
+description: |-
+  Una bisagra de cadera unilateral avanzada en equilibrio sobre una pierna sosteniendo una barra, que exige fuerza en la cadena posterior, estabilidad de cadera y equilibrio.
+instructions:
+  - |-
+    Ponte erguido sosteniendo una barra con agarre prono justo por fuera de las caderas, centrando todo el peso sobre el pie de trabajo.
+  - |-
+    Establece una flexión suave y estable en la rodilla de apoyo, activa el abdomen y despega ligeramente el otro pie del suelo.
+  - |-
+    Flexiona suavemente la cadera de apoyo mientras envías la pierna libre recta hacia atrás como contrapeso, manteniendo la barra cerca del muslo y la espinilla delanteros.
+  - |-
+    Baja hasta que el torso y la pierna trasera formen una línea casi horizontal o notes tensión completa en el isquiotibial de apoyo con las caderas cuadradas.
+  - |-
+    Empuja con firmeza a través del talón y la parte media del pie de apoyo para regresar erguido y completa todas las repeticiones antes de cambiar de pierna.
+cues:
+  - |-
+    Agárrate al suelo con los dedos, el talón y la base del pie de apoyo para afianzar el equilibrio.
+  - |-
+    Apunta los dedos del pie trasero directamente hacia el suelo para mantener la pelvis nivelada.
+  - |-
+    Mantén la barra deslizándose justo bajo los hombros sin alejarse de la espinilla.
+  - Fija la mirada en un punto estable del suelo un par de metros por delante.
+common_mistakes:
+  - |-
+    Dejar que la cadera de la pierna elevada se abra hacia arriba y rote hacia fuera en lugar de mantenerse nivelada.
+  - Redondear la espalda alta o baja intentando bajar más.
+  - |-
+    Permitir que la barra se separe de la pierna de apoyo, desequilibrando el centro de gravedad.
+  - |-
+    Quedarse demasiado vertical sobre la rodilla sin llevar realmente las caderas hacia atrás.
+search_terms:
+  - peso muerto rumano a una pierna
+  - peso muerto rumano unilateral con barra
+  - peso muerto una pierna barra
+  - rumano monopodial con barra
+  - equilibrio con barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

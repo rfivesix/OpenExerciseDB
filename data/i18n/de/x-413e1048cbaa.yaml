@@ -1,0 +1,62 @@
+exercise_id: x-413e1048cbaa
+language: de
+status: ai_authored
+translated_from: en
+name: Indoor Cycling (Spinning)
+description: |-
+  Zeitbasiertes Ausdauertraining auf einem Indoor-Bike mit schwerem Schwungrad, bei dem variable Widerstände, sitzende Sprints, Intervalle und Anstiege im Stehen kombiniert werden.
+instructions:
+  - |-
+    Stelle die Sattelhöhe etwa auf Hüftknochenhöhe ein, sodass das Knie am tiefsten Punkt leicht gebeugt bleibt, und passe Lenkerhöhe und Abstand bequem an.
+  - |-
+    Klicke dich sicher ein oder ziehe die Fußschlaufen fest, stelle für die Kontrolle einen leichten Grundwiderstand ein und wärme dich etwa 5 Minuten locker auf.
+  - |-
+    Absolviere deine geplante Einheit aus gleichmäßigem Fahren, sitzenden Tempophasen oder kräftigen Anstiegen im Stehen.
+  - |-
+    Achte beim Fahren im Wiegetritt auf ausreichend Widerstand am Schwungrad, eine stabile Hüftposition über den Pedalen und lockere Hände am Lenker.
+  - |-
+    Reduziere den Widerstand am Ende schrittweise und trete einige Minuten locker aus, bevor du das Rad zum Stillstand bringst.
+cues:
+  - Halte die Schultern tief und die Ellbogen leicht gebeugt.
+  - Trete gleichmäßig rund statt ruckartig.
+  - Erhöhe vor jedem Aufstehen aus dem Sattel immer zuerst den Widerstand.
+common_mistakes:
+  - Mit zu geringem Widerstand extrem schnell zu treten und im Sattel zu hüpfen.
+  - |-
+    Zu viel Körpergewicht auf den Handgelenken und hochgezogenen Schultern abzustützen.
+  - Eine unpassende Sattelhöhe zu fahren, was Knie- oder Hüftbeschwerden begünstigt.
+search_terms:
+  - Spinning
+  - Indoor Cycling
+  - Spinning-Kurs
+  - Spinbike
+  - Schwungrad-Bike
+  - Cycling
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

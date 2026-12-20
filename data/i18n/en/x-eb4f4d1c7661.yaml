@@ -1,0 +1,60 @@
+exercise_id: x-eb4f4d1c7661
+language: en
+status: ai_authored
+name: Barbell Clean Pull
+description: |-
+  An Olympic weightlifting accessory mirroring the first and second pulls of the clean from the floor without catching the barbell. It allows heavier loading than full cleans to overload explosive triple extension, back strength, and vertical trap shrug.
+instructions:
+  - |-
+    Set up over the barbell with feet hip-width apart, toes slightly out, and a shoulder-width clean grip (hook grip or lifting straps for heavier sets).
+  - |-
+    Establish a tight flat spine, lift your chest, keep shoulders slightly ahead of the bar, and engage your lats to pull slack out of the barbell.
+  - |-
+    Push smoothly with the legs off the floor while keeping your back angle constant until the bar clears your knees.
+  - |-
+    Sweep the bar close up your upper thighs and explode violently upward through ankles, knees, and hips into tall vertical triple extension.
+  - |-
+    Finish with an aggressive straight-arm shoulder shrug straight toward your ears without pulling with bent elbows, then return the bar smoothly to the floor under control.
+cues:
+  - |-
+    Push patiently with the legs off the floor—save maximum speed for the upper thighs.
+  - Drive vertically upward; never lean aggressively backward behind your heels.
+  - Keep arms long and straight right through the peak shrug.
+common_mistakes:
+  - Bending the elbows early and turning the pull into a sloppy upright row.
+  - Shooting the hips up first off the floor while the chest stays low.
+  - |-
+    Banging the bar horizontally forward off the thighs instead of driving straight up.
+search_terms:
+  - Clean Pull
+  - Olympic Clean Pull
+  - Barbell Clean Deadlift Pull
+  - Clean Extension Pull
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

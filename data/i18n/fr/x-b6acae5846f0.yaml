@@ -1,0 +1,65 @@
+exercise_id: x-b6acae5846f0
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat bulgare à la barre
+description: |-
+  Un split squat unilatéral lourd avec pied arrière surélevé et barre posée sur le haut du dos. Il permet de charger lourd pour développer la force unilatérale, l'hypertrophie des fessiers et la stabilité des hanches.
+instructions:
+  - |-
+    Placez un banc plat à quelques pas derrière le rack à squat, décrochez la barre sur les trapèzes supérieurs et reculez proprement.
+  - |-
+    Ancrez fermement le pied avant au sol et posez légèrement le dessus du pied arrière (lacets vers le bas) sur le banc derrière vous.
+  - |-
+    Gardez les hanches face à l'avant, gainez fortement le tronc et descendez le genou arrière vers le sol en fléchissant le genou et la hanche avant.
+  - |-
+    Descendez jusqu'à ce que la cuisse avant atteigne la parallèle ou un peu en dessous sans faire porter trop de poids sur le pied arrière.
+  - |-
+    Poussez fermement dans toute la plante du pied avant pour remonter, terminez toutes les répétitions d'une jambe puis changez de côté.
+cues:
+  - Gardez le talon avant bien ancré et le genou aligné au-dessus des orteils.
+  - |-
+    Utilisez le banc comme aide d'équilibre : l'essentiel du poids reste sur la jambe avant.
+  - Maintenez le haut du dos gainé pour que la barre ne bascule jamais d'un côté.
+  - Réglez les barres de sécurité ou faites-vous parer pour les séries lourdes.
+common_mistakes:
+  - |-
+    Se tenir trop près du banc, ce qui avance excessivement le genou et décolle le talon.
+  - Ouvrir les hanches sur le côté au lieu de les garder carrées vers l'avant.
+  - Laisser la barre pencher d'un côté lorsque l'équilibre vacille.
+  - Pousser fort sur le pied arrière surélevé au lieu de solliciter la jambe avant.
+search_terms:
+  - squat bulgare barre
+  - fente bulgare barre
+  - bulgarian split squat barre
+  - RFESS barre
+  - split squat pied surélevé barre
+  - fente arrière surélevée barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

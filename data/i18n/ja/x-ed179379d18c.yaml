@@ -1,0 +1,53 @@
+exercise_id: x-ed179379d18c
+language: ja
+status: ai_authored
+translated_from: en
+name: シーテッド・ディップマシン
+description: 平行棒ディップスを座ったまま調整可能な負荷で再現するガイド付きマシン種目で、上腕三頭筋・大胸筋下部・三角筋前部を鍛えます。
+instructions:
+  - 可動域のトップで手が下部胸部〜脇の下付近のハンドルを快適に握れるようシート高を調整します。
+  - 背もたれに真っ直ぐ座ります（高重量で体が浮かないよう太ももパッドやシートベルトがあれば確実に固定します）。
+  - 肩を耳から離して下に引き下げ、体幹を締めます。
+  - 肘を伸ばして肩を下制させ、腕がコントロールされた完全伸展に達するまでハンドルを滑らかに押し下げます。
+  - 上腕三頭筋を強く締めて一瞬止め、肩を耳へすくめずに心地よいストレッチまで丁寧に上へ戻します。
+cues:
+  - 上腕三頭筋重視なら上体を起こして肘を閉じ、胸重視なら少し前傾します。
+  - ハンドルが上がる間も肩甲骨を下げて後ろに引き続けます。
+  - 高重量を扱う際はシートベルトや太ももパッドで体を確実に押さえます。
+common_mistakes:
+  - 毎レップのトップで肩が耳の方へ高くすくみ上がってしまうこと。
+  - 肩関節が快適に伸展できる範囲を超えて深く落としすぎること。
+  - 適切な固定なしで体重超の負荷を使い、お尻がシートから浮いてしまうこと。
+search_terms:
+  - シーテッドディップマシン
+  - トライセプスディップマシン
+  - チェストディップマシン
+  - ディップスマシン座位
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

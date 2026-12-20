@@ -1,0 +1,61 @@
+exercise_id: x-1f6c4d676ab3
+language: de
+status: ai_authored
+translated_from: en
+name: Air Bike
+description: |-
+  Ganzkörper-Ausdauer- und Intervalltraining auf einem Luftwiderstands-Bike mit gekoppelten Armhebeln, bei dem Treten sowie Drücken und Ziehen mit den Armen einen geschwindigkeitsabhängigen Widerstand erzeugen.
+instructions:
+  - |-
+    Stelle die Sitzhöhe so ein, dass das Knie am untersten Punkt der Pedalbewegung leicht gebeugt bleibt, und passe den Sitzabstand für eine bequeme Griffposition an.
+  - |-
+    Steige auf die Pedale, umgreife die vertikalen Hebel mit neutralen Handgelenken und richte den Oberkörper stabil auf.
+  - |-
+    Beginne gleichmäßig zu treten und drücke sowie ziehe die Griffe abwechselnd im Rhythmus mit dem jeweils gegenüberliegenden Bein.
+  - |-
+    Steuere die Intensität ausschließlich über deine Leistung: Je höher die Frequenz, desto stärker steigt der Luftwiderstand des Windrads.
+  - |-
+    Atme während gleichmäßiger Einheiten oder intensiver Intervalle rhythmisch und fahre zum Abschluss einige Minuten locker aus.
+cues:
+  - Verteile die Arbeit gleichmäßig auf Beine und Oberkörper.
+  - Halte den Rumpf stabil und vermeide starkes seitliches Schaukeln.
+  - Trete flüssig rund statt nur ruckartig nach unten.
+common_mistakes:
+  - Einen zu tiefen Sattel einzustellen, was die Knie belastet und Kraft kostet.
+  - Die Griffe verkrampft zu umklammern und die Schultern zu den Ohren zu ziehen.
+  - Intervalle zu explosiv zu beginnen und vorzeitig einzubrechen.
+search_terms:
+  - Assault Bike
+  - Echo Bike
+  - Fan Bike
+  - Airdyne
+  - Luftwiderstandsbike
+  - Airbike
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

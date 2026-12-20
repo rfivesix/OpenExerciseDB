@@ -1,0 +1,61 @@
+exercise_id: x-5fc7a2663d7f
+language: de
+status: ai_authored
+translated_from: en
+name: Negativ-Bankdrücken an der Multipresse
+description: |-
+  Geführtes Negativ-Bankdrücken an der Multipresse (Smith Machine). Durch den nach unten geneigten Winkel des Oberkörpers werden vor allem die mittleren und unteren Anteile des großen Brustmuskels betont, während die vordere Schulter entlastet wird und keine seitliche Balance nötig ist.
+instructions:
+  - |-
+    Richte eine Negativbank mittig unter der Multipresse so aus, dass die Stangenschiene sauber über deiner unteren Brust verläuft. Stelle die Sicherheitsstopper knapp unterhalb der tiefsten Position ein.
+  - |-
+    Fixiere die Füße sicher unter den Beinpolstern, lege dich zurück, ziehe die Schulterblätter nach hinten-unten zusammen und greife die Stange etwas breiter als schulterbreit.
+  - |-
+    Drehe die Stange aus den Haken heraus und stabilisiere sie mit gestreckten Armen über dem unteren Brustbein.
+  - |-
+    Senke das Gewicht langsam mit etwa 45 Grad abgestellten Ellbogen ab, bis die Stange die untere Brust sanft berührt oder knapp darüber stoppt.
+  - |-
+    Drücke die Stange kraftvoll bis kurz vor die vollständige Ellbogenstreckung zurück nach oben und verriegele sie nach der letzten Wiederholung sicher in der Ablage.
+cues:
+  - Prüfe den Auftreffpunkt der Stange vorab mit leerer Hantel.
+  - |-
+    Halte die Schulterblätter tief und fest im Polster, damit die Brust stolz bleibt.
+  - Führe die Abwärtsbewegung kontrolliert aus ohne Abprallen am Brustkorb.
+common_mistakes:
+  - |-
+    Die Bank falsch auszurichten, sodass die Stange Richtung Hals oder zu weit über den Bauch läuft.
+  - Ohne eingestellte Sicherheitsstopper an der Negativbank schwer zu trainieren.
+  - Mit zu hohem Schwung zu arbeiten und die exzentrische Phase zu verkürzen.
+search_terms:
+  - Smith Decline Bench
+  - Multipresse Negativbankdrücken
+  - Decline Bankdrücken Multipresse
+  - Untere Brust Multipresse
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

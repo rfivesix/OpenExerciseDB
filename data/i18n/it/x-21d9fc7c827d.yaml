@@ -1,0 +1,64 @@
+exercise_id: x-21d9fc7c827d
+language: it
+status: ai_authored
+translated_from: en
+name: Rotary calf alla macchina (estensione polpacci)
+description: |-
+  Isolamento dei polpacci a gamba tesa da seduti eseguito su macchina orizzontale o rotary calf, spingendo con gli avampiedi contro una pedana basculante senza compressione spinale.
+instructions:
+  - |-
+    Regola il sedile in modo che le gambe siano quasi tese con una leggera flessione delle ginocchia quando gli avampiedi poggiano saldamente sulla metà inferiore della pedana.
+  - |-
+    Siediti dritto contro lo schienale, afferra le maniglie laterali per ancorare le anche e carica la corsa iniziale.
+  - |-
+    Lascia che i talloni scendano dolcemente verso di te fino a sentire un allungamento completo e confortevole nei polpacci.
+  - |-
+    Spingi con energia tramite avampiedi e alluci per ruotare la pedana lontano da te, fermandoti brevemente alla massima flessione plantare.
+  - |-
+    Ritorna lentamente e con controllo nell'allungamento profondo prima di avviare la ripetizione successiva.
+cues:
+  - |-
+    Spingi in modo uniforme con l'avampiede, privilegiando il lato dell'alluce per mantenere neutre le caviglie.
+  - |-
+    Fermati un istante pieno sia in allungamento in basso che in contrazione in alto.
+  - |-
+    Mantieni le ginocchia ferme in leggera distensione così lavorano solo i polpacci.
+common_mistakes:
+  - Piegare ed estendere le ginocchia per spingere avanti la pedana.
+  - |-
+    Rimbalzare velocemente fuori dall'allungamento accorciando la contrazione finale.
+  - Far cedere le caviglie verso l'esterno sul bordo del mignolo.
+search_terms:
+  - rotary calf
+  - calf press orizzontale
+  - macchina polpacci seduto gambe tese
+  - estensione polpacci macchina
+  - rotary calf press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

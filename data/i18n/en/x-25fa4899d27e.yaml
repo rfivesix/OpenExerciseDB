@@ -1,0 +1,64 @@
+exercise_id: x-25fa4899d27e
+language: en
+status: ai_authored
+name: Yoga Session
+description: |-
+  An open-ended duration-tracked yoga practice blending controlled breathing, joint mobility, static holds, and full-body stretching.
+instructions:
+  - |-
+    Roll out a mat in a quiet space where you can extend your arms and legs freely in every direction.
+  - |-
+    Start the timer and begin with a few minutes of slow nasal breathing and gentle spinal warm-up transitions.
+  - |-
+    Move smoothly through your chosen sequence of poses, matching each transition to an unhurried inhale or exhale.
+  - |-
+    Hold active standing, balance, or floor postures with steady engagement while backing off if any joint feels pinched.
+  - |-
+    Conclude with calm restorative stretches and several minutes of relaxed breathing before stopping the timer.
+cues:
+  - Let smooth, steady breathing set the tempo rather than rushing between postures.
+  - Distribute pressure evenly across palms and feet to spare wrists and ankles.
+  - Keep a slight micro-bend in locked knees or elbows during deep stretches.
+  - Aim for mild, productive tension rather than sharp pain in every pose.
+common_mistakes:
+  - Holding the breath during demanding balance or core postures.
+  - |-
+    Forcing end-range flexibility by rounding the lower back or shrugging the shoulders.
+  - Skipping the initial warm-up before attempting deep bends or inversions.
+  - |-
+    Rushing straight out of the final pose instead of taking time to settle breathing.
+search_terms:
+  - yoga
+  - yoga flow
+  - vinyasa
+  - hatha yoga
+  - yoga practice
+  - mobility flow
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-186682c0271b
+language: fr
+status: ai_authored
+translated_from: en
+name: Sissy Squat lesté
+description: |-
+  Un exercice exigeant d'extension de genou debout soumettant les quadriceps à un étirement intense sous charge avec un disque ou un haltère maintenu contre la poitrine.
+instructions:
+  - |-
+    Tenez-vous droit, pieds largeur de hanches, en serrant un disque ou un haltère contre la poitrine (ou d'un seul bras tout en tenant un support solide de l'autre main pour l'équilibre).
+  - |-
+    Contractez les fessiers et gainez les abdos pour conserver une ligne parfaitement droite des épaules aux genoux.
+  - |-
+    Montez sur l'avant-pied tout en avançant volontairement les genoux loin vers l'avant et en basculant le buste droit vers l'arrière.
+  - |-
+    Descendez seulement tant que la ligne de hanche reste droite et le genou indolore, en ressentant un profond étirement des quadriceps.
+  - |-
+    Poussez fort dans l'avant-pied et tendez les genoux pour vous ramener en position verticale de départ.
+cues:
+  - |-
+    Verrouillez les hanches bien droites : ne reculez pas les fesses comme dans un squat classique.
+  - |-
+    Descendez lentement dans l'étirement et augmentez l'amplitude progressivement au fil des semaines.
+  - |-
+    Utilisez d'abord un disque léger : même une faible charge est très intense en position étirée.
+common_mistakes:
+  - Casser au niveau des hanches et transformer le mouvement en quart de squat.
+  - Chuter rapidement vers le bas au lieu de contrôler la phase excentrique.
+  - |-
+    Ajouter de la charge avant de maîtriser le sissy squat complet et indolore au poids du corps.
+search_terms:
+  - sissy squat lesté
+  - sissy squat disque
+  - sissy squat avec poids
+  - weighted sissy squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

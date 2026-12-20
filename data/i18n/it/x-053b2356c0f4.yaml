@@ -1,0 +1,62 @@
+exercise_id: x-053b2356c0f4
+language: it
+status: ai_authored
+translated_from: en
+name: Sprint di corsa
+description: |-
+  Brevi intervalli di corsa ad altissima intensità eseguiti alla massima velocità o quasi su distanze misurate per sviluppare potenza anaerobica, velocità massima ed economia di corsa.
+instructions:
+  - |-
+    Riscaldati accuratamente con corsa leggera, slanci dinamici delle gambe, skip alto e due o tre allunghi progressivi.
+  - |-
+    Posizionati sulla linea di partenza di una pista piatta, campo in erba sintetica o rettilineo sicuro per una distanza tra 40 e 400 metri.
+  - |-
+    Accelera in modo fluido con una leggera inclinazione del busto avanti, spingendo le ginocchia in avanti e pompando le braccia dal fianco al viso.
+  - |-
+    Passa a una postura eretta alla massima velocità, appoggiando leggero sotto il baricentro e spingendo con potenza a terra.
+  - |-
+    Decelera gradualmente in più falcate oltre il traguardo invece di frenare di colpo, poi recupera completamente prima della prova successiva.
+cues:
+  - Mantieni rilassati viso, collo e spalle anche al massimo sforzo.
+  - Spingi i gomiti dritti indietro muovendo le mani dal fianco alla guancia.
+  - Appoggia sotto le anche con caviglia reattiva ed elastica.
+common_mistakes:
+  - |-
+    Iniziare sprint massimali senza un riscaldamento progressivo aumentando il rischio di stiramenti ai femorali.
+  - Allungare troppo la falcata atterrando molto davanti al baricentro.
+  - Fermarsi bruscamente sul traguardo invece di rallentare in sicurezza.
+search_terms:
+  - sprint
+  - allunghi veloci
+  - scatti di corsa
+  - ripetute brevi pista
+  - lavori di velocità
+  - corsa massimale
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

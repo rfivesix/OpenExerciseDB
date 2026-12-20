@@ -1,0 +1,60 @@
+exercise_id: x-10b7dfb315fb
+language: fr
+status: ai_authored
+translated_from: en
+name: Seal Row aux haltères
+description: |-
+  Un rowing horizontal strict avec appui thoracique réalisé à plat ventre sur un banc plat surélevé pour charger le haut et le milieu du dos sans aucune fatigue lombaire ni élan.
+instructions:
+  - |-
+    Surélevez solidement un banc plat sur des caisses ou disques stables afin que vos bras puissent pendre complètement tendus avec les haltères sans toucher le sol.
+  - |-
+    Allongez-vous à plat ventre sur le banc, poitrine appuyée, jambes tendues derrière vous et tête alignée dans le prolongement du dos.
+  - |-
+    Saisissez les haltères sous le banc en prise neutre ou pronation et laissez les omoplates s'étirer légèrement vers l'avant.
+  - |-
+    Tirez les deux haltères vers le bas des côtes et l'abdomen en reculant les coudes et en resserrant les omoplates.
+  - |-
+    Marquez une courte pause en haut puis redescendez sous contrôle complet jusqu'à extension totale.
+cues:
+  - Gardez le sternum collé au banc du début à la fin.
+  - Initiez chaque répétition en reculant les omoplates avant de fléchir les coudes.
+  - Vérifiez la stabilité totale des supports du banc avant de charger lourd.
+common_mistakes:
+  - Soulever la poitrine du banc pour grappiller les derniers centimètres.
+  - Relever la tête vers l'avant au lieu de regarder droit vers le sol.
+  - |-
+    Placer le banc trop bas, faisant toucher les haltères au sol avant l'extension complète.
+search_terms:
+  - seal row haltères
+  - rowing allongé banc plat haltères
+  - rowing buste posé sur banc
+  - dumbbell seal row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

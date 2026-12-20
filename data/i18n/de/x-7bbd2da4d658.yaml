@@ -1,0 +1,56 @@
+exercise_id: x-7bbd2da4d658
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Scottcurl
+description: |-
+  Streng geführter Langhantelcurl an der Scottbank, der Schwung aus der Schulter verhindert und gezielt den kurzen Bizepskopf sowie den Brachialis belastet.
+instructions:
+  - |-
+    Stelle den Sitz der Scottbank so ein, dass deine Achseln eng über der oberen Kante des schrägen Polsters anliegen.
+  - |-
+    Greife eine gerade Langhantel schulterbreit im Untergriff und lege beide Oberarmrückseiten flach auf das Polster.
+  - |-
+    Beuge die Arme kontrolliert nach oben in Richtung Schultern, während die Ellbogen Kontakt zum Polster halten.
+  - |-
+    Senke die Hantel langsam bis kurz vor die vollständige Streckung ab, ohne die Gelenke ruckartig durchzudrücken.
+cues:
+  - Bleibe mit den Achseln satt an der Oberkante des Polsters verankert.
+  - |-
+    Kontrolliere den untersten Umkehrpunkt besonders sauber zum Schutz von Ellbogen und Bizepssehne.
+common_mistakes:
+  - Zurücklehnen des Oberkörpers, um Schwung für das Gewicht zu holen.
+  - Ungebremstes Fallenlassen der Hantel in die Überstreckung.
+search_terms:
+  - Preacher Curl Langhantel
+  - Scottbank Curl
+  - Larry Scott Curl
+  - Langhantel Preacher Curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

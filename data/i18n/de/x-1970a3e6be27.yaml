@@ -1,0 +1,63 @@
+exercise_id: x-1970a3e6be27
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel Power Snatch
+description: |-
+  Eine olympische Gewichtheber-Variante des Reißens, bei der die Langhantel im breiten Reißgriff vom Boden gezogen und mit gestreckten Armen über Kopf in einer flachen Viertelkniebeuge oberhalb der Parallelen gefangen wird. Sie trainiert Explosivkraft, Schnellkraftentwicklung und Überkopfstabilität.
+instructions:
+  - |-
+    Stelle dich hüftbreit mit leicht nach außen gedrehten Fußspitzen an die Langhantel und wähle einen breiten Reißgriff (idealerweise im Daumenklemmen-Griff), sodass die Stange im aufrechten Stand in der Hüftfalte liegt.
+  - |-
+    Richte die Wirbelsäule gerade aus, halte die Brust stolz, positioniere die Schultern leicht vor der Stange und aktiviere den Latissimus.
+  - |-
+    Drücke die Stange kontrolliert vom Boden weg und halte deinen Rumpfwinkel konstant, bis sie die Knie passiert hat, dann führe sie eng an den Oberschenkeln Richtung Hüftfalte.
+  - |-
+    Streck Sprunggelenke, Knie und Hüfte explosiv gleichzeitig, ziehe die Schultern kräftig hoch und führe die Ellbogen eng nach oben.
+  - |-
+    Setze die Füße schnell leicht nach außen um und tauche blitzartig unter die Stange; strecke die Ellbogen fest über Kopf durch und fange das Gewicht in einer Viertelkniebeuge oberhalb der Parallelen ab.
+  - |-
+    Stabilisiere die Überkopfposition, richte dich vollständig auf und senke die Hantel anschließend kontrolliert ab.
+cues:
+  - |-
+    Bleibe vom Boden weg geduldig und beschleunige erst ab dem oberen Oberschenkel explosiv.
+  - Halte die Stange nah am Körper, damit sie nicht nach vorne auspendelt.
+  - Drücke die Arme aktiv gegen die Hantel in den festen Lockout.
+common_mistakes:
+  - Die Arme zu früh anzuwinkeln, bevor die Dreifachstreckung abgeschlossen ist.
+  - |-
+    Die Hantel nach vorne von der Hüfte wegzuschlagen statt sie vertikal zu beschleunigen.
+  - Zu tief unter die Parallele zu fangen oder die letzten Zentimeter nachzudrücken.
+search_terms:
+  - Power Snatch
+  - Standreißen
+  - Kraftreißen Langhantel
+  - Olympisches Standreißen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

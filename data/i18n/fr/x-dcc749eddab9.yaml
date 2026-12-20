@@ -1,0 +1,65 @@
+exercise_id: x-dcc749eddab9
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat guidé à levier (Leverage Squat)
+description: |-
+  Un squat bilatéral guidé réalisé sur une machine à épaulières type leverage, V-squat ou pivot squat. La trajectoire fixe élimine la contrainte d'équilibre afin de pousser les quadriceps et les fessiers en toute sécurité.
+instructions:
+  - |-
+    Chargez la machine, montez sur la plateforme pieds à peu près largeur d'épaules et calez fermement les épaules sous les coussins.
+  - |-
+    Saisissez les poignées, gainez le tronc, redressez-vous légèrement pour décrocher la charge et libérez le levier de sécurité.
+  - |-
+    Descendez fluidement le long de la trajectoire jusqu'à atteindre la parallèle ou légèrement en dessous, talons à plat sur le plateau.
+  - |-
+    Maintenez un alignement stable des genoux et le dos calé contre le dossier si la machine en possède un.
+  - |-
+    Poussez fermement dans toute la plante des pieds pour revenir presque jusqu'au verrouillage sans claquer les genoux, puis réenclenchez la sécurité après la dernière répétition.
+cues:
+  - |-
+    Gardez les deux talons fermement pressés contre le plateau pendant tout le mouvement.
+  - Contrôlez la phase excentrique au lieu de rebondir sur les butées basses.
+  - Ajustez la position des pieds vers l'avant ou l'arrière selon votre morphologie.
+  - |-
+    Arrêtez-vous juste avant de verrouiller durement les genoux pour garder la tension sur les quadriceps.
+common_mistakes:
+  - Laisser les talons se décoller de la plateforme en bas du mouvement.
+  - Rebondir contre les tampons ou sécurités inférieurs de la machine.
+  - Laisser les genoux s'effondrer vers l'intérieur sur les séries lourdes.
+  - Oublier de verrouiller le levier de sécurité avant de sortir de la machine.
+search_terms:
+  - leverage squat
+  - v-squat machine
+  - power squat machine
+  - squat guidé machine
+  - squat à levier
+  - machine squat charges libres
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

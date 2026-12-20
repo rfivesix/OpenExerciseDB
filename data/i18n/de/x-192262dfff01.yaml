@@ -1,0 +1,64 @@
+exercise_id: x-192262dfff01
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Pause-Kniebeuge
+description: |-
+  Eine beidseitige Langhantel-Kniebeuge mit bewusstem, bewegungslosem Stopp am tiefsten Punkt. Durch das Ausschalten des Dehnungsreflexes entwickelt die Übung explosive Kraft aus der Tiefe, eine saubere Position und starke Beinmuskulatur.
+instructions:
+  - |-
+    Lege die Langhantel auf Brusthöhe im Rack ab, hebe sie stabil auf dem oberen Rücken heraus und tritt in deinen gewohnten Kniebeuge-Stand zurück.
+  - |-
+    Atme tief in den Bauch ein, baue feste Rumpfspannung auf und senke das Gesäß kontrolliert durch gleichzeitiges Beugen von Hüfte und Knien.
+  - |-
+    Halte in der tiefsten Position mit den Oberschenkeln mindestens parallel zum Boden 1 bis 3 Sekunden vollständig still, ohne die Spannung zu lösen.
+  - |-
+    Drücke dich kraftvoll über den Mittelfuß nach oben; der Brustkorb bleibt aufrecht und die Knie folgen den Fußspitzen.
+  - |-
+    Atme im oberen Bereich aus, spanne den Rumpf erneut an und starte die nächste Wiederholung.
+cues:
+  - Unten komplett einfrieren und aktiv unter Spannung bleiben
+  - Den Boden mit den Füßen nach außen wegdrücken
+  - Die Hantelstange senkrecht über dem Mittelfuß führen
+  - Kein Durchsacken oder Abfedern am Umkehrpunkt
+common_mistakes:
+  - Die Pause abkürzen oder im Umkehrpunkt weiter leicht federn
+  - Die Rumpfspannung verlieren und im unteren Rücken einrunden
+  - |-
+    Das Gewicht auf die Zehenspitzen verlagern oder die Hüfte zuerst hochschießen lassen
+  - Zu viel Gewicht wählen, sodass Tiefe oder Haltung leiden
+search_terms:
+  - Pause Kniebeuge
+  - Paused Squat
+  - Kniebeuge mit Stopp
+  - Langhantel Kniebeuge Pause
+  - Stopp-Kniebeuge
+  - Back Squat mit Pause
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-9832bb40a764
+language: en
+status: ai_authored
+name: Assisted Chest Dip (Machine)
+description: |-
+  Counterweight-assisted parallel-bar dip performed with a forward torso lean and wider grip to shift emphasis toward the lower chest while reducing effective bodyweight load. Higher pin weight means greater assistance.
+instructions:
+  - |-
+    Select a counterweight setting on the stack—remember that a higher number removes more bodyweight and makes each repetition easier.
+  - |-
+    Rotate the dip handles to the wider setting if available, grasp them firmly, and kneel or step carefully onto the assistance pad.
+  - |-
+    Lean your torso forward roughly 20 to 30 degrees, pull your shoulders down away from your ears, and brace your core.
+  - |-
+    Lower yourself smoothly by bending your elbows moderately outward until you feel a comfortable stretch in the chest, with upper arms roughly parallel to the floor.
+  - |-
+    Press firmly through the handles to rise back to the starting height while keeping your chest-forward angle, stopping just short of harsh elbow lockout.
+cues:
+  - |-
+    Maintain the slight forward torso lean throughout the entire set to keep tension on the pectorals.
+  - Depress your shoulder blades so your neck stays long.
+  - Track your progress by gradually lowering the assistance weight over time.
+common_mistakes:
+  - |-
+    Dropping straight down upright, which shifts most work to the triceps instead of the chest.
+  - Shrugging the shoulders up toward the ears at the bottom stretch.
+  - |-
+    Sinking past a comfortable shoulder depth and stressing the front of the shoulder joint.
+search_terms:
+  - assisted dip machine
+  - machine chest dip
+  - assisted parallel bar dip
+  - counterweight chest dip
+  - gravitron chest dip
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,55 @@
+exercise_id: x-582e711fbcd1
+language: es
+status: ai_authored
+translated_from: en
+name: Curl doble en polea alta
+description: |-
+  Un curl doble de bíceps en polea realizado con los brazos elevados en paralelo al suelo para ofrecer tensión constante y una fuerte contracción máxima en el bíceps.
+instructions:
+  - |-
+    Coloca ambas poleas de una torre doble a la altura de los hombros o un poco más arriba y pon dos agarres en D.
+  - |-
+    Ponte centrado entre las torres, sujeta un asa en cada mano con las palmas hacia arriba y eleva los brazos rectos hacia los lados paralelos al suelo.
+  - |-
+    Manteniendo los codos altos e inmóviles, flexiona ambos brazos acercando las asas hacia los lados de la cabeza y aprieta con fuerza.
+  - |-
+    Extiende despacio los brazos de vuelta a la posición en cruz sin dejar que bajen los codos.
+cues:
+  - Congela los brazos en el sitio como en una pose de doble bíceps frontal.
+  - Gira ligeramente el meñique hacia dentro en el pico de la contracción.
+common_mistakes:
+  - Dejar caer los codos hacia abajo mientras las asas se acercan a la cabeza.
+  - Usar demasiado peso y obligar a los hombros a encogerse o adelantarse.
+search_terms:
+  - curl crucifijo en polea
+  - curl doble bíceps en polea alta
+  - curl en poleas altas
+  - curl de bíceps en cruz
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

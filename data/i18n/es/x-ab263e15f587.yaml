@@ -1,0 +1,57 @@
+exercise_id: x-ab263e15f587
+language: es
+status: ai_authored
+translated_from: en
+name: Curl predicador en máquina
+description: |-
+  Un ejercicio guiado de flexión de codo en máquina con almohadilla inclinada para los brazos que aporta una resistencia suave y uniforme sobre la cabeza corta del bíceps y el braquial.
+instructions:
+  - |-
+    Ajusta la altura del asiento para que las axilas reposen cómodamente sobre el borde superior de la almohadilla y los codos queden alineados con el eje de giro de la máquina.
+  - |-
+    Sujeta las asas con agarre supino y apoya la parte posterior de ambos brazos de forma plana sobre la almohadilla.
+  - |-
+    Flexiona los codos elevando la palanca hacia los hombros en un arco firme y aprieta los bíceps arriba.
+  - |-
+    Baja las asas lentamente hacia la extensión completa evitando que choquen las placas entre repeticiones.
+cues:
+  - |-
+    Alinea directamente las articulaciones de los codos con el eje de la máquina para sentir una resistencia limpia.
+  - Mantén las muñecas rectas y los hombros relajados lejos de las orejas.
+common_mistakes:
+  - |-
+    Colocar el asiento demasiado alto o bajo haciendo que los codos se despeguen del soporte durante la repetición.
+  - Bajar de golpe hasta bloquear los codos bajo mucha carga.
+search_terms:
+  - máquina de curl predicador
+  - curl Scott en máquina
+  - máquina de bíceps
+  - curl predicador guiado
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

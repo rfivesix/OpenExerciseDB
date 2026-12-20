@@ -1,0 +1,62 @@
+exercise_id: x-6e70c95014e2
+language: fr
+status: ai_authored
+translated_from: en
+name: Soulevé de terre sumo tirage haut (SDHP)
+description: |-
+  Un mouvement complet et dynamique associant un soulevé de terre sumo large directement à un haussement explosif et un tirage haut. La puissance des hanches et des jambes emmène la barre près du corps jusqu'à ce que les coudes montent plus haut que les poignets vers les clavicules.
+instructions:
+  - |-
+    Placez-vous en large écartement sumo, orteils ouverts à 30-45 degrés et barre au-dessus du médio-pied. Fléchissez les hanches, genoux alignés sur les orteils, et saisissez la barre prise serrée à l'intérieur des genoux.
+  - |-
+    Aplatissez le dos, levez la poitrine, gainez et gardez les bras tendus, épaules au-dessus de la barre.
+  - |-
+    Poussez puissamment dans le sol avec les jambes en faisant glisser la barre tout près des tibias.
+  - |-
+    Lorsque la barre passe les genoux et que les hanches approchent l'extension complète, ouvrez violemment les hanches, haussez fort les épaules, puis tirez les coudes haut et large vers les clavicules/le menton.
+  - |-
+    Marquez un instant bref en haut, coudes plus hauts que les mains et barre proche du buste, puis abaissez d'abord les coudes pour redescendre la barre le long des cuisses jusqu'au sol.
+cues:
+  - |-
+    Hanches et jambes font le travail en premier : les bras ne suivent qu'une fois le corps grand.
+  - |-
+    Faites frôler la barre le long du buste à la montée sans jamais la projeter vers l'avant.
+  - Gardez les coudes pointés plus haut que les poignets en haut du mouvement.
+common_mistakes:
+  - |-
+    Plier les bras trop tôt avant l'ouverture des hanches, transformant le tirage en faible tirage menton.
+  - Arrondir le bas du dos au départ ou au retour sur des séries longues.
+  - Laisser les genoux rentrer vers l'intérieur au décollage.
+search_terms:
+  - SDHP
+  - sumo deadlift high pull
+  - soulevé sumo tirage haut
+  - tirage haut sumo barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

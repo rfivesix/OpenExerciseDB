@@ -1,0 +1,59 @@
+exercise_id: x-fb2976be7eed
+language: de
+status: ai_authored
+translated_from: en
+name: Einbeiniges Wadenheben an der Maschine (stehend)
+description: |-
+  Einseitiges Wadenheben an der stehenden Wadenmaschine – ermöglicht eine hohe, geführte Last mit voller Dehnung und hilft gezielt dabei, Kraftunterschiede zwischen beiden Waden auszugleichen.
+instructions:
+  - |-
+    Wähle ein spürbar leichteres Gewicht als bei der beidbeinigen Variante und stelle die Schulterpolster passend auf deine Körpergröße ein.
+  - |-
+    Tritt unter die Polster, richte dich mit festem Rumpf auf, stelle den Fußballen des Arbeitsbeins sicher auf den Block und lege den freien Fuß locker hinter das Sprunggelenk.
+  - |-
+    Halte den Oberkörper senkrecht gestapelt und das Knie des Standbeins fast gestreckt.
+  - |-
+    Senke die Ferse langsam unter Blockniveau in eine tiefe, kontrollierte Dehnung ab, pausiere kurz und drücke dich dann gleichmäßig bis ganz nach oben.
+  - |-
+    Spanne die Wade oben bewusst an, senke kontrolliert ab und setze vor dem Seitenwechsel sicher beide Füße auf.
+cues:
+  - Pausiere unten eine volle Sekunde, um jeglichen Schwung zu vermeiden.
+  - Drücke gerade über Fußballen und Großzehenballen nach oben.
+  - Halte die Hüfte gerade unter den Schulterpolstern.
+common_mistakes:
+  - Mit zu hohem Gewicht und mini-kurzem Bewegungsweg zu federn.
+  - Unter den Schulterpolstern ins Hohlkreuz auszuweichen.
+  - Das Knie des Standbeins aktiv zu beugen, um nachzuhelfen.
+search_terms:
+  - Wadenmaschine einbeinig
+  - einbeiniges Wadenheben Maschine
+  - Single Leg Machine Calf Raise
+  - stehende Wadenmaschine einseitig
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,54 @@
+exercise_id: x-9c1e33ed977e
+language: de
+status: ai_authored
+translated_from: en
+name: Hammercurl mit Widerstandsband
+description: |-
+  Gelenkschonender Curl im neutralen Griff gegen steigenden Bandwiderstand für Brachialis, Brachioradialis und Bizeps.
+instructions:
+  - |-
+    Stelle dich sicher mit beiden Füßen mittig auf ein Widerstandsband und fasse die Enden im neutralen Griff (Handflächen zeigen zueinander).
+  - |-
+    Fixiere die Ellbogen dicht am Körper und baue bereits in der Startposition leichte Grundspannung im Band auf.
+  - Führe die Hände mit nach oben zeigenden Daumen kontrolliert Richtung Schultern.
+  - |-
+    Gib dem Zug des Bandes langsam nach und strecke die Arme wieder aus, ohne die Spannung ganz zu verlieren.
+cues:
+  - Halte die Oberarme eng an den Rippen fixiert.
+  - Halte den höchsten Punkt kurz, da dort der Bandwiderstand am größten ist.
+common_mistakes:
+  - Zu schnelles Zurückschnellen lassen der Arme beim Absenken.
+  - Zu schlaffes Band am Anfang, sodass unten kaum Widerstand wirkt.
+search_terms:
+  - Band Hammercurl
+  - Theraband Hammercurl
+  - Bizepscurl Widerstandsband neutral
+  - Elastic Band Hammer Curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

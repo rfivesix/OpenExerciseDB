@@ -1,0 +1,60 @@
+exercise_id: x-155c4119030d
+language: de
+status: ai_authored
+translated_from: en
+name: Horizontale Beinpresse (sitzend)
+description: |-
+  Eine geführte Beinpresse im Sitzen, bei der die Fußplatte horizontal weggedrückt wird – ideal für gelenkschonendes, rückenunterstütztes Training von Quadrizeps und Gesäß.
+instructions:
+  - |-
+    Stelle den Sitz so ein, dass deine Knie bei flach und schulterbreit aufgesetzten Füßen etwa im 90-Grad-Winkel stehen.
+  - |-
+    Lege unterer Rücken, Gesäß und Kopf sauber an die Rückenlehne und umfasse die seitlichen Griffe fest.
+  - |-
+    Spanne den Rumpf an und drücke dich gleichmäßig über den gesamten Fuß horizontal von der Platte weg.
+  - |-
+    Strecke die Knie fast vollständig durch, ohne sie ganz einzurasten, um die Muskelspannung aufrechtzuerhalten.
+  - |-
+    Kehre flüssig und kontrolliert in die Ausgangsposition zurück, ohne den Gewichtsblock abzusetzen oder aufschlagen zu lassen.
+cues:
+  - |-
+    Halte die Knie während der gesamten Bewegung sauber in Richtung der Fußspitzen ausgerichtet.
+  - Lass das Gesäß auch in der tiefsten Position fest auf dem Sitzpolster.
+  - Führe die Rückbewegung bewusst langsam und kontrolliert aus.
+common_mistakes:
+  - Die Knie am Ende der Druckphase ruckartig durchdrücken bzw. überstrecken.
+  - Die Fersen von der Platte abheben, meist weil der Sitz zu nah eingestellt ist.
+  - Die Knie unter hoher Last nach innen wegknicken lassen.
+search_terms:
+  - Horizontale Beinpresse sitzend
+  - Beinpresse sitzend
+  - Beinpresse Maschine
+  - Seated Horizontal Leg Press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

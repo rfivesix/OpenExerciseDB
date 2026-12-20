@@ -1,0 +1,62 @@
+exercise_id: x-e7d78f5fbd50
+language: sv
+status: ai_authored
+translated_from: en
+name: Bröststödd T-bar-rodd i maskin
+description: |-
+  En tung viktplatteladdad horisontell rodd stadigt stödd mot en vinklad bröstdyna, vilket ger maximalt ryggfokus med minimal belastning på ländryggen.
+instructions:
+  - |-
+    Justera fotplattans höjd så att övre bröstet vilar stadigt mot dynans övre del utan att hindra andningen eller trycka mot halsen.
+  - |-
+    Stå stadigt på den vinklade plattformen, pressa bröstet mot dynan och greppa de breda överhands- eller neutrala handtagen (brett för övre rygg, smalt neutralt för lats).
+  - |-
+    Lyft hävstången från viloläget och låt armarna sträckas ut helt så att skulderbladen glider lätt isär i en stretch.
+  - |-
+    Dra handtagen kraftfullt uppåt och bakåt mot nedre bröstet eller övre magen och kläm ihop skulderbladen ordentligt i toppläget.
+  - |-
+    Sänk långsamt längs den ledade bågen tillbaka till full sträckning utan att släppa ner hävstången i stoppet.
+cues:
+  - Håll bröstet pressat mot dynan i stället för att lätta när du drar.
+  - |-
+    Välj handtagsvinkel efter mål: armbågarna nära kroppen för lats, bredare utåt för romboider och mellersta trapezius.
+  - Kontrollera den fulla stretchen i botten av varje repetition.
+common_mistakes:
+  - |-
+    Att lyfta bröstet från dynan och ta fart med överkroppen för att rycka upp vikterna.
+  - |-
+    Att ställa fotplattan för högt eller lågt så att bröstkorgen hänger utanför kanten.
+  - Att vända för tidigt i botten innan skulderbladen hinner glida isär.
+search_terms:
+  - bröststödd T-bar rodd
+  - T-bar rodd maskin
+  - bröststödd rodd maskin
+  - sälrodd T-bar
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

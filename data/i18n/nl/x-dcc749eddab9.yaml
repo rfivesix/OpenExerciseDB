@@ -1,0 +1,65 @@
+exercise_id: x-dcc749eddab9
+language: nl
+status: ai_authored
+translated_from: en
+name: Machine Leverage Squat
+description: |-
+  Een geleide bilaterale squat op een leverage-, V-squat- of scharnierende squatmachine met schouderkussens. De vaste baan neemt balansbeperkingen weg zodat je quadriceps en bilspieren veilig tot dicht bij spierfalen kunt trainen.
+instructions:
+  - |-
+    Laad de machine, stap op de voetplaat met je voeten op ongeveer schouderbreedte en plaats je schouders stevig onder de kussens.
+  - |-
+    Pak de handgrepen vast, span je core aan, sta een stukje op om de belasting op te tillen en zet de veiligheidshendel los.
+  - |-
+    Zak vloeiend langs de baan van het apparaat tot je bovenbenen parallel of iets lager staan met platte hielen op het platform.
+  - |-
+    Houd je knieën stabiel in lijn en blijf tegen de rugleuning aanleunen als het toestel die heeft.
+  - |-
+    Duw stevig door je hele voeten terug tot bijna volledige strekking zonder je knieën op slot te klappen en zet de veiligheidshendel na de laatste herhaling weer vast.
+cues:
+  - Houd beide hielen de hele herhaling plat tegen de voetplaat.
+  - Controleer het zaktempo in plaats van op de onderste stops te vallen.
+  - |-
+    Pas je voetpositie iets naar voren of achteren aan voor comfortabele hefboomwerking.
+  - |-
+    Stop net voor een harde knie-lockout om constante spanning op de quadriceps te houden.
+common_mistakes:
+  - De hielen onderin van de voetplaat laten loskomen.
+  - Opveren tegen de onderste bumpers of veiligheidsstops van de machine.
+  - De knieën tijdens zware herhalingen naar binnen laten vallen.
+  - Vergeten de veiligheidshendel vast te zetten voordat je uitstapt.
+search_terms:
+  - leverage squat
+  - v-squat machine
+  - power squat machine
+  - pendulum squat
+  - squatmachine schouderkussens
+  - machine squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

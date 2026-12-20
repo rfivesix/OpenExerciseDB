@@ -1,0 +1,61 @@
+exercise_id: x-97fc21feb069
+language: sv
+status: ai_authored
+translated_from: en
+name: Släddrag
+description: |-
+  En mångsidig slädviktövning där du drar en lastad släde över en uppmätt sträcka med rep, rem eller sele. Utförd hand över hand mot släden eller baklänges gående bygger den arbetskapacitet, dragstyrka och skonsam benuthållighet.
+instructions:
+  - |-
+    Lasta en träningssläde lagom tungt för underlaget och fäst ett tjockt rep, remhandtag eller sele säkert.
+  - |-
+    Vid hand-över-hand-drag med rep: sjunk ned i en låg atletisk kvartsböj vänd mot släden, spänn bålen och växla kraftfulla drag med vardera handen tills släden når din markering.
+  - |-
+    Vid baklänges släddrag: håll remmarna med raka armar, luta dig lätt bakåt med högt bröst och aktiverat säte och gå baklänges i jämna steg.
+  - Håll en distinkt rytm och jämn andning tills målsträckan eller tiden är klar.
+  - |-
+    Återställ lugnt och låt släden stanna helt innan du släpper handtagen eller byter riktning.
+cues:
+  - |-
+    Håll dig låg och stabil med laddade höfter i stället för att böja dig fram i midjan.
+  - Behåll konstant spänning i repet eller remmen och undvik att låta den slakna.
+  - Driv medvetet genom varje steg eller dragtag utan att stressa balansen.
+common_mistakes:
+  - Att runda ländryggen och rycka i repet genom att böja ryggraden.
+  - |-
+    Att gå för upprätt vid baklänges drag i stället för att luta sig bakåt in i belastningen.
+  - |-
+    Att lasta släden så tungt att rörelsen stannar upp i stället för att flyta jämnt.
+search_terms:
+  - sled pull
+  - slädrep
+  - prowler pull
+  - baklänges släddrag
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

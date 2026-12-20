@@ -1,0 +1,62 @@
+exercise_id: x-e9d1d06da11b
+language: it
+status: ai_authored
+translated_from: en
+name: Leg Press Monopodalica alla Macchina
+description: |-
+  Una leg press unilaterale eseguita su pressa orizzontale o a 45 gradi per correggere asimmetrie tra destra e sinistra e caricare quadricipiti e glutei con la schiena supportata.
+instructions:
+  - |-
+    Posizionati su una leg press orizzontale o a 45 gradi appoggiando il piede attivo leggermente verso il centro della pedana.
+  - |-
+    Tieni l'altro piede comodamente appoggiato a terra di lato o fermo sul telaio senza dare spinta.
+  - |-
+    Mantieni zona lombare, glutei e bacino saldamente ancorati allo schienale impugnando le maniglie laterali.
+  - |-
+    Sgancia il fermo di sicurezza (se usi una pressa a 45 gradi) e scendi fluidamente finché il ginocchio raggiunge una flessione profonda e comoda senza che il bacino si sollevi dal sedile.
+  - |-
+    Spingi uniformemente con tutto il piede attivo tornando verso l'estensione, fermandoti appena prima del blocco del ginocchio. Completa tutte le ripetizioni su una gamba prima di cambiare.
+cues:
+  - |-
+    Mantieni il ginocchio attivo allineato direttamente sopra il secondo e il terzo dito del piede.
+  - Ferma la discesa appena prima che il coccige ruoti o si stacchi dal sedile.
+  - |-
+    Inizia dalla gamba più debole ed esegui lo stesso identico numero di ripetizioni sul lato più forte.
+common_mistakes:
+  - Lasciare collassare verso l'interno il ginocchio lavoratore durante la spinta.
+  - Permettere al bacino di ruotare o sollevarsi dal sedile in massima profondità.
+  - |-
+    Aiutarsi spingendo con l'altra gamba o bloccare duramente il ginocchio in estensione.
+search_terms:
+  - leg press una gamba
+  - leg press monopodalica
+  - pressa unilaterale gambe
+  - single leg press macchina
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

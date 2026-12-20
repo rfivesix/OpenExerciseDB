@@ -1,0 +1,63 @@
+exercise_id: x-1970a3e6be27
+language: sv
+status: ai_authored
+translated_from: en
+name: Styrkeryck med skivstång
+description: |-
+  En olympisk ryckvariant som dras från golvet med brett ryckgrepp och fångas med raka armar över huvudet i en kvartsböj ovanför parallellt djup för maximal kraftutveckling och stånghastighet.
+instructions:
+  - |-
+    Ställ dig framför skivstången med höftbrett mellan fötterna och tårna lätt utåt. Ta ett brett ryckgrepp (ofta tumgrepp) så att stången hamnar i höftvecket när du står rakt.
+  - |-
+    Sätt ryggen platt och stark med bröstet uppe, axlarna något framför stången och aktiverade lats för att hålla stången nära.
+  - |-
+    Tryck mjukt genom golvet med bibehållen överkroppsvinkel tills stången passerar knäna och svep den sedan nära låren in i höftvecket.
+  - |-
+    Explodera uppåt genom fotleder, knän och höfter samtidigt, shruga hårt och för armbågarna högt medan stången stiger vertikalt.
+  - |-
+    Lyft fötterna lätt utåt och snärta snabbt ned under stången medan du slår ut raka armar i stabil utlåsning och fångar vikten i en kvartsböj ovanför parallellt djup.
+  - |-
+    Stabilisera vikten över huvudet och res dig sedan helt upprätt innan du sänker skivstången säkert tillbaka ned.
+cues:
+  - Var tålmodig från golvet och explodera först när stången når övre låret.
+  - Håll stången svepande tätt längs kroppen så att du slipper jaga den framåt.
+  - Tryck aggressivt uppåt mot stången för att låsa armbågarna stadigt i fångsten.
+common_mistakes:
+  - |-
+    Att böja armarna tidigt innan trippelsträckningen är klar, vilket stjäl benkraft.
+  - Att kasta ut stången framåt från höfterna i stället för att driva rakt uppåt.
+  - |-
+    Att fånga under parallellt djup (vilket blir ett fullt ryck) eller pressa ut de sista centimetrarna över huvudet.
+search_terms:
+  - power snatch
+  - styrkeryck
+  - olympiskt styrkeryck
+  - ryck ovanför parallellt
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-8c3468229050
+language: sv
+status: ai_authored
+translated_from: en
+name: Kettlebell snatch
+description: |-
+  Ett explosivt enarmslyft med kettlebell som driver vikten från baksvingen mellan benen rakt upp till låst arm över huvudet i en enda sammanhängande rörelse.
+instructions:
+  - |-
+    Stå något bredare än axelbrett bakom en kettlebell på golvet. Fäll bak höften med neutral rygg, greppa handtaget stadigt med ena handen och spänn bålen.
+  - Sväng in vikten aggressivt högt mellan benen för att ladda säte och baksida lår.
+  - |-
+    Driv höfterna explosivt till rak hållning så att vikten accelererar uppåt längs en tight vertikal bana nära kroppen – inte i en vid sving.
+  - |-
+    När vikten passerar brösthöjd och känns viktlös slår du handen rakt upp genom handtaget mot taket så att klotet rullar mjukt över handleden till staplad utlåsning med biceps vid örat.
+  - |-
+    Stabilisera kort med nedpackad axel och revbenen neddragna, tippa sedan vikten lätt över underarmen i ett nära vertikalt fall och led den tillbaka mellan låren för nästa repetition innan du byter arm.
+cues:
+  - |-
+    Tryck fingrarna rakt upp mot taket när vikten passerar ansiktet för att undvika slag på handleden.
+  - Håll vikten tight som ett högt drag innan du låser ut över huvudet.
+  - Packa ned axeln och lås armbågen stadigt i toppläget.
+common_mistakes:
+  - |-
+    Att kasta ut vikten långt framåt så att den smäller smärtsamt mot handledens baksida i toppen.
+  - Att dra främst med arm och axel i stället för att utgå från höftdrivet.
+  - |-
+    Att svanka i ländryggen i utlåsningen i stället för att hålla bålen spänd över bäckenet.
+search_terms:
+  - KB snatch
+  - ryck kettlebell
+  - enarms kettlebell snatch
+  - kettlebell ryck
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

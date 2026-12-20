@@ -1,0 +1,63 @@
+exercise_id: x-7d3f7ef94ef0
+language: nl
+status: ai_authored
+translated_from: en
+name: Jumping Lunges
+description: |-
+  Een dynamische, afwisselende plyometrische lunge waarbij je recht omhoog springt en in de lucht van been wisselt. Ontwikkelt explosieve kracht, coördinatie, balans en conditie in het onderlichaam.
+instructions:
+  - |-
+    Begin in een stabiele uitvalstand met beide knieën rond 90 graden gebogen en de achterste knie net boven de vloer.
+  - |-
+    Houd je romp rechtop, core aangespannen en armen gebogen langs je zij, klaar om de sprong aan te sturen.
+  - |-
+    Duw krachtig af door beide benen om recht omhoog te springen en wissel in de lucht vloeiend je voorste en achterste been.
+  - |-
+    Land zacht in de tegenovergestelde uitvalstand en vang de schok op via de ballen van je voeten, quadriceps en bilspieren.
+  - Houd controle in heupen en romp en herhaal in een gelijkmatig ritme.
+cues:
+  - Spring verticaal voor voldoende luchttijd voordat je je voeten wisselt.
+  - Land zacht en geruisloos terwijl de voorste knie mooi recht blijft.
+  - Gebruik een gecoördineerde tegenovergestelde armzwaai voor extra balans.
+  - Houd je borst opgericht en klap de achterste knie niet tegen de vloer.
+common_mistakes:
+  - De achterste knie hard op de grond laten stuiteren bij de landing.
+  - |-
+    De voorste knie naar binnen laten vallen of extreem ver voorbij de tenen schieten.
+  - Ver naar voren leunen in plaats van recht omhoog te springen.
+  - Bij vermoeidheid doorgaan met slordige landingen.
+search_terms:
+  - jumping lunges
+  - gesprongen lunges
+  - jump lunge
+  - split squat jump
+  - plyometrische lunge
+  - wisselsprong lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

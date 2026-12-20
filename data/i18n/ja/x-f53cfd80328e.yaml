@@ -1,0 +1,58 @@
+exercise_id: x-f53cfd80328e
+language: ja
+status: ai_authored
+translated_from: en
+name: レジスタンスバンド・スクワット
+description: |-
+  ループバンドを踏んで肩の後ろまたは肩の高さで保持して行う両脚スクワットです。立ち上がるにつれて張力が増大する関節に優しいバリエーションで、自宅トレや補助種目に最適です。
+instructions:
+  - 肩幅程度でつま先を軽く外に向け、ループバンドの上に左右均等に立ちます。
+  - 注意しながらバンドの上部を肩の後ろに乗せるか、胸・肩の高さで前側にしっかり保持します。
+  - 体幹を締めて胸を起こし、太ももが平行かわずかに下になるまで滑らかにしゃがみ込みます。
+  - バンドに下へ弾かれないよう、下降局面をしっかりコントロールします。
+  - 高まるゴムの張力に逆らって両足裏全体で力強く立ち上がり、トップで大臀筋を締めます。
+cues:
+  - 下降と上昇の両方で滑らかにバンドの張力に抵抗します。
+  - バンドで背中上部が前へ丸め込まれないよう胸を高く保ちます。
+  - 膝をつま先方向へしっかり外へ押し開きます。
+  - 負荷を上げたい場合は、厚いバンドにするかスタンスをわずかに広げます。
+common_mistakes:
+  - 下降を急いでしまい、バンドにボトムへ引き落とされること。
+  - バンドの下向きの引張力で肩や腰が丸まってしまうこと。
+  - バンドを踏む位置が偏って左右の張力が不均等になること。
+  - 平行までコントロールして下げず、途中で浅く切り上げること。
+search_terms:
+  - バンドスクワット
+  - チューブスクワット
+  - ループバンドスクワット
+  - ゴムバンドスクワット
+  - レジスタンスバンドバックスクワット
+  - 自宅バンドスクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

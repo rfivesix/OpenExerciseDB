@@ -1,0 +1,56 @@
+exercise_id: x-22116913bcc9
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・グッドモーニング
+description: 背中上部にバーベルを担いで行う加重ヒップヒンジ種目で、ハムストリングス、大臀筋、脊柱起立筋を強化します。
+instructions:
+  - スクワットラックからバーベルを背中上部（または三角筋後部）に担ぎ、しっかり握ってバーを身体に密着させます。
+  - 腰幅にステップバックし、肋骨を骨盤の真上に固定して膝をわずかに柔らかく曲げます。
+  - 背中を平らに保ちバーを密着させたまま、股関節を真っ直ぐ後ろへ突き出すことで動作を開始します。
+  - ハムストリングスに強いストレッチを感じるか、腰のニュートラルが崩れる直前まで上体を倒します。
+  - 股関節を力強く前方へ押し出して直立姿勢に戻り、大臀筋を強く締めてフィニッシュします。
+cues:
+  - スクワットのようにしゃがまず、開始から終了まで同じわずかな膝角度を維持します。
+  - ヒンジ前に深く息を吸い込んで腹圧を高め、ボトムを通過するまで維持します。
+  - バーが首側へ転がらないよう、背中上部へ軽く引き下げるように保持します。
+  - お尻が後ろへ動かなくなった瞬間で下降を止めます。
+common_mistakes:
+  - 膝を深く曲げすぎて浅いバックスクワットのようになってしまうこと。
+  - バーを首の付け根の高すぎる位置に置き、ボトムで前へ滑ること。
+  - 重すぎる重量を使って負荷下で腰椎が丸まってしまうこと。
+  - ハムストリングスの可動域を超えて床の深さを追い求めること。
+search_terms:
+  - グッドモーニング
+  - バーベルヒップヒンジ
+  - スタンディンググッドモーニング
+  - ハムストリングス強化
+  - 背面チェーン種目
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

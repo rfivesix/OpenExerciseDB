@@ -1,0 +1,60 @@
+exercise_id: x-e9d1d06da11b
+language: nl
+status: ai_authored
+translated_from: en
+name: Eenbenige Leg Press
+description: |-
+  Een unilaterale leg press op een horizontale of 45-graden leg press machine om krachtverschillen tussen links en rechts aan te pakken en quadriceps en bilspieren met rugsteun te belasten.
+instructions:
+  - |-
+    Neem plaats in een horizontale of 45-graden leg press met je werkende voet iets naar het midden van de voetplaat geplaatst.
+  - |-
+    Zet je niet-werkende voet comfortabel opzij op de vloer of licht tegen het frame zonder mee te duwen.
+  - |-
+    Houd onderrug, billen en bekken stevig tegen de rugleuning en pak de zijhandgrepen vast.
+  - |-
+    Haal de vergrendeling los (bij een 45-graden slede) en laat gecontroleerd zakken tot diepe, comfortabele kniebuiging zonder dat je heup van het kussen loskomt.
+  - |-
+    Duw gelijkmatig door je hele werkende voet terug richting strekking en stop net voor knie-lockout. Maak alle herhalingen op één been af voordat je wisselt.
+cues:
+  - Houd je werkende knie precies boven je tweede en derde teen uitgelijnd.
+  - Stop met zakken vlak voordat je stuitje onder je rolt of loskomt van het zitje.
+  - |-
+    Begin met je zwakkere been en doe precies evenveel herhalingen met je sterkere kant.
+common_mistakes:
+  - De werkende knie tijdens het duwen naar binnen laten zakken.
+  - Het bekken onderin laten draaien of van het kussen laten opkomen.
+  - Meeduwen met het vrije been of de werkende knie hard op slot zetten.
+search_terms:
+  - eenbenige leg press
+  - single-leg press
+  - unilaterale leg press
+  - 45 graden leg press één been
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

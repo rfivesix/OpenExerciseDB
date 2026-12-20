@@ -1,0 +1,53 @@
+exercise_id: x-b72ff9856cf1
+language: sv
+status: ai_authored
+translated_from: en
+name: Omvänd hantelcurl
+description: |-
+  En stående hantelcurl med överhandsgrepp som tränar brachioradialis, brachialis och handledens sträckmuskler för starkare underarmar och armbågsstabilitet.
+instructions:
+  - |-
+    Stå rakt med ett par hantlar längs sidorna i pronerat grepp (handflatorna vända bakåt eller nedåt).
+  - Håll armbågarna mjukt intill revbenen och behåll fasta, neutrala handleder.
+  - Curla båda hantlarna uppåt mot axlarna medan handryggarna pekar uppåt.
+  - |-
+    Sänk hantlarna mjukt tillbaka till full sträckning utan att svinga med överkroppen.
+cues:
+  - Krama handtagen hårt med raka handleder så att knogarna aldrig sjunker nedåt.
+  - Använd kontrollerat tempo i nedgången för maximal spänning i underarmarna.
+common_mistakes:
+  - Att svinga höfterna eller dra fram axlarna för att starta lyftet.
+  - Att låta händerna rotera in till ett neutralt hammargrepp halvvägs upp.
+search_terms:
+  - överhands hantelcurl
+  - pronerad hantelcurl
+  - underarmscurl hantel
+  - reverse curl hantlar
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

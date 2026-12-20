@@ -1,0 +1,57 @@
+exercise_id: x-29a69851cae5
+language: de
+status: ai_authored
+translated_from: en
+name: Kabelzug-Holzhacker (von unten nach oben)
+description: |-
+  Diagonale Rotationsübung am tiefen Kabelzug, die schräge Bauchmuskeln, Rumpfstabilität und Hüftarbeit in einer Aufwärtsbewegung verbindet.
+instructions:
+  - |-
+    Stelle die Kabelzugrolle ganz nach unten mit einem Einzelgriff und positioniere dich seitlich zum Turm in etwa schulterbreitem Stand.
+  - |-
+    Greife den Griff mit beiden Händen vor der dem Turm zugewandten Hüfte; die Arme bleiben gestreckt und die Knie leicht gebeugt.
+  - |-
+    Rotiere aus Hüfte und Brustkorb diagonal nach oben und führe den Griff vor dem Körper bis über die gegenüberliegende Schulter.
+  - |-
+    Halte kurz oben inne und führe den Griff kontrolliert in die Ausgangsposition zurück; wechsle die Seite erst nach dem Satz.
+cues:
+  - |-
+    Lass die Arme gestreckt und erzeuge die Bewegung über die Rumpf- und Hüftrotation.
+  - Drehe den hinteren Fuß leicht auf dem Fußballen mit, um die Knie zu schonen.
+common_mistakes:
+  - |-
+    Beugen der Ellbogen, wodurch die Übung zu einem Armzug statt einer Rumpfrotation wird.
+  - Unkontrolliertes Zurückreißen lassen des Oberkörpers durch den Kabelzug.
+search_terms:
+  - Reverse Woodchopper
+  - Kabelzug Rotation von unten
+  - Cable Lift
+  - Holzhacker tief zu hoch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

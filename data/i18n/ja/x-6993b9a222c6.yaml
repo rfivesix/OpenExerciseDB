@@ -1,0 +1,53 @@
+exercise_id: x-6993b9a222c6
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・スタンディングカーフレイズ
+description: 僧帽筋上部にバーベルを安定して担いで行う高負荷の両足スタンディングカーフレイズ。足関節の底屈フルレンジで腓腹筋を鍛える。
+instructions:
+  - スクワットラックで肩よりわずかに低い位置にバーベルをセットし、ストレッチ可動域を広げたい場合は足元に頑丈な低いブロックまたはプレートを置く。
+  - ハイバースクワットと同じ要領でバーの下に入り、僧帽筋上部に均等に担いでしっかり握り、立ち上がって一歩後ろへ下がる。
+  - 足を腰幅に開いてつま先を真っ直ぐかわずかに外へ向け、膝を軽く伸ばしたまま体幹を固めて直立する。
+  - ふくらはぎにコントロールされたストレッチを感じるまでかかとを滑らかに下ろし、一瞬静止してから母趾球で真上へできるだけ高く押し上げる。
+  - トップで一瞬収縮をキープしてからゆっくり下ろし、終了後は慎重に前へ進んでバーをラックに戻す。
+cues:
+  - ミニスクワットにならないよう、胸郭を骨盤の真上に保ち、膝を伸ばした状態を維持する。
+  - アキレス腱のバウンドを防ぐため、ボトムで一瞬静止する。
+  - 親指と人差し指の付け根のラインから真上へ引き上げる。
+common_mistakes:
+  - 膝と股関節を曲げて反動でバーベルを跳ね上げてしまう。
+  - 高重量を担いだ状態で不安定または滑りやすい台に乗ってしまう。
+  - トップの高さで足の外側へ重心が逃げてしまう。
+search_terms:
+  - スタンディング バーベル カーフレイズ
+  - バーベル カーフレイズ
+  - バックロード カーフレイズ
+  - BB カーフレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

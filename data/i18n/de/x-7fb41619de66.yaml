@@ -1,0 +1,63 @@
+exercise_id: x-7fb41619de66
+language: de
+status: ai_authored
+translated_from: en
+name: Kreuzheben an der Multipresse
+description: |-
+  Beidseitiges Kreuzheben an der vertikal geführten Stange der Multipresse für einen stabilen Zug mit Fokus auf Gesäß, Beinbeuger, Oberschenkel und Rücken.
+instructions:
+  - |-
+    Positioniere Stange und Sicherheitsablagen auf Höhe der mittleren Schienbeine – oder stelle dich auf eine niedrige Erhöhung, falls die tiefste Raste zu hoch liegt.
+  - |-
+    Tritt hüftbreit dicht an die Stange, beuge Hüfte und Knie und greife knapp außerhalb der Oberschenkel fest zu.
+  - |-
+    Entriegele die Stange, richte den Rücken gerade auf, aktiviere den Latissimus und baue feste Rumpfspannung auf.
+  - |-
+    Drücke dich über den gesamten Fuß gleichmäßig nach oben, sodass sich Hüfte und Knie harmonisch entlang der Führung strecken.
+  - |-
+    Stehe oben aufrecht mit angespanntem Gesäß und senke die Stange kontrolliert über eine saubere Hüftbeuge wieder ab.
+cues:
+  - |-
+    Wähle die Fußposition direkt unterhalb der Schiene, damit die Stange ohne Hindernis läuft.
+  - Halte Schultern tief und Brust stolz aufgerichtet.
+  - Strecke Knie und Hüfte gleichzeitig statt die Hüfte isoliert hochzuschieben.
+  - Führe die Stange kontrolliert abwärts, ohne sie in die Ablagen fallen zu lassen.
+common_mistakes:
+  - Zu nah an der Führungsschiene stehen, sodass die Knie an die Stange stoßen.
+  - Einrunden des unteren Rückens in der Startposition.
+  - Unpassende Starthöhe ohne Ausgleich durch eine kleine Plattform.
+  - Überstrecken nach hinten in der aufrechten Endposition.
+search_terms:
+  - Smith Machine Deadlift
+  - Multipresse Kreuzheben
+  - Kreuzheben geführt
+  - Smith DL
+  - Deadlift Multipresse
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

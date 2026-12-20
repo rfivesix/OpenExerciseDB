@@ -1,0 +1,62 @@
+exercise_id: x-21d9fc7c827d
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension mollets à la machine rotative
+description: |-
+  Une isolation assise des mollets jambes tendues réalisée sur une machine rotative ou horizontale, en poussant sur l'avant des pieds contre un plateau pivotant sans compression vertébrale.
+instructions:
+  - |-
+    Réglez le siège afin que vos jambes soient presque tendues avec une légère flexion des genoux lorsque l'avant des pieds repose fermement sur le bas du plateau.
+  - |-
+    Asseyez-vous bien droit contre le dossier, saisissez les poignées latérales pour ancrer vos hanches et déverrouillez la charge.
+  - |-
+    Laissez les talons revenir doucement vers vous jusqu'à sentir un étirement complet et confortable des mollets.
+  - |-
+    Poussez puissamment avec l'avant des pieds et les gros orteils pour faire pivoter le plateau, en marquant une brève pause en flexion plantaire maximale.
+  - |-
+    Revenez lentement et avec contrôle dans l'étirement complet avant d'enchaîner la répétition suivante.
+cues:
+  - |-
+    Poussez uniformément par l'avant du pied en insistant sur le côté du gros orteil pour garder les chevilles neutres.
+  - Marquez un temps d'arrêt complet en bas (étirement) et en haut (contraction).
+  - |-
+    Gardez les genoux fixés en légère flexion pour que les mollets fassent tout le travail.
+common_mistakes:
+  - Plier et tendre les genoux pour repousser le plateau.
+  - Rebondir vite en bas et écourter la contraction en haut.
+  - Laisser les chevilles rouler vers l'extérieur sur le bord du petit orteil.
+search_terms:
+  - presse mollets machine rotative
+  - mollets horizontaux machine
+  - extension mollets assis jambes tendues
+  - rotary calf machine
+  - presse à mollets rotative
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

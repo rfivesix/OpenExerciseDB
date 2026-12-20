@@ -1,0 +1,65 @@
+exercise_id: x-5e589262e2c5
+language: fr
+status: ai_authored
+translated_from: en
+name: Step-up aux haltères
+description: |-
+  Un exercice de montée sur une jambe sur une caisse, un banc ou une marche solide en tenant des haltères le long du corps. Il renforce unilatéralement les quadriceps et les fessiers tout en corrigeant les déséquilibres droite-gauche.
+instructions:
+  - |-
+    Tenez-vous droit face à une caisse ou un banc stable environ à hauteur de genou, un haltère dans chaque main le long du corps.
+  - |-
+    Posez tout le pied meneur bien au centre de la surface afin que le talon ne dépasse jamais du bord.
+  - |-
+    Inclinez légèrement le buste vers l'avant, gainez le tronc et montez directement grâce à la jambe avant sans pousser fortement avec la jambe arrière.
+  - |-
+    Redressez-vous complètement en haut hanche et genou verrouillés, en posant légèrement l'autre pied si souhaité.
+  - |-
+    Redescendez lentement avec contrôle jusqu'au sol et alternez les jambes ou terminez un côté avant de changer.
+cues:
+  - |-
+    Faites travailler la jambe du haut : gardez le pied arrière le plus léger possible.
+  - Maintenez le genou porteur aligné au-dessus du milieu du pied.
+  - Contrôlez lentement la descente au lieu de vous laisser tomber.
+  - Gardez les épaules en arrière et les haltères stables le long du corps.
+common_mistakes:
+  - Donner une impulsion avec le pied arrière pour faciliter la montée.
+  - Laisser le genou porteur s'effondrer vers l'intérieur pendant la poussée.
+  - Retomber lourdement au sol au lieu de maîtriser la phase excentrique.
+  - |-
+    Choisir une caisse trop haute qui fait basculer le bassin et arrondir le bas du dos.
+search_terms:
+  - step-up haltères
+  - montée sur banc haltères
+  - box step-up lesté
+  - step up unilatéral
+  - dumbbell step-up
+  - montées de marche haltères
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

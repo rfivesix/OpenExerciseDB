@@ -1,0 +1,59 @@
+exercise_id: x-d3d03228f467
+language: en
+status: ai_authored
+name: Resistance Band Front Raise
+description: |-
+  A joint-friendly front raise performed standing on an elastic band, giving the anterior deltoids ascending resistance that peaks smoothly at shoulder height.
+instructions:
+  - |-
+    Stand on the middle of a resistance band with feet hip-width apart and hold both ends or handles in front of your thighs with palms facing down.
+  - |-
+    Establish gentle starting tension, brace your core and glutes, and keep a slight soft bend in your elbows.
+  - |-
+    Raise both arms smoothly forward and upward in front of your body until they reach shoulder height.
+  - |-
+    Pause briefly at peak tension while keeping your shoulders relaxed down away from your ears.
+  - |-
+    Lower slowly back to the starting position without letting the band snap your arms down.
+cues:
+  - |-
+    Stand on the band with one foot to lighten tension or widen both feet to make it harder.
+  - Keep your torso stacked straight without leaning back at the top.
+  - Control the lowering phase just as deliberately as the lift.
+common_mistakes:
+  - Leaning backward and arching the lower back when elastic resistance peaks.
+  - Shrugging the shoulders upward toward the ears.
+  - Dropping the arms rapidly instead of resisting the band.
+search_terms:
+  - resistance band front raise
+  - band anterior delt raise
+  - elastic front raise
+  - band shoulder front raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

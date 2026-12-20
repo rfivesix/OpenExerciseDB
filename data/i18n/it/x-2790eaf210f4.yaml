@@ -1,0 +1,67 @@
+exercise_id: x-2790eaf210f4
+language: it
+status: ai_authored
+translated_from: en
+name: Zercher Squat con Bilanciere
+description: |-
+  Uno squat bilaterale a carico anteriore eseguito con il bilanciere accolto nell'incavo dei gomiti. Il peso davanti al corpo obbliga a mantenere il busto eretto sfidando intensamente quadricipiti, glutei, dorso alto e core.
+instructions:
+  - |-
+    Sistema il bilanciere nel rack all'altezza di vita o basso petto e posizionati direttamente sotto in modo che poggi nella piega di entrambi i gomiti.
+  - |-
+    Intreccia le mani o stringi i pugni davanti al petto, tira saldamente il bilanciere contro il busto e alzati per staccarlo.
+  - |-
+    Fai un passo indietro con piedi alla larghezza delle spalle o poco più larghi e punte leggermente extra-ruotate.
+  - |-
+    Attiva con forza il core e scendi profondamente tra le ginocchia mantenendo il petto alto e i gomiti stretti al corpo.
+  - |-
+    Spingi con decisione con tutta la pianta del piede per risalire, tenendo bloccato il dorso alto fino alla chiusura di anche e ginocchia.
+cues:
+  - Tieni il bilanciere aderente al busto affinché non scivoli in avanti.
+  - |-
+    Spingi leggermente i gomiti verso l'alto per mantenere il busto eretto uscendo dal basso.
+  - |-
+    Mantieni la parte alta della schiena rigida e il petto fiero per tutta l'esecuzione.
+  - |-
+    Usa dei manicotti o un'imbottitura per bilanciere se l'incavo dei gomiti risulta fastidioso.
+common_mistakes:
+  - |-
+    Lasciare cedere le braccia in avanti incurvando eccessivamente la parte alta della schiena.
+  - Accorciare la profondità perché i gomiti urtano la parte superiore delle cosce.
+  - Far collassare le ginocchia verso l'interno durante la spinta.
+  - |-
+    Tenere le mani rilassate anziché stringere attivamente il bilanciere vicino al corpo.
+search_terms:
+  - zercher squat
+  - squat zercher bilanciere
+  - squat incavo gomiti
+  - barbell zercher squat
+  - zercher
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

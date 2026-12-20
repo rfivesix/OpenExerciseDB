@@ -1,0 +1,59 @@
+exercise_id: x-6bc2784a6afe
+language: es
+status: ai_authored
+translated_from: en
+name: Encogimiento de hombros en máquina
+description: |-
+  Un ejercicio guiado de elevación de hombros en una máquina específica para cargar intensamente el trapecio superior con una trayectoria fija y equilibrada.
+instructions:
+  - |-
+    Ajusta la altura del asiento o plataforma para agarrar las asas firmemente con los brazos colgando rectos.
+  - |-
+    Mantente erguido de pie o sentado con pecho elevado, cuello neutro y abdomen activo.
+  - |-
+    Con los codos completamente rectos, eleva los hombros recto hacia las orejas (o ligeramente arriba y atrás según el ángulo de las asas).
+  - Sostén la contracción arriba un instante sin adelantar la barbilla.
+  - |-
+    Baja los hombros lentamente hacia un estiramiento controlado antes de iniciar la siguiente repetición.
+cues:
+  - 'Usa los brazos únicamente como ganchos rectos: no flexiones los codos.'
+  - Deja que los trapecios se estiren por completo abajo antes de volver a encoger.
+  - Usa correas de agarre si las manos fallan antes que los trapecios.
+common_mistakes:
+  - |-
+    Hacer círculos con los hombros en lugar de elevar limpio en la línea de tracción.
+  - Adelantar la cabeza o recoger en exceso la barbilla arriba.
+  - Rebotar y hacer repeticiones cortas con demasiado peso.
+search_terms:
+  - encogimiento en máquina
+  - máquina de encogimientos
+  - trapecios en máquina
+  - encogimiento con discos máquina
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

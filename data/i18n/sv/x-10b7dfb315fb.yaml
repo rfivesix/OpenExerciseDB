@@ -1,0 +1,62 @@
+exercise_id: x-10b7dfb315fb
+language: sv
+status: ai_authored
+translated_from: en
+name: Seal row med hantlar
+description: |-
+  En strikt bröststödd horisontell rodd där du ligger på mage på en upphöjd plan bänk för att belasta övre och mellersta ryggen utan trötthet i ländryggen eller fusk.
+instructions:
+  - |-
+    Palla upp en plan bänk säkert på stadiga lådor eller viktskivor så högt att armarna kan hänga helt utsträckta med hantlarna utan att vikterna nuddar golvet.
+  - |-
+    Lägg dig på mage längs bänken med bröstet stöttat, raka ben bakåt och huvudet i neutral linje med ryggraden.
+  - |-
+    Greppa hantlarna under bänken med neutralt eller överhandsgrepp och låt skulderbladen glida isär i en lätt stretch.
+  - |-
+    Dra båda hantlarna uppåt mot nedre revbenen och magen genom att driva armbågarna bakåt och klämma ihop skulderbladen.
+  - |-
+    Pausa kort i toppläget och sänk sedan hantlarna under full kontroll tillbaka till fullt häng.
+cues:
+  - Håll bröstbenet stadigt mot bänken från start till mål.
+  - |-
+    Starta varje repetition genom att dra bak skulderbladen innan du böjer armbågarna.
+  - |-
+    Kontrollera att bänkens förhöjningar står helt stabilt innan du lyfter tunga hantlar.
+common_mistakes:
+  - Att häva upp bröstet från bänken för att fuska de sista centimetrarna.
+  - Att böja nacken uppåt i stället för att titta rakt ner i golvet.
+  - |-
+    Att ställa bänken för lågt så att hantlarna slår i golvet innan armarna är helt sträckta.
+search_terms:
+  - seal row hantlar
+  - sälrodd hantlar
+  - magliggande hantelrodd
+  - bröststödd bänkrodd
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

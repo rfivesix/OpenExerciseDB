@@ -1,0 +1,63 @@
+exercise_id: x-12077cd7480b
+language: es
+status: ai_authored
+translated_from: en
+name: Press Svend de pie con disco
+description: |-
+  Un press de compresión pectoral realizado de pie apretando con fuerza uno o dos discos planos entre las palmas. Extender los brazos rectos hacia delante bajo presión continua hacia dentro genera gran tensión pectoral y sirve muy bien como finalizador o activación.
+instructions:
+  - |-
+    Ponte erguido con los pies al ancho de las caderas o los hombros y sostén uno o dos discos planos presionados firmemente entre las palmas abiertas a la altura media del pecho.
+  - |-
+    Apunta los dedos hacia delante, lleva suavemente las escápulas atrás y abajo y activa el core para mantener estable la caja torácica.
+  - |-
+    Aprieta activamente el disco o los discos entre las manos y empuja despacio hacia delante hasta extender por completo los brazos frente al pecho.
+  - |-
+    Mantén brevemente la extensión máxima aumentando la compresión hacia dentro en los pectorales.
+  - |-
+    Acerca con suavidad los discos de vuelta al esternón sin relajar la presión de las palmas y comienza la siguiente repetición.
+cues:
+  - |-
+    Imagina que intentas aplastar los discos entre las manos durante cada centímetro del recorrido.
+  - Mantén los hombros bajos y lejos de las orejas al extender los brazos.
+  - |-
+    Muévete de forma pausada para que la tensión se quede en el pecho y no pase a la zona lumbar.
+common_mistakes:
+  - |-
+    Sujetar los bordes exteriores con los dedos en lugar de aplicar fuerza hacia dentro con las palmas.
+  - Inclinarse hacia atrás o arquear la zona lumbar conforme se alarga la palanca.
+  - |-
+    Acelerar las repeticiones y dejar que los discos bajen por debajo del nivel del pecho.
+search_terms:
+  - press Svend
+  - press de compresión con disco
+  - press con disco de pie
+  - squeeze press de pecho
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

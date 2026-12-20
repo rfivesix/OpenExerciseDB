@@ -1,0 +1,63 @@
+exercise_id: x-d2253cd0c4b2
+language: en
+status: ai_authored
+name: Band-Assisted Pull-up
+description: |-
+  A vertical pull-up progression performed with a closed-loop resistance band slung from the bar beneath the feet or knees to lighten the bottom portion of the lift.
+instructions:
+  - |-
+    Choke a heavy closed-loop resistance band securely around the center of the pull-up bar so it hangs evenly.
+  - |-
+    Using a box or bench if needed, place one foot, both feet, or your knees safely inside the bottom loop while keeping constant control of the band.
+  - |-
+    Take an overhand grip slightly wider than shoulder width and settle into a straight-arm hang with shoulders active and core braced.
+  - |-
+    Depress your shoulder blades, then drive your elbows down toward your ribs to pull your chin cleanly above the bar.
+  - |-
+    Lower under smooth control all the way back to straight arms before starting the next rep, and step carefully out of the band when finished.
+cues:
+  - Keep legs pressed together straight down so the band never slips off your shoe.
+  - |-
+    Do not rely on bouncing off the bottom stretch—pause briefly before pulling upward.
+  - Lead the lift with your elbows down and chest angled gently toward the bar.
+  - Choose a lighter band over time as your strict pulling strength improves.
+common_mistakes:
+  - |-
+    Using an overly thick band that eliminates almost all pulling effort at the bottom.
+  - Bouncing aggressively out of the stretched band instead of pulling smoothly.
+  - Allowing the band to slip behind the foot or knee by relaxing leg tension.
+  - Half-repping and failing to extend the elbows at the bottom hang.
+search_terms:
+  - assisted pull-up band
+  - band pull-up
+  - resistance band pull-up
+  - banded pull-up
+  - pull-up with band
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

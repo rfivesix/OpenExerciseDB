@@ -1,0 +1,70 @@
+exercise_id: x-25fa4899d27e
+language: sv
+status: ai_authored
+translated_from: en
+name: Yogapass
+description: |-
+  Ett öppet, tidsmätt yogapass som kombinerar kontrollerad andning, ledrörlighet, statiska positioner och helkroppsstretch.
+instructions:
+  - |-
+    Rulla ut en matta på en lugn plats där du kan sträcka ut armar och ben fritt i alla riktningar.
+  - |-
+    Starta timern och börja med några minuter av långsam näsandning och mjuka uppvärmningsrörelser för ryggraden.
+  - |-
+    Rör dig smidigt genom din valda sekvens av positioner och matcha varje övergång med en lugn in- eller utandning.
+  - |-
+    Håll aktiva stående, balans- eller golvpositioner med stadig anspänning och backa av om någon led känns klämd.
+  - |-
+    Avsluta med lugna återhämtande stretchövningar och flera minuters avslappnad andning innan du stoppar timern.
+cues:
+  - |-
+    Låt en mjuk, jämn andning styra tempot i stället för att skynda mellan positionerna.
+  - |-
+    Fördela trycket jämnt över handflator och fötter för att skona handleder och fotleder.
+  - |-
+    Håll en lätt mikroböjning i sträckta knän eller armbågar under djupa stretchövningar.
+  - |-
+    Sträva efter en mild, produktiv spänning i stället för skarp smärta i varje position.
+common_mistakes:
+  - Att hålla andan under krävande balans- eller bålpositioner.
+  - |-
+    Att tvinga fram rörlighet i ytterläge genom att runda ländryggen eller dra upp axlarna.
+  - |-
+    Att hoppa över den inledande uppvärmningen före djupa böjningar eller inverterade positioner.
+  - |-
+    Att skynda direkt ur den sista positionen i stället för att ge andningen tid att lugna ner sig.
+search_terms:
+  - yoga
+  - yogapass
+  - yogaflöde
+  - vinyasa
+  - hathayoga
+  - rörlighetsflöde
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

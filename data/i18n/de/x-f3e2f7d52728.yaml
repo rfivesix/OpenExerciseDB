@@ -1,0 +1,63 @@
+exercise_id: x-f3e2f7d52728
+language: de
+status: ai_authored
+translated_from: en
+name: Kurzhantel-Curtsy-Ausfallschritt
+description: |-
+  Ein alternierender, diagonal rückwärts ausgeführter Ausfallschritt mit Kurzhanteln seitlich am Körper oder vor der Brust. Durch das leichte Überkreuzen des hinteren Beins werden der mittlere Gesäßmuskel und die Adduktoren verstärkt aktiviert.
+instructions:
+  - |-
+    Stelle dich aufrecht hüftbreit hin und halte in jeder Hand eine Kurzhantel seitlich am Körper (alternativ eine Hantel vor der Brust).
+  - |-
+    Halte Becken und Schultern gerade nach vorne gerichtet und setze einen Fuß diagonal nach hinten und leicht gekreuzt hinter das Standbein.
+  - |-
+    Senke das hintere Knie kontrolliert in Richtung Boden ab, bis der vordere Oberschenkel etwa parallel zum Boden steht.
+  - |-
+    Achte darauf, dass die vordere Ferse fest auf dem Boden bleibt und das Knie sauber über dem Fuß ausgerichtet ist.
+  - |-
+    Drücke dich kraftvoll über das vordere Bein zurück in den Stand und wechsle anschließend die Seite.
+cues:
+  - Hüfte und Schultern möglichst gerade nach vorne ausgerichtet lassen
+  - Nur so weit überkreuzen, wie sich das vordere Knie stabil und angenehm anfühlt
+  - Kraft über Ferse und Mittelfuß des vorderen Beins aufbauen
+  - Das hintere Knie sanft vor dem Boden abbremsen
+common_mistakes:
+  - Das hintere Bein zu weit überkreuzen und dadurch das vordere Knie verdrehen
+  - Oberkörper und Hüfte zur Seite wegdrehen
+  - Die vordere Ferse beim Absenken anheben
+  - Zu schwere Gewichte nutzen, sodass die Balance verloren geht
+search_terms:
+  - Curtsy Lunge Kurzhantel
+  - Diagonaler Ausfallschritt
+  - Crossover Reverse Lunge
+  - DB Curtsy Lunge
+  - Gekreuzter Ausfallschritt
+  - Hofknicks Ausfallschritt
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

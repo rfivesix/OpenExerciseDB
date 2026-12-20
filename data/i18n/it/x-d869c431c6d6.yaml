@@ -1,0 +1,57 @@
+exercise_id: x-d869c431c6d6
+language: it
+status: ai_authored
+translated_from: en
+name: Waiter curl con manubrio
+description: |-
+  Un curl a due mani con un solo manubrio eseguito con palmi aperti rivolti verso l'alto sotto il disco superiore, per enfatizzare la supinazione rigorosa e la contrazione di picco del bicipite.
+instructions:
+  - |-
+    Stai dritto con i piedi alla larghezza delle anche e sorreggi un singolo manubrio verticalmente appoggiando i palmi aperti e piatti sotto la faccia interna del disco superiore.
+  - |-
+    Tieni i gomiti bene aderenti ai fianchi lasciando che la parte inferiore del manubrio penda verticalmente verso il basso.
+  - |-
+    Solleva il manubrio davanti al busto mantenendo i palmi completamente piatti e rivolti al soffitto.
+  - |-
+    Contrai forte vicino all'altezza della parte alta del petto, poi riabbassa lentamente il peso a braccia tese senza avvolgere le dita attorno al disco.
+cues:
+  - |-
+    Immagina di tenere in equilibrio un vassoio pesante e piatto sui palmi per tutta la ripetizione.
+  - Mantieni le spalle basse e indietro per non coinvolgere i deltoidi anteriori.
+common_mistakes:
+  - |-
+    Impugnare in modo instabile o inclinare il manubrio facendo ruotare i polsi verso l'interno.
+  - Scrollare le spalle o spingere i gomiti dritti avanti nel punto alto.
+search_terms:
+  - waiter curl
+  - curl del cameriere
+  - curl a vassoio con manubrio
+  - curl a due mani manubrio singolo
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

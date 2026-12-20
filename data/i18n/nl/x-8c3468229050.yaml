@@ -1,0 +1,64 @@
+exercise_id: x-8c3468229050
+language: nl
+status: ai_authored
+translated_from: en
+name: Kettlebell Snatch
+description: |-
+  Een ballistische eenarmige kettlebelloefening die één bell in één vloeiende beweging vanuit de achterzwaai tussen de benen naar een stevige armvergrendeling boven je hoofd brengt. Dit vraagt om explosieve heupkracht, nette handinsteek, gripuithoudingsvermogen en core-stabiliteit.
+instructions:
+  - |-
+    Ga iets breder dan schouderbreedte achter een kettlebell op de vloer staan. Scharnier met een neutrale rug naar achteren, pak het handvat stevig met één hand en span je core aan.
+  - |-
+    Zwaai de bell krachtig hoog tussen je benen door om bilspieren en hamstrings op te laden.
+  - |-
+    Drijf je heupen explosief naar volledige strekking zodat de kettlebell in een strakke verticale baan dicht langs je lichaam versnelt — niet als een wijde swing.
+  - |-
+    Zodra de bell voorbij borsthoogte gewichtloos aanvoelt, stoot je je hand recht omhoog door het handvat richting het plafond zodat de bell soepel over de pols draait naar een stabiele lockout met de biceps naast je oor.
+  - |-
+    Stabiliseer kort met een lage schouder en ribben omlaag, kantel de bell licht over de onderarm voor een nauwe verticale val en begeleid hem terug tussen je bovenbenen voor de volgende herhaling voordat je van arm wisselt.
+cues:
+  - |-
+    Stoot je vingers recht naar het plafond zodra de bell je gezicht passeert om een klap op de onderarm te voorkomen.
+  - |-
+    Laat de bell strak omhoog sporen als een high pull voordat je bovenin vergrendelt.
+  - Trek je schouder omlaag en zet je elleboog bovenin stevig op slot.
+common_mistakes:
+  - |-
+    De bell ver naar voren gooien waardoor hij pijnlijk op de rug van je pols neerkomt.
+  - |-
+    Voornamelijk met arm en schouder trekken in plaats van vanuit de heupbeweging te lanceren.
+  - |-
+    Je onderrug in lockout overstrekken in plaats van je ribben boven het bekken te houden.
+search_terms:
+  - KB snatch
+  - eenarmige kettlebell snatch
+  - single-arm KB snatch
+  - kettlebell overhead snatch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

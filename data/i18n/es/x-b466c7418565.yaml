@@ -1,0 +1,60 @@
+exercise_id: x-b466c7418565
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación de gemelos a una pierna con barra
+description: |-
+  Exigente elevación unilateral de gemelos de pie cargada con una barra sobre el trapecio superior, combinando alta tensión en el gemelo con fuertes demandas de estabilidad de tobillo y core.
+instructions:
+  - |-
+    Coloca una barra en un rack de sentadillas a la altura de la parte alta del pecho usando un peso conservador que puedas equilibrar con seguridad a una pierna.
+  - |-
+    Apoya la barra sobre el trapecio superior, agárrala firme, sácala con fluidez y traslada tu peso a un pie enganchando el otro suavemente detrás del tobillo.
+  - |-
+    Mantén el torso erguido, las caderas niveladas y la rodilla de trabajo casi recta con un ligero margen de flexión.
+  - |-
+    Baja con suavidad el talón de apoyo hasta un estiramiento controlado, pausa brevemente y empuja con el metatarso hasta la máxima altura.
+  - |-
+    Baja despacio, termina todas las repeticiones de ese lado, apoya ambos pies antes de cambiar de pierna y devuelve la barra al rack con cuidado.
+cues:
+  - Mantén ambas caderas niveladas y mirando al frente durante toda la serie.
+  - |-
+    Entrena en suelo plano hasta dominar el equilibrio antes de probar un disco bajo.
+  - Controla la pausa inferior para eliminar el rebote.
+common_mistakes:
+  - Cargar demasiado peso y perder el equilibrio a mitad de la repetición.
+  - Permitir que la rodilla se flexione y extienda para ayudar a subir la barra.
+  - Girar la pelvis o dejar caer la cadera de la pierna libre.
+search_terms:
+  - gemelos a una pierna con barra
+  - elevación unilateral de gemelos con barra
+  - pantorrilla a una pierna con barra
+  - elevación de talón unilateral barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

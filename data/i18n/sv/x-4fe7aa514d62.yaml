@@ -1,0 +1,58 @@
+exercise_id: x-4fe7aa514d62
+language: sv
+status: ai_authored
+translated_from: en
+name: Allmän uppvärmning
+description: |-
+  Ett öppet, tidsloggat allmänt uppvärmningspass som kombinerar lätt pulshöjande aktivitet, dynamisk ledrörlighet och gradvis rörelseförberedelse inför huvudpasset.
+instructions:
+  - |-
+    Inled med 2 till 4 minuter lätt rytmisk rörelse – som rask promenad, lätt jogg, cykling eller jumping jacks – för att höja kroppstemperatur och puls.
+  - |-
+    Fortsätt med kontrollerade dynamiska ledcirklar för fotleder, knän, höfter, bröstrygg, axlar och handleder.
+  - |-
+    Utför dynamisk rörlighet anpassad efter passet, till exempel bensving, world's greatest stretch, skulderbladsarmhävningar eller knäböj med kroppsvikt.
+  - |-
+    Avsluta med några lätta, distinkta aktiveringsrepetitioner av de huvudsakliga rörelsemönster du ska träna innan du startar dina arbetsset.
+cues:
+  - Avsluta med en varm, mjuk och pigg känsla – aldrig trött eller andfådd.
+  - Rör dig mjukt genom smärtfria rörelseomfång och andas jämnt.
+  - Anpassa tid och övningar efter dagens huvudlyft.
+common_mistakes:
+  - Att gå rakt på tunga arbetsset utan att ha höjt kroppstemperaturen.
+  - Att förvandla uppvärmningen till en utmattande konditionscirkel.
+  - |-
+    Att enbart förlita sig på långa statiska stretchpositioner direkt före explosiv styrketräning.
+search_terms:
+  - uppvärmning
+  - dynamisk uppvärmning
+  - warm-up
+  - träningsförberedelse
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

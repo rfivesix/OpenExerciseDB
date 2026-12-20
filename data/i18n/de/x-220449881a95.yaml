@@ -1,0 +1,62 @@
+exercise_id: x-220449881a95
+language: de
+status: ai_authored
+translated_from: en
+name: Nackenstrecken liegend mit Gewicht
+description: |-
+  Eine isolierende Kräftigungsübung für die hintere Nackenmuskulatur in Bauchlage mit einer leichten Hantelscheibe am Hinterkopf. Sie verbessert gezielt Kraft, Ausdauer und Stabilität der Halswirbelsäule.
+instructions:
+  - |-
+    Lege dich bäuchlings auf eine Flachbank, sodass Brust und Schultern stabil aufliegen und Kopf sowie Nacken frei über das Bankende hinausragen.
+  - |-
+    Lege ein gefaltetes Handtuch auf den Hinterkopf und fixiere eine leichte Hantelscheibe sicher mit beiden Händen darauf.
+  - |-
+    Senke das Kinn langsam und kontrolliert in Richtung Brust ab, so weit es sich schmerzfrei anfühlt.
+  - |-
+    Strecke den Kopf gleichmäßig gegen den Widerstand nach oben bis leicht über die neutrale Position hinaus und halte die Spannung kurz.
+  - Führe den Kopf ohne Schwung langsam zurück in die gebeugte Ausgangsposition.
+cues:
+  - Jede Wiederholung langsam und ohne Ruck ausführen
+  - Der Oberkörper bleibt ruhig auf der Bank liegen
+  - Ein Handtuch unter der Scheibe schützt den Hinterkopf vor Druck
+  - Mit sehr leichtem Gewicht beginnen und sauber kontrollieren
+common_mistakes:
+  - Zu schwere Scheiben verwenden und den Nacken überstrecken
+  - Mit Schwung ziehen oder die Brust von der Bank anheben
+  - Die Scheibe schief halten, sodass der Nacken verdreht belastet wird
+  - Die Schultern während der Bewegung zu den Ohren hochziehen
+search_terms:
+  - Nackenstrecken mit Hantelscheibe
+  - Weighted Neck Extension
+  - Nackenstrecker Training
+  - Nacken Extension Bauchlage
+  - Nackenübung mit Gewicht
+  - Halsstrecker liegend
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

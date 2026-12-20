@@ -1,0 +1,57 @@
+exercise_id: x-63937b3d1b08
+language: fr
+status: ai_authored
+translated_from: en
+name: Spider curl à la barre
+description: |-
+  Un curl à la barre buste appuyé réalisé face contre un banc incliné, supprimant tout élan du corps et sollicitant fortement le chef court du biceps.
+instructions:
+  - |-
+    Réglez un banc incliné à environ 45 degrés et allongez-vous poitrine contre le dossier, épaules au-dessus du bord supérieur et orteils ancrés au sol.
+  - |-
+    Saisissez une barre droite en prise supination largeur d'épaules et laissez les bras pendre verticalement.
+  - |-
+    Montez la barre vers le menton en gardant le haut des bras perpendiculaire au sol.
+  - |-
+    Marquez un temps de pause au pic de contraction, puis redescendez lentement la barre jusqu'à l'extension complète des coudes.
+cues:
+  - Gardez la poitrine fermement collée au dossier pendant toute la série.
+  - |-
+    Pensez à monter les avant-bras droit vers le haut plutôt qu'à reculer les coudes.
+common_mistakes:
+  - Décoller la poitrine du banc pour hisser la charge vers le haut.
+  - |-
+    Raccourcir la descente avant que les bras ne pendent complètement à la verticale.
+search_terms:
+  - spider curl
+  - curl barre buste appuyé
+  - curl incliné ventral barre
+  - curl araignée barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

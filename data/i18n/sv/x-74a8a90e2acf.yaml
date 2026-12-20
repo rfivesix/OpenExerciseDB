@@ -1,0 +1,57 @@
+exercise_id: x-74a8a90e2acf
+language: sv
+status: ai_authored
+translated_from: en
+name: Bicepscurl med två kettlebells
+description: |-
+  En stående bicepscurl med en kettlebell i vardera handen som utmanar greppstyrka och handledskontroll samtidigt som biceps arbetar.
+instructions:
+  - |-
+    Stå rakt med höftbrett mellan fötterna och håll en kettlebell i varje hand längs sidorna med handflatorna framåt och raka armar.
+  - |-
+    Dra axlarna lätt bakåt och nedåt medan armbågarna hålls mjukt intill bröstkorgen.
+  - |-
+    Curla båda kettlebells mjukt uppåt tills underarmarna passerar vågrätt läge och handlederna ligger strax högre än armbågarna.
+  - |-
+    Sänk vikterna långsamt tillbaka till raka armar utan att låta handtagen tippa eller överkroppen gunga.
+cues:
+  - |-
+    Håll ett stadigt grepp och neutrala handleder mot vikternas förskjutna tyngdpunkt.
+  - Håll dig upprätt genom att spänna säte och bål.
+common_mistakes:
+  - |-
+    Att svanka i ländryggen för att svinga upp kettlebells förbi den tyngsta punkten.
+  - Att låta handlederna vikas bakåt när klotet drar nedåt.
+search_terms:
+  - dubbel kettlebell curl
+  - kettlebell bicepscurl
+  - armcurl med kettlebells
+  - stående kettlebellcurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

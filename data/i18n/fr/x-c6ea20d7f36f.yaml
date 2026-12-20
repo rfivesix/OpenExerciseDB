@@ -1,0 +1,57 @@
+exercise_id: x-c6ea20d7f36f
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl marteau incliné assis aux haltères
+description: |-
+  Un curl en prise neutre avec appui du dos sur un banc incliné, les bras pendant derrière le buste pour créer une tension d'épaule en extension sur le brachial, le brachio-radial et le chef long du biceps.
+instructions:
+  - |-
+    Réglez un banc incliné entre 45 et 60 degrés et asseyez-vous en appuyant fermement la tête et les épaules contre le dossier.
+  - |-
+    Tenez une paire d'haltères paumes face à face (prise neutre) et laissez les bras pendre à la verticale derrière la ligne du buste.
+  - |-
+    En gardant les coudes ancrés sous les épaules, montez les deux haltères vers l'avant des épaules.
+  - |-
+    Redescendez avec fluidité jusqu'à l'extension complète des bras sans laisser les coudes partir vers l'avant.
+cues:
+  - Gardez les épaules plaquées contre le dossier pendant toute la série.
+  - Pointez les pouces vers les épaules avec les poignets neutres.
+common_mistakes:
+  - |-
+    Avancer les coudes pendant la montée, ce qui supprime l'étirement lié à l'inclinaison.
+  - |-
+    Décoller la tête ou le haut du dos du banc pour terminer les répétitions lourdes.
+search_terms:
+  - curl marteau incliné
+  - curl prise neutre banc incliné
+  - curl marteau assis incliné
+  - incline hammer curl haltères
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

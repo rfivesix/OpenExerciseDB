@@ -1,0 +1,61 @@
+exercise_id: x-0987b335a0fa
+language: fr
+status: ai_authored
+translated_from: en
+name: Gorilla Row aux kettlebells
+description: |-
+  Un rowing alterné buste penché aux kettlebells exécuté depuis une large charnière de hanche : un kettlebell reste pressé dans le sol pour la stabilité pendant que l'autre tire vers la hanche.
+instructions:
+  - |-
+    Placez deux kettlebells identiques côte à côte au sol et adoptez un écartement large en les plaçant entre vos pieds.
+  - |-
+    Descendez profondément en charnière de hanche, genoux souples et dos plat gainé, puis saisissez fermement les deux poignées.
+  - |-
+    Poussez activement le kettlebell immobile droit dans le sol pour verrouiller la stabilité de l'épaule et du tronc.
+  - |-
+    Tirez l'autre kettlebell vers l'arrière et le haut vers le bas des côtes et la hanche en resserrant l'omoplate vers la colonne.
+  - |-
+    Reposez proprement la boule au sol, transférez la pression descendante de ce côté et répétez de l'autre bras.
+cues:
+  - Gardez la poitrine sortie et les hanches bien en arrière pendant toute la série.
+  - Poussez fort dans le kettlebell au sol pour empêcher le buste de vriller.
+  - Tirez le coude vers votre poche arrière plutôt que de l'écarter vers le haut.
+common_mistakes:
+  - |-
+    Arrondir le bas du dos faute de mobilité des ischio-jambiers ou avec des hanches trop hautes.
+  - |-
+    Ouvrir et vriller les épaules pendant le tirage au lieu de résister à la rotation.
+  - Se tenir trop redressé et hausser la charge avec les trapèzes supérieurs.
+search_terms:
+  - gorilla row kettlebell
+  - rowing gorille
+  - rowing alterné kettlebell sol
+  - double kettlebell floor row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

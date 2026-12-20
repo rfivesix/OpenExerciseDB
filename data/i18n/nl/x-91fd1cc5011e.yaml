@@ -1,0 +1,61 @@
+exercise_id: x-91fd1cc5011e
+language: nl
+status: ai_authored
+translated_from: en
+name: Aerobics-sessie
+description: |-
+  Ritmische, continue cardiovasculaire training met lage tot gemiddelde impact, waarin paspatronen, armchoreografie en coördinatie worden gecombineerd om hartslag en uithoudingsvermogen te verhogen.
+instructions:
+  - |-
+    Maak voldoende vrije vloerruimte vrij en draag ondersteunende sportschoenen die geschikt zijn voor zijwaartse bewegingen.
+  - |-
+    Warm 3 tot 5 minuten op met licht marcheren, schouderrollen en rustige zijstappen.
+  - |-
+    Beweeg continu door ritmische stappen, knieheffen, zijwaartse shuffles en gecoördineerde armpatronen in een gelijkmatig, vol te houden tempo.
+  - |-
+    Land zacht op middenvoet tot hiel met ontspannen knieën om schokken soepel op te vangen.
+  - |-
+    Bouw de laatste minuten rustig af met tragere passen, diepe gecontroleerde ademhaling en lichte mobiliteit.
+cues:
+  - Blijf lichtvoetig en laat je knieën zacht in de richting van je tenen bewegen.
+  - Verlaag de stap- of spronghoogte wanneer je minder impact wilt.
+  - Blijf gelijkmatig ademen op het ritme van de training.
+common_mistakes:
+  - Zwaar neerkomen op stijve, gestrekte benen tijdens stappen of sprongetjes.
+  - Vergeten de armen actief mee te bewegen of spanning in de nek vasthouden.
+  - Te hard starten in plaats van de intensiteit geleidelijk op te bouwen.
+search_terms:
+  - aerobics
+  - aerobic les
+  - cardio aerobics
+  - groepsles cardio
+  - step aerobics
+  - low impact cardio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

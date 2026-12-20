@@ -1,0 +1,59 @@
+exercise_id: x-50183addf72b
+language: es
+status: ai_authored
+translated_from: en
+name: Remo inclinado con mancuernas
+description: |-
+  Un remo horizontal bilateral con peso libre realizado desde una bisagra de cadera firme con una mancuerna en cada mano, permitiendo muñecas naturales y control independiente de cada brazo.
+instructions:
+  - |-
+    Ponte de pie con pies al ancho de caderas u hombros sosteniendo una mancuerna en cada mano.
+  - |-
+    Lleva las caderas atrás, suaviza las rodillas e inclina el torso plano unos 30 a 45 grados sobre la horizontal con las mancuernas colgando bajo los hombros.
+  - |-
+    Mantén el abdomen firme y tira de ambas mancuernas a la vez hacia las costillas inferiores y caderas con agarre neutro o prono.
+  - Haz una breve pausa juntando los omóplatos arriba.
+  - |-
+    Baja las mancuernas bajo control hasta estirar del todo los brazos conservando fijo el ángulo del torso toda la serie.
+cues:
+  - Piensa en llevar los codos atrás hacia los bolsillos.
+  - |-
+    Mantén el cuello neutro mirando un punto en el suelo un par de pasos por delante.
+  - Activa abdomen y glúteos como en una bisagra de cadera sólida.
+common_mistakes:
+  - Redondear la zona lumbar en vez de conservar una bisagra rígida.
+  - Ponerse cada vez más vertical a medida que se dificultan las repeticiones.
+  - Encoger los hombros hacia las orejas en lugar de apretar la espalda media.
+search_terms:
+  - remo inclinado con mancuernas
+  - remo con dos mancuernas
+  - remo espalda mancuernas
+  - remo bilateral mancuernas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

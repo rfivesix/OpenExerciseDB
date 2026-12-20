@@ -1,0 +1,59 @@
+exercise_id: x-32913e0b8750
+language: de
+status: ai_authored
+translated_from: en
+name: Liegestütz an Turnringen
+description: |-
+  Eine anspruchsvolle Liegestütz-Variante mit den Händen an hängenden Turnringen. Die freie Beweglichkeit der Ringe fordert intensive Stabilisation von Schultergürtel und Rumpf, erlaubt unten eine größere Brustdehnung und oben eine natürliche Außenrotation für maximale Kontraktion.
+instructions:
+  - |-
+    Hänge die Turnringe knapp über den Boden (höher eingehängt wird die Übung leichter). Greife die Ringe fest und stelle die Füße nach hinten in eine stabile Plank-Position.
+  - |-
+    Spanne Gesäß und Bauch fest an, sodass dein Körper von Kopf bis Ferse eine gerade Linie bildet und die Handgelenke senkrecht unter den Schultern stehen.
+  - |-
+    Senke die Brust kontrolliert zwischen die Ringe ab; die Ellbogen wandern dabei etwa 30 bis 45 Grad vom Körper weg, bis eine deutliche Brustdehnung entsteht.
+  - |-
+    Drücke dich kraftvoll über die Handflächen zurück nach oben und halte die Ringe stabil ohne seitliches Ausbrechen.
+  - |-
+    Drücke dich oben leicht aus dem oberen Rücken heraus und drehe die Ringe optional leicht nach außen (Daumen nach außen), um die Brustmuskulatur maximal anzuspannen.
+cues:
+  - Halte Gesäß und Bauch aktiv angespannt, damit die Hüfte nicht durchhängt.
+  - Führe die Ringe nah am Körper und kontrolliere jede Ausweichbewegung.
+  - Nutze die volle Tiefe unterhalb der Ringebene bei tiefgezogenen Schultern.
+common_mistakes:
+  - Im unteren Rücken durchzuhängen und die Hüfte absacken zu lassen.
+  - Die Ellbogen im 90-Grad-Winkel nach außen abzustellen.
+  - Den Bewegungsumfang zu verkürzen oder oben die Körperspannung zu verlieren.
+search_terms:
+  - Ring Push-up
+  - Ring-Liegestütz
+  - Turnring Liegestütze
+  - Gymnastic Ring Push-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

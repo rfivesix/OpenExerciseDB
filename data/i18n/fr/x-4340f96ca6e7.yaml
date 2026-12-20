@@ -1,0 +1,68 @@
+exercise_id: x-4340f96ca6e7
+language: fr
+status: ai_authored
+translated_from: en
+name: Soulevé de terre roumain unilatéral à la barre
+description: |-
+  Une charnière de hanche unilatérale avancée en équilibre sur une jambe avec une barre, exigeant force de la chaîne postérieure, stabilité de hanche et équilibre.
+instructions:
+  - |-
+    Tenez-vous droit avec une barre en prise pronation juste à l'extérieur des hanches, le poids du corps bien centré sur le pied porteur.
+  - |-
+    Fléchissez légèrement et fixez le genou d'appui, gainez le tronc et décollez doucement le pied opposé du sol.
+  - |-
+    Pivotez vers l'avant depuis la hanche porteuse tout en envoyant la jambe libre tendue vers l'arrière en contrepoids, en gardant la barre proche de la cuisse et du tibia.
+  - |-
+    Descendez jusqu'à former une ligne presque horizontale entre le buste et la jambe arrière, ou jusqu'à tension complète dans l'ischio-jambier d'appui avec les hanches carrées.
+  - |-
+    Poussez fermement dans le talon et le milieu du pied porteur pour ramener les hanches sous vous et revenir debout, puis changez de jambe après toutes les répétitions.
+cues:
+  - |-
+    Ancrez les orteils, le talon et l'avant-pied de la jambe d'appui dans le sol pour stabiliser l'équilibre.
+  - |-
+    Gardez les orteils de la jambe arrière pointés droit vers le sol pour maintenir le bassin à niveau.
+  - |-
+    Faites glisser la barre juste sous les épaules sans la laisser s'éloigner vers l'avant du tibia.
+  - Fixez un point immobile au sol à deux mètres devant vous.
+common_mistakes:
+  - |-
+    Laisser la hanche de la jambe levée s'ouvrir vers le haut au lieu de rester parallèle au sol.
+  - Arrondir le haut ou le bas du dos en cherchant à descendre plus bas.
+  - |-
+    Laisser la barre s'écarter de la jambe d'appui, ce qui déséquilibre le centre de gravité.
+  - |-
+    Rester trop vertical sur la jambe sans réellement pousser la hanche vers l'arrière.
+search_terms:
+  - soulevé de terre roumain unilatéral barre
+  - RDL une jambe barre
+  - soulevé de terre une jambe barre
+  - single leg barbell RDL
+  - RDL unilatéral
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

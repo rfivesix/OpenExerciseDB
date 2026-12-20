@@ -1,0 +1,54 @@
+exercise_id: x-3884c72ae812
+language: sv
+status: ai_authored
+translated_from: en
+name: Fällkniven
+description: |-
+  En synkroniserad magövning med kroppsvikt där överkroppen och de raka benen fälls ihop samtidigt för att mötas över mitten.
+instructions:
+  - Ligg plant på rygg med raka ben ihop och armarna sträckta bakom huvudet.
+  - |-
+    Spänn magmusklerna och lyft både överkroppen och de raka benen från golvet samtidigt.
+  - |-
+    Sträck händerna framåt för att nudda smalbenen eller fotlederna i toppläget medan bröstet hålls lyft.
+  - |-
+    Sänk överkropp och ben mjukt tillbaka mot golvet under kontroll och stanna strax ovanför underlaget mellan repetitionerna.
+cues:
+  - För axlar och hälar i jämnt tempo så att du fälls ihop rakt över mitten.
+  - Andas ut kraftfullt när du fäller ihop kroppen i toppläget.
+common_mistakes:
+  - Att rycka fram nacken med hakan intryckt mot bröstet.
+  - Att släppa ned hälarna hårt i mattan mellan repetitionerna.
+search_terms:
+  - jackknife sit-up
+  - jackknife crunch
+  - dubbel fällning mage
+  - fällkniv mage
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

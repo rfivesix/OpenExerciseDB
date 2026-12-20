@@ -1,0 +1,59 @@
+exercise_id: x-aca83166956b
+language: es
+status: ai_authored
+translated_from: en
+name: Remo al mentón en polea
+description: |-
+  Un remo vertical realizado en polea baja que ofrece resistencia fluida e ininterrumpida para deltoides laterales y trapecio superior.
+instructions:
+  - |-
+    Coloca una barra recta, barra Z o cuerda en una polea baja y sitúate frente a la máquina.
+  - |-
+    Da un pequeño paso atrás para tener tensión suave con los brazos estirados, agarrando ligeramente más estrecho que los hombros (o al ancho de hombros / extremos de la cuerda para mayor comodidad).
+  - |-
+    Activa el abdomen, mantén el pecho elevado y tira verticalmente cerca del cuerpo llevando los codos hacia fuera y arriba.
+  - |-
+    Detente cuando los codos alcancen la altura de los hombros y sostén brevemente la contracción.
+  - Desciende despacio hasta el inicio sin dejar que las placas se apoyen.
+cues:
+  - |-
+    Usar cuerda permite separar las manos de forma natural para una mecánica más amable en el hombro.
+  - Dirige el movimiento con los codos conservando las muñecas neutras.
+  - Mantén una postura firme sin inclinarte atrás para ayudar al final.
+common_mistakes:
+  - Agarrar demasiado estrecho y subir directo a la barbilla irritando el hombro.
+  - Alejarse demasiado convirtiendo el ejercicio en un jalón a la cara alto.
+  - Dar un tirón con el cuerpo hacia atrás para iniciar repeticiones pesadas.
+search_terms:
+  - remo al mentón en polea
+  - remo vertical polea baja
+  - remo al mentón con cuerda
+  - remo al cuello polea Z
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

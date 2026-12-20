@@ -1,0 +1,58 @@
+exercise_id: x-7bbd2da4d658
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl au pupitre à la barre
+description: |-
+  Un curl barre assis strict exécuté sur un pupitre Larry Scott qui empêche tout balancement des épaules et isole le chef court du biceps ainsi que le brachial.
+instructions:
+  - |-
+    Réglez le siège du pupitre de manière à ce que vos aisselles reposent confortablement sur le bord supérieur du coussin incliné avec la poitrine calée.
+  - |-
+    Saisissez une barre droite en prise supination largeur d'épaules et plaquez l'arrière des deux bras bien à plat contre le pupitre.
+  - |-
+    Montez la barre avec fluidité vers la hauteur des épaules en gardant les coudes appuyés sur le coussin.
+  - |-
+    Redescendez lentement avec contrôle jusqu'à avoir les bras presque tendus, en vous arrêtant juste avant de verrouiller brutalement les coudes.
+cues:
+  - |-
+    Gardez les deux aisselles bien ancrées en haut du coussin pour immobiliser le buste.
+  - |-
+    Contrôlez étroitement l'étirement en bas pour protéger les coudes et les tendons du biceps.
+common_mistakes:
+  - |-
+    Soulever le buste vers l'arrière en décollant du pupitre pour soulever plus lourd.
+  - Descendre brutalement en hyperextension des coudes à chaque répétition.
+search_terms:
+  - curl Larry Scott barre
+  - curl pupitre barre droite
+  - curl barre banc Scott
+  - preacher curl barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

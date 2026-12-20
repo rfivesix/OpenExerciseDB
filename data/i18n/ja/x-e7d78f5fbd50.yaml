@@ -1,0 +1,53 @@
+exercise_id: x-e7d78f5fbd50
+language: ja
+status: ai_authored
+translated_from: en
+name: チェストサポート・Tバーロウマシン
+description: 斜めの胸パッドに体をしっかり預けて行うプレートロード式水平ロウイングで、腰の負担を最小限に抑えながら背中全体を高重量で追い込めます。
+instructions:
+  - 呼吸を妨げたり喉を圧迫したりせず、胸上部がパッド上部に心地よく当たるようフットプレート高を調整します。
+  - 傾斜プレートにしっかり立ち、胸をパッドに固定してワイドオーバーハンドまたはニュートラルハンドルを握ります（ワイドは背中上部、狭いニュートラルは広背筋重視）。
+  - レバーをレストから持ち上げ、肩甲骨がわずかに前方へ開くストレッチまで腕を完全に伸ばします。
+  - 肘を後ろへ引いてハンドルを下部胸部〜上腹部へ力強く引き上げ、トップで肩甲骨同士をギュッと寄せます。
+  - レバーをストッパーに落とさず、ヒンジ軌道に沿って完全伸展までゆっくり下ろします。
+cues:
+  - 引くときに胸がパッドから浮かないよう密着させ続けます。
+  - 目的に合ったハンドルを選びましょう（広背筋は肘を閉じ気味、菱形筋・僧帽筋中部は肘を開き気味）。
+  - 毎レップのボトムでフルストレッチを丁寧にコントロールします。
+common_mistakes:
+  - 胸をパッドから剥がし、体幹の反動でプレートを跳ね上げること。
+  - フットプレートが高すぎ・低すぎで肋骨がパッドの縁からはみ出すこと。
+  - 肩甲骨が広がりきる前にボトムの可動域を短く切り上げること。
+search_terms:
+  - チェストサポートTバーロウ
+  - Tバーロウマシン
+  - インクラインレバーTバーロウ
+  - プレートロードチェストサポートロウ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

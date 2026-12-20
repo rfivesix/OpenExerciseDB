@@ -1,0 +1,65 @@
+exercise_id: x-7fb41619de66
+language: sv
+status: ai_authored
+translated_from: en
+name: Marklyft i smithmaskin
+description: |-
+  Ett bilateralt marklyft i en styrd lodrät smithmaskin som tränar säte, baksida lår, framsida lår och rygg med extra stabilitet.
+instructions:
+  - |-
+    Ställ in smithstången och säkerhetsstoppen i höjd med mitten av smalbenen – eller stå på en låg plattform om maskinens lägsta läge hamnar för högt.
+  - |-
+    Ställ dig med smalbenen nära stången och fötterna höftbrett isär, fäll bak höften och böj knäna för att ta ett säkert grepp strax utanför låren.
+  - |-
+    Vrid stången för att haka av den, räta ut ryggen, aktivera latsen och ta ett stadigt bålandetag.
+  - |-
+    Tryck genom hela foten för att resa dig stadigt och låt höfter och knän sträckas ut mjukt längs de vertikala skenorna.
+  - |-
+    Avsluta upprätt med spänt säte, fäll sedan bakåt och sänk stången kontrollerat tillbaka till starthöjd.
+cues:
+  - |-
+    Placera fötterna strax bakom eller rakt under stångbanan så att smalbenen går fritt.
+  - Håll axlarna neddragna och bakåt så att bröstet förblir stolt från start.
+  - Sträck ut knän och höfter tillsammans i stället för att lyfta höften ensam.
+  - |-
+    Kontrollera nedsänkningen mjukt i stället för att släppa ner stången i säkerhetsstoppen.
+common_mistakes:
+  - Att stå så nära att knäna slår i den fasta lodräta stångbanan.
+  - Att runda ländryggen för att nå ner till bottenläget.
+  - |-
+    Att starta med stången för högt eller för lågt utan att anpassa ståhöjden, vilket försämrar vinklarna.
+  - Att luta bakåt förbi lodlinjen i toppläget.
+search_terms:
+  - marklyft smithmaskin
+  - smith marklyft
+  - multipress marklyft
+  - styrt marklyft
+  - marklyft i skena
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

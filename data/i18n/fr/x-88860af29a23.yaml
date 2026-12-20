@@ -1,0 +1,65 @@
+exercise_id: x-88860af29a23
+language: fr
+status: ai_authored
+translated_from: en
+name: Flexion de nuque allongée lestée
+description: |-
+  Un exercice d'isolation sur le dos pour les fléchisseurs antérieurs du cou effectué avec un léger disque de poids posé sur un coussin au front. Il développe la force et l'endurance cervicales en toute sécurité lorsqu'il est exécuté lentement.
+instructions:
+  - |-
+    Allongez-vous sur le dos sur un banc plat, épaules proches du bord, tête et cou suspendus librement dans le vide.
+  - |-
+    Pliez une serviette sur votre front et maintenez doucement un disque léger contre celle-ci avec les deux mains.
+  - |-
+    Abaissez lentement la tête vers l'arrière dans une légère extension confortable sans perdre le contrôle.
+  - |-
+    Enroulez fluidement le menton vers le haut de la poitrine jusqu'à sentir une forte contraction à l'avant du cou.
+  - |-
+    Marquez un court arrêt en haut puis redescendez lentement en maintenant la tension.
+cues:
+  - Gardez les épaules plaquées au banc afin que seul le cou fléchisse.
+  - |-
+    Utilisez les mains uniquement pour stabiliser le disque, jamais pour le soulever.
+  - Exécutez chaque répétition à un tempo lent et maîtrisé.
+  - Utilisez des disques légers et augmentez le volume progressivement.
+common_mistakes:
+  - Charger beaucoup trop lourd et mettre les cervicales sous contrainte.
+  - |-
+    Aider légèrement à soulever le disque avec les mains au lieu de laisser le cou travailler.
+  - Donner un à-coup vers le haut ou décoller le haut du dos du banc.
+  - Laisser tomber la tête trop loin en arrière dans une hyperextension gênante.
+search_terms:
+  - flexion nuque lestée
+  - neck curl disque
+  - flexion cervicale lestée
+  - exercice cou disque front
+  - renforcement fléchisseurs cou
+  - neck curl lesté
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

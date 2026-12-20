@@ -1,0 +1,66 @@
+exercise_id: x-b1d08b5070b3
+language: fr
+status: ai_authored
+translated_from: en
+name: Traction Gironda (sternum)
+description: |-
+  Une variante exigeante de traction stricte où le buste s'incline en arrière et le haut du dos se cambre pour amener le bas de la poitrine jusqu'à la barre.
+instructions:
+  - |-
+    Suspendez-vous à une barre de traction en prise pronation ou supination serrée à moyenne selon le confort des épaules.
+  - |-
+    Placez légèrement les jambes vers l'avant, inclinez doucement la tête en arrière pour regarder le plafond et initiez par une forte dépression scapulaire.
+  - |-
+    Tout en montant, penchez progressivement le buste vers l'arrière en cambrant le haut du dos jusqu'à approcher un angle de 45 degrés.
+  - |-
+    Tirez les coudes vers le bas et derrière les côtes jusqu'à effleurer la barre avec le bas du sternum en serrant fort tout le haut du dos et les dorsaux.
+  - |-
+    Redescendez sous contrôle strict par la même trajectoire arquée jusqu'à tendre complètement les bras.
+cues:
+  - |-
+    Pensez à ramener le bas de la poitrine vers la barre plutôt qu'à simplement passer le menton au-dessus.
+  - Resserrez fortement les omoplates lorsque le sternum approche de la barre.
+  - Gardez un tirage strict sans aucun balancement des hanches ni coup de jambes.
+  - |-
+    Augmentez la hauteur progressivement : toucher d'abord le haut de la poitrine est normal.
+common_mistakes:
+  - |-
+    Arrondir le haut du dos vers l'avant et finir comme une traction classique menton-barre.
+  - Balancer les jambes vers le haut pour projeter le buste contre la barre.
+  - |-
+    Utiliser une prise trop large qui réduit l'amplitude et la rétraction des omoplates.
+  - Se laisser tomber rapidement depuis la position haute cambrée.
+search_terms:
+  - traction gironda
+  - traction sternum
+  - sternum pull-up
+  - traction poitrine barre
+  - traction dos cambré
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

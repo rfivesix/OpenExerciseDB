@@ -1,0 +1,62 @@
+exercise_id: x-57c27473a869
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación de gemelos a una pierna con mancuerna
+description: |-
+  Elevación unilateral de gemelos de pie sosteniendo una mancuerna en el lado de trabajo mientras te apoyas opcionalmente con la mano libre, ideal para corregir asimetrías entre piernas.
+instructions:
+  - |-
+    Sujeta una mancuerna en la mano del mismo lado que la pierna de trabajo y apoya opcionalmente la mano libre en una pared, rack o banco para mantener el equilibrio.
+  - |-
+    Ponte erguido sobre el pie de trabajo en suelo plano o con el metatarso sobre un escalón estable, colocando el pie libre detrás del tobillo contrario.
+  - |-
+    Baja lentamente el talón de trabajo hasta lograr un estiramiento completo del gemelo sin dejar que se flexione la rodilla.
+  - |-
+    Empuja con suavidad usando el metatarso y el dedo gordo para elevar el talón lo más alto posible y haz una breve pausa en la contracción máxima.
+  - |-
+    Baja con control hasta el estiramiento inferior, completa todas las repeticiones con una pierna y repite con la otra.
+cues:
+  - |-
+    Usa la mano libre solo como ligero apoyo de equilibrio; evita tirar de ti mismo hacia arriba.
+  - Mantén la rodilla de trabajo casi recta con una extensión suave y estable.
+  - Haz una pausa breve tanto arriba como abajo en cada repetición.
+common_mistakes:
+  - |-
+    Acelerar las repeticiones con rebote del tobillo en lugar de hacer pausas controladas.
+  - |-
+    Desplazar el peso hacia el borde del dedo meñique en vez de empujar de forma pareja por el dedo gordo.
+  - Dejar que las caderas se tuerzan o caigan durante la subida.
+search_terms:
+  - gemelos a una pierna con mancuerna
+  - elevación unilateral de talón mancuerna
+  - gemelo individual con mancuerna
+  - pantorrilla unilateral de pie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

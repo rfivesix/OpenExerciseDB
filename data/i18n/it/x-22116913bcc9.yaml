@@ -1,0 +1,66 @@
+exercise_id: x-22116913bcc9
+language: it
+status: ai_authored
+translated_from: en
+name: Good Morning con Bilanciere
+description: |-
+  Un esercizio accessorio di hip hinge con carico, con il bilanciere appoggiato sulla parte alta della schiena per rinforzare femorali, glutei ed erettori spinali.
+instructions:
+  - |-
+    Stacca il bilanciere da un rack appoggiandolo sulla parte alta della schiena o sui deltoidi posteriori, afferrandolo saldamente per incastrarlo.
+  - |-
+    Fai un passo indietro con i piedi alla larghezza delle anche, blocca le costole sopra il bacino e mantieni una leggera flessione delle ginocchia.
+  - |-
+    Inizia il movimento spingendo le anche dritte indietro mantenendo la schiena piatta e il bilanciere ben saldo contro la schiena.
+  - |-
+    Scendi con il busto finché non avverti un intenso allungamento nei femorali o appena prima che la zona lombare perda la posizione neutra.
+  - |-
+    Spingi con forza le anche in avanti per tornare eretto, concludendo con una decisa contrazione dei glutei.
+cues:
+  - |-
+    Mantieni esattamente lo stesso leggero angolo alle ginocchia dall'inizio alla fine invece di fare squat.
+  - |-
+    Fai un respiro profondo compattando l'addome prima di fletterti e mantieni pressione intra-addominale nel punto basso.
+  - |-
+    Tira leggermente il bilanciere verso il basso contro la schiena affinché non rotoli verso il collo.
+  - Interrompi la discesa nell'istante in cui le anche smettono di arretrare.
+common_mistakes:
+  - Piegare troppo le ginocchia trasformando l'esercizio in un mezzo squat.
+  - |-
+    Appoggiare la sbarra troppo in alto sulle vertebre cervicali, facendola scivolare avanti in discesa.
+  - Usare troppo peso lasciando curvare la colonna lombare sotto carico.
+  - Cercare una profondità eccessiva oltre la propria mobilità attiva dei femorali.
+search_terms:
+  - good morning bilanciere
+  - good morning
+  - buongiorno bilanciere
+  - hip hinge bilanciere
+  - barbell good morning
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

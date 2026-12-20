@@ -1,0 +1,59 @@
+exercise_id: x-57c27473a869
+language: sv
+status: ai_authored
+translated_from: en
+name: Enbens stående vadpress med hantel
+description: |-
+  Ensidig stående vadpress med en hantel på den arbetande sidan och valfritt lätt stöd med fria handen, idealisk för att jämna ut styrkeskillnader mellan vaderna.
+instructions:
+  - |-
+    Håll en hantel i handen på samma sida som det arbetande benet och placera vid behov den fria handen lätt mot en vägg, ställning eller bänk för balans.
+  - |-
+    Stå rakt på den arbetande foten på plant golv eller med främre trampdynan på en stadig upphöjning och vila den andra foten bakom fotleden.
+  - |-
+    Sänk hälen långsamt tills du når en full sträckning i vaden utan att knäet ger vika.
+  - |-
+    Pressa mjukt genom trampdynan och stortån för att lyfta hälen så högt som möjligt och pausa kort i toppläget.
+  - |-
+    Sänk kontrollerat tillbaka till bottensträckningen, gör klart alla repetitioner på ena benet och upprepa på andra sidan.
+cues:
+  - Använd den fria handen enbart för lätt balans och undvik att dra dig uppåt.
+  - Håll det arbetande knäet nästan rakt med en mjuk, stabil låsning.
+  - Pausa ett ögonblick i både topp- och bottenläge i varje repetition.
+common_mistakes:
+  - Att stressa repetitionerna med fotledsstuds i stället för kontrollerade pauser.
+  - Att lägga vikten mot lilltåsidan i stället för att pressa jämnt över stortån.
+  - Att låta höfterna vrida sig eller sjunka under uppgången.
+search_terms:
+  - enbens tåhävningar hantel
+  - enbens vadpress hantel
+  - ensidig vadpress hantel
+  - stående tåhävning ett ben
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

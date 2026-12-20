@@ -1,0 +1,63 @@
+exercise_id: x-ee2df84683bc
+language: de
+status: ai_authored
+translated_from: en
+name: Kniender Latzug mit Widerstandsband
+description: |-
+  Eine vertikale Zugübung im Kniestand oder halben Kniestand mit über Kopf verankertem Widerstandsband, die gezielt Latissimus und Rumpfstabilität fordert.
+instructions:
+  - |-
+    Befestige ein Widerstandsband sicher über Kopf und knie dich – bei Bedarf auf einer Matte – mit Blick zum Ankerpunkt ab, sodass bei gestreckten Armen bereits leichte Spannung anliegt.
+  - |-
+    Greife das Band gleichmäßig etwas weiter als schulterbreit und richte Schultern, Hüfte und Knie gerade übereinander aus (im halben Kniestand steht ein Fuß vorn flach auf).
+  - |-
+    Spanne Bauch und Gesäß fest an, damit der untere Rücken weder ins Hohlkreuz fällt noch mitschwingt.
+  - |-
+    Ziehe die Schulterblätter nach unten und führe beide Ellbogen Richtung Rippen abwärts, bis deine Hände etwa auf Brust- oder Schulterhöhe sind.
+  - |-
+    Halte die maximale Spannung kurz und führe die Arme kontrolliert zurück nach oben.
+cues:
+  - Halte das Gesäß aktiv angespannt und die Rippen sauber über dem Becken.
+  - Ziehe die Ellbogen seitlich nach unten statt nach hinten zum Gesicht.
+  - |-
+    Halte den gesamten Rumpf ruhig – es bewegen sich ausschließlich Arme und Schulterblätter.
+  - Atme beim Ziehen ruhig aus und beim Rückführen über Kopf ein.
+common_mistakes:
+  - Zurücksetzen der Hüfte auf die Fersen oder starkes Zurücklehnen des Oberkörpers.
+  - Starkes Hohlkreuz, um mehr Kraft gegen den wachsenden Bandzug aufzubringen.
+  - Zu großer Abstand zum Ankerpunkt, wodurch eher waagerecht gerudert wird.
+  - Hochgezogene Schultern am oberen Streckpunkt.
+search_terms:
+  - Kneeling Band Lat Pulldown
+  - kniender Latzug Band
+  - Half-Kneeling Pulldown Band
+  - Latzug Kniestand
+  - Widerstandsband Latzug kniend
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

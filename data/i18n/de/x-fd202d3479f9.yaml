@@ -1,0 +1,63 @@
+exercise_id: x-fd202d3479f9
+language: de
+status: ai_authored
+translated_from: en
+name: Sandbag-Walking-Lunge
+description: |-
+  Fortlaufende, alternierende Ausfallschritte im Gehen mit einem Sandsack auf dem oberen Rücken, auf einer Schulter oder im Bear-Hug vor der Brust. Die leicht bewegliche Last fordert Beinkraft, Rumpfspannung und funktionelle Ausdauer.
+instructions:
+  - |-
+    Nimm den Sandsack sicher auf den oberen Rücken, lege ihn auf eine Schulter oder umarme ihn eng vor der Brust.
+  - |-
+    Stelle dich aufrecht auf, spanne den Rumpf fest an und wähle eine freie Gehstrecke.
+  - |-
+    Mache einen kontrollierten Schritt nach vorne, setze den ganzen Fuß stabil auf und senke das hintere Knie sanft zum Boden.
+  - |-
+    Drücke dich kraftvoll über das vordere Bein hoch und führe das hintere Bein direkt nach vorne in den nächsten alternierenden Schritt.
+  - |-
+    Atme gleichmäßig weiter und absolviere auf beiden Beinen dieselbe Anzahl an Wiederholungen.
+cues:
+  - Den Oberkörper gegen den Zug des Sandsacks stabil aufrecht halten
+  - Schulter- bis hüftbreit treten, nicht wie auf einem Seil
+  - Das hintere Knie nur sanft Richtung Boden führen statt aufzuschlagen
+  - Bei einseitiger Schulterablage die Schulter regelmäßig wechseln
+common_mistakes:
+  - Das hintere Knie bei jedem Schritt hart auf den Boden schlagen lassen
+  - Unter dem Gewicht des Sandsacks nach vorne einknicken
+  - Das vordere Knie beim Abdrücken nach innen fallen lassen
+  - Zu schmal auf einer Linie gehen und die Balance verlieren
+search_terms:
+  - Sandbag Lunge
+  - Sandsack Ausfallschritte
+  - Walking Lunges Sandsack
+  - Sandbag Walking Lunges
+  - Ausfallschritt Gehen Sandsack
+  - Hyrox Sandbag Lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

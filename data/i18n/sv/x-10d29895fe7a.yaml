@@ -1,0 +1,62 @@
+exercise_id: x-10d29895fe7a
+language: sv
+status: ai_authored
+translated_from: en
+name: Kettlebell clean
+description: |-
+  En explosiv höftfällningsövning som för en kettlebell från baksvingen mellan benen mjukt upp i front rack-position mot bål och underarm, för att bygga kraft i baksida kedja och rackstabilitet.
+instructions:
+  - |-
+    Stå något bredare än axelbrett med kettlebellen på golvet ungefär en fotlängd framför dig. Fäll bak höften med rak rygg och greppa handtaget med ena handen, tummen lätt vinklad inåt.
+  - |-
+    Sväng in vikten högt bakåt mellan låren som en snap för att ladda baksida lår och säte.
+  - |-
+    Sträck höfter och knän explosivt till upprätt ställning medan överarmen hålls nära revbenen för att styra vikten uppåt i en tight vertikal bana.
+  - |-
+    När vikten nästan svävar i brösthöjd sticker du mjukt handen genom handtaget så att klotet rullar runt underarmen och landar mjukt mot axelns och bicepsens veck med rak handled.
+  - |-
+    Stabilisera kort i racket med spänd bål och nedpackad axel, tippa sedan vikten lätt framåt av underarmen och led den rakt tillbaka in i nästa baksving.
+cues:
+  - |-
+    Dra upp vikten tätt som en dragkedja längs kroppen i stället för att svinga den i en vid båge.
+  - Tänk att du för handen runt handtaget så att klotet landar tyst på underarmen.
+  - Stå rak med låsta knän och spänt säte när vikten når racket.
+common_mistakes:
+  - |-
+    Att låta vikten gå i en vid båge framåt så att den smäller hårt mot underarmen eller handleden.
+  - Att dra främst med biceps och axel i stället för att driva med höften.
+  - |-
+    Att luta överkroppen bakåt i rackpositionen i stället för att stapla revbenen över höfterna.
+search_terms:
+  - KB clean
+  - frivändning kettlebell
+  - enarms kettlebell clean
+  - kettlebell rack clean
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-6e70c95014e2
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Sumo Deadlift High Pull
+description: |-
+  Een dynamische full-body conditielift die een brede sumo deadlift direct koppelt aan een explosieve shrug en high pull. De kracht uit heupen en benen stuwt de barbell verticaal vlak langs je romp tot de ellebogen hoog boven de polsen rond sleutelbeenhoogte uitkomen.
+instructions:
+  - |-
+    Ga breed staan in een sumo-stand met je tenen 30 tot 45 graden naar buiten en de barbell boven je middenvoet. Scharnier omlaag met knieën in lijn met je tenen en pak de stang smal vast (ongeveer duimbreedte uit elkaar tussen je knieën).
+  - |-
+    Maak je rug recht, til je borst op, span je core aan en houd je armen gestrekt met je schouders boven de stang.
+  - |-
+    Duw krachtig door de vloer met je benen terwijl de stang strak langs je schenen omhoog glijdt.
+  - |-
+    Zodra de stang je knieën passeert en je heupen bijna gestrekt zijn, klap je de heupen explosief open, shrug je hard en trek je daarna pas je ellebogen hoog en wijd richting sleutelbeen/kinhoogte.
+  - |-
+    Pauzeer een fractie bovenin met de ellebogen hoger dan de handen en de stang dicht bij de borst, laat daarna eerst je ellebogen zakken om de stang terug te begeleiden naar je bovenbenen en scharnier netjes naar de vloer.
+cues:
+  - |-
+    Heupen en benen klaren eerst het werk; de armen volgen pas zodra je lichaam lang staat.
+  - Laat de barbell strak langs je romp omhoog gaan — zwaai hem nooit naar voren.
+  - Houd je ellebogen bovenin hoger dan je polsen.
+common_mistakes:
+  - |-
+    De armen te vroeg buigen voordat de heupen openen, wat leidt tot een zwakke upright row.
+  - |-
+    Je onderrug bollen bij de start of tijdens vermoeiende sets met veel herhalingen.
+  - De knieën naar binnen laten vallen bij het afzetten in de brede stand.
+search_terms:
+  - SDHP
+  - sumo deadlift high pull
+  - barbell high pull sumo
+  - sumo high pull
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

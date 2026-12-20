@@ -1,0 +1,61 @@
+exercise_id: x-8914fdbf3196
+language: es
+status: ai_authored
+translated_from: en
+name: Curl de bíceps a una mano en polea
+description: |-
+  Curl unilateral de pie en polea baja con agarre en D que mantiene una tensión suave e ininterrumpida en el bíceps durante todo el rango de flexión del codo.
+instructions:
+  - Coloca la polea en la posición más baja y engancha un agarre individual en D.
+  - |-
+    Ponte frente a la torre de placas, sujeta el asa con agarre supino (palma hacia arriba) y da un pequeño paso atrás para que el cable tenga una ligera tensión con el brazo estirado.
+  - |-
+    Mantente erguido con los pies al ancho de las caderas, el core activo, la mano libre en la cadera o al costado y el codo de trabajo cerca de las costillas.
+  - |-
+    Flexiona únicamente el codo para llevar el asa en un arco controlado hacia el hombro, apretando con firmeza el bíceps arriba.
+  - |-
+    Baja lentamente el asa hasta extender por completo el codo manteniendo la tensión del cable y termina todas las repeticiones antes de cambiar de brazo.
+cues:
+  - Mantén el brazo fijo verticalmente junto al costado sin dejar que se adelante.
+  - |-
+    Rota ligeramente el meñique hacia dentro arriba para maximizar la contracción del bíceps.
+  - No permitas nunca que las placas choquen ni que se destense el cable abajo.
+common_mistakes:
+  - Inclinarse hacia atrás y girar el torso para impulsar el asa hacia arriba.
+  - Dejar que el hombro se adelante al llegar a la parte alta de la repetición.
+  - |-
+    Colocarse demasiado cerca de la polea perdiendo la tensión en la extensión completa.
+search_terms:
+  - curl a un brazo en polea
+  - curl unilateral en polea
+  - curl en polea baja a una mano
+  - curl con agarre D
+  - curl de bíceps en polea
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

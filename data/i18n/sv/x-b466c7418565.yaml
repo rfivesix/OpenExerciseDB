@@ -1,0 +1,60 @@
+exercise_id: x-b466c7418565
+language: sv
+status: ai_authored
+translated_from: en
+name: Enbens stående vadpress med skivstång
+description: |-
+  Utmanande ensidig stående vadpress belastad med skivstång över övre trapezius som kombinerar hög vadspänning med stora krav på fotleds- och bålstabilitet.
+instructions:
+  - |-
+    Lägg upp en skivstång i övre brösthöjd i en knäböjsställning med en försiktig vikt som du kan balansera tryggt på ett ben.
+  - |-
+    Placera stången över övre trapezius, greppa stadigt, lyft ut den lugnt och för över vikten till ena foten medan du vilar den andra foten lätt bakom fotleden.
+  - |-
+    Håll överkroppen upprätt, höfterna raka och det arbetande knäet nästan helt sträckt med en lätt mjukhet.
+  - |-
+    Sänk hälen mjukt ned i en kontrollerad sträckning, pausa kort och pressa uppåt genom trampdynan till full höjd.
+  - |-
+    Sänk långsamt, gör klart alla repetitioner på sidan, sätt ned båda fötterna stadigt innan du byter ben och lägg tillbaka stången försiktigt.
+cues:
+  - Håll båda höfterna i samma höjd och riktade rakt framåt under hela setet.
+  - |-
+    Stanna på plant golv tills balansen är bergsäker innan du överväger en låg viktskiva.
+  - Kontrollera pausen i botten för att undvika studs.
+common_mistakes:
+  - Att lasta för tungt och tappa balansen mitt i repetitionen.
+  - Att låta knäet böjas och sträckas för att driva upp stången.
+  - Att vrida bäckenet eller låta den vilande höftsidan sjunka ned.
+search_terms:
+  - enbens tåhävningar skivstång
+  - unilateral vadpress skivstång
+  - ett ben vadpress stång
+  - stående enbens vadpress
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-0987b335a0fa
+language: en
+status: ai_authored
+name: Kettlebell Gorilla Row
+description: |-
+  An alternating bent-over kettlebell row performed from a wide hip hinge where one bell stays pressed into the floor for stability while the other rows to the hip.
+instructions:
+  - |-
+    Set two matching kettlebells side by side on the floor and take a wide stance with the bells positioned between your feet.
+  - |-
+    Hinge deeply at the hips with soft knees and a flat, braced spine, then grip both handles firmly.
+  - |-
+    Actively push the non-working kettlebell straight down into the floor to lock in shoulder and trunk stability.
+  - |-
+    Row the opposite kettlebell back and upward toward your lower ribs and hip, squeezing your shoulder blade toward your spine.
+  - |-
+    Lower the bell cleanly back to the floor, switch downward pressure to that side, and repeat with the opposite arm.
+cues:
+  - Keep your chest proud and hips back throughout the set.
+  - Push hard into the grounded bell so your torso does not twist.
+  - Pull the elbow toward your back pocket rather than flaring straight upward.
+common_mistakes:
+  - |-
+    Rounding the lower back because the hips are set too high or hamstring mobility is limited.
+  - Rotating the shoulders open during the pull instead of resisting rotation.
+  - Standing too upright and shrugging the weight upward with the upper traps.
+search_terms:
+  - kettlebell gorilla row
+  - gorilla row
+  - alternating kettlebell row
+  - double kettlebell floor row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

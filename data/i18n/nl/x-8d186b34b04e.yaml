@@ -1,0 +1,57 @@
+exercise_id: x-8d186b34b04e
+language: nl
+status: ai_authored
+translated_from: en
+name: Floor Sit-up
+description: |-
+  De klassieke buikspieroefening met volledige bewegingsuitslag op de vloer, waarbij je het hele bovenlichaam richting je bovenbenen brengt via buiging van de wervelkolom en heupen.
+instructions:
+  - |-
+    Ga op je rug op een matje liggen met gebogen knieën en je voeten plat op de vloer (eventueel vastgezet onder een steun).
+  - |-
+    Kruis je armen voor je borst of plaats je vingertoppen losjes naast je slapen zonder aan je hoofd te trekken.
+  - |-
+    Adem uit en rol je hoofd, schouders en hele bovenlichaam vloeiend omhoog tot je borst dicht bij je bovenbenen is.
+  - |-
+    Adem in terwijl je wervel voor wervel en volledig gecontroleerd weer terugrolt naar de mat.
+cues:
+  - |-
+    Houd je voeten stevig aan de grond en voorkom dat je je armen naar voren gooit om vals te spelen.
+  - Rol rustig terug naar beneden in plaats van je schouders te laten vallen.
+common_mistakes:
+  - Je vingers in elkaar vlechten en hard aan je nek trekken.
+  - Bij elke herhaling schokkerig met momentum van de mat komen.
+search_terms:
+  - standaard sit-up
+  - klassieke sit-up
+  - bodyweight sit-up
+  - sit-up op de vloer
+  - sit-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

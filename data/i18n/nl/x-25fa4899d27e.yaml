@@ -1,0 +1,69 @@
+exercise_id: x-25fa4899d27e
+language: nl
+status: ai_authored
+translated_from: en
+name: Yogasessie
+description: |-
+  Een vrij in te delen yogasessie op basis van duur, waarin gecontroleerde ademhaling, gewrichtsmobiliteit, statische houdingen en stretches voor het hele lichaam worden gecombineerd.
+instructions:
+  - |-
+    Rol een matje uit in een rustige ruimte waar je armen en benen in elke richting vrij kunt uitstrekken.
+  - |-
+    Start de timer en begin met enkele minuten rustige neusademhaling en zachte opwarmende bewegingen voor de wervelkolom.
+  - |-
+    Beweeg vloeiend door je gekozen reeks houdingen en stem elke overgang af op een rustige in- of uitademing.
+  - |-
+    Houd actieve staande, balans- of vloerhoudingen met stabiele spierspanning vast en neem wat gas terug zodra een gewricht bekneld aanvoelt.
+  - |-
+    Sluit af met kalme, herstellende stretches en een paar minuten ontspannen ademhaling voordat je de timer stopt.
+cues:
+  - |-
+    Laat een rustige, gelijkmatige ademhaling het tempo bepalen in plaats van door de houdingen te haasten.
+  - |-
+    Verdeel de druk gelijkmatig over handpalmen en voeten om polsen en enkels te ontlasten.
+  - |-
+    Houd een lichte buiging in gestrekte knieën of ellebogen tijdens diepe stretches.
+  - Streef in elke houding naar lichte, productieve rek en nooit naar scherpe pijn.
+common_mistakes:
+  - De adem inhouden tijdens lastige balans- of corehoudingen.
+  - |-
+    Eindstandige flexibiliteit forceren door de onderrug te bollen of de schouders op te trekken.
+  - |-
+    De warming-up overslaan voordat je diepe buigingen of omgekeerde houdingen probeert.
+  - |-
+    Direct uit de laatste houding schieten in plaats van de ademhaling even tot rust te laten komen.
+search_terms:
+  - yoga
+  - yoga flow
+  - vinyasa
+  - hatha yoga
+  - yogasessie
+  - mobiliteitsflow
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

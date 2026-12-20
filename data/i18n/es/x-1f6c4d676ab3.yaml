@@ -1,0 +1,64 @@
+exercise_id: x-1f6c4d676ab3
+language: es
+status: ai_authored
+translated_from: en
+name: Bicicleta de aire (air bike)
+description: |-
+  Acondicionamiento aeróbico y anaeróbico de cuerpo completo en bicicleta de resistencia por aire con manillares móviles acoplados, donde el empuje y tracción de brazos se suma al pedaleo continuo.
+instructions:
+  - |-
+    Ajusta la altura del sillín para que la rodilla conserve una ligera flexión en el punto bajo de la pedalada y regula la distancia para llegar cómodamente a las asas.
+  - |-
+    Coloca los pies en los pedales, sujeta los manillares verticales con muñecas neutras y siéntate erguido con el torso ligeramente activo.
+  - |-
+    Empieza a pedalear con fluidez alternando empujes y tirones activos en las asas en sincronía con la pierna contraria.
+  - |-
+    Regula la intensidad solo con tu esfuerzo: una cadencia mayor genera de forma exponencial más resistencia de aire en el ventilador.
+  - |-
+    Mantén una respiración rítmica durante bloques continuos o intervalos intensos y pedalea suave al final para enfriar.
+cues:
+  - |-
+    Reparte el trabajo por igual entre piernas y tren superior en lugar de dejar que los brazos acompañen sin esfuerzo.
+  - Mantén el torso erguido y evita balancearte en exceso de lado a lado.
+  - Haz fuerza durante todo el círculo de pedaleo, no solo al pisar hacia abajo.
+common_mistakes:
+  - |-
+    Colocar el sillín demasiado bajo, sobrecargando las rodillas y restando potencia.
+  - Apretar demasiado las asas y encoger los hombros hacia las orejas.
+  - |-
+    Empezar los intervalos a un ritmo insostenible y quedarse sin fuerzas a mitad de serie.
+search_terms:
+  - assault bike
+  - echo bike
+  - bicicleta de ventilador
+  - airdyne
+  - bicicleta doble acción
+  - cardio air bike
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-4340f96ca6e7
+language: sv
+status: ai_authored
+translated_from: en
+name: Enbens rumänskt marklyft med skivstång
+description: |-
+  En avancerad unilateral höftfällning där du balanserar på ett ben med skivstång, vilket ställer höga krav på styrka i baksidan, höftstabilitet och balans.
+instructions:
+  - |-
+    Stå rak med en skivstång i överhandsgrepp strax utanför höfterna och fördela vikten stadigt över det arbetande benet.
+  - |-
+    Ha en lätt, stabil böjning i stödbenets knä, spänn bålen och lyft motsatt fot lätt från golvet.
+  - |-
+    Fäll mjukt framåt i stödbenets höft medan du för det fria benet rakt bakåt som motvikt, och håll stången nära främre lår och smalben.
+  - |-
+    Sänk tills överkropp och bakre ben bildar en nästan horisontell linje eller tills du känner full spänning i stödbenets baksida lår med raka höfter.
+  - |-
+    Tryck stadigt genom stödbenets häl och mellanfot för att dra in höften och återgå till upprätt läge; gör klart alla repetitioner innan du byter ben.
+cues:
+  - Greppa golvet med tår, häl och tramdyna på stödfoten för att förankra balansen.
+  - Peka tårna på det bakre benet rakt ner mot golvet för att hålla bäckenet plant.
+  - Låt stången glida rakt under axlarna utan att driva framåt bort från smalbenet.
+  - Fäst blicken på en stadig punkt i golvet ett par meter framför dig.
+common_mistakes:
+  - |-
+    Att låta höften på det lyfta benet öppnas uppåt och vridas utåt i stället för att hållas jämn.
+  - Att runda övre eller nedre ryggen i jakt på extra djup.
+  - Att låta skivstången svinga bort från stödbenet, vilket rubbar tyngdpunkten.
+  - Att stå för rakt på knät utan att faktiskt fälla höften bakåt.
+search_terms:
+  - enbens rumänskt marklyft
+  - enbens RDL skivstång
+  - draken med skivstång
+  - enbenigt marklyft skivstång
+  - unilateralt RDL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

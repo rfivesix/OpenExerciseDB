@@ -1,0 +1,62 @@
+exercise_id: x-e889b16de731
+language: nl
+status: ai_authored
+translated_from: en
+name: Double Kettlebell Thruster
+description: |-
+  Een zware tweezijdige full-body poweroefening die een diepe dubbele kettlebell front squat direct koppelt aan een explosieve overhead press. De vloeiende overdracht van momentum vanuit heupen en knieën maakt dit een klassieke conditie- en totaalkrachtoefening.
+instructions:
+  - |-
+    Clean een paar gelijke kettlebells soepel naar de front-rackpositie, polsen recht, duimen bij het sleutelbeen en ellebogen dicht voor je romp.
+  - |-
+    Neem een squatstand op schouderbreedte aan met tenen licht naar buiten en span je core stevig aan.
+  - |-
+    Zak in een diepe, rechte front squat met je borst hoog en hielen stevig op de vloer tot je heupen parallel of iets lager komen.
+  - |-
+    Druk explosief omhoog door beide voeten en neem dat momentum vloeiend mee door het opstaan om beide kettlebells boven je hoofd uit te drukken tot gestrekte armen naast je oren.
+  - |-
+    Laat beide kettlebells soepel terugzakken in de front-rackpositie terwijl je de belasting direct opvangt in de volgende squat.
+cues:
+  - |-
+    Houd je ellebogen strak en je borst hoog zodat de kettlebells je niet naar voren trekken.
+  - |-
+    Drijf krachtig door vanuit je benen zodat je schouders vooral het momentum afmaken.
+  - Adem scherp uit bij het uitdrukken en houd je ribben in lockout omlaag.
+common_mistakes:
+  - |-
+    Bovenin de squat pauzeren waardoor het twee losse oefeningen worden (squat + strict press).
+  - De ellebogen onderin laten zakken waardoor de bovenrug bolt.
+  - De onderrug overstrekken wanneer je beide kettlebells boven je hoofd drukt.
+search_terms:
+  - dubbele KB thruster
+  - kettlebell squat to press
+  - double kettlebell thrusters
+  - kettlebell thruster
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

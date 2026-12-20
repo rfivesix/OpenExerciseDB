@@ -1,0 +1,59 @@
+exercise_id: x-e9d1d06da11b
+language: es
+status: ai_authored
+translated_from: en
+name: Prensa a una pierna en máquina
+description: |-
+  Una prensa de piernas unilateral realizada en máquina horizontal o de 45 grados para corregir desequilibrios de fuerza y cargar cuádriceps y glúteos con apoyo en la espalda.
+instructions:
+  - |-
+    Prepárate en una prensa horizontal o de 45 grados colocando el pie de trabajo centrado ligeramente hacia la línea media de la plataforma.
+  - |-
+    Deja el pie libre cómodamente apoyado a un lado en el suelo o sobre el marco sin ayudar en el empuje.
+  - |-
+    Mantén zona lumbar, glúteos y pelvis firmemente apoyados contra el respaldo y sujeta las asas laterales.
+  - |-
+    Quita el seguro (en prensa de 45 grados) y baja suave hasta una flexión profunda y cómoda de la rodilla de trabajo sin que la cadera se despegue.
+  - |-
+    Empuja parejo con todo el pie de trabajo hacia la extensión deteniéndote justo antes de bloquear. Termina todas las repeticiones de una pierna antes de cambiar.
+cues:
+  - Mantén la rodilla de trabajo alineada sobre el segundo y tercer dedo del pie.
+  - Deja de bajar justo antes de que el coxis se levante o se gire en el asiento.
+  - Empieza por la pierna más débil y repite exactamente ese número en la fuerte.
+common_mistakes:
+  - Dejar que la rodilla activa se hunda hacia dentro al empujar.
+  - Permitir que la pelvis gire o se despegue del respaldo en el fondo.
+  - Empujar con la pierna libre o bloquear bruscamente la rodilla que trabaja.
+search_terms:
+  - prensa a una pierna
+  - prensa unilateral máquina
+  - prensa monopodial
+  - prensa 45 grados una pierna
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,60 @@
+exercise_id: x-47bd6d8e4406
+language: fr
+status: ai_authored
+translated_from: en
+name: Curl biceps au disque
+description: |-
+  Un curl biceps debout effectué en saisissant un disque de fonte par ses bords extérieurs (ou un disque dans chaque main), combinant flexion du coude et travail intense de la prise en pince et des avant-bras.
+instructions:
+  - |-
+    Tenez-vous droit, pieds largeur des hanches, abdominaux gainés, et saisissez fermement un disque à 3 h et 9 h (ou un disque dans chaque main).
+  - Commencez bras tendus devant les cuisses avec les coudes collés près des côtes.
+  - |-
+    Montez le disque en arc fluide en pliant uniquement les coudes jusqu'à hauteur de poitrine.
+  - |-
+    Marquez une brève pause en haut en contractant les biceps et en maintenant une prise ferme sur le disque.
+  - |-
+    Redescendez lentement le disque jusqu'à la position de départ sans laisser les coudes reculer ni les épaules s'enrouler vers l'avant.
+cues:
+  - Gardez le haut des bras plaqué le long du corps à chaque répétition.
+  - |-
+    Serrez activement les bords du disque pour garder les poignets neutres et les avant-bras engagés.
+  - Contrôlez la descente pendant deux à trois secondes.
+common_mistakes:
+  - Balancer le buste ou pousser des hanches pour soulever le disque.
+  - Laisser les coudes partir loin devant pour solliciter les deltoïdes antérieurs.
+  - Laisser retomber le disque rapidement pendant la phase excentrique.
+search_terms:
+  - curl disque
+  - plate curl
+  - curl biceps avec disque
+  - curl prise disque
+  - curl disque bumper
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

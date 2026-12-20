@@ -1,0 +1,57 @@
+exercise_id: x-47b51d31c740
+language: ja
+status: ai_authored
+translated_from: en
+name: フロッグジャンプ
+description: 深いワイドスクワットから斜め前方・上方へ爆発的に跳ぶ自重プライオメトリック種目です。下半身のパワー、着地コントロール、心肺持久力を鍛えます。
+instructions:
+  - 肩幅よりやや広くつま先を軽く外へ向けて立ち、足の間で指先が床に軽く触れるまで深くしゃがみます。
+  - 胸を起こし背骨をニュートラルに保ち、股関節・大腿四頭筋・ふくらはぎにパワーを溜めます。
+  - 足裏で爆発的に踏み込み、腕を前方・上方へ振って斜め上へ大きくジャンプします。
+  - 母趾球から静かに着地してすぐにかかとへ移行し、衝撃を吸収しながら滑らかに深いスクワットへ戻ります。
+  - 床に一瞬触れてバランスを保ち、クリーンに次のジャンプへ移ります。
+cues:
+  - 股関節と膝を同時に曲げ、バネのように静かに着地します。
+  - 床にお辞儀せず、胸を正面に向けたまま保ちます。
+  - 踏切と着地の両方で膝を外側へ押し開きます。
+  - 距離の最大化よりも、キレのある安全な着地を優先しましょう。
+common_mistakes:
+  - 膝を伸ばしたまま硬く着地し、かかとを床に大きく叩きつけてしまうこと。
+  - お尻を落とさず、背中を丸めて指先を床に届けようとすること。
+  - 着地時に膝が内側へ崩れ込んでしまうこと。
+  - 疲労時に着地姿勢が崩れたまま急いで反復を続けること。
+search_terms:
+  - フロッグジャンプ
+  - カエルジャンプ
+  - フロッグホップ
+  - プライオメトリックフロッグスクワット
+  - 幅跳びスクワット
+  - 自重フロッグジャンプ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

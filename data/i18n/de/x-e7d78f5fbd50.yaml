@@ -1,0 +1,61 @@
+exercise_id: x-e7d78f5fbd50
+language: de
+status: ai_authored
+translated_from: en
+name: T-Bar-Rudern mit Bruststütze (Maschine)
+description: |-
+  Schweres horizontales Rudern an der plate-loaded T-Bar-Maschine mit schräger Brustablage, das den oberen Rücken und Latissimus maximal belastet und den unteren Rücken entlastet.
+instructions:
+  - |-
+    Stelle die Fußplattform so ein, dass dein oberer Brustkorb satt am Polster aufliegt, ohne den Hals einzuengen oder die Atmung zu behindern.
+  - |-
+    Stelle dich stabil auf die Plattform, drücke die Brust gegen das Polster und fasse je nach Fokus die breiten Obergriffe (oberer Rücken) oder die engeren neutralen Griffe (Latissimus).
+  - |-
+    Hebe den Hebelarm aus der Ablage und lass die Arme unten vollständig strecken, sodass sich die Schulterblätter leicht dehnen.
+  - |-
+    Ziehe die Griffe kraftvoll nach oben hinten in Richtung unterer Brust bzw. oberer Bauch und drücke die Schulterblätter oben fest zusammen.
+  - |-
+    Senke das Gewicht langsam und kontrolliert zurück in die volle Dehnung, ohne den Arm auf die Ablage krachen zu lassen.
+cues:
+  - Die Brust bleibt während des gesamten Satzes fest am Polster.
+  - |-
+    Enge Ellbogen betonen eher den Latissimus, leicht abgestellte Ellbogen den oberen Rücken und mittleren Trapez.
+  - Nimm am unteren Punkt bewusst die volle Dehnung der Schulterblätter mit.
+common_mistakes:
+  - Den Oberkörper beim Ziehen vom Polster lösen und mit Schwung arbeiten.
+  - |-
+    Eine falsche Standhöhe wählen, sodass man unangenehm über die Polsterkante hängt.
+  - Die Wiederholungen unten abkürzen und die volle Streckung auslassen.
+search_terms:
+  - T-Bar-Rudern mit Bruststütze
+  - T-Bar Rudern Maschine
+  - Chest-Supported T-Bar Row
+  - T-Bar Row Brustpolster
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

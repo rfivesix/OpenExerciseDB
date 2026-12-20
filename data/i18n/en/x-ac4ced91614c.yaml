@@ -1,0 +1,58 @@
+exercise_id: x-ac4ced91614c
+language: en
+status: ai_authored
+name: Standing Dumbbell Overhead Press
+description: |-
+  A foundational bilateral standing shoulder press with dumbbells that builds overhead pressing strength, scapular control, and full-body bracing stability.
+instructions:
+  - |-
+    Stand tall with feet hip- to shoulder-width apart and hold a pair of dumbbells at shoulder height with palms facing forward (or angled slightly inward in the scapular plane).
+  - |-
+    Position your forearms vertically beneath the dumbbells with elbows slightly forward of your torso.
+  - Squeeze your quads, glutes, and abs firmly so your lower back stays neutral.
+  - |-
+    Press both dumbbells smoothly overhead until your arms are fully extended directly over your shoulders and mid-foot.
+  - |-
+    Lower the dumbbells back under control to shoulder height without bouncing or dipping your knees.
+cues:
+  - Keep your ribcage tucked down over your hips—do not flare your chest upward.
+  - |-
+    Tuck your elbows slightly forward (~30 degrees) rather than flaring straight out.
+  - Finish the press with biceps alongside your ears.
+common_mistakes:
+  - Over-arching the lumbar spine to turn the lift into a standing incline press.
+  - Letting the wrists bend back under heavy dumbbells.
+  - Using knee bend and drive instead of strict shoulder strength.
+search_terms:
+  - standing dumbbell overhead press
+  - standing DB shoulder press
+  - dumbbell military press
+  - standing bilateral shoulder press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,56 @@
+exercise_id: x-3884c72ae812
+language: es
+status: ai_authored
+translated_from: en
+name: Abdominales en navaja
+description: |-
+  Un ejercicio abdominal sincronizado con el peso corporal en el que el torso y las piernas rectas se pliegan al mismo tiempo para encontrarse en la parte alta.
+instructions:
+  - |-
+    Túmbate boca arriba con las piernas juntas y extendidas y los brazos estirados por detrás de la cabeza.
+  - |-
+    Activa el abdomen y eleva simultáneamente el tren superior y las piernas rectas separándolos del suelo.
+  - |-
+    Extiende las manos hacia delante para tocar las espinillas o los tobillos en el punto máximo del pliegue manteniendo el pecho abierto.
+  - |-
+    Baja el torso y las piernas de manera controlada hacia el suelo, deteniéndote justo antes de apoyar por completo entre repeticiones.
+cues:
+  - |-
+    Mueve los hombros y los talones al mismo ritmo para plegarte de forma simétrica por el centro.
+  - Exhala con fuerza al cerrar el pliegue arriba.
+common_mistakes:
+  - Dar un tirón al cuello hacia delante pegando la barbilla al pecho.
+  - Dejar caer los talones de golpe sobre la esterilla entre repeticiones.
+search_terms:
+  - jackknife abdominales
+  - abdominales cierre en navaja
+  - pliegue doble abdominal
+  - abdominales sincronizados
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

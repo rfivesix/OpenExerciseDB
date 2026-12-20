@@ -1,0 +1,60 @@
+exercise_id: x-849c5e7c8812
+language: sv
+status: ai_authored
+translated_from: en
+name: Triceps pushdown i kabel med omvänt grepp
+description: |-
+  En isolationsövning för triceps i hög kabeltrissa utförd med underhandsgrepp, vilket tvingar fram strikt armbågsstyrning och lätt underarmsbelastning.
+instructions:
+  - |-
+    Fäst en rak stång eller EZ-stång i en hög kabeltrissa och ställ dig vänd mot maskinen med fötterna i lätt saxposition eller höftbrett.
+  - |-
+    Greppa stången axelbrett med underhandsgrepp (handflatorna uppåt) och för ner armbågarna tätt längs sidorna av bröstkorgen.
+  - |-
+    En lätt framåtlutning i höften hjälper dig att hålla bålen stadig; spänn magen och lås handlederna raka.
+  - |-
+    Sträck armbågarna nedåt för att pressa stången mot låren tills armarna är helt raka och spänn triceps ordentligt.
+  - |-
+    Återgå mjukt genom att bara böja armbågarna tills underarmarna passerar horisontalläget något medan överarmarna hålls helt stilla.
+cues:
+  - Håll överarmarna klistrade mot sidorna från start till mål.
+  - |-
+    Använd lättare vikt än vid överhandsgrepp så att handlederna förblir helt neutrala.
+  - Fokusera på att pressa handens lillfingersida mjukt nedåt.
+common_mistakes:
+  - Att låta armbågarna glida framåt så att övningen blir en press nedåt.
+  - Att vika handlederna bakåt under kabeldraget.
+  - Att lasta för tungt så att axlarna rullar framåt för att låsa ut armarna.
+search_terms:
+  - triceps pushdown omvänt grepp
+  - underhand pushdown kabel
+  - reverse grip pushdown
+  - tricepspress kabel underhand
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

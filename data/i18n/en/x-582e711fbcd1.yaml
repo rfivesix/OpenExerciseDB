@@ -1,0 +1,54 @@
+exercise_id: x-582e711fbcd1
+language: en
+status: ai_authored
+name: Dual High-Cable Overhead Curl
+description: |-
+  A double-biceps cable curl performed with upper arms raised parallel to the floor to deliver constant tension and a strong peak contraction to the biceps.
+instructions:
+  - |-
+    Set both pulleys of a dual cable tower to shoulder or slightly higher height and attach single D-handles.
+  - |-
+    Stand centered between the stacks, grip one handle in each hand palms up, and raise your arms straight out to your sides parallel to the floor.
+  - |-
+    Keeping your elbows high and stationary, curl both handles inward toward the sides of your head and squeeze hard.
+  - |-
+    Slowly extend your arms back out to the cruciform start position without letting your elbows drop.
+cues:
+  - Freeze your upper arms in place like a front double-biceps pose.
+  - Lead with your pinky fingers slightly turned in at peak contraction.
+common_mistakes:
+  - Dropping the elbows downward as the handles move inward.
+  - Using excessive weight that forces your shoulders to shrug or pull forward.
+search_terms:
+  - cable crucifix curl
+  - double biceps cable curl
+  - high cable curl
+  - overhead cable biceps curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

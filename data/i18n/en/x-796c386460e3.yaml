@@ -1,0 +1,62 @@
+exercise_id: x-796c386460e3
+language: en
+status: ai_authored
+name: Overhead Dumbbell Lunge
+description: |-
+  An alternating lunge performed with one or two dumbbells locked out vertically overhead. Holding the load overhead adds serious core bracing, shoulder stability, and thoracic mobility demands to lower-body strength work.
+instructions:
+  - |-
+    Press one or both dumbbells straight overhead until the elbows lock out and your biceps sit close to your ears.
+  - |-
+    Stack wrists, shoulders, and hips vertically, pull your ribs down, and brace your core firmly.
+  - |-
+    Take a controlled step forward or backward into a lunge stance, lowering your back knee smoothly toward the floor.
+  - |-
+    Keep the dumbbells completely still and directly above your shoulders until your front thigh reaches parallel.
+  - |-
+    Drive through the front foot to return to standing and alternate legs while preserving your overhead lockout.
+cues:
+  - Punch the dumbbells toward the ceiling throughout the whole stride
+  - Keep your ribcage stacked over your pelvis so the lower back stays neutral
+  - Move deliberately and prioritize balance before speed
+  - Ensure the front knee tracks directly over the toes
+common_mistakes:
+  - Allowing the elbows to bend or the dumbbells to drift forward of the ears
+  - Hyperextending the lower back and flaring the ribs as fatigue builds
+  - Narrowing the stance onto a tightrope and losing side-to-side stability
+  - Choosing weights too heavy to hold safely overhead
+search_terms:
+  - db overhead lunge
+  - dumbbell overhead lunge
+  - oh dumbbell lunge
+  - waiter lunge
+  - overhead alternating lunge
+  - overhead split lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

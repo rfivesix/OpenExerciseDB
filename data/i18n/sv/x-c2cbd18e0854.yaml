@@ -1,0 +1,61 @@
+exercise_id: x-c2cbd18e0854
+language: sv
+status: ai_authored
+translated_from: en
+name: Knäböj med hantlar
+description: |-
+  En grundläggande bilateral knäböj där du håller ett par hantlar längs sidorna eller på axlarna. Den stärker hela underkroppen och bålen med minimal utrustning och lättillgänglig teknik.
+instructions:
+  - |-
+    Ställ dig med fötterna ungefär axelbrett isär och tårna lätt utåtvinklade, med en hantel i varje hand längs sidorna i neutralt grepp (eller vilande på axlarna).
+  - Dra axlarna bakåt, lyft bröstet och ta ett stadigt andetag för att spänna bålen.
+  - |-
+    Böj höfter och knän tillsammans för att sänka dig mjukt tills låren når parallellt läge eller strax under.
+  - |-
+    Håll båda hantlarna nära utsidan av låren och båda fötterna stadigt plant mot golvet.
+  - Tryck jämnt genom hela fötterna för att resa dig upp och andas ut nära toppen.
+cues:
+  - Håll hantlarna lugna och nära längs benen.
+  - Låt knäna följa tårnas riktning bekvämt genom hela rörelsen.
+  - Sätt dig ner mellan höfterna medan du håller bröstet lyft.
+  - Driv genom hela foten utan att gunga fram på tårna.
+common_mistakes:
+  - Att låta knäna falla inåt när du trycker dig upp.
+  - Att runda övre eller nedre ryggen under vikten.
+  - Att låta hantlarna svinga framåt och dra ner överkroppen.
+  - Att vända för högt i stället för att böja ner till bekvämt fullt djup.
+search_terms:
+  - knäböj hantlar
+  - hantelknäböj
+  - dumbbell squat
+  - suitcase squat
+  - knäböj två hantlar
+  - benböj hantlar
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

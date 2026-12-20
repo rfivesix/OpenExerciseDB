@@ -1,0 +1,59 @@
+exercise_id: x-5bea7d578876
+language: sv
+status: ai_authored
+translated_from: en
+name: Sidolyft med gummiband
+description: |-
+  En isolationsövning för axlarna där du står på ett gummiband, vilket utmanar mellersta axelmuskeln med gradvis ökande motstånd mot axelhöjd.
+instructions:
+  - |-
+    Stå upprätt på mitten av ett gummiband med fötterna höft- till axelbrett isär och håll handtagen eller ändarna vid sidorna med handflatorna inåt.
+  - Skapa lätt startspänning, spänn bålen och behåll en lätt böjning i armbågarna.
+  - |-
+    Lyft båda armarna ut åt sidorna (lätt framåtvinklade i skulderbladsplanet) tills händerna når ungefär axelhöjd.
+  - |-
+    Pausa kort i toppläget medan axlarna hålls sänkta och avslappnade bort från öronen.
+  - |-
+    Sänk båda armarna långsamt tillbaka till sidorna och håll emot det elastiska draget hela vägen ner.
+cues:
+  - |-
+    Stå på bandet med en fot för lättare motstånd eller båda fötterna bredare isär för tyngre.
+  - Pressa händerna utåt mot väggarna i stället för att bara lyfta dem rakt upp.
+  - Stanna ungefär i axelhöjd så att trapezius inte tar över.
+common_mistakes:
+  - Att dra upp axlarna kraftigt mot öronen när bandet sträcks hårdare.
+  - Att luta framåt eller gunga i knäna för att tvinga upp toppläget.
+  - Att snärta ner armarna snabbt i stället för att kontrollera sänkningen.
+search_terms:
+  - sidolyft gummiband
+  - lateral raise gummiband
+  - axellyft sida band
+  - hemmaträning sidolyft
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

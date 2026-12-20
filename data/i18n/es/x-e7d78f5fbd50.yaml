@@ -1,0 +1,61 @@
+exercise_id: x-e7d78f5fbd50
+language: es
+status: ai_authored
+translated_from: en
+name: Remo en T con apoyo pectoral en máquina
+description: |-
+  Un remo horizontal pesado de placas apoyado firmemente en una almohadilla inclinada para concentrarse por completo en la espalda con mínimo estrés lumbar.
+instructions:
+  - |-
+    Ajusta la altura de la plataforma para que la parte superior del pecho se apoye cómoda arriba de la almohadilla sin dificultar la respiración ni presionar la garganta.
+  - |-
+    Súbete firme a la plataforma inclinada, apoya el pecho en el soporte y agarra las asas anchas pronas o neutras (anchas priorizan espalda alta; neutras estrechas priorizan dorsales).
+  - |-
+    Despega la palanca del soporte y deja extender por completo los brazos para que los omóplatos se separen ligeramente en estiramiento.
+  - |-
+    Tira fuerte de las asas arriba y atrás hacia el pecho bajo o abdomen alto apretando los omóplatos arriba.
+  - |-
+    Baja lentamente por el arco articulado hasta la extensión completa sin dejar caer la palanca en el tope.
+cues:
+  - Mantén el pecho pegado a la almohadilla en vez de despegarlo al tirar.
+  - |-
+    Elige el agarre según tu objetivo: codos pegados para dorsales; abiertos para romboides y trapecio medio.
+  - Controla el estiramiento completo abajo en cada repetición.
+common_mistakes:
+  - Levantar el pecho del soporte usando impulso del torso para subir los discos.
+  - |-
+    Ajustar demasiado alta o baja la plataforma dejando las costillas fuera del borde.
+  - Acortar el rango inferior antes de dejar abrir los omóplatos.
+search_terms:
+  - remo en T con apoyo
+  - remo en T máquina pecho apoyado
+  - remo palanca inclinado en T
+  - remo discos pecho apoyado
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

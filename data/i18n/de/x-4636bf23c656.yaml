@@ -1,0 +1,63 @@
+exercise_id: x-4636bf23c656
+language: de
+status: ai_authored
+translated_from: en
+name: Brust-Flys mit Widerstandsband
+description: |-
+  Stehende Isolationsübung für die Brust mit hinter dem Körper verankertem Widerstandsband, bei der der elastische Widerstand am Punkt der größten Kontraktion am stärksten ist.
+instructions:
+  - |-
+    Verankere ein oder zwei Widerstandsbänder sicher auf Brusthöhe hinter dir und fasse die Enden mit nach vorne zeigenden Handflächen.
+  - |-
+    Mache einen Schritt nach vorne in einen stabilen Ausfallstand, sodass bereits bei weit geöffneten Armen und leicht gebeugten Ellbogen eine leichte Grundspannung anliegt.
+  - |-
+    Halte die Brust stolz aufgerichtet, ziehe die Schulterblätter sanft zurück und spanne den Rumpf an.
+  - |-
+    Führe beide Arme in einem weiten, gleichmäßigen Bogen vor dem Brustbein zusammen und spanne die Brustmuskulatur dort bewusst an.
+  - |-
+    Öffne die Arme kontrolliert und langsam auf derselben Bahn zurück, bis eine angenehme Dehnung in der Brust spürbar ist.
+cues:
+  - |-
+    Halte den leichten Beugewinkel der Ellbogen konstant – stelle dir vor, ein großes Fass zu umarmen.
+  - Denke daran, die Oberarme bzw. Ellbogen zueinanderzuführen.
+  - Halte den Brustkorb stabil über der Hüfte, auch wenn der Bandzug steigt.
+common_mistakes:
+  - |-
+    Die Ellbogen zu beugen und zu strecken, sodass aus der Bewegung ein Drücken wird.
+  - Am Ende die Schultern nach vorne einzurunden oder zu den Ohren zu ziehen.
+  - |-
+    Zu nah am Ankerpunkt zu stehen, sodass in der Dehnung keine Spannung mehr anliegt.
+search_terms:
+  - Band Chest Fly
+  - Fliegende mit Widerstandsband
+  - Brust Fliegende Band
+  - Flys mit Band
+  - Miniband Brust Fly
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

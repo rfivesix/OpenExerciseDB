@@ -1,0 +1,64 @@
+exercise_id: x-1dbdea1cf671
+language: de
+status: ai_authored
+translated_from: en
+name: Vierfüßler-Hüftabduktion (Fire Hydrant)
+description: |-
+  Eine Isolationsübung im Vierfüßlerstand zur Kräftigung und Aktivierung der seitlichen Gesäßmuskulatur bei gleichzeitig stabiler Beckenkontrolle.
+instructions:
+  - |-
+    Begib dich auf einer Matte in den Vierfüßlerstand: Die Hände stehen senkrecht unter den Schultern, die Knie unter den Hüften.
+  - |-
+    Spanne die Rumpfmuskulatur leicht an, damit die Wirbelsäule neutral bleibt und der Blick Richtung Matte gerichtet ist.
+  - |-
+    Hebe ein Bein mit unverändertem 90-Grad-Kniewinkel kontrolliert seitlich vom Körper ab, bis der Oberschenkel etwa hüfthoch ist.
+  - |-
+    Halte die oberste Position kurz und spanne den seitlichen Gesäßmuskel bewusst an, ohne die Hüfte aufzudrehen.
+  - |-
+    Senke das Knie langsam wieder bis knapp über die Matte ab und führe alle Wiederholungen einer Seite aus, bevor du wechselst.
+cues:
+  - |-
+    Lass beide Arme gestreckt und halte die Schulterblätter stabil vom Boden weggedrückt.
+  - |-
+    Die Bewegung findet ausschließlich im Hüftgelenk statt – das Becken bleibt parallel zum Boden.
+  - Führe das Bein über die Außenseite von Knie und Unterschenkel nach oben.
+  - Atme beim Abspreizen aus und beim kontrollierten Absenken ein.
+common_mistakes:
+  - Starkes Ausweichen zur Standbeinseite, um scheinbar mehr Höhe zu erreichen.
+  - Hohlkreuz oder Verdrehen der Lendenwirbelsäule am oberen Umkehrpunkt.
+  - Ausstrecken des Unterschenkels oder Hochreißen des Fußes über Kniehöhe.
+  - Schwungvolles Arbeiten statt sauberer Muskelspannung im mittleren Gesäßmuskel.
+search_terms:
+  - Fire Hydrant
+  - Hüftabduktion Vierfüßler
+  - Hündchen Übung
+  - Gesäßaktivierung
+  - seitliches Beinheben Knie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

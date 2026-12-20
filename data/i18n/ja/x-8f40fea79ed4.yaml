@@ -1,0 +1,57 @@
+exercise_id: x-8f40fea79ed4
+language: ja
+status: ai_authored
+translated_from: en
+name: ケトルベル・スモウスクワット
+description: 脚の間または胸の前でケトルベルを持って行うワイドスタンススクワットです。つま先を外へ開いた姿勢により、上体を起こしたまま内ももと大臀筋への負荷を高めます。
+instructions:
+  - 肩幅より広く足を開いたワイドスタンスを取り、つま先を約35〜45度外側へ開きます。
+  - 両手でハンドルを握り、腕を伸ばして脚の間に真っ直ぐ吊るします（胸に密着させて持っても構いません）。
+  - 体幹を締め肩を後ろ下に引き下げ、股関節と膝を同時に曲げてしゃがみ込みます。
+  - 膝をつま先方向に揃えたまま、太ももが平行かわずかに下になるまで下げます。
+  - 両足で力強く床を押して立ち上がり、トップで大臀筋をしっかり締めます。
+cues:
+  - ケトルベルは両かかとの間を真っ直ぐ上下する軌道で保ちます。
+  - 下降・上昇の両方で膝を足の向きに合わせて外へ押し広げます。
+  - ベルを床にタッチさせようと前傾せず、胸を誇らしく張り続けます。
+  - かかと・母趾球・小趾球の3点でしっかり床に根付きます。
+common_mistakes:
+  - 負荷下で膝が内側へ倒れ込んでしまうこと。
+  - 床に届かせようと腰から折れて背骨を丸めてしまうこと。
+  - トップで肘を曲げたり肩をすくめたりしてベルを引き上げてしまうこと。
+  - 不安定になったりかかとが浮いたりする幅を選んでしまうこと。
+search_terms:
+  - ケトルベルスモウスクワット
+  - KBスモウスクワット
+  - ワイドスクワットケトルベル
+  - プリエスクワットケトルベル
+  - 内転筋ケトルベルスクワット
+  - ワイドスタンスKBスクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

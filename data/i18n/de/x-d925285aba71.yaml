@@ -1,0 +1,60 @@
+exercise_id: x-d925285aba71
+language: de
+status: ai_authored
+translated_from: en
+name: Kettlebell Around the World
+description: |-
+  Eine flüssige Mobilisations- und Stabilisationsübung im Stehen, bei der eine Kettlebell kontrolliert um Hüfte und Rumpf kreist und Schultern, Griffkraft sowie Anti-Rotation fordert.
+instructions:
+  - |-
+    Stelle dich aufrecht und schulterbreit hin, halte die Knie leicht weich, spanne Bauch und Gesäß an und fasse die Kettlebell vor deiner Hüfte.
+  - |-
+    Führe die Kettlebell geschmeidig seitlich an der Hüfte vorbei nach hinten, während die Arme locker dicht am Körper bleiben.
+  - Übergib den Griff sauber hinter dem unteren Rücken an die andere Hand.
+  - |-
+    Bringe die Kugel um die gegenüberliegende Hüfte wieder nach vorne und übergib sie dort erneut, um eine volle Runde abzuschließen.
+  - |-
+    Absolviere die gewünschten Runden in eine Richtung und wechsle dann in die Gegenrichtung.
+cues:
+  - Dein Oberkörper bleibt möglichst ruhig und aufrecht – halte aktiv gegen den Zug.
+  - Führe die Übergaben dicht am Körper aus, damit der Bewegungsfluss ruhig bleibt.
+  - |-
+    Beginne mit einer leichten Kugel, bis der Griffwechsel hinter dem Rücken völlig sicher sitzt.
+common_mistakes:
+  - Mit der Hüfte im Kreis wackeln statt den Rumpf stabil zu halten.
+  - |-
+    Eine zu schwere Kettlebell wählen und bei der Übergabe hinter dem Rücken die Kontrolle verlieren.
+  - Die Schultern verkrampft nach oben ziehen.
+search_terms:
+  - Kettlebell Around the World
+  - Kettlebell Slingshot
+  - KB Around the World
+  - Kettlebell Kreisen um den Körper
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

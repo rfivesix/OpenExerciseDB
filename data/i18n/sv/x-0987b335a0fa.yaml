@@ -1,0 +1,60 @@
+exercise_id: x-0987b335a0fa
+language: sv
+status: ai_authored
+translated_from: en
+name: Gorillarodd med kettlebells
+description: |-
+  En alternerande framåtlutad kettlebellrodd från bred höftfällning där den ena vikten pressas ner i golvet för stabilitet medan den andra ros mot höften.
+instructions:
+  - |-
+    Ställ två likadana kettlebells bredvid varandra på golvet och ta en bred fotställning med vikterna mellan fötterna.
+  - |-
+    Fäll djupt i höfterna med mjuka knän och rak, spänd rygg och greppa båda handtagen stadigt.
+  - |-
+    Tryck aktivt den vilande kettlebellen rakt ner i golvet för att låsa fast axel- och bålstabilitet.
+  - |-
+    Ro motsatt kettlebell bakåt och uppåt mot nedre revbenen och höften och kläm ihop skulderbladet mot ryggraden.
+  - |-
+    Sänk vikten rent tillbaka till golvet, flytta nertrycket till den sidan och upprepa med motsatt arm.
+cues:
+  - Håll bröstet stolt och höften bakåt genom hela setet.
+  - Tryck hårt ner i den vilande vikten så att överkroppen inte vrids.
+  - Dra armbågen mot bakfickan i stället för att vika ut den rakt uppåt.
+common_mistakes:
+  - |-
+    Att runda ländryggen för att höften hamnar för högt eller rörligheten i baksida lår är begränsad.
+  - Att rotera upp axlarna under draget i stället för att motstå vridning.
+  - Att stå för upprätt och dra upp vikten med övre trapezius.
+search_terms:
+  - gorillarodd kettlebell
+  - gorilla row
+  - växlande kettlebellrodd
+  - dubbel kettlebell golvrodd
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

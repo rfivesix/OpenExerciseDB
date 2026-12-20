@@ -1,0 +1,59 @@
+exercise_id: x-8914fdbf3196
+language: sv
+status: ai_authored
+translated_from: en
+name: Enarms bicepscurl i kabelmaskin
+description: |-
+  Stående ensidig curl vid en låg kabeltrissa med enhandshandtag som ger jämn, oavbruten spänning i biceps genom hela armbågsböjningen.
+instructions:
+  - Ställ en kabeltrissa i sitt lägsta läge och fäst ett enhandshandtag (D-handtag).
+  - |-
+    Stå vänd mot viktmagasinet, greppa handtaget med underhandsgrepp (supinerat) och ta ett steg bakåt så att kabeln har lätt spänning med rak arm.
+  - |-
+    Stå rakt med höftbrett mellan fötterna, spänd bål, fria handen på höften eller längs sidan och den arbetande armbågen nära revbenen.
+  - |-
+    Curla handtaget uppåt i en kontrollerad båge mot axeln genom att endast böja i armbågen och spänn biceps stadigt i toppläget.
+  - |-
+    Sänk handtaget långsamt tills armbågen når full kontrollerad sträckning med bibehållen spänning i kabeln, och gör klart alla repetitioner innan du byter arm.
+cues:
+  - Håll överarmen lodrätt intill sidan utan att låta den glida framåt.
+  - Vrid in lillfingret något i toppläget för maximal bicepskontraktion.
+  - Låt aldrig viktskivorna slå i eller kabeln slakna i bottenläget.
+common_mistakes:
+  - Att luta sig bakåt och vrida överkroppen för att rycka upp handtaget.
+  - Att låta axeln rulla framåt i toppläget.
+  - Att stå för nära trissan så att spänningen försvinner vid full sträckning.
+search_terms:
+  - enarms kabelcurl
+  - unilateral bicepscurl kabel
+  - kabelcurl låg trissa
+  - D-handtag bicepscurl
+  - armcurl kabel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

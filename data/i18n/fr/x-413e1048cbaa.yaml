@@ -1,0 +1,65 @@
+exercise_id: x-413e1048cbaa
+language: fr
+status: ai_authored
+translated_from: en
+name: Vélo en salle (Spinning)
+description: |-
+  Un entraînement cardiovasculaire basé sur la durée sur vélo d'intérieur à volant d'inertie, combinant résistances variables, cadences assises, accélérations fractionnées et ascensions en danseuse.
+instructions:
+  - |-
+    Réglez la hauteur de selle près de la crête de la hanche pour garder le genou légèrement fléchi en bas, puis ajustez le guidon pour une portée confortable.
+  - |-
+    Clipsez vos chaussures ou serrez les sangles, ajoutez un peu de résistance par sécurité et démarrez par 5 minutes d'échauffement léger.
+  - |-
+    Enchaînez le contenu prévu : allure régulière, accélérations assis ou montées en danseuse à résistance plus élevée.
+  - |-
+    Lorsque vous montez en danseuse, gardez une résistance suffisante, inclinez-vous légèrement au-dessus des pédales et posez les mains de façon détendue sur le guidon.
+  - |-
+    Réduisez progressivement la résistance et pédalez calmement quelques minutes pour faire baisser le rythme cardiaque avant d'arrêter le volant.
+cues:
+  - |-
+    Gardez les épaules relâchées et les coudes légèrement fléchis plutôt que tendus sur le guidon.
+  - |-
+    Pédalez avec fluidité aussi bien sur la poussée vers le bas que sur le tirage vers l'arrière.
+  - Ajoutez toujours assez de résistance avant de vous lever de la selle.
+common_mistakes:
+  - |-
+    Pédaler sans résistance à une cadence incontrôlée, ce qui fait rebondir sur la selle.
+  - Supporter trop de poids sur les poignets avec les épaules voûtées.
+  - |-
+    Régler la selle trop haute ou trop basse, provoquant des gênes aux genoux ou aux hanches.
+search_terms:
+  - spinning
+  - rpm
+  - cours de vélo en salle
+  - vélo d'intérieur
+  - cycling indoor
+  - biking
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-36de57a66d9e
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat sumo à l'haltère
+description: |-
+  Un squat à écartement large exécuté avec un haltère tenu verticalement entre les jambes ou contre la poitrine. L'ouverture des pointes de pieds cible davantage les adducteurs et les fessiers avec un fort engagement des quadriceps.
+instructions:
+  - |-
+    Écartez les pieds nettement plus large que les épaules et ouvrez les orteils d'environ 35 à 45 degrés.
+  - |-
+    Saisissez un haltère lourd verticalement par le disque supérieur avec les deux mains pendant entre vos jambes (ou contre la poitrine).
+  - |-
+    Gardez la poitrine sortie, gainez le tronc et descendez les hanches bien droit en poussant les genoux vers l'extérieur au-dessus des orteils.
+  - |-
+    Descendez jusqu'à avoir les cuisses au moins parallèles au sol sans laisser l'haltère se balancer.
+  - |-
+    Poussez uniformément dans les deux pieds pour remonter en contractant les fessiers en haut.
+cues:
+  - Gardez les genoux parfaitement alignés avec l'angle des pointes de pieds.
+  - Maintenez le buste droit au lieu de vous pencher en avant.
+  - Faites voyager l'haltère à la verticale au centre de votre posture.
+  - Écartez le sol avec les pieds en remontant.
+common_mistakes:
+  - Laisser les genoux rentrer vers la ligne médiane.
+  - Arrondir le bas du dos ou se pencher exagérément pour toucher l'haltère au sol.
+  - Utiliser un écartement trop large empêchant une profondeur confortable.
+  - Laisser les talons décoller du sol.
+search_terms:
+  - squat sumo haltère
+  - squat large haltère
+  - squat plié haltère
+  - goblet squat sumo
+  - squat adducteurs haltère
+  - dumbbell sumo squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

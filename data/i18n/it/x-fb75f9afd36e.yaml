@@ -1,0 +1,63 @@
+exercise_id: x-fb75f9afd36e
+language: it
+status: ai_authored
+translated_from: en
+name: Neck Curl da Sdraiato
+description: |-
+  Un esercizio di isolamento a corpo libero da supino mirato ai flessori anteriori del collo contro gravità. Offre una base controllata e accessibile per migliorare forza, stabilità e resistenza posturale del collo.
+instructions:
+  - |-
+    Sdraiati supino su una panca piana con le spalle allineate vicino al bordo così che testa e collo sporgano liberamente.
+  - Mantieni busto, braccia e spalle rilassati e ben appoggiati sulla panca.
+  - |-
+    Abbassa lentamente la testa all'indietro in una leggera e confortevole estensione.
+  - |-
+    Porta fluidamente il mento verso il petto finché non avverti una decisa contrazione nella parte anteriore del collo.
+  - |-
+    Mantieni brevemente la posizione in cima, poi torna lentamente verso il basso con controllo continuo.
+cues:
+  - |-
+    Mantieni le spalle piatte sulla panca: non sollevare la parte alta della schiena dal cuscino.
+  - Muoviti lentamente e con fluidità senza alcuno strappo.
+  - Fermati leggermente prima di qualsiasi fastidio a collo o gola.
+  - Respira in modo regolare per tutta la serie.
+common_mistakes:
+  - Usare slancio o far molleggiare rapidamente il mento.
+  - Sollevare spalle e parte alta del busto dalla panca come in un crunch.
+  - Lasciar cadere la testa troppo all'indietro in un'estensione eccessiva.
+  - Trattenere il respiro e serrare inutilmente la mascella.
+search_terms:
+  - neck curl corpo libero
+  - flessione collo da sdraiato
+  - curl collo supino
+  - allenamento flessori collo
+  - mento al petto sdraiato
+  - lying neck curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

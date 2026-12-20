@@ -1,0 +1,56 @@
+exercise_id: x-50183addf72b
+language: en
+status: ai_authored
+name: Dumbbell Bent-Over Row
+description: |-
+  A free-weight bilateral horizontal row performed from a braced hip hinge with a dumbbell in each hand, allowing natural wrist positioning and independent arm control.
+instructions:
+  - Stand with feet hip- to shoulder-width apart holding a dumbbell in each hand.
+  - |-
+    Push your hips back, soften your knees, and hinge your flat torso forward to roughly 30 to 45 degrees above horizontal with the dumbbells hanging directly beneath your shoulders.
+  - |-
+    Keep your core braced and pull both dumbbells simultaneously back toward your lower ribs and hips using a neutral or overhand grip.
+  - Pause briefly as you draw your shoulder blades together at the top.
+  - |-
+    Lower the dumbbells under control until your arms are fully extended beneath you, keeping your torso angle steady throughout the set.
+cues:
+  - Think about driving your elbows back toward your pockets.
+  - Keep your neck neutral by looking at a spot on the floor a few feet ahead.
+  - Brace your abs and glutes as if holding a strong hip hinge.
+common_mistakes:
+  - Rounding the lower back instead of maintaining a rigid hinge.
+  - Standing progressively more upright as reps get harder.
+  - Shrugging the shoulders up toward the ears instead of squeezing the mid-back.
+search_terms:
+  - dumbbell bent-over row
+  - DB bent-over row
+  - two-arm dumbbell row
+  - bent-over DB row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

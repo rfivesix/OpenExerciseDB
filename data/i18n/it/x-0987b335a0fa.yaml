@@ -1,0 +1,60 @@
+exercise_id: x-0987b335a0fa
+language: it
+status: ai_authored
+translated_from: en
+name: Gorilla Row con Kettlebell
+description: |-
+  Un rematore alternato a busto flesso con kettlebell eseguito da un ampio hip hinge in cui un peso resta premuto a terra per stabilità mentre l'altro rema verso il fianco.
+instructions:
+  - |-
+    Appoggia due kettlebell identici uno accanto all'altro a terra e adotta uno stance largo posizionando i pesi tra i piedi.
+  - |-
+    Fletti profondamente le anche con ginocchia morbide e schiena piatta e compatta, poi afferra saldamente entrambe le maniglie.
+  - |-
+    Spingi attivamente verso il basso il kettlebell in appoggio per bloccare la stabilità di spalla e tronco.
+  - |-
+    Rema l'altro kettlebell indietro e verso l'alto in direzione di costole basse e fianco, avvicinando la scapola alla colonna.
+  - |-
+    Riappoggia pulitamente il peso a terra, trasferisci la pressione verso il basso su quel lato e ripeti con l'altro braccio.
+cues:
+  - Tieni il petto fiero e le anche indietro per tutta la serie.
+  - Spingi forte nel kettlebell a terra affinché il busto non ruoti.
+  - Tira il gomito verso la tasca posteriore anziché aprirlo verticalmente di lato.
+common_mistakes:
+  - |-
+    Arrotondare la zona lombare perché le anche sono troppo alte o la mobilità dei femorali è ridotta.
+  - Ruotare le spalle aprendole durante la tirata anziché resistere alla torsione.
+  - Restare troppo dritti tirando il peso verso l'alto con i trapezi superiori.
+search_terms:
+  - gorilla row kettlebell
+  - gorilla row
+  - rematore alternato kettlebell
+  - kettlebell gorilla row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,50 @@
+exercise_id: x-b72ff9856cf1
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・リバースカール
+description: 手の甲を上にしたオーバーハンドグリップで行う立位ダンベルカール。腕橈骨筋、上腕筋、手関節伸筋群をターゲットにし、前腕の厚みと肘の安定性を高める。
+instructions:
+  - 回内グリップ（手のひらが後ろまたは下向き）でダンベルを両手に持ち、体の横で背筋を伸ばして立つ。
+  - 肘を肋骨の横に軽く引き締め、手首を力強くニュートラルに保つ。
+  - 手の甲を上に向かせたまま、両方のダンベルを肩に向かってカールする。
+  - 体幹を揺らさず、肘が完全に伸びる位置まで滑らかに下ろす。
+cues:
+  - ナックルが下へ垂れないよう、手首をまっすぐ保ってハンドルを強く握る。
+  - 前腕への緊張を最大化するため、下ろす局面をコントロールされたテンポで行う。
+common_mistakes:
+  - 挙上を始めるために腰を振ったり肩を前にすくめたりしてしまう。
+  - 挙上の途中で手首が回ってニュートラルなハンマーグリップに変わってしまう。
+search_terms:
+  - オーバーハンド ダンベルカール
+  - プロネーテッド ダンベルカール
+  - 前腕 リバースカール
+  - リバース バイセップスカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

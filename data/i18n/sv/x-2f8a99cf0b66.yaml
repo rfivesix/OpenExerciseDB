@@ -1,0 +1,60 @@
+exercise_id: x-2f8a99cf0b66
+language: sv
+status: ai_authored
+translated_from: en
+name: Lu-lyft med viktskivor
+description: |-
+  Ett sidolyft med fullt rörelseomfång hela vägen över huvudet med en viktskiva i varje hand, vilket tränar axlar, trapezius och skulderbladens uppåtrotation i en sammanhängande båge.
+instructions:
+  - |-
+    Stå rak med fötterna höftbrett isär och håll en lätt viktskiva i varje hand längs utsidan av låren med handflatorna inåt.
+  - |-
+    Spänn bålen och håll armbågarna nästan helt raka (en mycket lätt, bekväm böjning).
+  - |-
+    Lyft båda armarna mjukt ut åt sidorna i skulderbladsplanet (cirka 15 till 20 grader framför rakt åt sidan).
+  - |-
+    Fortsätt förbi axelhöjd utan paus och rotera naturligt tummarna uppåt medan du lyfter hela vägen över huvudet tills skivorna nästan möts.
+  - Sänk viktskivorna långsamt tillbaka längs exakt samma vida båge till låren.
+cues:
+  - Låt skulderbladen glida uppåt naturligt när armarna passerar axelhöjd.
+  - Börja med mycket lätta skivor – den långa hävarmen gör även 2,5 kg tungt.
+  - Håll revbenen neddragna i toppen i stället för att svanka i ländryggen.
+common_mistakes:
+  - |-
+    Att stanna i axelhöjd i stället för att föra armarna hela vägen upp över huvudet.
+  - |-
+    Att tvinga handflatorna rakt ner ovanför axelhöjd, vilket hindrar naturlig rörlighet i axeln.
+  - Att svinga med höften eller ta för tung vikt så att lyftet blir en ryckig shrug.
+search_terms:
+  - lu raise
+  - lu-lyft viktskivor
+  - sidolyft över huvudet
+  - fullt sidolyft viktskiva
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

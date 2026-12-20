@@ -1,0 +1,65 @@
+exercise_id: x-220449881a95
+language: fr
+status: ai_authored
+translated_from: en
+name: Extension de nuque allongée lestée
+description: |-
+  Un exercice d'isolation à plat ventre pour renforcer la nuque à l'aide d'un léger disque tenu contre l'arrière de la tête. Il développe directement l'endurance, la force et la stabilité des muscles postérieurs du cou.
+instructions:
+  - |-
+    Allongez-vous à plat ventre sur un banc plat, poitrine en appui, tête et cou dépassant au-delà du bord du coussin.
+  - |-
+    Placez une serviette pliée à l'arrière de la tête pour le confort et maintenez fermement un disque léger contre elle avec les deux mains.
+  - |-
+    Gardez les épaules détendues et abaissez lentement le menton vers la poitrine sur une amplitude confortable.
+  - |-
+    Étendez doucement le cou vers le haut contre le disque jusqu'à dépasser légèrement la position neutre en contractant brièvement l'arrière du cou.
+  - Redescendez avec un contrôle lent et précis et répétez sans à-coup.
+cues:
+  - Effectuez chaque répétition lentement et sous contrôle strict.
+  - Ne bougez que le cou tandis que le buste reste fixé sur le banc.
+  - |-
+    Utilisez une serviette ou un coussin pour que le disque repose confortablement et sans glisser.
+  - Commencez très léger et privilégiez le contrôle sur des séries longues.
+common_mistakes:
+  - |-
+    Utiliser une charge excessive et forcer les cervicales en fin d'amplitude douloureuse.
+  - |-
+    Tirer brusquement la tête vers le haut avec élan ou décoller la poitrine du banc.
+  - Laisser le disque glisser de côté et tordre la nuque asymétriquement.
+  - Hausser les épaules vers les oreilles pendant l'extension.
+search_terms:
+  - extension nuque lestée
+  - neck extension disque
+  - extension cervicale lestée
+  - renforcement cou disque
+  - exercice extenseurs nuque
+  - extension cou plat ventre lestée
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

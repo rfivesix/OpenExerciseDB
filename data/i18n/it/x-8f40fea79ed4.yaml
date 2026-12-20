@@ -1,0 +1,64 @@
+exercise_id: x-8f40fea79ed4
+language: it
+status: ai_authored
+translated_from: en
+name: Squat Sumo con Kettlebell
+description: |-
+  Uno squat a stance largo eseguito con un kettlebell tenuto tra le gambe o al petto. La posizione con punte ruotate in fuori sposta parte del lavoro verso adduttori e glutei mantenendo il busto eretto.
+instructions:
+  - |-
+    Assumi uno stance largo ben oltre la larghezza delle spalle con le punte extra-ruotate di circa 35-45 gradi.
+  - |-
+    Afferra la maniglia del kettlebell con entrambe le mani lasciandolo pendere dritto tra le gambe a braccia distese (oppure tienilo stretto al petto).
+  - |-
+    Attiva il core, mantieni le spalle basse e indietro e scendi piegando insieme anche e ginocchia.
+  - |-
+    Abbassati finché le cosce sono al parallelo o poco sotto mantenendo le ginocchia in linea con le punte.
+  - |-
+    Spingi con forza da entrambi i piedi per tornare eretto chiudendo con una solida contrazione dei glutei.
+cues:
+  - Fai scendere il kettlebell in linea verticale retta tra i talloni.
+  - |-
+    Spingi le ginocchia verso l'esterno seguendo l'angolo dei piedi sia in discesa sia in salita.
+  - Tieni il petto alto invece di chinarti avanti per appoggiare il peso a terra.
+  - Resta ben radicato su tallone, alluce e quinto dito.
+common_mistakes:
+  - Lasciare collassare le ginocchia verso l'interno sotto carico.
+  - Piegarsi di schiena incurvando la colonna per raggiungere il pavimento.
+  - Piegare le braccia e fare una scrollata col kettlebell in cima.
+  - Scegliere uno stance instabile che costringe a sollevare i talloni.
+search_terms:
+  - squat sumo kettlebell
+  - sumo squat kb
+  - squat largo kettlebell
+  - squat adduttori kettlebell
+  - kettlebell plie squat
+  - kb sumo squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-5bea7d578876
+language: en
+status: ai_authored
+name: Resistance Band Lateral Raise
+description: |-
+  A shoulder isolation exercise performed standing on an elastic band, challenging the lateral deltoids with progressively increasing resistance toward shoulder height.
+instructions:
+  - |-
+    Stand upright on the center of a resistance band with feet hip- to shoulder-width apart and hold the handles or ends at your sides, palms facing inward.
+  - |-
+    Set light starting tension, brace your core, and keep a slight bend in your elbows.
+  - |-
+    Raise both arms out to the sides (angled slightly forward in the scapular plane) until hands reach roughly shoulder height.
+  - |-
+    Pause briefly at the top while keeping your shoulders down and relaxed away from your ears.
+  - |-
+    Lower both arms slowly back to your sides, resisting the elastic pull the entire way down.
+cues:
+  - |-
+    Stand on the band with one foot for lighter tension or both feet wider apart for heavier tension.
+  - Push your hands out toward the walls rather than just lifting them straight up.
+  - Stop right around shoulder height so the traps do not take over.
+common_mistakes:
+  - Shrugging aggressively toward the ears as the band stretches tighter.
+  - Leaning forward or using knee bounce to force the top position.
+  - Snapping the arms down quickly instead of controlling the eccentric.
+search_terms:
+  - resistance band lateral raise
+  - band side raise
+  - elastic lateral raise
+  - band shoulder raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-e889b16de731
+language: it
+status: ai_authored
+translated_from: en
+name: Thruster con doppio kettlebell
+description: |-
+  Impegnativo esercizio bilaterale di potenza total body che collega uno squat frontale profondo con due kettlebell direttamente a una spinta esplosiva sopra la testa. Il trasferimento fluido della spinta da anche e ginocchia lo rende un pilastro del condizionamento e della forza globale.
+instructions:
+  - |-
+    Porta due kettlebell uguali in posizione front rack con un clean fluido: polsi dritti, pollici vicino alle clavicole e gomiti chiusi davanti al busto.
+  - |-
+    Assumi una postura da squat alla larghezza delle spalle con punte leggermente aperte e contrai forte il core.
+  - |-
+    Scendi in un front squat profondo ed eretto mantenendo petto alto e talloni a terra fino al parallelo o leggermente sotto.
+  - |-
+    Spingi esplosivamente verso l'alto con entrambi i piedi trasferendo direttamente la spinta in una press sopra la testa fino a bloccare entrambe le braccia accanto alle orecchie.
+  - |-
+    Riporta fluidamente entrambi i kettlebell nel front rack assorbendo subito il carico nello squat successivo.
+cues:
+  - |-
+    Tieni gomiti stretti e petto alto così i kettlebell non ti trascinano avanti durante lo squat.
+  - |-
+    Completa con forza la spinta di gambe così le spalle sfruttano l'inerzia verso l'alto.
+  - |-
+    Espira con decisione durante la press overhead e mantieni le costole basse in chiusura.
+common_mistakes:
+  - |-
+    Fermarsi in piedi tra squat e spinta dividendo il movimento in due esercizi separati.
+  - |-
+    Far scendere i gomiti in basso nella buca arrotondando la parte alta della schiena.
+  - Iperestendere la zona lombare spingendo entrambi i kettlebell sopra la testa.
+search_terms:
+  - double KB thruster
+  - thruster due kettlebell
+  - squat e spinta kettlebell
+  - kettlebell thruster bilaterale
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

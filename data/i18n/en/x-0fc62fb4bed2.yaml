@@ -1,0 +1,54 @@
+exercise_id: x-0fc62fb4bed2
+language: en
+status: ai_authored
+name: Lying Knee Raise
+description: |-
+  A beginner-friendly floor core exercise that targets the lower portion of the rectus abdominis and hip flexors by drawing bent knees toward the chest.
+instructions:
+  - |-
+    Lie flat on your back on a mat with your arms resting by your sides, palms down, and your legs extended together.
+  - |-
+    Press your lower back gently into the floor by bracing your core before moving your legs.
+  - |-
+    Bend your knees as you lift both legs up toward your chest, letting your pelvis curl slightly off the mat at the top.
+  - |-
+    Lower your legs slowly back down until your heels hover just above the floor without letting your lower back arch.
+cues:
+  - Keep your lumbar spine glued to the mat as your legs travel downward.
+  - Exhale steadily while tucking your knees in to deepen the abdominal squeeze.
+common_mistakes:
+  - Allowing the lower back to arch off the floor on the lowering phase.
+  - Using rapid leg momentum instead of a controlled pelvic tuck.
+search_terms:
+  - floor knee raise
+  - supine knee tuck
+  - bent-knee lying leg raise
+  - lying knee-in
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

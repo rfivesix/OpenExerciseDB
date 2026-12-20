@@ -1,0 +1,55 @@
+exercise_id: x-f3f98b27a6f2
+language: ja
+status: ai_authored
+translated_from: en
+name: ロッククライミング
+description: ボルダリング、トップロープ、リードクライミングを含む屋内・屋外のクライミング。前腕の握力持久力、背中の引く力、体幹の緊張、ムーブの課題解決能力を鍛える。
+instructions:
+  - 高難度ルートに挑戦する前に、肩のモビリティ、軽いぶら下がりや易しいトラバース、段階的な難易度上昇で十分にウォーミングアップする。
+  - スタイルに応じてハーネス、結び目、ビレイシステム、クラッシュパッドの位置などの安全確認を徹底する。
+  - 腰を壁に近づけ、できるだけ腕を伸ばしたまま正確なフットワークで脚から押し上げて登る。
+  - 体幹の緊張を保ちながらホールド間を丁寧に動き、レスト姿勢では前腕を振ってほぐしながら落ち着いて呼吸する。
+  - 終了後は前腕、肩、股関節屈筋群の軽いストレッチやモビリティワークで整える。
+cues:
+  - 曲げた腕で過剰に引くのではなく、足場を信じて脚で押し上がる。
+  - 握力と上腕二頭筋のスタミナを温存するため、ムーブ間は腕を伸ばして保つ。
+  - 難しいシーケンスでは息を止めず、落ち着いて吐く。
+common_mistakes:
+  - ウォーミングアップ課題を飛ばし、早い段階から小さなクリンプで指の腱に負担をかける。
+  - すべてのホールドを全力で握りしめ、序盤で前腕がパンプしてしまう。
+  - 腰が壁から大きく離れてしまい、腕への負荷が倍増する。
+search_terms:
+  - クライミング
+  - ボルダリング
+  - インドア クライミング
+  - トップロープ
+  - リードクライミング
+  - ウォールクライミング
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

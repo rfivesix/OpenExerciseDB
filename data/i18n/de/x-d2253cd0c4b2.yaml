@@ -1,0 +1,64 @@
+exercise_id: x-d2253cd0c4b2
+language: de
+status: ai_authored
+translated_from: en
+name: Klimmzug mit Widerstandsband
+description: |-
+  Eine unterstützte Klimmzug-Variante, bei der ein geschlossenes Widerstandsband unter Fuß oder Knie eingehängt wird, um besonders den unteren Zugbereich zu erleichtern.
+instructions:
+  - |-
+    Schlaufe ein stabiles, geschlossenes Widerstandsband mittig und sicher um die Klimmzugstange.
+  - |-
+    Steige – bei Bedarf mithilfe einer Box oder Bank – kontrolliert mit einem Fuß, beiden Füßen oder den Knien in die untere Bandschlaufe.
+  - |-
+    Greife die Stange etwas breiter als schulterbreit im Obergriff und begib dich in den aktiven Hang mit gestreckten Armen und gespanntem Rumpf.
+  - |-
+    Ziehe die Schulterblätter nach unten und führe die Ellbogen kraftvoll Richtung Rippen, bis dein Kinn sauber über die Stange kommt.
+  - |-
+    Senke dich kontrolliert zurück in den gestreckten Hang und steige am Satzende vorsichtig aus dem Band.
+cues:
+  - |-
+    Halte die Beine geschlossen und leicht unter Spannung, damit das Band nicht vom Fuß rutscht.
+  - |-
+    Nutze keinen Schwung aus der unteren Dehnung, sondern starte nach kurzer Pause ruhig.
+  - Ziehe die Brust leicht zur Stange und führe die Bewegung über die Ellbogen.
+  - Wähle schrittweise dünnere Bänder, sobald deine Zugkraft wächst.
+common_mistakes:
+  - Zu starkes Band, das unten fast die gesamte Muskelarbeit abnimmt.
+  - Aggressives Federn aus dem gespannten Band statt sauberer Zugkraft.
+  - Abrutschen des Bandes durch fehlende Beinspannung.
+  - Verkürzte Wiederholungen ohne vollständige Streckung der Arme unten.
+search_terms:
+  - Band Assisted Pull-up
+  - Klimmzug Band Unterstützung
+  - unterstützter Klimmzug
+  - Pull-up mit Gummiband
+  - Klimmzug lernen Band
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

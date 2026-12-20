@@ -1,0 +1,60 @@
+exercise_id: x-f3f98b27a6f2
+language: en
+status: ai_authored
+name: Rock Climbing
+description: |-
+  Indoor or outdoor climbing—including bouldering, top-rope, and lead climbing—developing forearm grip endurance, upper-back pulling power, core tension, and problem-solving movement.
+instructions:
+  - |-
+    Warm up thoroughly with shoulder mobility, light hanging or easy traversing, and gradual route difficulty before trying hard climbs.
+  - |-
+    Follow proper safety checks, including harness, knot, belay system, or crash-pad positioning as appropriate for the style.
+  - |-
+    Keep your hips close to the wall and initiate upward progress primarily by pushing through precise footwork while keeping arms as straight as practical.
+  - |-
+    Move deliberately between holds, maintaining core tension and pausing at rest stances to shake out forearms and breathe calmly.
+  - |-
+    Finish with light stretching or mobility work for forearms, shoulders, and hip flexors.
+cues:
+  - Trust your feet and push with your legs rather than over-pulling with bent arms.
+  - Keep arms straight between moves to conserve grip and biceps endurance.
+  - Exhale calmly on hard sequences instead of holding your breath.
+common_mistakes:
+  - Skipping warm-up routes and stressing finger tendons on small crimps too early.
+  - Over-gripping every hold with maximal force, causing early forearm pump.
+  - Letting hips sag far away from the wall, multiplying arm load.
+search_terms:
+  - climbing
+  - bouldering
+  - indoor climbing
+  - top rope climbing
+  - lead climbing
+  - wall climbing
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-20a6a0922395
+language: de
+status: ai_authored
+translated_from: en
+name: Schlingentrainer-Frontheben
+description: |-
+  Eine Körpergewichtsübung für die vordere Schulter am Schlingentrainer, bei der du deinen Körper in gerader Plank-Position hältst und ihn über gestreckte Arme nach vorne oben ziehst.
+instructions:
+  - |-
+    Stelle die Gurte auf mittlere Länge ein, stelle dich mit Blick zum Ankerpunkt auf und greife beide Griffe im Obergriff.
+  - |-
+    Gehe mit den Füßen etwas näher zum Ankerpunkt und lehne dich mit gestreckten Armen nach hinten, bis der Körper eine gerade Linie bildet und Zug auf den Gurten liegt.
+  - Spanne Bauch und Gesäß fest an und lasse eine minimale Beugung in den Ellbogen.
+  - |-
+    Führe beide Arme in einem weiten Bogen nach vorne oben bis auf Schulterhöhe, sodass dein gesamter Körper nach oben gleitet.
+  - |-
+    Halte oben kurz die Spannung und senke dich langsam wieder in die schräge Ausgangslage ab, ohne die Hüfte durchhängen zu lassen.
+cues:
+  - |-
+    Ein Schritt weiter vom Ankerpunkt weg reduziert den Widerstand, ein Schritt näher erhöht ihn.
+  - Bewege den Körper wie ein Brett von Kopf bis Fersen.
+  - Lass die Ellbogen ruhig – ziehe dich nicht wie beim Rudern heran.
+common_mistakes:
+  - Die Ellbogen stark beugen und die Bewegung in ein Ruderziehen verwandeln.
+  - Mit der Hüfte vorschwingen oder im unteren Rücken durchhängen.
+  - So steil stehen, dass am oberen Punkt die Spannung aus den Gurten verschwindet.
+search_terms:
+  - Schlingentrainer Frontheben
+  - TRX Frontheben
+  - TRX Front Raise
+  - Suspension Trainer Front Raise
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

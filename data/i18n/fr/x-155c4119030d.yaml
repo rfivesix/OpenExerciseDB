@@ -1,0 +1,60 @@
+exercise_id: x-155c4119030d
+language: fr
+status: ai_authored
+translated_from: en
+name: Presse à cuisses horizontale assise
+description: |-
+  Une presse à cuisses assise à charges guidées où l'on repousse une plateforme horizontalement devant soi, offrant un travail du bas du corps avec appui dorsal ciblant principalement les quadriceps et les fessiers.
+instructions:
+  - |-
+    Réglez le siège pour que les genoux soient fléchis à environ 90 degrés, pieds posés à plat et largeur d'épaules sur le plateau.
+  - |-
+    Gardez le bas du dos, les fessiers et la tête confortablement appuyés contre le dossier et saisissez fermement les poignées latérales.
+  - |-
+    Gainez le tronc et poussez uniformément dans toute la plante des pieds pour éloigner la plateforme horizontalement (ou reculer le siège selon le modèle).
+  - |-
+    Arrêtez-vous juste avant le verrouillage complet des genoux pour maintenir une tension continue dans les jambes.
+  - |-
+    Inversez le mouvement avec contrôle pour revenir au départ sans laisser la pile de poids claquer.
+cues:
+  - Gardez les genoux alignés dans l'axe des orteils à chaque répétition.
+  - Ancrez le sacrum bien à plat contre le dossier au point bas.
+  - |-
+    Contrôlez la phase de retour au lieu de laisser les plaques redescendre brusquement.
+common_mistakes:
+  - Claquer les genoux en hyperextension en fin de poussée.
+  - Laisser les talons décoller du plateau parce que le siège est réglé trop près.
+  - Laisser les genoux s'effondrer vers l'intérieur sur les répétitions lourdes.
+search_terms:
+  - presse à cuisses horizontale
+  - presse assise machine
+  - horizontal leg press
+  - presse guidée jambes
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

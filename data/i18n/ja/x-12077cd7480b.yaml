@@ -1,0 +1,54 @@
+exercise_id: x-12077cd7480b
+language: ja
+status: ai_authored
+translated_from: en
+name: スタンディング・ウェイトプレート・スヴェンドプレス
+description: |-
+  1〜2枚のフラットプレートを手のひらの間で強く挟み込み、立位で前へ押し出すスクイーズ系チェストプレス。持続的な内圧を加えながら腕を伸ばすことで強い大胸筋の緊張を生み、パンプ仕上げや活性化ドリルとして有効。
+instructions:
+  - 足を腰幅〜肩幅に開いて背筋を伸ばし、1〜2枚のフラットプレートを胸の中央の高さで平らな両手のひらの間にしっかり挟む。
+  - 指先をまっすぐ前へ向け、肩甲骨を軽く寄せて下げ、胸郭がズレないよう体幹を固める。
+  - プレートを両手で内側へ強く潰すように圧迫しながら、胸の前で腕が完全に伸びるまでゆっくり前に押し出す。
+  - 腕を伸ばし切った位置で一瞬静止し、大胸筋全体の内側への収縮を最大化する。
+  - 手のひらの圧迫を緩めずにプレートを滑らかに胸骨の方へ引き戻し、次のレップに入る。
+cues:
+  - 全可動域の1センチ残らず、プレート同士を押し潰すイメージで行う。
+  - 腕を伸ばしていく間も肩を耳から離して下げておく。
+  - 腰に負荷が逃げず胸に張力が残り続けるよう、丁寧に動作する。
+common_mistakes:
+  - 手のひらで内側に押さず、指先でプレートの外縁を掴んでしまう。
+  - 腕を前に伸ばすにつれて上体が後ろに反ったり腰が反りすぎたりする。
+  - 動作を急いでプレートが胸の高さより下に下がってしまう。
+search_terms:
+  - スヴェンドプレス
+  - プレート スクイーズプレス
+  - スタンディング プレートプレス
+  - チェスト スクイーズプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

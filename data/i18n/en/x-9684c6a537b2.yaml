@@ -1,0 +1,63 @@
+exercise_id: x-9684c6a537b2
+language: en
+status: ai_authored
+name: Resistance Band Deadlift
+description: |-
+  A hip-hinge deadlift standing on a looped resistance band that builds accommodating tension, peaking as the hips drive into full extension.
+instructions:
+  - |-
+    Stand on top of a closed-loop resistance band with both feet hip-width apart so equal lengths sit outside each foot.
+  - |-
+    Hinge your hips backward with a slight bend in your knees and grip the band loops low enough to feel clear tension at the bottom.
+  - |-
+    Flatten your back, draw your shoulders down, and brace your midsection before initiating the lift.
+  - |-
+    Drive through your full foot and thrust your hips forward against the rising elastic tension until standing tall.
+  - |-
+    Pause briefly at the top with glutes squeezed, then hinge slowly back down under control so the band never snaps you forward.
+cues:
+  - Widen your stance or choke down lower on the band if the bottom feels too loose.
+  - Keep your spine straight and gaze angled down in line with your torso.
+  - Finish cleanly with strong glutes rather than leaning backward at peak tension.
+  - Resist the band's downward pull evenly all the way to the bottom.
+common_mistakes:
+  - |-
+    Standing unevenly on the band so one hand pulls against much more tension than the other.
+  - |-
+    Starting with slack in the band and losing posterior-chain tension near the floor.
+  - Rounding the lower back while reaching down for more stretch.
+  - Letting the band yank the torso rapidly downward on the return.
+search_terms:
+  - band deadlift
+  - elastic band deadlift
+  - loop band deadlift
+  - home deadlift
+  - banded hip hinge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

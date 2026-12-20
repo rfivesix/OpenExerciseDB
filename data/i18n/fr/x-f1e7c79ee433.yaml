@@ -1,0 +1,56 @@
+exercise_id: x-f1e7c79ee433
+language: fr
+status: ai_authored
+translated_from: en
+name: Planche Spiderman
+description: |-
+  Une variante dynamique de la planche en alternance qui ramène chaque genou vers l'extérieur en direction du coude du même côté, associant gainage anti-extension, engagement des obliques et mobilité de hanche.
+instructions:
+  - |-
+    Commencez en position de planche haute ou sur les avant-bras, le corps bien aligné de la tête aux talons et la sangle abdominale fermement gainée.
+  - |-
+    Décollez légèrement le pied droit du sol, ouvrez la hanche latéralement et ramenez le genou droit vers le coude ou le triceps droit.
+  - |-
+    Maintenez la contraction un court instant sans laisser les hanches s'affaisser ni monter.
+  - |-
+    Allongez de manière fluide la jambe droite pour revenir en planche, puis alternez avec le côté gauche.
+cues:
+  - |-
+    Gardez les épaules solidement empilées au-dessus des poignets ou des coudes pendant que la jambe avance.
+  - Bougez de façon posée pour que le buste reste plat et ne pivote pas.
+common_mistakes:
+  - Laisser le bas du dos s'affaisser vers le sol en ouvrant la hanche.
+  - Lever les hanches en V pour faire de la place au genou en mouvement.
+search_terms:
+  - planche genou coude
+  - spider plank
+  - planche lézard
+  - gainage Spiderman
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

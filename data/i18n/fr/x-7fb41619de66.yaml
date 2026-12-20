@@ -1,0 +1,67 @@
+exercise_id: x-7fb41619de66
+language: fr
+status: ai_authored
+translated_from: en
+name: Soulevé de terre à la barre guidée (Smith)
+description: |-
+  Un soulevé de terre bilatéral effectué sur la trajectoire verticale guidée d'une Smith machine pour solliciter les fessiers, les ischio-jambiers, les quadriceps et le dos avec plus de stabilité.
+instructions:
+  - |-
+    Réglez la barre Smith et les sécurités à hauteur de mi-tibia — ou montez sur une petite plateforme si le réglage le plus bas est trop élevé.
+  - |-
+    Placez les tibias près de la barre, pieds largeur de hanches, puis reculez les hanches et pliez les genoux pour saisir la barre juste à l'extérieur des cuisses.
+  - |-
+    Tournez la barre pour la décrocher, mettez le dos plat, engagez les grands dorsaux et prenez une profonde inspiration de gainage.
+  - |-
+    Poussez dans tout le pied pour vous redresser de façon fluide en étendant simultanément les hanches et les genoux le long des rails verticaux.
+  - |-
+    Terminez bien droit avec les fessiers engagés, puis redescendez proprement la barre jusqu'à la hauteur de départ en reculant les hanches.
+cues:
+  - |-
+    Placez vos pieds légèrement derrière ou juste sous l'axe vertical de la barre pour que les tibias passent librement.
+  - |-
+    Gardez les épaules abaissées et tirées en arrière pour maintenir la poitrine sortie dès le départ.
+  - Dépliez genoux et hanches ensemble au lieu de lever les fesses trop tôt.
+  - |-
+    Contrôlez la descente en douceur au lieu de laisser la barre taper les sécurités.
+common_mistakes:
+  - |-
+    Se placer trop près au point que les genoux heurtent la trajectoire fixe de la barre.
+  - Arrondir le bas du dos en cherchant à atteindre le point bas.
+  - |-
+    Commencer avec une barre trop haute ou trop basse sans ajuster sa hauteur, faussant les angles.
+  - Se pencher en arrière au-delà de la verticale en fin de mouvement.
+search_terms:
+  - soulevé de terre smith
+  - deadlift barre guidée
+  - soulevé de terre multipress
+  - smith machine deadlift
+  - deadlift guidé
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

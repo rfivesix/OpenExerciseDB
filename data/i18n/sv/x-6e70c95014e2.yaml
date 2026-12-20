@@ -1,0 +1,61 @@
+exercise_id: x-6e70c95014e2
+language: sv
+status: ai_authored
+translated_from: en
+name: Sumomarklyft med högt drag
+description: |-
+  En dynamisk helkroppsövning som kopplar ihop ett brett sumomarklyft direkt med en explosiv shrug och ett högt drag, där kraften från höft och ben för stången nära kroppen upp till nyckelbenet.
+instructions:
+  - |-
+    Ställ dig i bred sumoställning med tårna pekande cirka 30 till 45 grader utåt och stången centrerad över mellanfoten. Fäll ned med knäna i tårnas riktning och greppa smalt (ungefär en tums avstånd isär innanför knäna).
+  - |-
+    Gör ryggen platt, lyft bröstet, spänn bålen och håll armarna helt raka med axlarna över stången.
+  - |-
+    Pressa kraftfullt genom golvet med benen medan stången glider tätt uppför smalbenen.
+  - |-
+    När stången passerar knäna och höfterna närmar sig full sträckning exploderar du upp i höften, shrugar hårt och drar först därefter armbågarna högt och brett mot nyckelbens- och hakhöjd.
+  - |-
+    Pausa ett kort ögonblick i toppläget med armbågarna högre än händerna och stången nära bröstet, släpp sedan ned armbågarna först för att leda stången rakt ned längs låren och tillbaka till golvet.
+cues:
+  - |-
+    Höfter och ben gör jobbet först; armarna följer bara med när kroppen redan är rak.
+  - Låt stången stryka nära överkroppen uppåt – svinga aldrig ut den framåt.
+  - Håll armbågarna pekande högre än handlederna i toppläget.
+common_mistakes:
+  - |-
+    Att böja armarna för tidigt innan höfterna öppnats så att draget blir en svag upprätt rodd.
+  - Att runda ländryggen i starten eller på vägen ned vid många repetitioner.
+  - Att låta knäna falla inåt i starten från den breda ställningen.
+search_terms:
+  - SDHP
+  - sumo deadlift high pull
+  - sumomarklyft högt drag
+  - högt drag skivstång
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,18 +1,56 @@
-# AI generation provenance: GPT-5, 2026-09-03.
+# Repaired corrupted Barbell Calf Raise text to match recumbent-bike metadata and fr/it/ja entries.
 exercise_id: '1376'
 language: de
-status: ai_reviewed
+status: ai_authored
 translated_from: en
-name: Wadenheben mit der Langhantel
+name: Liegeergometer
 description: |-
-  Ausgangsposition:
-  Platziere eine Langhantel auf dem oberen Rücken (Trapezmuskel) wie bei einer Kniebeuge. Stelle deine Füße hüftbreit auf (optional mit den Fußballen auf einer erhöhten Kante oder Hantelscheibe für einen größeren Bewegungsumfang). Richte den Oberkörper auf und spanne den Rumpf fest an.
-
-  Ausführung:
-  Drücke dich über die Fußballen kraftvoll so weit wie möglich nach oben, indem du die Wadenmuskulatur voll anspannst. Halte die oberste Position für einen kurzen Moment und senke die Fersen anschließend langsam und kontrolliert wieder ab, bis eine leichte Dehnung in den Waden spürbar ist.
-
-  Hinweise:
-  Die Knie bleiben während der gesamten Übung leicht gebeugt, aber stabil fixiert. Vermeide es, mit Schwung aus den Knien zu wippen.
+  Gelenkschonendes Ausdauertraining im Sitzen mit zurückgelehnter Rückenlehne. Trainiert primär Quadrizeps und Gesäßmuskulatur bei gleichzeitiger Entlastung der Lendenwirbelsäule.
+instructions:
+  - |-
+    Stelle den Sitzabstand so ein, dass deine Knie am entferntesten Pedalpunkt leicht gebeugt bleiben.
+  - |-
+    Lehne dich fest an die Rückenlehne, schnalle die Füße auf den Pedalen fest und greife die seitlichen Griffe.
+  - |-
+    Wähle den gewünschten Widerstand und tritt in einem gleichmäßigen, kontrollierten Rhythmus.
+  - Halte den unteren Rücken während der gesamten Einheit entspannt an der Lehne.
+cues:
+  - Tritt rund und gleichmäßig über den gesamten Pedalweg.
+  - Halte Schultern und Nacken locker.
+common_mistakes:
+  - |-
+    Den Sitz zu weit hinten einstellen, sodass die Knie komplett durchgestreckt werden.
+  - Den Sitz zu nah einstellen, was den Kniewinkel oben unnötig stark beugt.
+search_terms:
+  - Liegeergometer
+  - Liegefahrrad
+  - Recumbent Bike
+  - Sitzergometer
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
 upstream:
   license: CC-BY-SA-4.0
   license_author: pera_perkan

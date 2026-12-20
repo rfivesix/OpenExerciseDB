@@ -1,0 +1,67 @@
+exercise_id: x-362da68cea90
+language: es
+status: ai_authored
+translated_from: en
+name: Dominada negativa
+description: |-
+  Una progresión excéntrica de dominada que comienza con la barbilla sobre la barra y desciende lentamente hasta quedar colgado para desarrollar fuerza de tracción.
+instructions:
+  - |-
+    Coloca un cajón o banco estable bajo la barra de dominadas si es necesario y sujétala ligeramente más ancho que los hombros con las palmas hacia fuera.
+  - |-
+    Sube o salta suavemente hasta colocar la barbilla por encima de la barra y el pecho cerca de ella, apretando dorsales y bíceps.
+  - |-
+    Despega limpiamente los pies del apoyo y haz una breve pausa arriba sin encoger los hombros hacia las orejas.
+  - |-
+    Desciende el cuerpo lo más lento y constante posible —buscando entre 3 y 5 segundos— manteniendo las piernas quietas y el abdomen activo.
+  - |-
+    Termina completamente colgado con los codos estirados antes de volver al cajón o saltar para la siguiente repetición.
+cues:
+  - |-
+    Mantén los hombros deprimidos y los codos ligeramente adelantados respecto al torso al descender.
+  - |-
+    Controla la velocidad de manera uniforme hasta el último tercio inferior sin dejarte caer.
+  - |-
+    Aprieta suavemente abdomen y glúteos para mantener una línea corporal firme y hueca.
+  - Exhala de manera constante durante el descenso controlado.
+common_mistakes:
+  - |-
+    Desplomarse hacia abajo en cuanto la barbilla baja de la barra por relajar agarre o dorsales demasiado pronto.
+  - Dejar que los hombros se adelanten y suban hacia las orejas en la posición alta.
+  - |-
+    Balancear o patear las piernas en el salto dificultando mantener tensión constante.
+  - Acortar las repeticiones sin bajar hasta extender del todo los brazos.
+search_terms:
+  - dominada excéntrica
+  - dominada negativa
+  - dominada bajada lenta
+  - progresión dominada principiante
+  - negativas de dominadas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

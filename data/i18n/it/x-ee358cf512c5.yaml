@@ -1,0 +1,61 @@
+exercise_id: x-ee358cf512c5
+language: it
+status: ai_authored
+translated_from: en
+name: Floor press con bilanciere
+description: |-
+  Distensione orizzontale con bilanciere eseguita sdraiati sul pavimento in modo che le braccia tocchino terra a ogni ripetizione, accorciando l'escursione in basso per proteggere le spalle e sovraccaricare chiusura, tricipiti e spinta intermedia.
+instructions:
+  - |-
+    Imposta i ganci bassi dentro un power rack in modo da poter staccare il bilanciere comodamente da sdraiato a terra (oppure posiziona le barre di sicurezza appena sopra il petto).
+  - |-
+    Sdraiati supino con gli occhi sotto la barra, gambe piegate con piedi ben piantati o distese, e serra saldamente le scapole contro il pavimento.
+  - |-
+    Afferra il bilanciere poco più largo delle spalle con polsi dritti, staccalo sopra il petto e stabilizza il busto.
+  - |-
+    Abbassa la barra con controllo finché la parte posteriore delle braccia e i gomiti appoggiano delicatamente sul pavimento senza sbattere.
+  - |-
+    Fai una breve pausa mantenendo la tensione, poi spingi con potenza il bilanciere dritto verso l'alto fino all'estensione completa.
+cues:
+  - Tocca terra in modo morbido, senza lasciar cadere le braccia per rimbalzare.
+  - |-
+    Mantieni i polsi allineati direttamente sopra gli avambracci e i gomiti inclinati a circa 45 gradi.
+  - Tieni tutta la parte alta della schiena saldamente ancorata a terra.
+common_mistakes:
+  - Far rimbalzare duramente i gomiti sul pavimento per agevolare la risalita.
+  - Staccare da un'altezza errata senza rack mettendo sotto stress le spalle.
+  - Lasciare che i polsi si pieghino all'indietro sotto carichi elevati.
+search_terms:
+  - floor press
+  - distensione su pavimento bilanciere
+  - panca piana a terra bilanciere
+  - dead-stop floor press
+  - spinta tricipiti a terra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

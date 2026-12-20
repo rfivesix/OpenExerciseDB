@@ -1,0 +1,61 @@
+exercise_id: x-21d9fc7c827d
+language: en
+status: ai_authored
+name: Machine Rotary Calf Extension
+description: |-
+  Seated straight-leg calf isolation performed on a horizontal or rotary calf machine, pressing through the balls of the feet against a pivoting footplate without spinal compression.
+instructions:
+  - |-
+    Adjust the seat position so your legs are nearly straight with a soft bend in the knees when the balls of your feet rest securely on the lower half of the footplate.
+  - |-
+    Sit upright against the backrest, grip the side handles firmly to anchor your hips, and unlatch or load the starting range.
+  - |-
+    Let your heels drop gently toward your body until you feel a full, comfortable stretch across your calves.
+  - |-
+    Press powerfully through the balls of your feet and big toes to pivot the footplate away, pausing briefly at peak plantar flexion.
+  - |-
+    Return slowly under control into the deep stretch before initiating the next repetition.
+cues:
+  - |-
+    Push evenly through the ball of the foot, emphasizing the big-toe side so ankles stay neutral.
+  - Pause for a full beat at both the stretched bottom and contracted top.
+  - Keep the knees fixed in a soft extension so the calves do all the work.
+common_mistakes:
+  - Bending and extending the knees to heave the plate forward.
+  - |-
+    Bouncing quickly out of the bottom stretch and cutting the top contraction short.
+  - Allowing the ankles to roll outward onto the pinky-toe edges.
+search_terms:
+  - rotary calf machine
+  - horizontal calf press
+  - seated straight-leg calf raise
+  - calf extension machine
+  - rotary calf press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

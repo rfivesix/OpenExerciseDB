@@ -1,0 +1,54 @@
+exercise_id: x-046adb60cea4
+language: en
+status: ai_authored
+name: Barbell 21s Biceps Curl
+description: |-
+  A high-time-under-tension barbell curl protocol pairing two seven-rep partial ranges with seven full-range reps to intensely fatigue the biceps.
+instructions:
+  - |-
+    Stand tall holding a straight barbell with a shoulder-width underhand grip, arms straight in front of your thighs and elbows tucked near your ribs.
+  - |-
+    Complete 7 bottom-half repetitions by curling the bar from full elbow extension up to a 90-degree bend and lowering smoothly back down.
+  - |-
+    Immediately perform 7 top-half repetitions by curling from the 90-degree midpoint all the way up toward your shoulders and returning to halfway.
+  - |-
+    Finish the set without resting by performing 7 full-range curls from bottom to top, keeping your torso still throughout.
+cues:
+  - Lock your upper arms at your sides and let only your forearms pivot.
+  - Choose a lighter weight than your standard curl so every phase stays crisp.
+common_mistakes:
+  - Swinging the hips or leaning back to cheat through the final seven full reps.
+  - Rushing the transitions and blurring the midpoint stop at 90 degrees.
+search_terms:
+  - barbell 21s
+  - biceps 21s curl
+  - seven-seven-seven barbell curl
+  - 21 rep biceps curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

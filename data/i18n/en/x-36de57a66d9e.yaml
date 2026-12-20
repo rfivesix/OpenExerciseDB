@@ -1,0 +1,62 @@
+exercise_id: x-36de57a66d9e
+language: en
+status: ai_authored
+name: Dumbbell Sumo Squat
+description: |-
+  A wide-stance squat performed while holding a dumbbell vertically between the legs or at chest level. Turning the toes outward emphasizes the inner thighs and glutes alongside strong quadriceps engagement.
+instructions:
+  - |-
+    Stand with your feet significantly wider than shoulder width and angle your toes outward about 35 to 45 degrees.
+  - |-
+    Hold one heavy dumbbell vertically by the top weight plate with both hands hanging straight down between your legs (or cupped at chest level).
+  - |-
+    Keep your chest proud, brace your core, and lower your hips straight down while pushing your knees outward over your toes.
+  - |-
+    Descend until your thighs are at least parallel to the floor without letting the dumbbell swing.
+  - Press evenly through both feet to stand tall, squeezing your glutes at the top.
+cues:
+  - Track the knees straight in line with the angled toes
+  - Keep the torso upright instead of folding forward
+  - Let the dumbbell travel straight up and down over the center of your stance
+  - Push the floor apart with your feet as you stand up
+common_mistakes:
+  - Letting the knees cave inward toward the midline
+  - |-
+    Rounding the lower back or leaning excessively forward to touch the dumbbell to the floor
+  - Using a stance too wide to reach full depth comfortably
+  - Allowing the heels to lift off the ground
+search_terms:
+  - db sumo squat
+  - wide stance dumbbell squat
+  - sumo squat with dumbbell
+  - plie squat dumbbell
+  - adductor squat dumbbell
+  - sumo goblet squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

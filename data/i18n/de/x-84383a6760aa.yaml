@@ -1,0 +1,62 @@
+exercise_id: x-84383a6760aa
+language: de
+status: ai_authored
+translated_from: en
+name: Wandern
+description: |-
+  Ausdauerndes Gehen im Freien über Wanderwege, Hügel und unebenes Gelände mit Höhenmetern – ein gelenkschonendes Ausdauertraining mit deutlich höherer Beanspruchung von Gesäß, Oberschenkeln und Waden als flaches Gehen.
+instructions:
+  - |-
+    Wähle griffiges Schuhwerk und nimm ausreichend Wasser, wettergerechte Kleidung und eine passende Routenplanung mit.
+  - |-
+    Beginne die ersten 10 Minuten in lockerem Tempo, um Fußgelenke, Knie und Hüfte auf Anstiege vorzubereiten.
+  - |-
+    Verkürze bergauf deine Schrittlänge, lehne dich leicht aus den Fußgelenken nach vorne und schiebe kraftvoll über den ganzen Fuß und das Gesäß ab.
+  - |-
+    Halte bergab die Knie leicht gebeugt, setze kürzere, kontrollierte Schritte und achte genau auf lose Steine oder Wurzeln.
+  - |-
+    Passe dein Tempo an Steigung und Untergrund an und atme während der gesamten Tour ruhig und gleichmäßig.
+cues:
+  - Mache an steilen Anstiegen kürzere Schritte, um Kraft und Rhythmus zu sparen.
+  - Behalte den Untergrund einige Meter voraus stets im Blick.
+  - Halte die Schultern auch mit Tagesrucksack locker und tief.
+common_mistakes:
+  - Bergauf zu große Schritte zu machen und früh zu ermüden.
+  - |-
+    Bergab mit durchgestreckten Knien zu gehen, was Gelenke belastet und die Rutschgefahr erhöht.
+  - Zu schnell zu starten und auf längeren Touren zu wenig zu trinken.
+search_terms:
+  - Wandern
+  - Wanderung
+  - Trekking
+  - Bergwandern
+  - Hike
+  - Trailwandern
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

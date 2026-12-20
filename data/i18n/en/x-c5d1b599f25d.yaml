@@ -1,0 +1,61 @@
+exercise_id: x-c5d1b599f25d
+language: en
+status: ai_authored
+name: Kettlebell Goblet Squat
+description: |-
+  A front-loaded squat holding a single kettlebell securely at chest height by the handle or horns. The anterior counterbalance naturally encourages an upright spine, deep squat mechanics, and strong core engagement.
+instructions:
+  - |-
+    Clean or lift a single kettlebell up to chest height, gripping the sides of the handle (the horns) with elbows tucked downward and close to the ribs.
+  - Stand slightly wider than shoulder width with toes turned gently outward.
+  - |-
+    Brace your torso tightly and squat smoothly straight down between your legs, letting your elbows glide just inside your knees at the bottom.
+  - Maintain a tall chest and flat heels as you reach deep, controlled squat depth.
+  - |-
+    Drive through your full feet to return to standing while keeping the bell snug against your chest.
+cues:
+  - Keep the kettlebell glued close to your chest so the arms do not drift forward
+  - Drop the elbows inside the knees gently to open the hips
+  - Keep your chest proud and spine long throughout the rep
+  - Spread the floor slightly with your feet on the way up
+common_mistakes:
+  - |-
+    Holding the kettlebell far away from the chest, straining the shoulders and lower back
+  - Letting the heels lift off the floor in the bottom position
+  - Rounding the lower back aggressively at the bottom (excessive butt wink)
+  - Allowing the knees to collapse inward when standing up
+search_terms:
+  - kb goblet squat
+  - goblet squat kettlebell
+  - front kettlebell squat
+  - horn grip squat
+  - kettlebell deep squat
+  - goblet squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

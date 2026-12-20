@@ -1,0 +1,65 @@
+exercise_id: x-8e245958cfc9
+language: es
+status: ai_authored
+translated_from: en
+name: Esquí
+description: |-
+  Deporte de nieve al aire libre que abarca tanto el esquí alpino de descenso como el esquí de fondo nórdico, combinando trabajo cardiovascular continuo con resistencia de piernas, equilibrio y coordinación de cantos.
+instructions:
+  - |-
+    Comprueba las fijaciones, botas, bastones, capas de ropa y protecciones como el casco antes de salir a la nieve.
+  - |-
+    Empieza en terreno suave con una bajada o deslizamiento fácil de calentamiento para activar caderas, rodillas y tobillos.
+  - |-
+    En esquí alpino, mantén el peso centrado sobre los esquís con tobillos y rodillas flexionados, encadenando giros suaves con los cantos y el torso orientado pendiente abajo.
+  - |-
+    En esquí de fondo, enlaza impulsos rítmicos de pierna con apoyos coordinados de bastones y una postura erguida y relajada.
+  - |-
+    Gestiona la fatiga con descansos programados e hidratación constante para mantener buenos reflejos durante toda la jornada.
+cues:
+  - |-
+    Presiona suavemente las espinillas contra la lengüeta delantera de las botas en vez de sentarte atrás.
+  - Mantén las manos visibles delante del torso para mejorar el equilibrio.
+  - |-
+    Mira con anticipación hacia delante en la pista para preparar transiciones fluidas.
+common_mistakes:
+  - |-
+    Ir retrasado sobre las colas de los esquís, sobrecargando rápidamente los cuádriceps y perdiendo control.
+  - |-
+    Esquiar con las piernas rígidas en lugar de absorber de forma dinámica los cambios del terreno.
+  - Forzar al final del día con mucha fatiga, cuando aumenta el riesgo de lesión.
+search_terms:
+  - esquí alpino
+  - esquí de descenso
+  - esquí de fondo
+  - esquí nórdico
+  - sesión de esquí
+  - esquí en nieve
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

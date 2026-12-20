@@ -1,0 +1,67 @@
+exercise_id: x-49f9b05de794
+language: it
+status: ai_authored
+translated_from: en
+name: Trazioni agli Anelli
+description: |-
+  Una trazione verticale a corpo libero eseguita su anelli ginnici sospesi liberamente che permettono una rotazione naturale di polsi e spalle per tutta la ripetizione.
+instructions:
+  - |-
+    Appenditi a braccia completamente tese agli anelli posizionati abbastanza in alto da non toccare terra, con i palmi rivolti avanti o leggermente inclinati.
+  - |-
+    Contrai addominali e glutei formando una linea stabile per ridurre al minimo l'oscillazione delle cinghie.
+  - |-
+    Avvia la tirata deprimendo le scapole, poi guida i gomiti verso le costole lasciando ruotare naturalmente gli anelli verso una presa neutra o leggermente supina.
+  - |-
+    Tira in modo fluido finché il mento o l'alto petto salgono all'altezza degli anelli, mantenendo le impugnature vicine alle spalle.
+  - |-
+    Scendi sotto pieno controllo fino a braccia distese lasciando ruotare dolcemente i polsi fino alla posizione di partenza.
+cues:
+  - |-
+    Lascia che gli anelli seguano la naturale rotazione dei gomiti senza bloccare rigidamente i polsi.
+  - |-
+    Guida il petto leggermente verso l'alto nello spazio tra i due anelli in chiusura.
+  - Mantieni le spalle basse e lontane dalle orecchie per tutta la transizione.
+  - |-
+    Fai una breve pausa in sospensione in basso per iniziare ogni ripetizione senza rimbalzi.
+common_mistakes:
+  - Oscillare gambe o anche in avanti per compensare l'instabilità degli anelli.
+  - |-
+    Alzare le spalle verso le orecchie allungando forzatamente il mento sopra le maniglie.
+  - Accorciare l'escursione in basso senza estendere completamente i gomiti.
+  - |-
+    Lasciare allargare troppo gli anelli oltre il petto aumentando il carico torsionale sulle spalle.
+search_terms:
+  - trazioni agli anelli
+  - ring pull up
+  - pull up anelli ginnici
+  - trazioni anelli rotazione
+  - chin up anelli
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

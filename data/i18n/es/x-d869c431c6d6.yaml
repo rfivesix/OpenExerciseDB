@@ -1,0 +1,58 @@
+exercise_id: x-d869c431c6d6
+language: es
+status: ai_authored
+translated_from: en
+name: Curl camarero con mancuerna
+description: |-
+  Un curl a dos manos con una sola mancuerna realizado con las palmas abiertas hacia arriba bajo el disco superior, enfatizando la supinación estricta y el pico del bíceps.
+instructions:
+  - |-
+    Ponte erguido con los pies al ancho de las caderas y sujeta una sola mancuerna verticalmente apoyando las palmas abiertas y planas bajo la cara interna del disco superior.
+  - |-
+    Pega los codos a los costados dejando colgar recta la parte inferior de la mancuerna.
+  - |-
+    Eleva la mancuerna frente al torso manteniendo las palmas completamente planas mirando al techo.
+  - |-
+    Aprieta fuerte cerca de la parte alta del pecho y baja el peso despacio hasta estirar los brazos sin cerrar los dedos con fuerza.
+cues:
+  - |-
+    Imagina que mantienes en equilibrio una bandeja pesada sobre tus palmas durante toda la repetición.
+  - |-
+    Mantén los hombros bajos y atrás para no levantar el peso con el deltoides anterior.
+common_mistakes:
+  - |-
+    Sujetar flojamente o inclinar la mancuerna haciendo que las muñecas giren hacia dentro.
+  - Encoger los hombros o adelantar los codos al llegar arriba.
+search_terms:
+  - curl camarero
+  - waiter curl mancuerna
+  - curl bandeja con mancuerna
+  - curl a dos manos con una mancuerna
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

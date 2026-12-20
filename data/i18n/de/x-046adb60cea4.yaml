@@ -1,0 +1,57 @@
+exercise_id: x-046adb60cea4
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Bizepscurl (21er)
+description: |-
+  Intensitätsmethode für den Bizeps, bei der pro Satz sieben untere Teilwiederholungen, sieben obere Teilwiederholungen und sieben volle Wiederholungen nahtlos kombiniert werden.
+instructions:
+  - |-
+    Stelle dich aufrecht hin und greife eine Langhantel schulterbreit im Untergriff, die Arme sind gestreckt und die Ellbogen liegen eng am Körper.
+  - |-
+    Führe zuerst 7 Teilwiederholungen im unteren Bereich aus: Beuge die Arme von der vollen Streckung bis genau auf 90 Grad und senke kontrolliert ab.
+  - |-
+    Hänge direkt 7 Teilwiederholungen im oberen Bereich an, indem du die Stange von 90 Grad bis in die volle Beugung Richtung Schultern führst.
+  - |-
+    Beende den Satz ohne Pause mit 7 kompletten Wiederholungen über den gesamten Bewegungsradius bei ruhigem Oberkörper.
+cues:
+  - Halte die Oberarme fixiert am Rumpf, damit nur die Unterarme arbeiten.
+  - |-
+    Wähle ein etwas leichteres Gewicht als bei normalen Curls für saubere Technik in allen drei Phasen.
+common_mistakes:
+  - |-
+    Schwung aus der Hüfte oder Zurücklehnen, um die letzten sieben Wiederholungen zu erzwingen.
+  - Ungenaues Abbremsen am 90-Grad-Punkt zwischen unterer und oberer Hälfte.
+search_terms:
+  - 21er Bizepscurl
+  - Langhantel 21s
+  - 7-7-7 Curl
+  - Bizeps 21er Methode
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

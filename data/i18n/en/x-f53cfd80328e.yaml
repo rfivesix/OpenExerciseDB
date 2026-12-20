@@ -1,0 +1,62 @@
+exercise_id: x-f53cfd80328e
+language: en
+status: ai_authored
+name: Resistance Band Squat
+description: |-
+  A bilateral squat performed while standing on a looped resistance band anchored over the shoulders or held at shoulder level. The elastic tension progressively increases resistance as you rise, making it a joint-friendly travel or accessory variation.
+instructions:
+  - |-
+    Stand squarely on a looped resistance band with your feet about shoulder-width apart and toes turned slightly outward.
+  - |-
+    Carefully pull the top of the band up onto the backs of your shoulders or hold it securely at shoulder height in front of you.
+  - |-
+    Brace your core, keep your chest lifted, and squat smoothly down until your thighs reach parallel or slightly below.
+  - |-
+    Control the band's pull on the way down rather than letting it snap you downward.
+  - |-
+    Drive strongly through both full feet to stand up against the rising elastic tension and squeeze the glutes at the top.
+cues:
+  - Fight the band smoothly on both the descent and the ascent
+  - Keep your chest proud—do not let the band fold your upper back forward
+  - Drive the knees out in line with your toes
+  - Use a thicker band or widen your stance slightly to increase tension
+common_mistakes:
+  - Rushing the descent and letting the band yank you into the bottom
+  - Rounding the shoulders or lower back under the band's downward pull
+  - Standing unevenly on the band so tension feels lopsided
+  - Cutting depth short instead of keeping steady control to parallel
+search_terms:
+  - band squat
+  - banded squat
+  - loop band squat
+  - elastic band squat
+  - resistance band back squat
+  - home band squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,57 @@
+exercise_id: x-29a69851cae5
+language: it
+status: ai_authored
+translated_from: en
+name: Woodchopper ai cavi dal basso all'alto
+description: |-
+  Un esercizio di rotazione diagonale per il core eseguito dal basso verso l'alto con puleggia bassa per sviluppare potenza e stabilità negli obliqui e nelle anche.
+instructions:
+  - |-
+    Imposta la puleggia del cavo nella posizione più bassa con una maniglia singola, poi posizionati di lato rispetto alla torre con i piedi alla larghezza delle spalle.
+  - |-
+    Impugna la maniglia con entrambe le mani vicino all'anca più prossima al pacco pesi, mantenendo le braccia tese e le ginocchia leggermente flesse.
+  - |-
+    Spingi attraverso le anche e ruota il busto diagonalmente verso l'alto, portando la maniglia davanti al corpo fino oltre la spalla opposta.
+  - |-
+    Fai una breve pausa in alto, poi inverti l'arco con controllo tornando verso l'anca di partenza; completa tutte le ripetizioni prima di cambiare lato.
+cues:
+  - |-
+    Mantieni le braccia lunghe e lascia che siano gabbia toracica e anche a guidare la rotazione.
+  - |-
+    Ruota leggermente sull'avampiede della gamba posteriore per proteggere le ginocchia.
+common_mistakes:
+  - Tirare la maniglia piegando i gomiti come una tirata al mento scomposta.
+  - Lasciare che il cavo strattoni indietro il busto durante il ritorno eccentrico.
+search_terms:
+  - woodchopper cavo basso
+  - taglialegna inverso ai cavi
+  - cable lift diagonale
+  - rotazione ai cavi verso l'alto
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-c2cbd18e0854
+language: de
+status: ai_authored
+translated_from: en
+name: Kurzhantel-Kniebeuge
+description: |-
+  Eine klassische beidseitige Kniebeuge mit zwei Kurzhanteln seitlich neben den Oberschenkeln oder auf den Schultern. Sie trainiert effektiv die gesamte Bein- und Gesäßmuskulatur sowie den Rumpf mit minimalem Equipment.
+instructions:
+  - |-
+    Stelle dich etwa schulterbreit hin, drehe die Fußspitzen leicht nach außen und halte in jeder Hand eine Kurzhantel im neutralen Griff seitlich am Körper (oder auf den Schultern).
+  - Ziehe die Schultern zurück, hebe den Brustkorb an und spanne den Rumpf aktiv an.
+  - |-
+    Beuge Hüfte und Knie gleichzeitig und senke das Gesäß kontrolliert ab, bis die Oberschenkel mindestens parallel zum Boden stehen.
+  - |-
+    Führe die Kurzhanteln ruhig nahe an den Oberschenkeln entlang, während beide Füße fest auf dem Boden bleiben.
+  - |-
+    Drücke dich gleichmäßig über den gesamten Fuß zurück in den Stand und atme oben aus.
+cues:
+  - Die Hanteln ruhig und nah am Körper halten
+  - Die Knie sauber über den Fußspitzen ausrichten
+  - Zwischen die Hüften absetzen und die Brust aufrecht lassen
+  - Kraft über den gesamten Fuß statt nur über die Zehen übertragen
+common_mistakes:
+  - Die Knie beim Aufstehen nach innen kippen lassen
+  - Den oberen oder unteren Rücken einrunden
+  - Die Hanteln nach vorne pendeln lassen und den Oberkörper mitziehen
+  - Zu flach beugen, statt eine saubere Tiefe zu nutzen
+search_terms:
+  - DB Squat
+  - Kniebeuge mit Kurzhanteln
+  - Kurzhantel Squat
+  - Suitcase Squat
+  - Beinübung Kurzhantel
+  - Kniebeugen KH
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-d115a60c9662
+language: fr
+status: ai_authored
+translated_from: en
+name: Fente latérale au poids du corps
+description: |-
+  Une fente dynamique dans le plan frontal effectuée en faisant un grand pas sur le côté, en absorbant la charge dans la hanche puis en repoussant jusqu'à la position debout. Elle développe la force unilatérale, la mobilité des adducteurs et les changements de direction latéraux.
+instructions:
+  - |-
+    Tenez-vous droit, pieds joints ou largeur de hanches, mains jointes devant la poitrine pour l'équilibre.
+  - |-
+    Faites un grand pas délibéré sur un côté en gardant les deux pieds pointés approximativement vers l'avant.
+  - |-
+    Dès que le pied se pose à plat, reculez les hanches et pliez ce genou tout en gardant la jambe opposée bien tendue.
+  - |-
+    Descendez sous contrôle jusqu'à ce que la cuisse fléchie approche la parallèle, buste redressé et dos neutre.
+  - |-
+    Repoussez explosivement avec le pied latéral pour revenir au départ et alternez les côtés.
+cues:
+  - Gardez les deux pieds orientés vers l'avant et bien ancrés à la réception.
+  - Asseyez les hanches vers l'arrière au-dessus du talon de la jambe fléchie.
+  - |-
+    Poussez franchement sur la jambe latérale au lieu de traîner le pied pour revenir.
+  - Maintenez la jambe fixe complètement tendue pour étirer les adducteurs.
+common_mistakes:
+  - Faire un pas trop court ou tourner fortement le pied latéral sur le côté.
+  - Laisser le genou fléchi rentrer vers l'intérieur ou le talon se décoller.
+  - Fléchir les deux genoux au lieu de garder la jambe arrière bien tendue.
+  - Laisser tomber la poitrine en avant et arrondir le dos en bas.
+search_terms:
+  - fente latérale
+  - fente sur le côté
+  - fente latérale poids du corps
+  - side lunge
+  - fentes latérales alternées
+  - lateral lunge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

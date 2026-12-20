@@ -1,0 +1,60 @@
+exercise_id: x-39de6830907f
+language: en
+status: ai_authored
+name: Skating
+description: |-
+  Sustained recreational or endurance skating—on ice, inline skates, roller skates, or a skateboard—developing lower-body push-off stamina, lateral hip stability, balance, and cardiovascular fitness.
+instructions:
+  - |-
+    Secure properly fitted skates or footwear and wear appropriate protective gear for the surface.
+  - |-
+    Assume an athletic stance with knees bent, hips slightly back, weight centered, and eyes looking forward along your path.
+  - |-
+    Push laterally and slightly backward through the full blade or wheel edge of one foot while gliding forward on the opposite leg.
+  - |-
+    Recover the pushing leg smoothly underneath your hips and alternate sides with a rhythmic cadence and relaxed arm swing.
+  - |-
+    Control speed with controlled turns or braking techniques appropriate to your equipment, finishing with an easy glide to cool down.
+cues:
+  - Stay low in the hips and knees for better edge control and push-off power.
+  - Keep your chest up and gaze well ahead rather than down at your feet.
+  - Complete each lateral push cleanly before shifting weight onto the glide leg.
+common_mistakes:
+  - Standing too upright with locked knees, reducing stability and stride length.
+  - Leaning too far back on the heels, risking backward falls.
+  - Taking short, choppy steps instead of gliding efficiently between pushes.
+search_terms:
+  - ice skating
+  - inline skating
+  - rollerblading
+  - roller skating
+  - skateboarding
+  - skating cardio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

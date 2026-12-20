@@ -1,0 +1,50 @@
+exercise_id: x-0fc62fb4bed2
+language: ja
+status: ai_authored
+translated_from: en
+name: ライイング・ニーレイズ
+description: 曲げた膝を胸の方へ引き寄せることで、腹直筋下部と股関節屈筋群を鍛える初心者向けのフロア体幹エクササイズ。
+instructions:
+  - マットに仰向けになり、両腕は手のひらを下にして体の横に置き、両脚を揃えて伸ばす。
+  - 脚を動かす前に体幹に力を入れ、腰を軽く床に押しつける。
+  - 膝を曲げながら両脚を胸の方へ引き上げ、トップで骨盤がマットから少し丸まって浮くようにする。
+  - 腰が反らないように保ちながら、かかとが床のすぐ上で浮く位置までゆっくりと脚を下ろす。
+cues:
+  - 脚を下ろしていく間も腰椎をマットに密着させておく。
+  - 膝を引き込む際に息を安定して吐き、腹筋の収縮を深める。
+common_mistakes:
+  - 脚を下ろす局面で腰が床から大きく反って浮いてしまう。
+  - コントロールされた骨盤の巻き込みではなく、速い脚の反動を使ってしまう。
+search_terms:
+  - フロア ニーレイズ
+  - 仰向け ニータック
+  - ベントニー レッグレイズ
+  - ライイング ニーイン
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

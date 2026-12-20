@@ -1,0 +1,60 @@
+exercise_id: x-aca83166956b
+language: de
+status: ai_authored
+translated_from: en
+name: Aufrechtes Rudern am Kabelzug
+description: |-
+  Aufrechtes Rudern am tiefen Kabelzug für eine gleichmäßige, unterbrechungsfreie Spannung auf den seitlichen Schultern und dem oberen Trapezmuskel.
+instructions:
+  - |-
+    Befestige eine gerade Stange, eine SZ-Stange oder ein Seil am unteren Kabelzug und stelle dich mit Blick zur Maschine auf.
+  - |-
+    Mache einen kleinen Schritt zurück, damit bereits bei gestreckten Armen leichte Zugspannung anliegt, und greife etwa schulterbreit (oder mit dem Seil für angenehme Schultermechanik).
+  - |-
+    Spanne den Rumpf an, halte den Brustkorb aufgerichtet und ziehe den Griff dicht am Körper senkrecht nach oben, indem du die Ellbogen nach außen oben führst.
+  - |-
+    Stoppe, sobald die Ellbogen etwa Schulterhöhe erreichen, und halte dort kurz die Spannung.
+  - |-
+    Senke den Griff langsam und kontrolliert zurück, ohne dass der Gewichtsblock aufsetzt.
+cues:
+  - |-
+    Mit dem Seil können die Hände natürlich auseinandergehen, was für viele Schultern deutlich angenehmer ist.
+  - Die Ellbogen führen die Bewegung an, die Handgelenke bleiben stabil.
+  - Bleibe aufrecht stehen und lehne dich nicht zurück.
+common_mistakes:
+  - Sehr eng greifen und zu weit hoch bis zum Kinn ziehen.
+  - Zu weit zurücktreten, wodurch der Zugwinkel zu stark nach hinten wandert.
+  - Mit Schwung aus dem Rücken nachhelfen.
+search_terms:
+  - Aufrechtes Rudern Kabelzug
+  - Kabelzug Aufrechtes Rudern
+  - Cable Upright Row
+  - Seil Aufrechtes Rudern
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

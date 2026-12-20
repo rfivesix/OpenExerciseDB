@@ -1,0 +1,66 @@
+exercise_id: x-22116913bcc9
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Good Morning
+description: |-
+  Een belaste heupbuigingsoefening met de barbell op de bovenrug om de hamstrings, bilspieren en rugstrekkers doelgericht te versterken.
+instructions:
+  - |-
+    Til de barbell uit een squatrek op je bovenrug of achterste schouderspieren en pak de stang stevig vast om hem vast te klemmen.
+  - |-
+    Stap naar achteren op heupbreedte, zet je ribben boven je bekken vast en houd een lichte, zachte buiging in je knieën.
+  - |-
+    Zet de beweging in door je heupen recht naar achteren te duwen terwijl je rug vlak blijft en de stang strak op zijn plek ligt.
+  - |-
+    Laat je bovenlichaam zakken tot je een flinke rek over de hamstrings voelt of vlak voordat je onderrug zijn neutrale lijn verliest.
+  - |-
+    Duw je heupen krachtig naar voren om weer rechtop te komen en eindig met een stevige aanspanning van de bilspieren.
+cues:
+  - |-
+    Houd van begin tot eind precies dezelfde lichte kniehoek in plaats van omlaag te squatten.
+  - |-
+    Neem voor het buigen een diepe ademteug voor buikspanning en houd die vast door het diepste punt.
+  - |-
+    Trek de barbell licht omlaag in je bovenrug zodat hij nooit richting je nek rolt.
+  - Stop met zakken zodra je heupen niet verder naar achteren bewegen.
+common_mistakes:
+  - |-
+    De knieën te diep buigen waardoor de heupbuiging in een ondiepe back squat verandert.
+  - De stang te hoog op de nek leggen waardoor hij onderin naar voren glijdt.
+  - Te veel gewicht gebruiken waardoor de onderrug onder belasting bol trekt.
+  - Dieper richting de vloer gaan dan je actieve hamstringmobiliteit toelaat.
+search_terms:
+  - good morning
+  - barbell good morning
+  - heupbuiging barbell
+  - staande good morning
+  - achterketen oefening
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

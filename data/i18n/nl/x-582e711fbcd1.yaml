@@ -1,0 +1,55 @@
+exercise_id: x-582e711fbcd1
+language: nl
+status: ai_authored
+translated_from: en
+name: Dual High-Cable Overhead Curl
+description: |-
+  Een dubbele kabelcurl met de bovenarmen parallel aan de vloer voor constante spanning en een sterke piekcontractie in de biceps.
+instructions:
+  - |-
+    Stel beide katrollen van een dubbele kabeltoren in op schouderhoogte of iets hoger en bevestig enkele D-handgrepen.
+  - |-
+    Ga gecentreerd tussen de torens staan, pak in elke hand een handgreep met de handpalmen omhoog en strek je armen zijwaarts parallel aan de vloer.
+  - |-
+    Houd je ellebogen hoog en op hun plek, curl beide handgrepen naar binnen richting de zijkanten van je hoofd en span krachtig aan.
+  - |-
+    Strek je armen langzaam weer terug naar de kruisvormige startpositie zonder je ellebogen te laten zakken.
+cues:
+  - Zet je bovenarmen stil als in een front double-biceps pose.
+  - Draai je pinken bij de piekcontractie iets naar binnen.
+common_mistakes:
+  - Je ellebogen laten zakken zodra de handgrepen naar binnen bewegen.
+  - Te veel gewicht gebruiken waardoor je schouders optrekken of naar voren rollen.
+search_terms:
+  - cable crucifix curl
+  - double biceps cable curl
+  - high cable curl
+  - hoge kabel biceps curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

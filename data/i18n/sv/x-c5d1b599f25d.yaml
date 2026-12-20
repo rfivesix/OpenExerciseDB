@@ -1,0 +1,62 @@
+exercise_id: x-c5d1b599f25d
+language: sv
+status: ai_authored
+translated_from: en
+name: Goblet squat med kettlebell
+description: |-
+  En frontbelastad knäböj där du håller en kettlebell säkert i brösthöjd i handtagets sidor. Motvikten framtill främjar naturligt en upprätt rygg, djup knäböjsteknik och stark bålaktivering.
+instructions:
+  - |-
+    Frivänd eller lyft upp en kettlebell till brösthöjd och greppa handtagets sidor (hornen) med armbågarna riktade nedåt och nära revbenen.
+  - Ställ dig något bredare än axelbrett med tårna lätt utåtvinklade.
+  - |-
+    Spänn bålen hårt och sätt dig mjukt rakt ner mellan benen så att armbågarna glider strax innanför knäna i botten.
+  - |-
+    Håll bröstet stolt och hälarna plant mot golvet i ett djupt, kontrollerat bottenläge.
+  - |-
+    Tryck genom hela fötterna för att resa dig upp medan kettlebellen hålls tätt mot bröstet.
+cues:
+  - Håll kettlebellen tätt mot bröstet så att armarna inte driver framåt.
+  - Låt armbågarna glida lätt innanför knäna för att öppna höften.
+  - Håll bröstet stolt och ryggraden lång genom hela repetitionen.
+  - Sprid golvet lätt med fötterna på vägen upp.
+common_mistakes:
+  - Att hålla kettlebellen långt ifrån bröstet, vilket belastar axlar och ländrygg.
+  - Att låta hälarna lyfta från golvet i bottenläget.
+  - Att runda ländryggen kraftigt i botten.
+  - Att låta knäna falla inåt när du reser dig upp.
+search_terms:
+  - goblet squat kettlebell
+  - bägarknäböj kettlebell
+  - frontböj kettlebell
+  - djup knäböj kettlebell
+  - kb goblet squat
+  - goblet squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

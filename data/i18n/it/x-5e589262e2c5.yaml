@@ -1,0 +1,63 @@
+exercise_id: x-5e589262e2c5
+language: it
+status: ai_authored
+translated_from: en
+name: Step-up con Manubri
+description: |-
+  Un esercizio unilaterale di salita su box, panca o gradino impugnando i manubri ai fianchi. Sviluppa forza in quadricipiti e glutei correggendo le asimmetrie tra gamba destra e sinistra.
+instructions:
+  - |-
+    Stai eretto di fronte a un box o una panca stabile all'incirca all'altezza del ginocchio impugnando un manubrio per mano lungo i fianchi.
+  - |-
+    Appoggia saldamente l'intera pianta del piede anteriore al centro della superficie affinché il tallone non sporga mai dal bordo.
+  - |-
+    Inclina leggermente il busto in avanti, attiva il core e spingi dritto verso l'alto con la gamba superiore senza darti spinta forte dal piede a terra.
+  - |-
+    Raggiungi la posizione eretta in cima estendendo anca e ginocchio, sfiorando la superficie con l'altro piede se desideri.
+  - |-
+    Scendi lentamente e con controllo a terra alternando le gambe oppure completando prima tutte le ripetizioni su un lato.
+cues:
+  - 'Fai lavorare la gamba superiore: mantieni leggero il piede di spinta a terra.'
+  - Guida il ginocchio d'appoggio in modo stabile sopra il centro del piede.
+  - Controlla lentamente la discesa anziché lasciarti cadere indietro.
+  - Mantieni le spalle indietro e i manubri fermi ai fianchi.
+common_mistakes:
+  - Darsi la spinta saltando dal piede posteriore per facilitare la salita.
+  - Lasciare cedere il ginocchio anteriore verso l'interno durante la spinta.
+  - Atterrare bruscamente a terra senza controllare la fase eccentrica.
+  - Scegliere un box troppo alto che inclina il bacino e arrotonda la zona lombare.
+search_terms:
+  - step up manubri
+  - step-up con manubri
+  - box step up manubri
+  - salita gradino manubri
+  - db step up
+  - step up su panca
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

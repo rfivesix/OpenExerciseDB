@@ -1,0 +1,59 @@
+exercise_id: x-79292def1404
+language: en
+status: ai_authored
+name: Barbell Upright Row
+description: |-
+  A vertical pulling exercise using a straight barbell to simultaneously develop the lateral deltoids and upper trapezius.
+instructions:
+  - |-
+    Stand upright with feet hip-width apart holding a straight barbell in front of your thighs with an overhand grip slightly narrower than shoulder width (or shoulder width for greater shoulder comfort).
+  - Brace your core, draw your shoulders gently down, and keep your chest lifted.
+  - |-
+    Pull the barbell vertically close to your torso by driving your elbows outward and upward until your upper arms approach parallel to the floor.
+  - |-
+    Pause briefly as the bar reaches upper-chest height without letting your wrists bend awkwardly.
+  - |-
+    Lower the barbell slowly back along the front of your body to full arm extension.
+cues:
+  - |-
+    Widen your grip slightly toward shoulder width if a narrow grip pinches the front of your shoulder.
+  - Think about lifting your elbows out and up rather than pulling with your hands.
+  - Stop pulling once elbows reach roughly shoulder height.
+common_mistakes:
+  - |-
+    Using an overly narrow grip while pulling high above the chin, increasing shoulder impingement stress.
+  - Swinging the hips backward and forward to heave the bar upward.
+  - Letting the barbell drift far away from the torso.
+search_terms:
+  - barbell upright row
+  - BB upright row
+  - upright barbell row
+  - shoulder and trap upright row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

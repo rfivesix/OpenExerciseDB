@@ -1,0 +1,54 @@
+exercise_id: x-21d9fc7c827d
+language: ja
+status: ai_authored
+translated_from: en
+name: マシン・ロータリーカーフエクステンション
+description: ホリゾンタルまたはロータリーカーフマシンで行うシーテッドの伸ばし脚カーフアイソレーション。脊柱に圧縮負荷をかけずに、回転するフットプレートへ母趾球で押し込む。
+instructions:
+  - フットプレートの下半分に母趾球を乗せた状態で、膝がわずかに緩んで脚がほぼ伸びるようにシート位置を調整する。
+  - 背もたれに真っ直ぐ座り、サイドハンドルをしっかり握って骨盤を固定し、ロックを解除または開始位置にセットする。
+  - ふくらはぎ全体に心地よい十分なストレッチを感じるまで、かかとを体の方へ優しく落とす。
+  - 母趾球と親指で力強く押し込んでフットプレートを回転させ、最大の底屈位置で一瞬静止する。
+  - 次のレップを始める前に、コントロールしながらゆっくり深いストレッチ位置へ戻る。
+cues:
+  - 足首がニュートラルに保たれるよう、親指側を意識して母趾球全体で均等に押す。
+  - ボトムのストレッチとトップの収縮の両方でしっかり1拍静止する。
+  - ふくらはぎだけで動作できるよう、膝はわずかに伸びた位置で固定する。
+common_mistakes:
+  - 膝を曲げ伸ばししてプレートを前へ押し出してしまう。
+  - ボトムのストレッチから勢いよく跳ね返り、トップの収縮も浅くなる。
+  - 足首が小指側へ外に倒れてしまう。
+search_terms:
+  - ロータリーカーフ マシン
+  - ホリゾンタル カーフプレス
+  - シーテッド ストレートレッグ カーフレイズ
+  - カーフエクステンション マシン
+  - ロータリー カーフプレス
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

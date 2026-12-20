@@ -1,0 +1,58 @@
+exercise_id: x-7bbd2da4d658
+language: it
+status: ai_authored
+translated_from: en
+name: Curl alla panca Scott con bilanciere
+description: |-
+  Un curl rigoroso da seduto con bilanciere eseguito su panca Scott che elimina lo slancio delle spalle e isola il capo breve del bicipite e il brachiale.
+instructions:
+  - |-
+    Regola l'altezza della panca Scott in modo che le ascelle poggino saldamente sul bordo superiore del cuscino inclinato con il petto supportato.
+  - |-
+    Afferra un bilanciere dritto con presa supina alla larghezza delle spalle e appoggia la parte posteriore delle braccia in modo piatto lungo il cuscino.
+  - |-
+    Porta il bilanciere verso l'alto con un arco fluido in direzione delle spalle, tenendo i gomiti premuti sul cuscino.
+  - |-
+    Riabbassa lentamente il bilanciere sotto controllo finché le braccia sono quasi distese, fermandoti appena prima di bloccare bruscamente i gomiti.
+cues:
+  - |-
+    Mantieni entrambe le ascelle ben ancorate al bordo superiore del cuscino per tenere fermo il busto.
+  - |-
+    Controlla bene l'allungamento in basso per proteggere gomiti e tendini del bicipite.
+common_mistakes:
+  - Sollevare o tirare indietro il busto staccandolo dal cuscino per usare più peso.
+  - |-
+    Lasciar cadere rapidamente le braccia in iperestensione nella parte bassa di ogni ripetizione.
+search_terms:
+  - panca Scott bilanciere
+  - preacher curl bilanciere
+  - curl bilanciere dritto panca Scott
+  - curl bicipiti su panca Scott
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

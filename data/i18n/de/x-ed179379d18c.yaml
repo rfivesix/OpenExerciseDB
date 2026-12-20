@@ -1,0 +1,59 @@
+exercise_id: x-ed179379d18c
+language: de
+status: ai_authored
+translated_from: en
+name: Dip-Maschine (sitzend)
+description: |-
+  Eine geführte Maschine im Sitzen, die Barren-Dips mit exakt dosierbarem Zusatzgewicht nachahmt und Trizeps, mittlere/untere Brust sowie die vordere Schulter kräftigt.
+instructions:
+  - |-
+    Stelle die Sitzhöhe so ein, dass die seitlichen Griffe in der obersten Position bequem etwa auf Höhe der unteren Brust bzw. der Achselhöhlen liegen.
+  - |-
+    Setze dich aufrecht an die Rückenlehne und sichere dich gegebenenfalls mit dem Oberschenkelpolster oder Beckengurt, damit dich schwere Gewichte nicht nach oben heben.
+  - Ziehe die Schultern aktiv nach unten weg von den Ohren und spanne den Rumpf an.
+  - |-
+    Drücke die Griffe kraftvoll und kontrolliert nach unten, bis deine Arme vollständig gestreckt sind.
+  - |-
+    Halte unten kurz mit fester Trizepsspannung und führe die Griffe dann ruhig wieder nach oben in eine angenehme Dehnung, ohne die Schultern hochzuziehen.
+cues:
+  - |-
+    Aufrechte Haltung und enge Ellbogen betonen den Trizeps, eine leichte Vorlage spricht stärker die Brust an.
+  - Halte die Schulterblätter auch in der oberen Dehnungsphase stabil tief.
+  - Nutze Gurt oder Beinpolster konsequent bei hohen Gewichten.
+common_mistakes:
+  - Die Schultern in der obersten Position zu den Ohren hochziehen lassen.
+  - Zu tief über den schmerzfreien Schulterbereich hinaus arbeiten.
+  - Sich bei hohem Gewicht vom Sitz abheben statt sicher gegengehalten zu bleiben.
+search_terms:
+  - Dip-Maschine sitzend
+  - Trizeps-Dip Maschine
+  - Seated Dip Machine
+  - Dips Maschine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

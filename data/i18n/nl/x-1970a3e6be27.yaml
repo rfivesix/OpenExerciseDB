@@ -1,0 +1,67 @@
+exercise_id: x-1970a3e6be27
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Power Snatch
+description: |-
+  Een olympische gewichthefvariant vanaf de vloer met een brede snatch-greep, die met gestrekte armen boven het hoofd wordt opgevangen in een kwart squat boven parallel. Dit ontwikkelt maximale krachtontwikkeling, stangsnelheid en stabiliteit boven het hoofd.
+instructions:
+  - |-
+    Ga voor de barbell staan met je voeten op heupbreedte en tenen licht naar buiten. Pak een brede snatch-greep (vaak hook grip) zodat de stang rechtop staand precies in je heupplooi rust.
+  - |-
+    Zet je rug recht met borst op, schouders iets voor de stang en lats aangespannen om de stang dichtbij te houden.
+  - |-
+    Druk vloeiend door de vloer met gelijkblijvende romphoek tot de stang voorbij je knieën is, en veeg hem daarna dicht langs je bovenbenen naar je heupplooi.
+  - |-
+    Explodeer gelijktijdig omhoog door enkels, knieën en heupen, shrug krachtig en trek je ellebogen hoog terwijl de stang verticaal stijgt.
+  - |-
+    Verplaats je voeten snel iets naar buiten en duik razendsnel onder de stang terwijl je rechte ellebogen stevig boven je hoofd vergrendelt en de vang opvangt in een kwart squat boven parallel.
+  - |-
+    Stabiliseer boven je hoofd, sta daarna volledig rechtop en laat de barbell veilig terug zakken.
+cues:
+  - |-
+    Blijf geduldig vanaf de vloer en explodeer pas zodra de stang je bovenbeen bereikt.
+  - |-
+    Veeg de stang dicht langs je lichaam zodat je hem nooit naar voren hoeft te achtervolgen.
+  - |-
+    Stoot actief omhoog tegen de stang zodat je ellebogen bij de vang keihard vergrendelen.
+common_mistakes:
+  - |-
+    De armen te vroeg buigen voordat de triple extension klaar is, wat beenkracht kost.
+  - |-
+    De stang in een boog naar voren vanaf de heupen gooien in plaats van verticaal te drijven.
+  - |-
+    Onder parallel vangen (dan wordt het een volledige snatch) of de laatste centimeters nadrukken (press-out).
+search_terms:
+  - power snatch
+  - barbell snatch boven parallel
+  - olympic power snatch
+  - floor power snatch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

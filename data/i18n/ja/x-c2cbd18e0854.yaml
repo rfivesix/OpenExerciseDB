@@ -1,0 +1,57 @@
+exercise_id: x-c2cbd18e0854
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・スクワット
+description: 両手にダンベルを体側で持つか肩に担いで行う基本的な両脚スクワットです。少ない器具で取り組みやすく、下半身全体と体幹をバランスよく鍛えます。
+instructions:
+  - 肩幅程度でつま先をわずかに外へ開いて立ち、両手のダンベルをニュートラルグリップで体側に保持します（肩の上に乗せても構いません）。
+  - 肩を後ろに引いて胸を起こし、息を吸って体幹を安定させます。
+  - 太ももが平行かわずかに下になるまで、股関節と膝を一緒に曲げて滑らかに下ろします。
+  - 両ダンベルを外ももの近くに保ち、両足の足裏全体を床にフラットに着け続けます。
+  - トップ付近で息を吐きながら、両足裏全体で均等に押して立ち上がります。
+cues:
+  - ダンベルを揺らさず、脚の横に落ち着かせて保持します。
+  - 動作中は常に膝をつま先方向へ自然に通します。
+  - 胸を起こしたまま、股関節の間へ腰を落とすイメージでしゃがみます。
+  - つま先へ前傾せず、足裏全体で床を踏み込みます。
+common_mistakes:
+  - 立ち上がる際に膝が内側へ倒れ込んでしまうこと。
+  - 重さに負けて背中上部や腰が丸まってしまうこと。
+  - ダンベルが前へ揺れて上体を下へ引っ張ってしまうこと。
+  - 無理のないフルデプスまで下げず、浅い位置で止めてしまうこと。
+search_terms:
+  - ダンベルスクワット
+  - DBスクワット
+  - スーツケーススクワット
+  - 両手ダンベルスクワット
+  - 自宅スクワットダンベル
+  - 下半身ダンベル
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

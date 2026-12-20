@@ -1,0 +1,53 @@
+exercise_id: x-b466c7418565
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルレッグ・バーベルスタンディングカーフレイズ
+description: 僧帽筋上部にバーベルを担いで片足ずつ行う高難度のスタンディングカーフレイズ。ふくらはぎへの強い負荷に加え、足首と体幹の高い安定性が求められる。
+instructions:
+  - スクワットラック内で胸の上部あたりの高さにバーベルをセットし、片足で安全にバランスを取れる控えめな重量を選ぶ。
+  - バーを僧帽筋上部に担いでしっかり握り、滑らかにアンラックしたら片足に体重を移し、反対の足を足首の後ろへ軽く引っ掛ける。
+  - 上体を直立させて骨盤を正面に向け、動作側の膝はわずかに緩めてほぼ伸ばした状態を保つ。
+  - 動作側のかかとをコントロールされたストレッチまで滑らかに下ろし、一瞬静止してから母趾球でトップまで押し上げる。
+  - ゆっくり下ろして片側の規定回数を終え、両足を床についてから脚を入れ替え、終了後は慎重にラックへ戻す。
+cues:
+  - セット中はずっと左右の腰の高さを水平に揃え、正面を向け続ける。
+  - 低いプレートを使う前に、まずは平らな床で完全に安定したバランスを身につける。
+  - 反動を消すため、ボトムでの静止を丁寧にコントロールする。
+common_mistakes:
+  - 重すぎる重量を載せて、動作の途中でバランスを崩してしまう。
+  - バーを押し上げるために膝を曲げ伸ばししてしまう。
+  - 骨盤がねじれたり、非動作側の腰が下がったりする。
+search_terms:
+  - 片足 バーベル カーフレイズ
+  - ワンレッグ バーベル カーフレイズ
+  - シングルレッグ BB カーフレイズ
+  - ユニラテラル バーベル カーフレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

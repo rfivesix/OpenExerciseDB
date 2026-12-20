@@ -1,0 +1,69 @@
+exercise_id: x-9684c6a537b2
+language: it
+status: ai_authored
+translated_from: en
+name: Stacco da Terra con Elastico
+description: |-
+  Uno stacco da terra eseguito in piedi su una banda elastica chiusa ad anello che crea resistenza progressiva, con tensione massima mentre le anche si spingono in estensione completa.
+instructions:
+  - |-
+    Posizionati in piedi sopra una banda elastica chiusa con i piedi alla larghezza delle anche, lasciando lunghezze uguali ai lati di ciascun piede.
+  - |-
+    Porta le anche indietro piegando leggermente le ginocchia e afferra gli estremi dell'elastico abbastanza in basso da sentire subito una chiara tensione.
+  - |-
+    Appiattisci la schiena, abbassa le spalle e attiva saldamente il core prima di iniziare la salita.
+  - |-
+    Spingi con tutta la pianta del piede e porta le anche in avanti contro la tensione elastica crescente fino a ritrovarti dritto.
+  - |-
+    Fai una breve pausa in cima contraendo i glutei, poi scendi lentamente controllando il ritorno affinché l'elastico non ti tiri bruscamente in avanti.
+cues:
+  - |-
+    Allarga leggermente i piedi o impugna l'elastico più in basso se la partenza risulta troppo leggera.
+  - |-
+    Mantieni la schiena piatta e lo sguardo inclinato in basso in linea con il busto.
+  - |-
+    Chiudi il movimento con una contrazione pulita dei glutei evitando di piegarti all'indietro.
+  - Contrasta in modo uniforme la trazione dell'elastico lungo tutta la discesa.
+common_mistakes:
+  - |-
+    Salire sull'elastico in modo asimmetrico generando tensione diversa tra mano destra e sinistra.
+  - |-
+    Partire con l'elastico allentato perdendo tensione nella catena posteriore vicino al pavimento.
+  - |-
+    Incurvare la zona lombare mentre ci si abbassa per cercare maggiore allungamento.
+  - |-
+    Lasciarsi trascinare rapidamente verso il basso dall'elastico nella fase di ritorno.
+search_terms:
+  - stacco con elastico
+  - stacco da terra banda elastica
+  - band deadlift
+  - stacco elastico casa
+  - deadlift loop band
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

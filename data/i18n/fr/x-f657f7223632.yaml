@@ -1,0 +1,67 @@
+exercise_id: x-f657f7223632
+language: fr
+status: ai_authored
+translated_from: en
+name: Pont fessier à la barre (Glute Bridge)
+description: |-
+  Une extension de hanche bilatérale lourde effectuée au sol, le haut du dos à plat et une barre chargée posée sur le pli des hanches pour cibler fortement les fessiers.
+instructions:
+  - |-
+    Allongez-vous sur le dos sur un tapis, genoux fléchis, et roulez une barre chargée munie d'un manchon de protection bien dans le pli des hanches.
+  - |-
+    Ancrez les pieds à plat à peu près à la largeur des hanches et assez près des fessiers pour que les tibias soient presque verticaux en haut du mouvement.
+  - |-
+    Stabilisez fermement la barre des deux mains, plaquez le bas du dos en position neutre vers le tapis et gainez les abdominaux.
+  - |-
+    Poussez puissamment dans les talons et le milieu des pieds pour décoller les hanches jusqu'à aligner genoux, hanches et épaules sur une même diagonale.
+  - |-
+    Contractez fort les fessiers un instant en haut sans ouvrir les côtes, puis redescendez avec contrôle jusqu'à effleurer le sol avec les disques ou rester légèrement au-dessus.
+cues:
+  - |-
+    Utilisez un manchon en mousse ou un tapis plié sur le bassin pour plus de confort avec des charges lourdes.
+  - |-
+    Ouvrez légèrement les genoux vers l'extérieur dans l'axe des pointes de pieds à chaque répétition.
+  - Gardez le haut du dos, les épaules et la tête immobiles et posés au sol.
+  - |-
+    Terminez par une légère rétroversion du bassin pour garder l'effort dans les fessiers plutôt que dans les lombaires.
+common_mistakes:
+  - |-
+    Cambrer excessivement le bas du dos en haut pour gagner artificiellement de la hauteur.
+  - |-
+    Placer les pieds trop loin des hanches, transférant l'essentiel de la charge sur les ischio-jambiers.
+  - Laisser la barre rouler vers les cuisses ou l'abdomen pendant la montée.
+  - Faire rebondir sèchement les disques au sol entre les répétitions.
+search_terms:
+  - pont fessier barre
+  - glute bridge barre
+  - hip thrust au sol barre
+  - pont de hanches lesté
+  - extension de hanche au sol
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

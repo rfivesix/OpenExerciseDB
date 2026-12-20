@@ -1,0 +1,55 @@
+exercise_id: x-6e70c95014e2
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・スモーデッドリフト・ハイプル
+description: |-
+  ワイドスタンスのスモーデッドリフトから爆発的なシュラッグとハイプルへ直接つなげる全身コンディショニング種目。股関節と脚で生み出したパワーでバーを胴体に沿って垂直に引き上げ、鎖骨付近で肘を手首より高く引き上げる。
+instructions:
+  - |-
+    つま先を30〜45度外に向けたワイドスモースタンスでバーを足裏中央の真上に置き、膝をつま先方向に向けながら腰を落とし、膝の内側で狭いグリップ（親指1本程度の間隔）で握る。
+  - 背中をフラットにして胸を張り、体幹を固め、肩をバーの真上に揃えて腕を真っ直ぐロックする。
+  - バーをすねに沿わせて滑らせながら、脚で力強く床を押し切る。
+  - バーが膝を通過して股関節が伸展に近づいたら、一気に股関節を弾き開いて強くシュラッグし、その後初めて肘を鎖骨・顎の高さへ高く広く引き上げる。
+  - 手より肘が高くバーが胸に近いトップで一瞬通過し、先に肘を落として太ももへまっすぐ下ろしてから丁寧に床へヒンジして戻す。
+cues:
+  - 先に股関節と脚が仕事を終え、体が直立してから腕がフォロースルーする。
+  - バーは決して前方へ振らず、胴体をなぞるように真上へ運ぶ。
+  - トップのフィニッシュで肘を手首より高い位置に向ける。
+common_mistakes:
+  - 股関節が開く前に腕を曲げてしまい、力の弱いアップライトロウになる。
+  - セットアップや高レップの戻りで腰が丸まってしまう。
+  - ワイドスタンスで床を押す際に膝が内側へ崩れてしまう。
+search_terms:
+  - SDHP
+  - スモーデッドリフト ハイプル
+  - バーベル ハイプル スモー
+  - スモー ハイプル
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

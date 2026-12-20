@@ -1,0 +1,60 @@
+exercise_id: x-879bdcc50e13
+language: sv
+status: ai_authored
+translated_from: en
+name: Hopp-shrug med skivstång
+description: |-
+  En explosiv kraftövning från mittlåren som kombinerar kraftfull vertikal trippelsträckning och ett litet hopp med en aggressiv axelshrug och raka armar för att träna tajming och toppeffekt.
+instructions:
+  - |-
+    Stå rakt med skivstången mot övre låren i axelbrett överhandsgrepp (dragremmar är valfritt vid tyngre vikt) och höftbrett mellan fötterna.
+  - |-
+    Fäll höfterna lätt bakåt med mjuka knän och spänd rak rygg så att stången glider ned till mitten av låren.
+  - |-
+    Explodera vertikalt så hårt du kan genom fotleder, knän och höfter till ett kort hopp från golvet.
+  - |-
+    I toppen av bensträckningen drar du axlarna explosivt rakt upp mot öronen medan armbågarna hålls helt raka – dra inte upp med armarna.
+  - |-
+    Landa mjukt med böjda knän för att absorbera kraften smidigt och återställ stången mot låren inför nästa explosiva repetition.
+cues:
+  - Tänk att du ska hoppa rakt upp mot taket medan du håller i stången.
+  - |-
+    Håll armbågarna raka som rep så att all kraft kommer från höfter, ben och trapezius.
+  - Landa tyst på mellanfoten och återställ helt mellan repetitionerna.
+common_mistakes:
+  - Att böja armbågarna för att rycka upp stången i förtid.
+  - Att fälla framåt för mycket i stället för att ladda en vertikal hoppposition.
+  - Att landa med stela ben eller korta höftsträckningen.
+search_terms:
+  - jump shrug
+  - explosiv shrug skivstång
+  - power shrug
+  - hängande hoppshrug
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

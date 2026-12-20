@@ -1,0 +1,64 @@
+exercise_id: x-12077cd7480b
+language: fr
+status: ai_authored
+translated_from: en
+name: Svend press debout au disque
+description: |-
+  Un développé serré debout ciblant les pectoraux réalisé en comprimant fermement un ou deux disques plats entre les paumes. Tendre les bras droit devant sous pression continue vers l'intérieur crée une tension pectorale intense, idéal en activation ou en finition.
+instructions:
+  - |-
+    Tenez-vous droit, pieds largeur des hanches ou des épaules, en serrant fortement un ou deux disques plats entre vos paumes à hauteur de milieu de poitrine.
+  - |-
+    Pointez les doigts droit devant, tirez doucement les omoplates vers l'arrière et le bas et gainez pour maintenir les côtes alignées.
+  - |-
+    Comprimez activement le ou les disques vers l'intérieur entre vos mains et poussez lentement droit devant jusqu'à l'extension complète des bras.
+  - |-
+    Maintenez brièvement bras tendus en maximisant la contraction interne des pectoraux.
+  - |-
+    Ramenez les disques avec fluidité vers le sternum sans relâcher la pression des paumes, puis enchaînez la répétition suivante.
+cues:
+  - |-
+    Imaginez vouloir écraser les disques l'un contre l'autre sur chaque centimètre du mouvement.
+  - Gardez les épaules abaissées loin des oreilles lorsque les bras s'allongent.
+  - |-
+    Bougez de façon posée afin que la tension reste verrouillée dans la poitrine plutôt que dans le bas du dos.
+common_mistakes:
+  - |-
+    Agripper les bords extérieurs avec les doigts au lieu de presser vers l'intérieur avec les paumes.
+  - |-
+    Se pencher en arrière ou cambrer les lombaires lorsque le bras de levier s'allonge.
+  - |-
+    Précipiter les répétitions et laisser les disques descendre sous le niveau de la poitrine.
+search_terms:
+  - Svend press
+  - développé serré disque
+  - compression disque pectoraux
+  - plate squeeze press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

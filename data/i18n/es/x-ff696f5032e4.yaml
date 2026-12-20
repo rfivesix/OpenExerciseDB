@@ -1,0 +1,67 @@
+exercise_id: x-ff696f5032e4
+language: es
+status: ai_authored
+translated_from: en
+name: Empuje de cadera en máquina Smith
+description: |-
+  Un empuje de cadera pesado y guiado realizado bajo la barra de una máquina Smith con la parte superior de la espalda apoyada en un banco para un montaje rápido y una trayectoria vertical fija.
+instructions:
+  - |-
+    Coloca un banco plano estable perpendicularmente detrás de la máquina Smith y pon una almohadilla gruesa en el centro de la barra.
+  - |-
+    Siéntate bajo la barra para que descanse directamente sobre el pliegue de la cadera mientras la parte baja de los omóplatos se apoya con firmeza en el borde del banco.
+  - |-
+    Apoya ambos pies planos un poco más anchos que las caderas para que las espinillas queden verticales arriba, y desengancha la barra con ambas manos.
+  - |-
+    Activa el abdomen, recoge suavemente la barbilla y empuja con ambos talones y la parte media del pie para elevar las caderas hasta alinear torso y muslos horizontalmente.
+  - |-
+    Haz una pausa apretando fuerte los glúteos arriba, baja con control sin perder tensión y gira la barra para volver a engancharla de forma segura al terminar.
+cues:
+  - |-
+    Ajusta los topes de seguridad justo por debajo de tu punto más bajo antes de cargar discos pesados.
+  - Frena el banco contra una jaula o pared si tiende a deslizarse hacia atrás.
+  - |-
+    Gira con suavidad sobre el borde del banco mirando hacia delante en lugar de hacia el techo.
+  - |-
+    Recoge ligeramente la pelvis arriba para aislar el final del recorrido en los glúteos en lugar de arquear la espalda.
+common_mistakes:
+  - Permitir que el banco se deslice hacia atrás durante repeticiones pesadas.
+  - |-
+    Colocar los pies demasiado cerca o lejos del banco, provocando exceso de trabajo en cuádriceps o isquiotibiales.
+  - |-
+    Hiperextender bruscamente la zona lumbar en vez de detenerse en una extensión neutra de cadera.
+  - Bajar demasiado rápido hacia la posición inferior sin ritmo controlado.
+search_terms:
+  - empuje de cadera en smith
+  - empuje de cadera multipower
+  - empuje de cadera guiado
+  - glúteos en máquina smith
+  - empuje de cadera en banco smith
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

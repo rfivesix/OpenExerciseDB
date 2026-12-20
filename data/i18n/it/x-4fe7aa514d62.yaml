@@ -1,0 +1,58 @@
+exercise_id: x-4fe7aa514d62
+language: it
+status: ai_authored
+translated_from: en
+name: Sessione di riscaldamento generale
+description: |-
+  Riscaldamento generale a durata libera che abbina leggera attività per alzare il battito, mobilità articolare dinamica e preparazione graduale ai gesti motori prima delle serie allenanti.
+instructions:
+  - |-
+    Inizia con 2–4 minuti di movimento ritmico leggero — come camminata veloce, corsetta blanda, cyclette o jumping jack — per elevare temperatura corporea e frequenza cardiaca.
+  - |-
+    Procedi con circonduzioni articolari dinamiche e controllate per caviglie, ginocchia, anche, colonna dorsale, spalle e polsi.
+  - |-
+    Esegui esercizi di mobilità dinamica mirati alla sessione successiva, come slanci delle gambe, world's greatest stretch, scapular push-up o squat a corpo libero.
+  - |-
+    Concludi con qualche ripetizione leggera e precisa di attivazione sugli schemi motori principali della seduta prima di passare ai carichi allenanti.
+cues:
+  - 'Termina sentendoti caldo, sciolto e carico: mai affaticato o senza fiato.'
+  - Muoviti fluidamente entro ampiezze prive di dolore respirando con regolarità.
+  - Adatta durata ed esercizi ai sollevamenti principali previsti.
+common_mistakes:
+  - Passare direttamente ai carichi pesanti senza aumentare la temperatura corporea.
+  - Trasformare il riscaldamento in un circuito faticoso di condizionamento.
+  - |-
+    Affidarsi solo a lunghi stretching statici passivi subito prima di sforzi esplosivi.
+search_terms:
+  - riscaldamento
+  - warm-up generale
+  - riscaldamento dinamico
+  - preparazione allenamento
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

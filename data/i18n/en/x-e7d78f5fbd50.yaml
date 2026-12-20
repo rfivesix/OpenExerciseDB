@@ -1,0 +1,59 @@
+exercise_id: x-e7d78f5fbd50
+language: en
+status: ai_authored
+name: Chest-Supported T-Bar Row Machine
+description: |-
+  A heavy plate-loaded horizontal row braced firmly against an angled chest pad, allowing complete back focus with minimal lower-back stress.
+instructions:
+  - |-
+    Adjust the footplate height so your upper chest rests snugly against the top of the pad without restricting breathing or compressing the throat.
+  - |-
+    Stand firmly on the angled platform, brace your chest into the pad, and grab the wide overhand or neutral handles (wide emphasizes upper back; close neutral emphasizes lats).
+  - |-
+    Lift the lever off the rest position and let your arms extend completely so your shoulder blades protract slightly into a stretch.
+  - |-
+    Pull the handles strongly up and back toward your lower chest or upper abdomen, squeezing your shoulder blades firmly together at the top.
+  - |-
+    Lower slowly along the hinged arc back to full extension without dropping the lever onto the stop.
+cues:
+  - Keep your chest pressed against the pad instead of popping off as you pull.
+  - |-
+    Pick the handle angle that aligns with your target: tucked elbows for lats, flared elbows for rhomboids and mid-traps.
+  - Control the full stretch at the bottom of every rep.
+common_mistakes:
+  - Lifting the chest off the pad and using torso snap to yank the plates upward.
+  - Setting the footplate too high or too low so your ribcage hangs off the edge.
+  - Shortening the bottom range before the shoulder blades spread apart.
+search_terms:
+  - chest-supported T-bar row machine
+  - chest-supported T-bar row
+  - incline lever T-bar row
+  - plate-loaded chest supported row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

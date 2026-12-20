@@ -1,0 +1,66 @@
+exercise_id: x-7d3f7ef94ef0
+language: it
+status: ai_authored
+translated_from: en
+name: Affondi Saltati
+description: |-
+  Un affondo pliometrico alternato dinamico in cui esplodi verticalmente scambiando la posizione delle gambe a mezz'aria. Sviluppa potenza esplosiva delle gambe, coordinazione, equilibrio e condizionamento.
+instructions:
+  - |-
+    Parti in una posizione di affondo equilibrata con entrambe le ginocchia piegate circa a 90 gradi e il ginocchio posteriore appena sollevato da terra.
+  - |-
+    Mantieni il busto eretto, il core attivo e le braccia piegate ai fianchi pronte a dare slancio.
+  - |-
+    Spingi con energia da entrambe le gambe per saltare dritto in alto e scambiare fluidamente gamba anteriore e posteriore a mezz'aria.
+  - |-
+    Atterra dolcemente nell'affondo opposto assorbendo l'impatto tramite avampiede, quadricipiti e glutei.
+  - |-
+    Mantieni il controllo di anche e busto e ripeti in modo continuo con ritmo regolare.
+cues:
+  - Salta in verticale per guadagnare tempo in volo prima di invertire i piedi.
+  - |-
+    Atterra in modo morbido e silenzioso mantenendo allineato il ginocchio anteriore.
+  - |-
+    Sfrutta l'oscillazione coordinata del braccio opposto per stabilizzare l'equilibrio.
+  - Tieni il petto aperto ed evita di sbattere a terra il ginocchio posteriore.
+common_mistakes:
+  - Sbattere con forza il ginocchio posteriore sul pavimento nell'atterraggio.
+  - |-
+    Lasciare collassare il ginocchio anteriore verso l'interno o spingerlo eccessivamente oltre le punte.
+  - Inclinarsi molto in avanti anziché saltare verticalmente.
+  - Continuare con atterraggi imprecisi quando subentra la fatica.
+search_terms:
+  - affondi saltati
+  - jumping lunges
+  - affondi pliometrici
+  - affondi alternati saltati
+  - jump lunge
+  - split squat jump
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-e7d78f5fbd50
+language: it
+status: ai_authored
+translated_from: en
+name: Rematore T-Bar con Supporto Pettorale alla Macchina
+description: |-
+  Un rematore orizzontale pesante a caricamento a dischi eseguito con il petto appoggiato stabilmente a un supporto inclinato, che consente massimo focus sul dorso con minimo stress lombare.
+instructions:
+  - |-
+    Regola l'altezza della pedana affinché la parte alta del petto appoggi saldamente sul bordo superiore del cuscino senza ostacolare il respiro né comprimere la gola.
+  - |-
+    Posizionati stabile sulla pedana inclinata, premi il petto contro il supporto e afferra le maniglie larghe prone o neutre (larghe per dorso alto; neutre strette per dorsali).
+  - |-
+    Solleva la leva dal fermo lasciando distendere del tutto le braccia affinché le scapole si aprano leggermente in allungamento.
+  - |-
+    Tira con forza le maniglie verso il basso petto o l'addome alto, avvicinando saldamente le scapole in cima.
+  - |-
+    Abbassa lentamente lungo l'arco incernierato fino alla completa distensione evitando di lasciare cadere la leva sul fermo.
+cues:
+  - Mantieni il petto ben aderente al supporto invece di staccarlo mentre tiri.
+  - |-
+    Scegli la presa in base all'obiettivo: gomiti chiusi per i dorsali, gomiti larghi per romboidi e trapezio medio.
+  - Controlla il pieno allungamento in basso a ogni ripetizione.
+common_mistakes:
+  - |-
+    Sollevare il petto dal cuscino sfruttando lo slancio del busto per tirare su i dischi.
+  - |-
+    Regolare la pedana troppo alta o troppo bassa lasciando la gabbia toracica fuori dal supporto.
+  - |-
+    Ridurre l'escursione inferiore senza permettere alle scapole di aprirsi completamente.
+search_terms:
+  - rematore T-bar supporto pettorale
+  - chest supported T-bar row
+  - t-bar row macchina
+  - rematore inclinato a dischi
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

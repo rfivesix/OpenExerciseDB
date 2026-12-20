@@ -1,0 +1,58 @@
+exercise_id: x-c5d1b599f25d
+language: ja
+status: ai_authored
+translated_from: en
+name: ケトルベル・ゴブレットスクワット
+description: |-
+  1つのケトルベルを胸の前で保持して行うフロントロード型スクワットです。前方のカウンターバランスにより上体が自然と起きやすく、深いスクワットフォームと体幹の働きを身につけやすい種目です。
+instructions:
+  - ケトルベルを胸の高さへクリーンまたは持ち上げ、ハンドルの両脇（ホーン）を握って肘を肋骨の近くへ下げます。
+  - 肩幅よりやや広く立ち、つま先を軽く外側へ向けます。
+  - 体幹を強く固め、ボトムで肘が膝のすぐ内側に収まるように両脚の間へ真っ直ぐしゃがみ込みます。
+  - 胸を高く張りかかとをフラットに着けたまま、深くコントロールしたボトム位置に到達します。
+  - ベルを胸に密着させ続けながら、足裏全体で床を押して立ち上がります。
+cues:
+  - 腕が前へ流れないよう、ケトルベルを胸にピタッと密着させます。
+  - 股関節を開くため、肘を優しく膝の内側へ落とします。
+  - 動作全体を通じて胸を高く、背骨を長く保ちます。
+  - 立ち上がる際に足裏で床をわずかに左右へ押し広げる意識を持ちます。
+common_mistakes:
+  - ケトルベルを胸から離して持ち、肩や腰に余計な負担をかけること。
+  - ボトム位置でかかとが床から浮き上がってしまうこと。
+  - ボトムで腰が強く丸まってしまうこと（過度なバットウィンク）。
+  - 立ち上がる際に膝が内側へ倒れ込んでしまうこと。
+search_terms:
+  - ケトルベルゴブレットスクワット
+  - KBゴブレットスクワット
+  - フロントケトルベルスクワット
+  - ホーン握りスクワット
+  - ゴブレットスクワット
+  - 深しゃがみスクワット
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

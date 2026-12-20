@@ -1,0 +1,60 @@
+exercise_id: x-91f59bea31ff
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel Hang Snatch
+description: |-
+  Eine olympische Reiß-Variante aus dem Hang – knapp über den Knien oder auf Oberschenkelmitte – mit tiefem Fangen in der Überkopfkniebeuge. Durch das Weglassen des Bodenzugs liegt der Fokus ganz auf der explosiven Beschleunigung im zweiten Zug und schnellem Eintauchen unter die Stange.
+instructions:
+  - |-
+    Stelle dich hüftbreit und aufrecht hin und halte die Langhantel im breiten Reißgriff (empfohlen: Daumenklemmen-Griff) auf Höhe der Hüftfalte.
+  - |-
+    Schiebe die Hüfte mit geradem, festem Rücken leicht zurück und führe die Stange eng an den Oberschenkeln bis auf Oberschenkelmitte oder knapp über die Knie hinab; die Schultern bleiben über der Stange.
+  - |-
+    Streck Sprunggelenke, Knie und Hüfte explosiv gleichzeitig, ziehe die Schultern kräftig hoch und halte die Hantel ganz nah am Oberkörper.
+  - |-
+    Tauche am Höhepunkt blitzschnell unter die Stange in eine tiefe Überkopfkniebeuge ab und strecke die Arme gleichzeitig in einen festen Überkopf-Lockout durch.
+  - |-
+    Stabilisiere kurz am tiefsten Punkt, richte dich sicher mit gestreckten Armen auf und senke die Langhantel anschließend kontrolliert zurück in den Hang.
+cues:
+  - Die Stange streift über Oberschenkel und Oberkörper eng nach oben.
+  - Schließe erst die komplette Beinstreckung ab, bevor du unter die Stange tauchst.
+  - Empfange die Hantel aktiv mit komplett durchgedrückten, stabilen Armen.
+common_mistakes:
+  - Die Stange nach vorne von der Hüfte wegzustoßen statt vertikal zu beschleunigen.
+  - Zu früh mit gebeugten Armen zu ziehen.
+  - |-
+    Mit nachgebenden Ellbogen passiv unter die Hantel zu fallen und die Balance zu verlieren.
+search_terms:
+  - Hang Snatch
+  - Reißen aus dem Hang
+  - Hang Squat Snatch
+  - Langhantel Hang-Reißen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

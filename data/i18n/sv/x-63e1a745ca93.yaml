@@ -1,0 +1,56 @@
+exercise_id: x-63e1a745ca93
+language: sv
+status: ai_authored
+translated_from: en
+name: Omvänd koncentrationscurl med hantel
+description: |-
+  En strikt stött ensidig hantelcurl med handflatan nedåt som isolerar brachioradialis, brachialis och underarmarnas sträckmuskler.
+instructions:
+  - |-
+    Sitt på en plan bänk med fötterna bredare än axelbrett och luta överkroppen lätt framåt.
+  - |-
+    Håll en hantel i ena handen med pronerat grepp (handflatan nedåt) och stöd baksidan av överarmen stadigt mot insidan av låret.
+  - Håll handleden rak och curla hanteln uppåt mot axeln utan att vrida underarmen.
+  - |-
+    Sänk vikten långsamt till full armsträckning; gör klart alla repetitioner på ena armen innan du byter sida.
+cues:
+  - |-
+    Håll knogarna pekande framåt och uppåt så att handleden förblir neutral och stark.
+  - Tryck baksidan av triceps lätt mot låret för att hindra axelrörelser.
+common_mistakes:
+  - |-
+    Att vrida in handflatan mitt i repetitionen så att den blir en hammarcurl eller vanlig curl.
+  - Att låta handleden vikas slapp bakåt under belastning.
+search_terms:
+  - pronerad koncentrationscurl
+  - överhands koncentrationscurl
+  - reverse concentration curl
+  - enarms omvänd hantelcurl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-dcc749eddab9
+language: de
+status: ai_authored
+translated_from: en
+name: Maschinen-Leverage-Kniebeuge
+description: |-
+  Eine geführte beidseitige Kniebeuge an einer Leverage-, V-Squat- oder Hebelarm-Kniebeugenmaschine. Der feste Bewegungsbogen nimmt Gleichgewichtsanforderungen ab und erlaubt intensives Training für Quadrizeps und Gesäß.
+instructions:
+  - |-
+    Belade die Maschine, stelle dich etwa schulterbreit auf die Fußplattform und platziere die Schultern fest unter den Polstern.
+  - |-
+    Greife die Haltegriffe, spanne den Rumpf an, strecke die Beine leicht zum Entriegeln und löse den Sicherheitshebel.
+  - |-
+    Senke dich entlang der geführten Bahn kontrolliert ab, bis die Oberschenkel mindestens parallel zur Plattform stehen.
+  - |-
+    Halte die Knie stabil ausgerichtet und die Fersen durchgehend fest auf der Platte.
+  - |-
+    Drücke dich kraftvoll nach oben, vermeide ein hartes Einrasten der Knie und hänge die Sicherung nach der letzten Wiederholung wieder ein.
+cues:
+  - Die Fersen während der gesamten Wiederholung fest auf die Platte drücken
+  - Die Abwärtsbewegung sauber kontrollieren, nicht auf die Anschläge fallen
+  - Die Fußposition leicht variieren, bis sich Hüfte und Knie optimal anfühlen
+  - Kurz vor der kompletten Kniestreckung stoppen, um Spannung zu halten
+common_mistakes:
+  - Unten die Fersen von der Fußplattform abheben
+  - Vom unteren Anschlag oder Puffer abfedern
+  - Bei schweren Sätzen die Knie nach innen knicken lassen
+  - Am Satzende vergessen, die Sicherheitsverriegelung vollständig einzuhängen
+search_terms:
+  - Leverage Squat
+  - V-Squat Maschine
+  - Power Squat Maschine
+  - Hebelarm Kniebeuge
+  - Kniebeugenmaschine stehend
+  - Maschinenkniebeuge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

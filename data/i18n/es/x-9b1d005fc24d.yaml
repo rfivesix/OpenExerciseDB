@@ -1,0 +1,59 @@
+exercise_id: x-9b1d005fc24d
+language: es
+status: ai_authored
+translated_from: en
+name: Press de hombros a un brazo con pesa rusa
+description: |-
+  Un press estricto unilateral de pie desde la posición de apoyo frontal con pesa rusa que desarrolla fuerza de hombro, estabilidad sobre la cabeza y control lateral del tronco.
+instructions:
+  - |-
+    Lleva la pesa rusa a la posición de carga frontal de un lado: muñeca recta y neutra, asa diagonal sobre la palma, cuerpo apoyado cómodo en el antebrazo y codo junto a las costillas.
+  - |-
+    Ponte erguido con pies al ancho de caderas u hombros apretando firme cuádriceps, glúteos y abdomen.
+  - |-
+    Empuja la pesa rusa verticalmente y algo hacia fuera junto a la oreja sin impulso de piernas, rotando suavemente hasta que la palma mire al frente arriba.
+  - Pausa arriba con el bíceps junto a la oreja y las costillas bajas.
+  - |-
+    Regresa con control a la posición firme de carga frontal y completa todas las repeticiones antes de cambiar de lado.
+cues:
+  - Aprieta fuerte el asa y conserva la muñeca completamente recta.
+  - Bloquea rodillas y glúteos para evitar convertirlo en un press con impulso.
+  - Usa la mano libre en ligera tensión lateral para ganar estabilidad.
+common_mistakes:
+  - Dejar que la muñeca se doble hacia atrás bajo el peso de la pesa rusa.
+  - |-
+    Inclinarse hacia el lado opuesto o arquear la zona lumbar para completar la subida.
+  - Hacer un pequeño empujón de rodillas en vez de empujar estrictamente.
+search_terms:
+  - press de hombro a un brazo pesa rusa
+  - press estricto unilateral pesa rusa
+  - press militar una mano pesa rusa
+  - press aéreo unilateral pesa rusa
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

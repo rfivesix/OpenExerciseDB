@@ -1,0 +1,60 @@
+exercise_id: x-8914fdbf3196
+language: de
+status: ai_authored
+translated_from: en
+name: Einarmige Bizeps-Curls am Kabelzug
+description: |-
+  Einseitiger Curl im Stehen an der unteren Umlenkrolle mit Einhandgriff für eine gleichmäßige, durchgängige Kabelspannung auf dem Bizeps über den gesamten Bewegungsumfang.
+instructions:
+  - |-
+    Stelle die Rolle am Kabelzug ganz nach unten und befestige einen einzelnen D-Griff.
+  - |-
+    Stelle dich mit Blick zum Turm, greife den Griff im Untergriff und mache einen kleinen Schritt zurück, damit schon bei gestrecktem Arm leichte Spannung anliegt.
+  - |-
+    Stehe aufrecht und hüftbreit, spanne den Rumpf an, halte die freie Hand locker an der Hüfte oder Seite und fixiere den Ellbogen nah am Oberkörper.
+  - |-
+    Beuge ausschließlich den Ellbogen, führe den Griff kontrolliert Richtung Schulter und spanne den Bizeps am oberen Punkt bewusst an.
+  - |-
+    Lasse den Griff langsam in die gestreckte Ausgangsposition zurückgleiten, ohne die Spannung zu verlieren, und wechsle nach dem Satz den Arm.
+cues:
+  - Halte den Oberarm ruhig und senkrecht neben den Rippen.
+  - Drehe den kleinen Finger oben minimal nach innen für maximale Kontraktion.
+  - Lasse die Gewichtsplatten unten nie komplett absetzen.
+common_mistakes:
+  - Sich nach hinten zu lehnen oder den Oberkörper zum Schwungholen zu verdrehen.
+  - Die Schulter am oberen Punkt nach vorne hochzuziehen.
+  - Zu nah am Kabelturm zu stehen, sodass die Spannung unten verloren geht.
+search_terms:
+  - einarmiger Kabelcurl
+  - Single Arm Cable Curl
+  - Bizepscurl Kabelzug einarmig
+  - Kabelzug Curl einseitig
+  - D-Griff Curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

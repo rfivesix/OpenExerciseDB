@@ -1,0 +1,69 @@
+exercise_id: x-22116913bcc9
+language: es
+status: ai_authored
+translated_from: en
+name: Buenos días con barra
+description: |-
+  Un ejercicio accesorio de bisagra de cadera con la barra apoyada en la parte superior de la espalda para fortalecer isquiotibiales, glúteos y erectores espinales.
+instructions:
+  - |-
+    Desengancha la barra desde una jaula apoyándola en la parte alta de la espalda o deltoides posteriores, agarrándola con firmeza para fijarla en su sitio.
+  - |-
+    Da un paso atrás hasta una postura al ancho de las caderas, baja las costillas sobre la pelvis y mantén una ligera flexión de rodillas.
+  - |-
+    Inicia el movimiento llevando las caderas directamente hacia atrás con la espalda plana y la barra bien pegada al cuerpo.
+  - |-
+    Baja el torso hasta sentir un estiramiento marcado en los isquiotibiales o justo antes de que la zona lumbar empiece a perder la neutralidad.
+  - |-
+    Empuja con fuerza las caderas hacia delante para volver a la posición erguida, terminando con un apretón firme de glúteos.
+cues:
+  - |-
+    Conserva exactamente el mismo ángulo suave de rodillas de principio a fin sin hacer una sentadilla.
+  - |-
+    Toma una respiración profunda para estabilizar el abdomen antes de inclinar y mantén la presión en la parte baja.
+  - |-
+    Tira suavemente de la barra hacia tu espalda alta para que nunca ruede hacia el cuello.
+  - |-
+    Detén el descenso en el momento en que tus caderas dejen de desplazarse hacia atrás.
+common_mistakes:
+  - |-
+    Flexionar demasiado las rodillas convirtiendo la bisagra en una media sentadilla.
+  - |-
+    Colocar la barra demasiado alta sobre la base ósea del cuello, haciendo que se deslice hacia delante abajo.
+  - Usar demasiado peso y permitir que la zona lumbar se redondee bajo la carga.
+  - |-
+    Buscar bajar hacia el suelo más allá de la movilidad activa de los isquiotibiales.
+search_terms:
+  - buenos días con barra
+  - buenos días
+  - bisagra de cadera con barra
+  - buenos días de pie
+  - cadena posterior con barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,66 @@
+exercise_id: x-47b51d31c740
+language: es
+status: ai_authored
+translated_from: en
+name: Saltos de rana
+description: |-
+  Un ejercicio pliométrico explosivo con peso corporal realizado desde una sentadilla profunda y amplia con saltos hacia delante y arriba. Desarrolla potencia del tren inferior, control de aterrizaje y capacidad cardiovascular.
+instructions:
+  - |-
+    Coloca los pies un poco más anchos que los hombros con las puntas ligeramente hacia fuera y baja en sentadilla hasta tocar suavemente el suelo con las yemas de los dedos entre los pies.
+  - |-
+    Mantén el pecho elevado y la columna neutra mientras cargas caderas, cuádriceps y gemelos.
+  - |-
+    Empuja explosivamente con los pies y balancea los brazos adelante y arriba para saltar en diagonal hacia arriba y adelante.
+  - |-
+    Aterriza con suavidad sobre la parte delantera de los pies y pasa enseguida a los talones, absorbiendo el impacto de vuelta a una sentadilla profunda.
+  - |-
+    Toca brevemente el suelo, mantén el equilibrio y enlaza limpiamente el siguiente salto.
+cues:
+  - Aterriza en silencio como un resorte flexionando caderas y rodillas a la vez.
+  - Mantén el pecho orientado al frente en vez de inclinarte hacia el suelo.
+  - Empuja las rodillas hacia fuera tanto al despegar como al aterrizar.
+  - Prioriza aterrizajes limpios por encima de la distancia máxima del salto.
+common_mistakes:
+  - |-
+    Aterrizar con las piernas rígidas golpeando ruidosamente los talones contra el suelo.
+  - |-
+    Redondear la espalda para alcanzar el suelo con los dedos en lugar de bajar las caderas.
+  - Dejar que las rodillas se hundan hacia dentro al aterrizar.
+  - |-
+    Apresurar las repeticiones cuando aparece el cansancio perdiendo la técnica de recepción.
+search_terms:
+  - saltos de rana
+  - salto de rana
+  - sentadilla rana pliométrica
+  - salto amplio desde sentadilla
+  - salto rana peso corporal
+  - brincos de rana
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

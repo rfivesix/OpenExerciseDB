@@ -1,0 +1,63 @@
+exercise_id: x-b6acae5846f0
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Bulgarian-Split-Squat
+description: |-
+  Eine einbeinige Kniebeuge mit erhöhtem hinteren Fuß und Langhantel auf dem oberen Rücken. Durch die Langhantel lassen sich hohe Lasten für maximalen Aufbau von einbeiniger Kraft, Gesäßmuskulatur und Hüftstabilität nutzen.
+instructions:
+  - |-
+    Stelle eine Flachbank hinter das Squat-Rack, hebe die Langhantel stabil auf den oberen Trapezmuskel heraus und tritt sauber zurück.
+  - |-
+    Setze den vorderen Fuß fest auf dem Boden auf und lege den Spann des hinteren Fußes locker auf der Bank hinter dir ab.
+  - |-
+    Richte die Hüfte gerade nach vorne aus, spanne den Rumpf fest an und senke das hintere Knie kontrolliert in Richtung Boden.
+  - |-
+    Gehe so tief, bis der vordere Oberschenkel etwa parallel zum Boden steht, während fast das gesamte Gewicht auf dem vorderen Bein ruht.
+  - |-
+    Drücke dich über den kompletten vorderen Fuß zurück nach oben, absolviere erst alle Wiederholungen einer Seite und wechsle dann.
+cues:
+  - Die vordere Ferse am Boden halten und das Knie über den Fuß führen
+  - Der hintere Fuß dient nur dem Gleichgewicht
+  - Den oberen Rücken stabil halten, damit die Stange waagerecht bleibt
+  - Sicherheitsablagen nutzen, wenn schwer trainiert wird
+common_mistakes:
+  - Zu nah an der Bank stehen, sodass sich die vordere Ferse abhebt
+  - Die Hüfte zur Seite aufdrehen statt gerade nach vorne auszurichten
+  - Die Stange seitlich verkanten lassen
+  - Stark mit dem hinteren Fuß auf der Bank mitdrücken
+search_terms:
+  - Bulgarian Split Squat Langhantel
+  - RFESS Langhantel
+  - Einbeinige Kniebeuge Langhantel
+  - Rear Foot Elevated Split Squat
+  - BB Bulgarian Split Squat
+  - Bulgarische Kniebeuge Langhantel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-99fd3a1a46f9
+language: de
+status: ai_authored
+translated_from: en
+name: Kniebeuge am Schlingentrainer
+description: |-
+  Eine unterstützte Kniebeuge mit dem eigenen Körpergewicht am Schlingentrainer, die Balance erleichtert und sich hervorragend für Techniktraining, Aufwärmen oder Reha eignet.
+instructions:
+  - |-
+    Stelle die Gurte auf mittlere Länge ein und stelle dich mit Blick zum Ankerpunkt etwa schulterbreit hin, die Fußspitzen zeigen leicht nach außen.
+  - |-
+    Halte die Griffe locker vor dir mit leicht gebeugten Ellbogen, tiefen Schultern und leichter Spannung in den Gurten.
+  - |-
+    Schiebe die Hüfte nach hinten, beuge die Knie und senke dich mit aufrechtem Oberkörper kontrolliert in eine tiefe Kniebeuge ab, während die Füße flach am Boden bleiben.
+  - |-
+    Nutze nur so viel Unterstützung über die Arme, wie du für Gleichgewicht und eine saubere Haltung brauchst.
+  - |-
+    Drücke dich gleichmäßig über die ganzen Füße wieder nach oben in den aufrechten Stand und spanne oben das Gesäß an.
+cues:
+  - Nutze die Griffe als sanfte Hilfe, nicht als Ruderübung.
+  - Die Knie folgen sauber der Richtung deiner Fußspitzen.
+  - Arbeite kontrolliert und mit ruhigem, aufrechtem Oberkörper.
+common_mistakes:
+  - Zu stark an den Gurten ziehen und die Beinarbeit weitgehend abnehmen.
+  - In der Tiefe die Fersen vom Boden lösen.
+  - Die Spannung aus den Gurten verlieren und ruckartig nach hinten fallen.
+search_terms:
+  - Kniebeuge am Schlingentrainer
+  - TRX Kniebeuge
+  - TRX Squat
+  - unterstützte Kniebeuge
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

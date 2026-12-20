@@ -1,0 +1,63 @@
+exercise_id: x-7fb41619de66
+language: en
+status: ai_authored
+name: Smith Machine Deadlift
+description: |-
+  A bilateral deadlift performed on a guided vertical Smith machine bar path to train the glutes, hamstrings, quads, and back with extra stability.
+instructions:
+  - |-
+    Set the Smith bar and safety stops at mid-shin height—or stand on a low platform if the machine's lowest setting sits too high.
+  - |-
+    Stand with your shins close to the bar and feet hip-width apart, then hinge back and bend your knees to take a secure grip just outside your thighs.
+  - |-
+    Rotate the bar to unhook it, flatten your back, engage your lats, and take a firm bracing breath.
+  - |-
+    Push through your full foot to stand up steadily, allowing hips and knees to extend smoothly along the vertical guide rails.
+  - |-
+    Finish upright with glutes engaged, then hinge back and lower the bar cleanly back to the starting height.
+cues:
+  - |-
+    Position your feet slightly behind or directly beneath the vertical bar path so your shins clear smoothly.
+  - Keep the shoulders pulled down and back so the chest stays proud off the start.
+  - Extend knees and hips together rather than lifting the hips alone.
+  - Control the lowering phase smoothly instead of dropping into the safety stops.
+common_mistakes:
+  - Standing so close that the knees collide with the fixed vertical bar path.
+  - Rounding the lower back while trying to reach the bottom catch.
+  - |-
+    Starting with the bar too high or low without adjusting standing height, distorting setup angles.
+  - Leaning backward past vertical at lockout.
+search_terms:
+  - smith deadlift
+  - multipress deadlift
+  - guided deadlift
+  - smith machine DL
+  - fixed bar deadlift
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-9b60159f5362
+language: es
+status: ai_authored
+translated_from: en
+name: Salto lateral al cajón
+description: |-
+  Un salto pliométrico de costado hacia un cajón firme despegando y aterrizando con ambos pies a la vez. Desarrolla potencia lateral, estabilidad de cadera y buena mecánica de aterrizaje atlético.
+instructions:
+  - |-
+    Ponte de lado junto a un cajón pliométrico estable a una distancia cómoda, con los pies al ancho de las caderas.
+  - |-
+    Flexiona ligeramente en un cuarto de sentadilla llevando los brazos atrás para cargar caderas y piernas.
+  - |-
+    Balancea los brazos arriba y salta explosivamente hacia arriba y de lado hasta el centro del cajón.
+  - |-
+    Aterriza suave con toda la planta de ambos pies apoyada arriba, flexionando caderas y rodillas para absorber el impacto.
+  - |-
+    Ponte brevemente erguido para completar la repetición, baja con seguridad paso a paso y equilibra repeticiones en ambos lados.
+cues:
+  - Busca un aterrizaje silencioso y con todo el pie en el centro del cajón.
+  - Conserva ambos pies paralelos y alineados al despegar y al aterrizar.
+  - Baja siempre caminando un pie tras otro en vez de saltar atrás de costado.
+  - Entrena ambos lados izquierdo y derecho con el mismo número de repeticiones.
+common_mistakes:
+  - Elegir un cajón demasiado alto y aterrizar hundido en una sentadilla colapsada.
+  - Golpear el borde del cajón por saltar demasiado lejos o con prisas.
+  - Dejar que las rodillas choquen entre sí al despegar o aterrizar.
+  - |-
+    Saltar de costado hacia abajo con fatiga aumentando el riesgo de torcerse el tobillo.
+search_terms:
+  - salto lateral al cajón
+  - salto de costado cajón
+  - pliométrico lateral cajón
+  - salto al cajón de lado
+  - potencia lateral cajón
+  - salto lateral pliométrico
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

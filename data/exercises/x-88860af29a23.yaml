@@ -1,0 +1,75 @@
+id: x-88860af29a23
+slug: weighted-lying-neck-curl
+status: active
+modality: strength
+mechanic: isolation
+movement_pattern: other
+laterality: bilateral
+difficulty: intermediate
+usage_tags:
+  - accessory
+  - prehab
+tracking_type: weight_reps
+load_mode: external
+supports_added_weight: false
+primary_equipment: weight_plate
+setup:
+  - flat_bench
+muscles:
+  - {id: neck_flexors, role: primary}
+provenance:
+  id:
+    source: derived
+    at: '2026-12-20'
+  slug:
+    source: derived
+    at: '2026-12-20'
+  modality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  mechanic:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  movement_pattern:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  laterality:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  difficulty:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  usage_tags:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  tracking_type:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  load_mode:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  supports_added_weight:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  primary_equipment:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  setup:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  muscles:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream: null

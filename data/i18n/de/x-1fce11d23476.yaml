@@ -1,0 +1,64 @@
+exercise_id: x-1fce11d23476
+language: de
+status: ai_authored
+translated_from: en
+name: Trap-Bar-Kreuzheben
+description: |-
+  Beidseitiges Kreuzheben innerhalb einer sechseckigen Trap-Bar mit neutralen Seitengriffen, wodurch die Last ausgewogen auf Beine und Hüftstrecker verteilt wird.
+instructions:
+  - |-
+    Stelle dich mittig in die Trap-Bar mit etwa hüftbreitem Stand und leicht nach außen gedrehten Fußspitzen.
+  - |-
+    Beuge Hüfte und Knie, um beide neutralen Seitengriffe exakt in der Griffmitte fest zu umfassen.
+  - |-
+    Nimm die Vorspannung auf: Brust aufrichten, Schultern aktiv nach unten ziehen und den Rumpf kräftig anspannen.
+  - |-
+    Drücke dich über die gesamte Fußsohle kraftvoll nach oben und halte den Oberkörperwinkel stabil, bis die Knie passiert sind.
+  - |-
+    Streck dich oben vollständig aufrecht mit angespanntem Gesäß ohne Hohlkreuz, und setze die Hantel kontrolliert wieder ab.
+cues:
+  - Richte deine Schienbeine exakt auf der Linie der Griffmitte aus.
+  - Drücke den Boden mit den Beinen weg, statt ruckartig mit den Armen zu ziehen.
+  - |-
+    Ziehe den Latissimus fest nach unten, als würdest du die Schulterblätter in die Gesäßtaschen schieben.
+  - Halte den Blick neutral schräg nach vorn auf den Boden gerichtet.
+common_mistakes:
+  - |-
+    Zu weit vorn oder hinten gegriffen, sodass die Hantel beim Anheben nach vorn oder hinten kippt.
+  - Einrunden der Lendenwirbelsäule durch fehlende Rumpfspannung beim Start.
+  - Vorzeitiges Hochschießen der Hüfte, wodurch der Oberkörper zu stark abkippt.
+  - Überstrecken des unteren Rückens in der Endposition durch Zurücklehnen.
+search_terms:
+  - Hex-Bar Kreuzheben
+  - Trap Bar Deadlift
+  - Kreuzheben mit Hex-Bar
+  - Neutralgriff Kreuzheben
+  - Shrug Bar Deadlift
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

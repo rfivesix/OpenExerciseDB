@@ -1,0 +1,55 @@
+exercise_id: x-fb4d5c98c789
+language: ja
+status: ai_authored
+translated_from: en
+name: ピラティス・セッション
+description: |-
+  深部体幹のコントロール、脊柱の分節的な動き、股関節の安定性、連動した胸式呼吸を重視する自由時間のピラティス実践。低衝撃のコンディショニング、アクティブレスト、姿勢改善のプレハブに適している。
+instructions:
+  - 仰向け・横向き・うつ伏せで全身を十分に伸ばせるスペースを確保し、サポート性のあるマットを用意する。
+  - 腹横筋などの深層腹筋を目覚めさせ脊柱を長く伸ばすため、穏やかな呼吸と骨盤アライメントのドリルから始める。
+  - |-
+    ハンドレッド、ロールアップ、ブリッジ、サイドライイングの脚運動、スパインツイストなど、バランスの取れたコントロール系の体幹・臀筋・脊柱モビリティ種目を丁寧に行う。
+  - 努力する局面に一定した呼気を合わせ、反動を使わず滑らかで精密な動作を維持する。
+  - 心拍数と呼吸を落ち着かせながら、短い脊柱の解放や優しいストレッチで締めくくる。
+cues:
+  - スピードや回数よりもコントロールと精度を最優先する。
+  - 頭頂部から優しく伸び上がる意識とリラックスした肩を保つ。
+  - 首に余計な力が入らないよう、各切り替えに呼吸を滑らかに合わせる。
+common_mistakes:
+  - 深部体幹を働かせず、反動を使って急いで種目をこなしてしまう。
+  - きつい腹筋ホールドの最中に息を止めてしまう。
+  - 仰向けで上体を丸める種目で、首に力が入ったり肩が耳へすくんだりする。
+search_terms:
+  - ピラティス
+  - マットピラティス
+  - ピラティス プラクティス
+  - ピラティス ワークアウト
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

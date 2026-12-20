@@ -1,0 +1,63 @@
+exercise_id: x-4636bf23c656
+language: es
+status: ai_authored
+translated_from: en
+name: Aperturas de pecho con banda elástica
+description: |-
+  Ejercicio de aislamiento de pecho de pie realizado con una banda elástica anclada detrás del torso, juntando las manos en un arco amplio para cargar los pectorales con tensión elástica máxima en la contracción.
+instructions:
+  - |-
+    Ancla una o dos bandas elásticas con seguridad detrás de ti a la altura del pecho y sujeta los extremos con las palmas mirando hacia delante.
+  - |-
+    Da un paso al frente con un pie adelantado hasta sentir una ligera tensión inicial con los brazos abiertos a los lados y los codos suavemente flexionados.
+  - |-
+    Mantén el pecho alto, los omóplatos ligeramente retraídos y el core activo para evitar que se arquee la zona lumbar.
+  - |-
+    Lleva ambos brazos hacia delante y hacia dentro en un arco amplio de abrazo hasta juntar las manos frente al esternón apretando con fuerza el pecho.
+  - |-
+    Abre despacio los brazos por el mismo arco amplio bajo control resistiendo el tirón de la banda hasta notar un estiramiento cómodo.
+cues:
+  - |-
+    Conserva el mismo ligero ángulo en los codos: abraza un barril ancho en lugar de empujar.
+  - |-
+    Guía el movimiento con la parte interna de los codos y aprieta el pecho en el pico de tensión.
+  - |-
+    Mantén la caja torácica alineada sobre las caderas a medida que crece la resistencia.
+common_mistakes:
+  - Flexionar y extender los codos convirtiendo las aperturas en un press.
+  - Dejar que los hombros se adelanten y se encojan al terminar el recorrido.
+  - Colocarse demasiado cerca del anclaje perdiendo tensión durante el estiramiento.
+search_terms:
+  - aperturas con banda elástica
+  - cruces con goma para pecho
+  - fly de pecho con banda
+  - aperturas con banda de resistencia
+  - pectoral con goma elástica
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

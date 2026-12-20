@@ -1,0 +1,59 @@
+exercise_id: x-5fc7a2663d7f
+language: nl
+status: ai_authored
+translated_from: en
+name: Smith Machine Decline Bench Press
+description: |-
+  Een geleide decline bench press in een Smith machine langs de vaste rail. De schuine hoek omlaag legt de nadruk op de middelste tot onderste borstspiervezels, vermindert druk op de voorkant van de schouders en neemt de balansvraag weg.
+instructions:
+  - |-
+    Zet een decline bankje gecentreerd in de Smith machine zodat de stangbaan precies boven je onderborst/bovenbuik uitkomt. Stel de veiligheidsstoppen in net onder je onderste punt.
+  - |-
+    Haak je enkels stevig onder de rolkussens, ga liggen, trek je schouderbladen naar achteren en omlaag en pak iets breder dan schouderbreedte vast.
+  - Draai de stang los van de haken en stabiliseer hem boven je onderborst.
+  - |-
+    Laat de stang langzaam zakken met je ellebogen op ongeveer 45 graden van je zij tot hij je onderste borstlijn licht raakt of net erboven blijft.
+  - |-
+    Druk krachtig recht omhoog langs de rail tot net voor volledige lockout, span je onderborst aan en draai de stang na de set veilig terug op de haken.
+cues:
+  - Controleer het raakpunt eerst met een lege stang voordat je schijven toevoegt.
+  - Houd je schouderbladen stevig op het bankje zodat je borst open blijft.
+  - Beheers de daling vloeiend en veer niet af op je onderste ribben.
+common_mistakes:
+  - |-
+    Het bankje zo neerzetten dat de stang over je nek loopt in plaats van je onderste borstbeen.
+  - Vergeten de veiligheidsstoppen in te stellen bij zwaar decline drukken.
+  - Te veel momentum gebruiken of de excentrische fase afraffelen.
+search_terms:
+  - Smith decline bench press
+  - decline Smith chest press
+  - onderborst Smith press
+  - geleide decline bankdrukken
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

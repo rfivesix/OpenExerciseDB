@@ -1,0 +1,63 @@
+exercise_id: x-4cbe84f7cec5
+language: fr
+status: ai_authored
+translated_from: en
+name: Développé couché à la machine Smith
+description: |-
+  Un développé couché sur banc plat réalisé sur le rail guidé d'une machine Smith. La trajectoire fixe élimine la gestion de l'équilibre latéral et permet de se concentrer pleinement sur la poussée et la tension pectorale contrôlée, souvent avec butées de sécurité intégrées.
+instructions:
+  - |-
+    Centrez un banc plat sous la barre Smith afin que le rail passe directement au-dessus du milieu/bas de la poitrine lorsque vous êtes allongé. Réglez les sécurités juste sous le niveau de la poitrine.
+  - |-
+    Plantez fermement les pieds au sol, serrez et abaissez les omoplates sur le banc, puis saisissez la barre un peu plus large que les épaules.
+  - |-
+    Pivotez la barre pour la décrocher et maintenez-la stable au-dessus de la poitrine.
+  - |-
+    Abaissez la barre avec contrôle le long du guide jusqu'à effleurer le milieu de la poitrine, coudes inclinés à environ 45 degrés du buste.
+  - |-
+    Poussez puissamment vers le haut jusqu'à juste avant le verrouillage complet pour garder la tension dans les pectoraux, puis raccrochez la barre en sécurité en fin de série.
+cues:
+  - |-
+    Vérifiez le placement du banc barre vide pour que le rail tombe exactement au bon endroit sur la poitrine.
+  - |-
+    Ancrez fermement le haut du dos dans le coussin et les pieds dans le sol à chaque répétition.
+  - Gardez un tempo maîtrisé à la descente plutôt que de chuter vers les butées.
+common_mistakes:
+  - |-
+    Placer le banc trop en avant ou trop en arrière, faisant descendre la barre vers la gorge ou le ventre.
+  - |-
+    Écarter les coudes à 90 degrés, provoquant des douleurs d'épaule sur une trajectoire rigide.
+  - Négliger les butées de sécurité lorsque l'on s'entraîne seul proche de l'échec.
+search_terms:
+  - développé couché Smith
+  - développé couché barre guidée
+  - Smith machine bench press
+  - presse poitrine Smith
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

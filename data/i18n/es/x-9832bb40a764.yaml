@@ -1,0 +1,62 @@
+exercise_id: x-9832bb40a764
+language: es
+status: ai_authored
+translated_from: en
+name: Fondos de pecho asistidos en máquina
+description: |-
+  Fondos en paralelas asistidos por contrapeso realizados con el torso inclinado hacia delante y un agarre más ancho para enfocar el pectoral inferior reduciendo el peso efectivo. A mayor peso en el selector, mayor asistencia.
+instructions:
+  - |-
+    Selecciona el contrapeso en la torre de placas: recuerda que un número mayor resta más peso corporal y hace la repetición más fácil.
+  - |-
+    Gira las asas de fondos a la posición más ancha si está disponible, sujétalas con firmeza y apoya las rodillas o los pies con cuidado en la plataforma de asistencia.
+  - |-
+    Inclina el torso hacia delante entre 20 y 30 grados, empuja los hombros hacia abajo lejos de las orejas y activa el core.
+  - |-
+    Baja con suavidad abriendo moderadamente los codos hasta notar un estiramiento cómodo en el pecho, con los brazos casi paralelos al suelo.
+  - |-
+    Empuja con fuerza las asas para volver arriba manteniendo el ángulo inclinado del pecho, deteniéndote justo antes de bloquear bruscamente los codos.
+cues:
+  - |-
+    Mantén la ligera inclinación hacia delante durante toda la serie para cargar los pectorales.
+  - Deprime los omóplatos para mantener el cuello largo.
+  - Registra tu progreso reduciendo poco a poco el peso de asistencia.
+common_mistakes:
+  - |-
+    Bajar recto con el torso vertical, desviando casi todo el trabajo al tríceps en lugar del pecho.
+  - Encoger los hombros hacia las orejas en el punto de estiramiento inferior.
+  - Descender más allá de un rango cómodo forzando la cara anterior del hombro.
+search_terms:
+  - máquina de fondos asistidos
+  - fondos de pecho en máquina
+  - fondos en paralelas asistidos
+  - fondos con contrapeso
+  - fondos pecho gravitrón
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

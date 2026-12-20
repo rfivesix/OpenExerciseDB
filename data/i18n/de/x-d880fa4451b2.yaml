@@ -1,0 +1,55 @@
+exercise_id: x-d880fa4451b2
+language: de
+status: ai_authored
+translated_from: en
+name: Seitlicher Crunch im Liegen
+description: |-
+  Einfache einseitige Bodenübung in Seitenlage, die durch kontrolliertes seitliches Anheben des Oberkörpers gezielt die schrägen Bauchmuskeln isoliert.
+instructions:
+  - |-
+    Lege dich seitlich auf eine Matte, beuge die Knie locker übereinander und strecke den unteren Arm stabilisierend nach vorn auf dem Boden aus.
+  - Lege die obere Hand locker hinter den Kopf, der Ellbogen zeigt nach oben.
+  - |-
+    Spanne die oben liegende Taille an und ziehe den Brustkorb seitlich nach oben in Richtung Beckenkamm.
+  - |-
+    Senke den Oberkörper langsam zurück ab; wechsle die Seite erst nach Abschluss aller Wiederholungen.
+cues:
+  - |-
+    Denke daran, die unterste Rippe zum Becken zu ziehen, statt dich mit dem unteren Arm abzudrücken.
+  - Halte die Hüften sauber übereinander ausgerichtet.
+common_mistakes:
+  - Ziehen am Kopf mit der oberen Hand.
+  - Wegkippen auf den Rücken oder Bauch während der Bewegung.
+search_terms:
+  - Seitenlage Crunch
+  - Side Crunch Boden
+  - seitliche Bauchmuskeln Matte
+  - Oblique Crunch Seitenlage
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

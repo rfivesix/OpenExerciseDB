@@ -1,0 +1,62 @@
+exercise_id: x-ac4ced91614c
+language: it
+status: ai_authored
+translated_from: en
+name: Military Press in Piedi con Manubri
+description: |-
+  Una spinta verticale bilaterale fondamentale in piedi con manubri che costruisce forza di spinta sopra la testa, controllo scapolare e stabilità di tutto il corpo.
+instructions:
+  - |-
+    Stai eretto con piedi alla larghezza di anche o spalle e tieni una coppia di manubri all'altezza delle spalle con palmi avanti (o leggermente inclinati sul piano scapolare).
+  - |-
+    Allinea gli avambracci verticalmente sotto i manubri con i gomiti leggermente avanti rispetto al busto.
+  - |-
+    Contrai saldamente quadricipiti, glutei e addome per mantenere neutra la zona lombare.
+  - |-
+    Spingi fluidamente entrambi i manubri sopra la testa fino a distendere completamente le braccia esattamente sopra spalle e centro del piede.
+  - |-
+    Riabbassa i manubri con controllo all'altezza delle spalle senza rimbalzi né piegamenti di ginocchia.
+cues:
+  - |-
+    Mantieni la gabbia toracica abbassata sopra le anche senza spingere in fuori il petto.
+  - |-
+    Tieni i gomiti leggermente avanti (circa 30 gradi) anziché aprirli completamente di lato.
+  - Concludi la spinta con i bicipiti ai lati delle orecchie.
+common_mistakes:
+  - |-
+    Inarcare eccessivamente la zona lombare trasformando la spinta in una panca inclinata in piedi.
+  - Lasciare piegare indietro i polsi sotto manubri pesanti.
+  - Usare la spinta delle gambe invece della pura forza delle spalle.
+search_terms:
+  - military press manubri in piedi
+  - lento avanti manubri in piedi
+  - spinte in alto manubri
+  - standing dumbbell overhead press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-ee358cf512c5
+language: en
+status: ai_authored
+name: Barbell Floor Press
+description: |-
+  Horizontal barbell press performed lying flat on the floor so the upper arms touch down each rep, shortening bottom range of motion to protect the shoulders and overload lockout, triceps, and mid-range pressing strength.
+instructions:
+  - |-
+    Set the J-hooks low inside a power rack so you can unrack the barbell cleanly while lying on the floor (or position safety pins just above chest height).
+  - |-
+    Lie flat on the floor with eyes beneath the bar, legs either bent with feet planted or extended straight, and pull your shoulder blades flat and tight beneath you.
+  - |-
+    Grip the bar slightly wider than shoulder width with straight wrists, unrack it over your chest, and steady your torso.
+  - |-
+    Lower the bar under control until the backs of your upper arms and elbows rest gently on the floor without slamming.
+  - |-
+    Pause briefly with tension maintained, then drive the barbell powerfully straight back up to lockout.
+cues:
+  - |-
+    Touch the floor softly—think 'kiss the floor' rather than dropping and rebounding.
+  - |-
+    Keep wrists stacked directly over the forearms and elbows angled about 45 degrees.
+  - Keep your entire upper back solidly anchored against the floor.
+common_mistakes:
+  - Bouncing the elbows harshly off the floor to cheat the reversal.
+  - Unracking too high or low without a rack setup, straining the shoulders.
+  - Letting wrists fold backward under heavy load.
+search_terms:
+  - floor press
+  - BB floor press
+  - barbell press on floor
+  - dead-stop floor press
+  - triceps floor press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

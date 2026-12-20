@@ -1,0 +1,61 @@
+exercise_id: x-6d0f8d465ecd
+language: de
+status: ai_authored
+translated_from: en
+name: HIIT-Einheit
+description: |-
+  Allgemeines hochintensives Intervalltraining (HIIT) im Wechsel aus kurzen, sehr intensiven Belastungsphasen und strukturierten Erholungsphasen zur Steigerung der Kondition und Ausdauerleistung.
+instructions:
+  - |-
+    Starte mit etwa 5 Minuten lockerem, dynamischem Aufwärmen, um Kreislauf und Gelenke vorzubereiten.
+  - |-
+    Wähle ein passendes Belastungs-Pausen-Verhältnis, etwa 20 Sekunden Belastung / 40 Sekunden Pause oder 30/30.
+  - |-
+    Absolviere jede Belastungsphase mit hoher, kontrollierter Intensität und sauberer Technik.
+  - |-
+    Nutze die Pausen zum ruhigen Gehen, tiefen Ausatmen und Sammeln vor der nächsten Runde.
+  - |-
+    Schließe mit 3 bis 5 Minuten lockerem Abwärmen ab, um Puls und Atmung schrittweise zu beruhigen.
+cues:
+  - Die Belastungsintervalle sollten spürbar fordernd sein.
+  - Technik geht bei zunehmender Ermüdung immer vor blindem Tempo.
+  - Nutze ein langes, ruhiges Ausatmen in den Pausen.
+common_mistakes:
+  - Ohne Aufwärmen direkt in explosive Intervalle zu starten.
+  - Zu verhalten in den Arbeitsphasen zu trainieren, sodass der Intervallreiz fehlt.
+  - Zu kurze Pausen zu wählen, wodurch die Ausführungsqualität früh einbricht.
+search_terms:
+  - HIIT
+  - Intervalltraining
+  - Tabata
+  - Hochintensives Intervalltraining
+  - Konditionstraining
+  - HIIT Workout
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,54 @@
+exercise_id: x-b72ff9856cf1
+language: en
+status: ai_authored
+name: Dumbbell Reverse Curl
+description: |-
+  A standing overhand dumbbell curl targeting the brachioradialis, brachialis, and wrist extensors to build forearm thickness and elbow stability.
+instructions:
+  - |-
+    Stand tall holding a pair of dumbbells at your sides with a pronated (palms facing behind or downward) grip.
+  - |-
+    Keep your elbows tucked softly against your ribs and maintain firm, neutral wrists.
+  - |-
+    Curl both dumbbells upward toward your shoulders while keeping the backs of your hands facing upward.
+  - |-
+    Lower the dumbbells smoothly back down to full extension without swinging your torso.
+cues:
+  - Grip the handles tightly with flat wrists so your knuckles never sag downward.
+  - Use controlled tempo on the lowering phase to maximize forearm tension.
+common_mistakes:
+  - Swinging the hips or shrugging the shoulders forward to initiate the lift.
+  - Letting the hands rotate into a neutral hammer grip halfway up.
+search_terms:
+  - overhand dumbbell curl
+  - pronated dumbbell curl
+  - forearm reverse curl
+  - reverse biceps curl dumbbell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

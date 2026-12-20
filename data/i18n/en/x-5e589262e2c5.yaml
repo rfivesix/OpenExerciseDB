@@ -1,0 +1,62 @@
+exercise_id: x-5e589262e2c5
+language: en
+status: ai_authored
+name: Dumbbell Step-up
+description: |-
+  A single-leg ascending exercise onto a sturdy box, bench, or step while holding dumbbells at the sides. It builds unilateral strength in the quads and glutes while correcting left-to-right imbalances.
+instructions:
+  - |-
+    Stand tall facing a stable box or bench at roughly knee height while holding a dumbbell in each hand at your sides.
+  - |-
+    Plant your entire lead foot squarely on the center of the surface so your heel never hangs off the edge.
+  - |-
+    Lean your torso slightly forward, brace your core, and drive straight up through the lead leg without pushing off strongly with the trailing foot.
+  - |-
+    Stand fully tall at the top with your hip and knee locked out, tapping the trailing foot lightly onto the platform if desired.
+  - |-
+    Lower yourself back down with slow control onto the floor and alternate legs or finish one side before switching.
+cues:
+  - Make the top leg do the work—keep the trailing toe light
+  - Keep the lead knee tracking smoothly over your mid-foot
+  - Control the descent slowly instead of dropping back down
+  - Keep your shoulders pulled back and dumbbells steady at your sides
+common_mistakes:
+  - Springing upward off the back foot to cheat the concentric lift
+  - Letting the lead knee cave inward while pushing up
+  - Crashing down onto the floor quickly instead of controlling the eccentric phase
+  - Choosing a box so high that the pelvis tilts and lower back rounds
+search_terms:
+  - db step-up
+  - dumbbell step up
+  - weighted box step-up
+  - bench step-up dumbbells
+  - single leg step up
+  - stepup
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-155c4119030d
+language: sv
+status: ai_authored
+translated_from: en
+name: Sittande horisontell benpress i maskin
+description: |-
+  En magasinbelastad sittande benpress där du trycker en fotplatta horisontellt bort från kroppen, vilket ger ryggstödd underkroppsbelastning främst för framsida lår och säte.
+instructions:
+  - |-
+    Justera sitsens position så att knäna böjs i ungefär 90 grader med fötterna plant och axelbrett på fotplattan.
+  - |-
+    Håll ländrygg, säte och huvud bekvämt mot ryggdynan och greppa sidohandtagen stadigt.
+  - |-
+    Spänn bålen och tryck jämnt genom hela foten för att föra plattformen horisontellt bort från dig (eller skjuta sitsen bakåt, beroende på maskinmodell).
+  - |-
+    Stanna strax innan knäna låses ut helt för att behålla kontinuerlig spänning i benen.
+  - |-
+    Vänd mjukt och återgå till startpositionen utan att låta viktmagasinet smälla ner.
+cues:
+  - Håll knäna i linje med tårna genom varje repetition.
+  - Förankra svanskotan stadigt mot sittdynan i det djupaste läget.
+  - Kontrollera tillbakagången i stället för att låta magasinet falla snabbt.
+common_mistakes:
+  - Att snärta ut knäna i full översträckning i toppläget.
+  - Att låta hälarna lyfta från plattformen för att sitsen sitter för nära.
+  - Att låta knäna falla inåt under tunga repetitioner.
+search_terms:
+  - sittande benpress
+  - horisontell benpress
+  - benpress maskin
+  - magasin benpress
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

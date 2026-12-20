@@ -1,0 +1,61 @@
+exercise_id: x-91f59bea31ff
+language: it
+status: ai_authored
+translated_from: en
+name: Hang snatch con bilanciere (strappo dalla sospensione)
+description: |-
+  Strappo olimpico avviato dalla sospensione — a metà coscia o appena sopra le ginocchia — e ricevuto a braccia tese sopra la testa in un overhead squat completo. Rimuovere la tirata da terra enfatizza l'accelerazione esplosiva della seconda tirata e la velocità d'incastro sotto il bilanciere.
+instructions:
+  - |-
+    Stai dritto impugnando il bilanciere con presa larga da snatch (consigliato hook grip) affinché poggi nella piega dell'anca, con piedi alla larghezza delle anche.
+  - |-
+    Porta indietro le anche con schiena neutra contratta e ginocchia leggermente flesse facendo scorrere la barra fino a metà coscia o appena sopra le ginocchia, tenendo le spalle direttamente sopra l'asta.
+  - |-
+    Esplodi verso l'alto simultaneamente con caviglie, ginocchia e anche scrollando con forza e tirando la barra dritta vicina al busto.
+  - |-
+    Mentre il bilanciere raggiunge il picco d'altezza scendi rapidamente sotto in un overhead squat profondo spingendo con forza i gomiti dritti in un blocco rigido sopra la testa.
+  - |-
+    Fai una breve pausa in basso per verificare equilibrio e stabilità delle spalle, poi risali in piedi con il bilanciere bloccato in alto prima di riabbassarlo con sicurezza alla posizione di sospensione.
+cues:
+  - Fai sfiorare al bilanciere cosce e busto per tutta la fase esplosiva.
+  - Attendi il completamento della distensione delle gambe prima di infilarti sotto.
+  - Accogli la barra attivamente con braccia rigide e bloccate sopra la testa.
+common_mistakes:
+  - Slanciare il bilanciere in avanti dalle anche anziché guidarlo verticalmente.
+  - |-
+    Tirare presto con i gomiti piegati prima che la tripla estensione raggiunga il picco.
+  - |-
+    Scendere passivamente con gomiti morbidi causando instabilità nell'overhead squat.
+search_terms:
+  - hang snatch
+  - hang squat snatch
+  - strappo dalla sospensione
+  - snatch da metà coscia
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

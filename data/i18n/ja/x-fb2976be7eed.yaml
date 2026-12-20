@@ -1,0 +1,53 @@
+exercise_id: x-fb2976be7eed
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルレッグ・マシンスタンディングカーフレイズ
+description: スタンディングカーフマシンで片足ずつ行うカーフレイズ。ガイド付きの高負荷と深いストレッチを得ながら、左右の筋力差を改善できる。
+instructions:
+  - 両足での使用重量より軽めの適切な負荷を選び、軽くしゃがんだ姿勢で肩に心地よく乗るようショルダーパッドの高さを調整する。
+  - パッドの下に入って体幹を固め、立ち上がって負荷を受けたら、動作側の母趾球をフットブロックにしっかり乗せ、反対の足を足首の後ろに添える。
+  - 胴体を垂直に保ち、動作側の膝はわずかに緩めてほぼ伸ばす。
+  - 動作側のかかとをブロックより下へゆっくり落として深いストレッチを感じ、一瞬静止してから最大の底屈位置まで滑らかに押し上げる。
+  - トップでしっかり収縮させてコントロールして下ろし、片側の回数を終えて両足をしっかりついてから左右を入れ替える。
+cues:
+  - 反動を取り除くため、ボトムのストレッチでしっかり1秒静止する。
+  - 母趾球と親指の付け根を通して真上へ押す。
+  - ショルダーパッドの下で骨盤を正面に水平に保つ。
+common_mistakes:
+  - 重すぎる重量を使ってしまい、狭い可動域で素早くバウンドさせる。
+  - パッドの下で腰を過度に反らせてしまう。
+  - 押し上げる際に動作側の膝を曲げててこの力を借りる。
+search_terms:
+  - 片足 スタンディングカーフ マシン
+  - ユニラテラル マシン カーフレイズ
+  - シングルレッグ カーフマシン
+  - ワンレッグ マシン カーフレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

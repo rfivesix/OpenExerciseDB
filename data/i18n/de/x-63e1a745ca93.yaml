@@ -1,0 +1,56 @@
+exercise_id: x-63e1a745ca93
+language: de
+status: ai_authored
+translated_from: en
+name: Konzentrationscurl im Obergriff mit Kurzhantel
+description: |-
+  Streng fixierter einarmiger Kurzhantelcurl im Obergriff zur gezielten Kräftigung von Brachioradialis, Brachialis und Handgelenkstreckern.
+instructions:
+  - |-
+    Setze dich mit weit geöffneten Füßen auf eine Flachbank und lehne den Oberkörper leicht nach vorn.
+  - |-
+    Greife eine Kurzhantel im Obergriff (Handrücken nach oben) und stütze die Rückseite des Oberarms fest an der Oberschenkelinnenseite ab.
+  - |-
+    Halte das Handgelenk gerade und beuge den Arm kontrolliert in Richtung Schulter, ohne den Unterarm einzudrehen.
+  - |-
+    Senke die Hantel langsam bis in die volle Streckung ab und absolviere alle Wiederholungen einer Seite vor dem Wechsel.
+cues:
+  - Halte das Handgelenk stabil und gerade in Verlängerung des Unterarms.
+  - |-
+    Halte den Oberarm ruhig am Oberschenkel fixiert, damit die Schulter nicht mithilft.
+common_mistakes:
+  - Eindrehen der Hand in den Hammer- oder Untergriff während des Beugens.
+  - Abknicken des Handgelenks nach hinten unter Last.
+search_terms:
+  - Reverse Concentration Curl
+  - einarmiger Obergriff Curl
+  - Konzentrationscurl Obergriff
+  - Brachioradialis Curl Kurzhantel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,63 @@
+exercise_id: x-2790eaf210f4
+language: sv
+status: ai_authored
+translated_from: en
+name: Zercher-knäböj med skivstång
+description: |-
+  En frontbelastad bilateral knäböj där skivstången vilar i armvecken. Den främre belastningen tvingar fram en upprätt överkropp samtidigt som framsida lår, säte, övre rygg och bål utmanas hårt.
+instructions:
+  - |-
+    Ställ in skivstången runt midje- eller nedre brösthöjd i en ställning och kliv rakt in under den så att stången vilar i båda armvecken.
+  - |-
+    Knäpp händerna ihop eller knyt nävarna framför bröstet, dra stången stadigt in mot kroppen och res dig för att lyfta av den.
+  - |-
+    Kliv bakåt till axelbrett eller något bredare fotavstånd med tårna lätt utåtvinklade.
+  - |-
+    Spänn bålen hårt och sätt dig djupt mellan knäna med lyft bröst och armbågarna nära kroppen.
+  - |-
+    Tryck stadigt genom hela foten för att resa dig upp och behåll en spänd övre rygg tills höfter och knän är helt utsträckta.
+cues:
+  - Håll stången tätt mot bålen så att den aldrig driver framåt.
+  - Driv armbågarna lätt uppåt för att förbli upprätt ur bottenläget.
+  - Håll övre ryggen låst och bröstet stolt genom hela rörelsen.
+  - Använd ärmskydd eller en stångkudde om det känns obekvämt i armvecken.
+common_mistakes:
+  - Att låta armarna sjunka framåt så att övre ryggen rundas kraftigt.
+  - Att korta av djupet för att armbågarna slår i ovansidan av låren.
+  - Att låta knäna falla inåt under uppgången.
+  - Att hålla händerna löst i stället för att aktivt klämma stången nära.
+search_terms:
+  - zercher knäböj
+  - zercher squat
+  - knäböj i armvecken
+  - frontbelastad knäböj
+  - skivstång zercher
+  - zercher
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

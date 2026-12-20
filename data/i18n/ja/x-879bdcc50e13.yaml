@@ -1,0 +1,54 @@
+exercise_id: x-879bdcc50e13
+language: ja
+status: ai_authored
+translated_from: en
+name: バーベル・ジャンプシュラッグ
+description: |-
+  腕を伸ばしたまま、太もも中央のハング位置から激しい垂直トリプルエクステンションと小ジャンプに僧帽筋上部の鋭いシュラッグを組み合わせる爆発的パワードリル。オリンピックリフトやジャンプ力の脚駆動タイミング習得に最適。
+instructions:
+  - 足を腰幅に開き、クリーン幅のオーバーハンドグリップ（高重量ならストラップも可）で太もも上部にバーベルを当てて直立する。
+  - 膝をわずかに緩めてフラットで強固な背骨のまま股関節を軽く引き、バーを太もも中央まで滑らせる。
+  - 足首・膝・股関節で可能な限り強く真上へ爆発し、床から小さくジャンプする。
+  - 脚の伸展のピークで、肘を完全に真っ直ぐ伸ばしたまま（腕で引き上げない）肩を耳へ向けて激しくシュラッグする。
+  - 衝撃を滑らかに吸収するよう膝を曲げて優しく着地し、すぐに次の爆発的レップに向けて太ももへリセットする。
+cues:
+  - バーベルを持ったまま天井に向かって真上へジャンプするイメージで行う。
+  - すべての力が股関節・脚・僧帽筋から生まれるよう、肘はロープのように真っ直ぐ伸ばす。
+  - 足裏中央で静かに着地し、レップごとに完全にリセットする。
+common_mistakes:
+  - 早い段階で肘を曲げてバーを無理やり引き上げてしまう。
+  - 垂直ジャンプのパワーポジションを作らず、上体を過剰に前傾させすぎる。
+  - 膝を固めたまま硬く着地したり、股関節の伸展が途中で切れたりする。
+search_terms:
+  - ジャンプシュラッグ
+  - ハング ジャンプシュラッグ
+  - バーベル パワーシュラッグ
+  - ミッドサイ ジャンプシュラッグ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

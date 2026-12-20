@@ -1,0 +1,60 @@
+exercise_id: x-07b3b67d10b8
+language: es
+status: ai_authored
+translated_from: en
+name: Cruce de polea a una mano
+description: |-
+  Una apertura unilateral en polea con un agarre en D que lleva un brazo cruzando la línea media del cuerpo. Entrenar un lado cada vez permite un acortamiento pectoral más completo que los ejercicios bilaterales y exige estabilidad antirrotación al tronco.
+instructions:
+  - |-
+    Coloca la polea a la altura del hombro (o más alta/baja para enfatizar distintas fibras pectorales) y engancha un asa en D.
+  - |-
+    Sitúate de lado o ligeramente girado respecto a la torre con un pie adelantado, sujetando el asa con la mano cercana y extendiendo el brazo un poco detrás del torso para crear tensión.
+  - |-
+    Activa el core y conserva una flexión suave y fija en el codo mientras describes un arco amplio hacia delante cruzando la línea media.
+  - |-
+    Pausa brevemente en la contracción máxima cuando la mano cruce por delante del lado contrario del pecho, apretando con fuerza el pectoral.
+  - |-
+    Controla el regreso por el mismo arco hasta notar un estiramiento cómodo en el pectoral de trabajo y repite antes de cambiar de lado.
+cues:
+  - Lleva el codo hacia el otro lado del esternón en vez de tirar solo con la mano.
+  - Mantén el torso cuadrado y evita girar hacia la polea.
+  - Conserva el mismo ligero ángulo del codo durante toda la repetición.
+common_mistakes:
+  - Convertir la apertura en un press flexionando y extendiendo el codo.
+  - Rotar la caja torácica y los hombros para mover más peso cruzando el centro.
+  - |-
+    Dejar que el hombro de trabajo se encoja hacia arriba o se adelante en el estiramiento.
+search_terms:
+  - aperturas en polea a un brazo
+  - cruce unilateral en polea
+  - cruce de pecho a una mano
+  - fly de pectoral unilateral en polea
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

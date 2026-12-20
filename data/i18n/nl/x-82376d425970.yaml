@@ -1,0 +1,63 @@
+exercise_id: x-82376d425970
+language: nl
+status: ai_authored
+translated_from: en
+name: Snowboarden
+description: |-
+  Wintersport op sneeuw die langdurige isometrische beenkracht, core-balans, dynamische knie- en enkelbuiging en soepele kantenwissels vraagt.
+instructions:
+  - |-
+    Controleer of schoenen, bindingen, board en bescherming zoals een helm goed zijn afgesteld en vastzitten.
+  - |-
+    Neem een gecentreerde houding aan met gebogen knieën, heupen boven het board, schouders parallel aan het deck en je hoofd richting de vaarrichting.
+  - |-
+    Zet bochten in door druk vloeiend te verplaatsen tussen hielkant en teenkant met enkels, knieën en heupen samen.
+  - |-
+    Vang hobbels en wisselende sneeuw actief op met flexibele benen in plaats van je gewrichten op slot te zetten.
+  - |-
+    Neem op lange afdalingen geregeld pauze en blijf drinken om controle en balans vast te houden.
+cues:
+  - |-
+    Houd je gewicht licht naar voren boven het midden tot het voorste been bij het inzetten van bochten.
+  - |-
+    Beweeg enkels, knieën en heupen samen in plaats van alleen je bovenlichaam te zwaaien.
+  - Kijk ver vooruit over de piste om op terrein en anderen te anticiperen.
+common_mistakes:
+  - Achterover naar de tail leunen waardoor je grip op de kant verliest.
+  - |-
+    De schouders tegensturen in plaats van soepel vanuit het onderlichaam te draaien.
+  - Met stijve, gestrekte benen over oneffen sneeuw rijden.
+search_terms:
+  - snowboarden
+  - snowboard
+  - boarden
+  - wintersport
+  - all-mountain snowboarden
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

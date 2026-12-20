@@ -1,0 +1,64 @@
+exercise_id: x-fd202d3479f9
+language: it
+status: ai_authored
+translated_from: en
+name: Affondi Camminati con Sandbag
+description: |-
+  Affondi alternati in avanzamento continuo eseguiti trasportando una sandbag sulla parte alta della schiena, su una spalla o stretta al petto (bear hug). Il carico instabile sviluppa robusta forza monopodalica, tenuta del core e condizionamento funzionale.
+instructions:
+  - |-
+    Solleva la sandbag e posizionala saldamente sulla parte alta della schiena, su una spalla o stretta al petto.
+  - |-
+    Stai dritto con il core ben contratto e lo sguardo rivolto avanti lungo una corsia libera.
+  - |-
+    Fai un passo controllato avanti appoggiando dolcemente l'intera pianta del piede e abbassa delicatamente il ginocchio posteriore verso terra.
+  - |-
+    Spingi con forza dal piede anteriore per sollevarti portando direttamente avanti la gamba posteriore nel passo successivo.
+  - Respira con ritmo costante e completa lo stesso numero di passi per lato.
+cues:
+  - Mantieni il busto eretto contrastando gli spostamenti del carico della sandbag.
+  - |-
+    Mantieni i piedi leggermente distanziati alla larghezza delle anche anziché procedere su un filo.
+  - Sfiora delicatamente terra col ginocchio posteriore invece di sbatterlo.
+  - |-
+    Se porti la sandbag su una sola spalla, alterna lato a metà strada o nella serie successiva.
+common_mistakes:
+  - Sbattere duramente il ginocchio posteriore a terra a ogni passo.
+  - |-
+    Lasciare cadere il petto avanti e arrotondare la schiena sotto il peso della sandbag.
+  - Far collassare il ginocchio anteriore verso l'interno durante la spinta.
+  - Camminare con i piedi troppo allineati perdendo equilibrio laterale.
+search_terms:
+  - affondi camminati sandbag
+  - walking lunge sandbag
+  - affondi con sacca zavorrata
+  - sandbag lunge
+  - affondi funzionali sandbag
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

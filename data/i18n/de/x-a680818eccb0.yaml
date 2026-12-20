@@ -1,0 +1,55 @@
+exercise_id: x-a680818eccb0
+language: de
+status: ai_authored
+translated_from: en
+name: Langhantel-Drag-Curl
+description: |-
+  Variante des Langhantelcurls, bei der die Ellbogen nach hinten gezogen werden und die Stange eng am Körper hochgleitet, um die vordere Schulter zu entlasten.
+instructions:
+  - |-
+    Stelle dich aufrecht hin und halte eine Langhantel schulterbreit im Untergriff vor den Oberschenkeln.
+  - |-
+    Ziehe die Ellbogen direkt nach hinten und führe die Stange eng an Bauch und unterer Brust senkrecht nach oben, statt in einem Bogen nach vorn.
+  - |-
+    Hebe die Stange bis etwa auf Höhe der unteren Brust und spanne den Bizeps kraftvoll an.
+  - |-
+    Senke die Langhantel auf derselben körpernahen Linie kontrolliert bis in die volle Streckung ab.
+cues:
+  - Die Stange streift über den gesamten Weg leicht an deinem Shirt entlang.
+  - Schiebe die Ellbogen bewusst nach hinten statt nach vorn.
+common_mistakes:
+  - Hochziehen der Schultern in Richtung Ohren.
+  - Vorschieben der Ellbogen, wodurch ein normaler Bizepscurl entsteht.
+search_terms:
+  - Drag Curl
+  - Body Drag Curl
+  - Langhantel Bizepscurl Ellbogen hinten
+  - Strict Drag Curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

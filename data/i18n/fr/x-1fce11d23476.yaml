@@ -1,0 +1,67 @@
+exercise_id: x-1fce11d23476
+language: fr
+status: ai_authored
+translated_from: en
+name: Soulevé de terre à la trap bar
+description: |-
+  Un soulevé de terre bilatéral exécuté debout à l'intérieur d'une barre hexagonale (trap bar) avec poignées latérales neutres, répartissant la charge de façon équilibrée entre les hanches et les jambes.
+instructions:
+  - |-
+    Entrez au centre de la trap bar, pieds à peu près à la largeur des hanches et pointes légèrement ouvertes.
+  - |-
+    Poussez les hanches en arrière et fléchissez les genoux pour saisir fermement le milieu de chaque poignée neutre.
+  - |-
+    Mettez le système en tension avant de tirer en relevant la poitrine, en abaissant les épaules et en gainant fortement le tronc.
+  - |-
+    Poussez directement dans toute la plante des pieds pour vous relever de manière fluide, en conservant l'angle du buste jusqu'au passage des genoux.
+  - |-
+    Terminez grand en contractant les fessiers sans partir en arrière, puis inversez le mouvement pour reposer les disques en silence.
+cues:
+  - |-
+    Alignez vos tibias et talons au niveau de l'axe médian des poignées avant de tirer.
+  - Pensez à repousser le sol avec les jambes plutôt qu'à tirer avec les bras.
+  - |-
+    Fixez les grands dorsaux comme pour glisser les omoplates dans les poches arrière.
+  - |-
+    Gardez un regard neutre à quelques mètres devant vous au lieu de casser la nuque vers le haut.
+common_mistakes:
+  - |-
+    Saisir les poignées trop en avant ou trop en arrière, faisant basculer la barre dans les airs.
+  - Arrondir le bas du dos au décollage faute de gainage préalable.
+  - |-
+    Lever les hanches en premier et transformer le mouvement en soulevé jambes tendues.
+  - Se pencher en arrière au-delà de la verticale en fin de répétition.
+search_terms:
+  - trap bar deadlift
+  - soulevé de terre barre hexagonale
+  - hex bar deadlift
+  - soulevé de terre prise neutre
+  - soulevé de terre trap bar
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

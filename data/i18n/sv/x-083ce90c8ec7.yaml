@@ -1,0 +1,58 @@
+exercise_id: x-083ce90c8ec7
+language: sv
+status: ai_authored
+translated_from: en
+name: Framåtlyft med skivstång
+description: |-
+  En stående isolationsövning för axlarna där du lyfter en skivstång rakt framför kroppen för att träna främre axelmuskeln med jämn bilateral belastning.
+instructions:
+  - |-
+    Stå upprätt med fötterna ungefär höftbrett isär och håll en skivstång framför låren med ett axelbrett överhandsgrepp.
+  - Spänn bål, säte och lår och behåll en lätt, mjuk böjning i armbågarna.
+  - |-
+    Håll överkroppen stilla och axlarna sänkta medan du lyfter stången mjukt framåt och uppåt i en båge tills armarna når axelhöjd.
+  - Pausa kort i toppläget utan att svanka i ländryggen.
+  - |-
+    Sänk stången långsamt längs samma bana tillbaka mot låren och vänd strax innan den vilar helt för bibehållen spänning.
+cues:
+  - Håll bröstkorgen rakt ovanför bäckenet så att du inte lutar dig bakåt.
+  - Led lyftet med främre axlarna i stället för att dra upp trapezius.
+  - Bromsa sänkningen i två till tre sekunder.
+common_mistakes:
+  - Att ta fart med höften eller gunga överkroppen för att svinga upp stången.
+  - |-
+    Att lyfta långt över ögonhöjd, vilket flyttar arbete till övre trapezius och ökar risken för inklämning.
+  - Att välja för tung vikt för att kunna kontrollera nedsänkningen.
+search_terms:
+  - framåtlyft skivstång
+  - front raise skivstång
+  - axellyft framåt skivstång
+  - främre axel skivstång
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

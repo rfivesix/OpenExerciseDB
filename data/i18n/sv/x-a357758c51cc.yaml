@@ -1,0 +1,59 @@
+exercise_id: x-a357758c51cc
+language: sv
+status: ai_authored
+translated_from: en
+name: Bröstpress med gummiband
+description: |-
+  Horisontell bröstpress mot ökande elastiskt motstånd från ett förankrat band eller en slinga runt övre ryggen, idealisk för resor, hemmaträning eller högrepetitionsarbete.
+instructions:
+  - |-
+    Förankra ett gummiband säkert bakom dig i brösthöjd, eller lägg ett loopband över övre ryggen strax under skulderbladen.
+  - |-
+    Greppa ändarna med neutrala handleder och kliv fram i gångstående position så att bandet startar med lätt spänning.
+  - |-
+    Placera armbågarna ungefär 45 grader ut från sidorna, lyft bröstet lätt och spänn magen.
+  - |-
+    Pressa båda händerna rakt framåt tills armarna är utsträckta framför bröstet och spänn bröstmusklerna i toppläget.
+  - |-
+    Återgå mjukt under kontroll tills händerna är tillbaka vid utsidan av bröstet utan att bandet drar armbågarna bakom kroppen.
+cues:
+  - Håll handlederna raka i linje med underarmarna så att bandet löper rent.
+  - Pressa från en stabil bröstkorg utan att svanka när motståndet ökar.
+  - Pausa kort med utsträckta armar för att maximera toppspänningen.
+common_mistakes:
+  - Att låta bandet glida upp mot nacken när det läggs bakom ryggen.
+  - Att fälla ut armbågarna rakt åt sidorna i 90 grader så att axlarna kläms.
+  - Att luta överkroppen framåt i stället för att pressa strikt med armarna.
+search_terms:
+  - gummiband bröstpress
+  - stående bröstpress band
+  - träningsband press bröst
+  - band chest press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

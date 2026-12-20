@@ -1,0 +1,64 @@
+exercise_id: x-39de6830907f
+language: es
+status: ai_authored
+translated_from: en
+name: Patinaje
+description: |-
+  Patinaje recreativo o de resistencia —sobre hielo, patines en línea, patines tradicionales o monopatín— que desarrolla resistencia en el empuje del tren inferior, estabilidad lateral de cadera, equilibrio y capacidad cardiovascular.
+instructions:
+  - |-
+    Asegura unos patines o calzado bien ajustados y utiliza las protecciones adecuadas para la superficie.
+  - |-
+    Adopta una postura atlética con rodillas flexionadas, caderas ligeramente atrás, peso centrado y la vista al frente.
+  - |-
+    Empuja lateralmente y ligeramente hacia atrás con todo el borde de la cuchilla o las ruedas de un pie mientras deslizas hacia delante con la pierna contraria.
+  - |-
+    Recoge la pierna de empuje suavemente bajo la cadera y alterna ambos lados con cadencia rítmica y un braceo relajado.
+  - |-
+    Controla la velocidad con giros o frenadas acordes a tu equipo y termina con un deslizamiento suave para enfriar.
+cues:
+  - |-
+    Mantén las caderas y las rodillas bajas para tener mejor control de cantos y más potencia de empuje.
+  - Conserva el pecho alto y la mirada bien al frente en lugar de mirar tus pies.
+  - |-
+    Completa cada empuje lateral antes de pasar el peso a la pierna de deslizamiento.
+common_mistakes:
+  - |-
+    Ir demasiado erguido con las rodillas rígidas, reduciendo la estabilidad y la longitud de zancada.
+  - Inclinarse en exceso hacia atrás sobre los talones con riesgo de caída.
+  - Dar pasos cortos y entrecortados en lugar de deslizar con fluidez entre empujes.
+search_terms:
+  - patinaje sobre hielo
+  - patinaje en línea
+  - patines
+  - patinaje sobre ruedas
+  - skateboarding
+  - cardio patinaje
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

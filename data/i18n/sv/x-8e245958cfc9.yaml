@@ -1,0 +1,61 @@
+exercise_id: x-8e245958cfc9
+language: sv
+status: ai_authored
+translated_from: en
+name: Skidåkning
+description: |-
+  Utomhussport på snö som omfattar både utförsåkning och längdskidåkning, och kombinerar uthållig konditionsträning med benuthållighet, balans och koordination.
+instructions:
+  - |-
+    Kontrollera bindningar, pjäxor, stavar, lager-på-lager-klädsel och skyddsutrustning som hjälm innan du ger dig ut.
+  - |-
+    Börja i lätt terräng för ett kort uppvärmningsåk eller lugn glidning för att väcka höfter, knän och fotleder.
+  - |-
+    Vid utförsåkning håller du balansen mitt över skidorna med böjda fotleder och knän, och inleder mjuka svängar medan överkroppen pekar nedför backen.
+  - |-
+    Vid längdskidåkning kopplar du ihop rytmiska frånskjut med koordinerade stavtag och en hög, avslappnad hållning.
+  - |-
+    Hantera trötthet med planerade pauser och regelbundet vätskeintag för att behålla skarpa reaktioner under hela passet.
+cues:
+  - Tryck smalbenen lätt mot plösen på pjäxorna i stället för att hamna i bakvikt.
+  - Håll händerna synliga framför överkroppen för bättre balans.
+  - Se långt fram i spåret eller backen för att planera mjuka övergångar.
+common_mistakes:
+  - Att hamna i bakvikt, vilket snabbt bränner ut låren och ger sämre kontroll.
+  - Att åka med stela ben i stället för att dämpa ojämnheter dynamiskt.
+  - Att pressa vidare trots kraftig trötthet i slutet av dagen när skaderisken ökar.
+search_terms:
+  - utförsåkning
+  - alpin skidåkning
+  - längdskidåkning
+  - slalom
+  - skidpass
+  - vinterträning
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

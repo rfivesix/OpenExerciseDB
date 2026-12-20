@@ -1,0 +1,50 @@
+exercise_id: x-d869c431c6d6
+language: ja
+status: ai_authored
+translated_from: en
+name: ダンベル・ウェイターカール
+description: 1つのダンベルの上側プレートの下に開いた手のひらを上向きに添えて行う両手カール。厳格な回外と上腕二頭筋のピーク収縮を強調する。
+instructions:
+  - 足を腰幅に開いて立ち、ダンベルを縦にして上側プレートの内側の下に両手のひらを平らに開いて下から支える。
+  - 肘を体側にすっきり収め、ダンベルの下側が真下に垂れるようにする。
+  - 手のひらを完全に平らで天井に向けたまま、体の前でダンベルを上方へカールする。
+  - 胸の上部付近で強く収縮させ、指で強く握り込まないようにしながら腕が伸びる位置までゆっくり下ろす。
+cues:
+  - レップ中はずっと、重いお盆を手のひらの上に平らに載せているイメージを持つ。
+  - 三角筋前部に負荷が逃げないよう、肩を後ろ下に固定しておく。
+common_mistakes:
+  - ハンドルを握り込んだりダンベルを傾けたりして、手首が内側に丸まってしまう。
+  - トップで肩をすくめたり肘をまっすぐ前へ突き出したりしてしまう。
+search_terms:
+  - ウェイターカール
+  - トレイカール
+  - カップド ダンベルカール
+  - 両手 シングルダンベル カール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

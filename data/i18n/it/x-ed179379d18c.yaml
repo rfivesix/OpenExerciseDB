@@ -1,0 +1,61 @@
+exercise_id: x-ed179379d18c
+language: it
+status: ai_authored
+translated_from: en
+name: Dip Machine da Seduto
+description: |-
+  Una macchina guidata da seduto che replica i dip alle parallele con resistenza modulabile, mirando a tricipiti, basso petto e deltoidi anteriori.
+instructions:
+  - |-
+    Regola l'altezza del sedile affinché le mani afferrino comodamente le maniglie laterali all'altezza del basso petto o delle ascelle in cima.
+  - |-
+    Siedi dritto contro lo schienale (bloccando eventuali rulli coscia o cintura affinché i carichi pesanti non ti sollevino).
+  - Tieni le spalle abbassate lontano dalle orecchie e attiva il core.
+  - |-
+    Spingi fluidamente le maniglie verso il basso estendendo i gomiti e deprimendo le spalle fino alla completa estensione controllata.
+  - |-
+    Fai una breve pausa con intensa contrazione dei tricipiti, poi risali con controllo fino a sentire un comodo allungamento senza lasciar salire le spalle verso le orecchie.
+cues:
+  - |-
+    Tieni il busto più eretto e i gomiti vicini per enfatizzare i tricipiti; inclinati leggermente avanti per coinvolgere di più il petto.
+  - Mantieni le scapole basse e indietro mentre le maniglie risalgono.
+  - Usa cintura o fermo cosce per restare ancorato al sedile quando carichi pesante.
+common_mistakes:
+  - |-
+    Lasciare salire le spalle verso le orecchie nella parte alta di ogni ripetizione.
+  - Scendere eccessivamente oltre un'estensione confortevole della spalla.
+  - |-
+    Permettere ai fianchi di sollevarsi dal sedile quando il carico supera il peso corporeo senza adeguato ancoraggio.
+search_terms:
+  - dip machine seduto
+  - macchina per dip
+  - triceps dip machine
+  - chest dip machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

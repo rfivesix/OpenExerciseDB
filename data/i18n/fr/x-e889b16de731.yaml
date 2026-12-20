@@ -1,0 +1,63 @@
+exercise_id: x-e889b16de731
+language: fr
+status: ai_authored
+translated_from: en
+name: Thruster avec deux kettlebells
+description: |-
+  Un mouvement de puissance complet et exigeant enchaînant un squat avant profond avec deux kettlebells directement dans un développé vertical explosif. Le transfert fluide d'élan des hanches et des genoux en fait un incontournable du conditionnement et de la force globale.
+instructions:
+  - |-
+    Épaulez deux kettlebells identiques en position de front rack : poignets droits, pouces près des clavicules et coudes serrés devant le buste.
+  - |-
+    Adoptez un écartement largeur d'épaules, pointes légèrement ouvertes, et gainez fermement.
+  - |-
+    Descendez en squat avant complet et vertical, poitrine haute et talons ancrés, jusqu'à la parallèle ou légèrement en dessous.
+  - |-
+    Poussez explosivement vers le haut avec les deux pieds et transférez l'élan dans un développé vertical jusqu'à verrouiller fermement les bras près des oreilles.
+  - |-
+    Redescendez fluidement les deux kettlebells en front rack tout en amortissant immédiatement dans le squat suivant.
+cues:
+  - |-
+    Gardez les coudes serrés et la poitrine haute afin que les kettlebells ne vous tirent pas en avant dans le squat.
+  - |-
+    Poussez jusqu'au bout avec les jambes pour que les épaules exploitent l'élan vers le haut.
+  - Expirez vivement sur le développé et gardez les côtes basses au verrouillage.
+common_mistakes:
+  - |-
+    Marquer une pause en haut du squat, coupant le mouvement en un squat suivi d'un développé strict.
+  - Laisser tomber les coudes en bas, ce qui arrondit le haut du dos.
+  - |-
+    Creuser fortement les lombaires en poussant les deux kettlebells au-dessus de la tête.
+search_terms:
+  - double KB thruster
+  - thruster kettlebells
+  - squat développé kettlebell
+  - thruster bilatéral kettlebell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

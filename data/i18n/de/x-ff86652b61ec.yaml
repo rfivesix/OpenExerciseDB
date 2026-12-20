@@ -1,0 +1,55 @@
+exercise_id: x-ff86652b61ec
+language: de
+status: ai_authored
+translated_from: en
+name: Jackknife im Schlingentrainer
+description: |-
+  Instabile Liegestütz-Plank mit den Füßen in den Schlingen, bei der beide Knie zur Brust gezogen werden, um tiefe Rumpfstabilität und Schulterkontrolle zu trainieren.
+instructions:
+  - |-
+    Stelle die Fußschlaufen des Schlingentrainers etwa wadenhoch über dem Boden ein und steige mit beiden Füßen hinein.
+  - |-
+    Stütze dich in eine stabile hohe Plank mit Händen direkt unter den Schultern, gerader Körperlinie und festem Rumpf.
+  - |-
+    Ziehe beide Knie gleichmäßig und kontrolliert nach vorn zur Brust, während die Schultern ruhig über den Händen bleiben.
+  - |-
+    Strecke die Beine wieder flüssig in die Ausgangsplank aus, ohne im unteren Rücken durchzuhängen.
+cues:
+  - Drücke dich aktiv aus den Schultern vom Boden weg für einen stabilen Oberkörper.
+  - Atme beim Heranziehen aus und führe beide Füße parallel und ruhig.
+common_mistakes:
+  - Durchhängen der Lendenwirbelsäule beim Zurückstrecken in die Plank.
+  - Zurückpendeln des gesamten Körpers statt sauberer Beugung aus Rumpf und Hüfte.
+search_terms:
+  - TRX Jackknife
+  - Schlingentrainer Knieanziehen
+  - TRX Knee Tuck
+  - Crunch im Schlingentrainer
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-c2cbd18e0854
+language: en
+status: ai_authored
+name: Dumbbell Squat
+description: |-
+  A foundational bilateral squat performed while holding a pair of dumbbells at the sides or racked on the shoulders. It strengthens the entire lower body and core with minimal equipment and accessible mechanics.
+instructions:
+  - |-
+    Stand with your feet roughly shoulder-width apart and toes turned slightly outward, holding a dumbbell in each hand at your sides with a neutral grip (or resting on your shoulders).
+  - |-
+    Pull your shoulders back, lift your chest, and take a steady breath to brace your core.
+  - |-
+    Bend your hips and knees together to lower smoothly until your thighs reach parallel or slightly below.
+  - |-
+    Keep both dumbbells close to your outer thighs and both feet firmly flat on the floor.
+  - Press evenly through your full feet to stand back up, exhaling near the top.
+cues:
+  - Keep the dumbbells calm and tight alongside your legs
+  - Track your knees comfortably over your toes throughout
+  - Sit down between your hips while keeping your chest lifted
+  - Drive through the entire foot without rocking onto your toes
+common_mistakes:
+  - Letting the knees collapse inward as you drive back up
+  - Rounding the upper or lower back under the weight
+  - Allowing the dumbbells to swing forward and pull the torso down
+  - Stopping too high instead of squatting to comfortable full depth
+search_terms:
+  - db squat
+  - dumbbell suitcase squat
+  - two dumbbell squat
+  - free weight squat dumbbell
+  - bilateral dumbbell squat
+  - dumbbell leg squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

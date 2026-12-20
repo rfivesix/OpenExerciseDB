@@ -1,0 +1,64 @@
+exercise_id: x-f3f98b27a6f2
+language: sv
+status: ai_authored
+translated_from: en
+name: Klättring
+description: |-
+  Inomhus- eller utomhusklättring – inklusive bouldering, topprep och ledklättring – som utvecklar greppstyrka, dragkraft i övre rygg, bålspänning och rörelselösning.
+instructions:
+  - |-
+    Värm upp noggrant med axelrörlighet, lätt hängning eller enkel traversering och öka svårighetsgraden gradvis innan du provar hårda leder.
+  - |-
+    Utför noggranna säkerhetskontroller av sele, knut, säkringssystem eller crashpad beroende på klätterform.
+  - |-
+    Håll höfterna nära väggen och skapa rörelse uppåt främst genom exakt fotarbete och benkraft medan armarna hålls så raka som möjligt.
+  - |-
+    Rör dig medvetet mellan greppen, behåll bålspänning och pausa i vilopositioner för att skaka loss underarmarna och andas lugnt.
+  - |-
+    Avsluta med lätt stretching eller rörlighet för underarmar, axlar och höftböjare.
+cues:
+  - |-
+    Lita på fötterna och tryck ifrån med benen i stället för att dra för mycket med böjda armar.
+  - Håll armarna raka mellan rörelserna för att spara grepp och biceps.
+  - Andas ut lugnt i krävande sekvenser i stället för att hålla andan.
+common_mistakes:
+  - |-
+    Att hoppa över uppvärmningsleder och belasta fingersenor på små lister för tidigt.
+  - Att krama varje grepp med maximal kraft och få mjölksyra i underarmarna direkt.
+  - |-
+    Att låta höfterna hänga långt ut från väggen, vilket ökar armbelastningen kraftigt.
+search_terms:
+  - bouldering
+  - bergsklättring
+  - inomhusklättring
+  - topprep
+  - ledklättring
+  - klättervägg
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

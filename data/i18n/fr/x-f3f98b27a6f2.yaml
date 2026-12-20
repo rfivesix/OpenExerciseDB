@@ -1,0 +1,65 @@
+exercise_id: x-f3f98b27a6f2
+language: fr
+status: ai_authored
+translated_from: en
+name: Escalade
+description: |-
+  Pratique d'escalade en salle ou en extérieur (bloc, moulinette ou tête), développant l'endurance de préhension des avant-bras, la force de tirage du dos, le gainage et la lecture de mouvements.
+instructions:
+  - |-
+    Échauffez-vous soigneusement avec de la mobilité d'épaules, des suspensions légères ou des traversées faciles avant d'attaquer des voies difficiles.
+  - |-
+    Respectez toutes les vérifications de sécurité : baudrier, nœud, système d'assurage ou placement des tapis (crash pads) selon la discipline.
+  - |-
+    Gardez les hanches proches du mur et progressez vers le haut d'abord en poussant avec un jeu de jambes précis tout en gardant les bras aussi tendus que possible.
+  - |-
+    Déplacez-vous de manière posée entre les prises en maintenant le gainage, et profitez des repos pour secouer les avant-bras et respirer calmement.
+  - |-
+    Terminez par des étirements légers ou de la mobilité pour les avant-bras, les épaules et les fléchisseurs de la hanche.
+cues:
+  - |-
+    Faites confiance à vos pieds et poussez avec les jambes plutôt que de trop tirer bras fléchis.
+  - |-
+    Gardez les bras tendus entre les mouvements pour économiser la prise et les biceps.
+  - Expirez calmement dans les passages durs au lieu de retenir votre respiration.
+common_mistakes:
+  - |-
+    Sauter les voies d'échauffement et solliciter trop tôt les tendons des doigts sur de petites arquées.
+  - |-
+    Serrer chaque prise au maximum en permanence, provoquant rapidement une congestion des avant-bras.
+  - Laisser les hanches s'éloigner du mur, ce qui multiplie la charge sur les bras.
+search_terms:
+  - escalade bloc
+  - escalade salle
+  - grimpe
+  - moulinette
+  - escalade en tête
+  - mur d'escalade
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

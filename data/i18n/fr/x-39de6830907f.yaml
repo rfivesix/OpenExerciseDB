@@ -1,0 +1,65 @@
+exercise_id: x-39de6830907f
+language: fr
+status: ai_authored
+translated_from: en
+name: Patinage / Roller
+description: |-
+  Pratique d'endurance ou de loisir sur glace, rollers en ligne, patins à roulettes ou skateboard, développant l'endurance de poussée du bas du corps, la stabilité latérale des hanches, l'équilibre et le cardio.
+instructions:
+  - |-
+    Attachez des patins ou chaussures bien ajustés et portez les protections adaptées à la surface.
+  - |-
+    Adoptez une posture athlétique, genoux fléchis, hanches légèrement reculées, poids centré et regard tourné loin devant.
+  - |-
+    Poussez latéralement et légèrement vers l'arrière sur toute la lame ou l'arête des roues d'un pied tout en glissant sur la jambe opposée.
+  - |-
+    Ramenez la jambe de poussée avec fluidité sous les hanches et alternez les côtés à cadence rythmée avec un balancement de bras détendu.
+  - |-
+    Contrôlez votre vitesse par des virages ou techniques de freinage adaptés à votre équipement, puis terminez par une glisse calme.
+cues:
+  - |-
+    Restez bas sur les hanches et les genoux pour un meilleur contrôle des appuis et plus de puissance.
+  - Gardez la poitrine ouverte et le regard loin devant plutôt que sur vos pieds.
+  - |-
+    Terminez proprement chaque poussée latérale avant de transférer le poids sur la jambe de glisse.
+common_mistakes:
+  - |-
+    Rester trop droit avec les genoux tendus, réduisant la stabilité et la longueur de poussée.
+  - Se pencher trop en arrière sur les talons au risque de chuter sur le dos.
+  - |-
+    Faire de petits pas saccadés au lieu de glisser efficacement entre chaque poussée.
+search_terms:
+  - patin à glace
+  - roller en ligne
+  - patin à roulettes
+  - skateboard
+  - cardio roller
+  - patinage
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

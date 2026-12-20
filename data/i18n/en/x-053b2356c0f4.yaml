@@ -1,0 +1,61 @@
+exercise_id: x-053b2356c0f4
+language: en
+status: ai_authored
+name: Running Sprints
+description: |-
+  Short, high-output running intervals performed at maximal or near-maximal speed over measured distances to build anaerobic power, top-end speed, and running economy.
+instructions:
+  - |-
+    Warm up thoroughly with easy jogging, dynamic leg swings, high knees, and two to three progressive build-up strides.
+  - |-
+    Set up at the start line of a flat track, turf field, or safe straightaway with a target distance between 40 and 400 meters.
+  - |-
+    Accelerate smoothly with a slight forward torso lean, driving your knees forward and pumping your arms from cheek to hip.
+  - |-
+    Transition into an upright posture at top speed, landing lightly beneath your center of mass and pulling powerfully through the ground.
+  - |-
+    Decelerate gradually over several strides past the finish line rather than stopping abruptly, then rest completely before the next effort.
+cues:
+  - Stay relaxed through your face, neck, and shoulders even at peak effort.
+  - Drive elbows straight back and keep hands moving from hip to cheek.
+  - Strike beneath your hips with a stiff, springy ankle.
+common_mistakes:
+  - |-
+    Starting max-effort sprints without a progressive warm-up, increasing hamstring strain risk.
+  - Overstriding with the foot landing far ahead of the center of mass.
+  - Stopping dead at the finish mark instead of coasting down safely.
+search_terms:
+  - sprints
+  - sprint intervals
+  - track sprints
+  - short sprints
+  - dash
+  - speed work
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

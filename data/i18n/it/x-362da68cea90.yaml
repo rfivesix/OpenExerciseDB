@@ -1,0 +1,69 @@
+exercise_id: x-362da68cea90
+language: it
+status: ai_authored
+translated_from: en
+name: Trazione Negativa alla Sbarra
+description: |-
+  Una progressione solo eccentrica di trazioni alla sbarra che parte con il mento sopra la sbarra e scende lentamente in sospensione per sviluppare la forza di tirata.
+instructions:
+  - |-
+    Posiziona un box o una panca stabile sotto la sbarra se necessario e impugna in presa prona leggermente più larga delle spalle.
+  - |-
+    Sali con un passo o un saltello fluido così che il mento superi la sbarra e il petto le sia vicino, contraendo forte dorsali e bicipiti.
+  - |-
+    Stacca pulitamente i piedi dal supporto e fai una breve pausa in cima senza sollevare le spalle verso le orecchie.
+  - |-
+    Abbassa il corpo nel modo più lento e uniforme possibile — puntando a 3-5 secondi — tenendo ferme le gambe e attivo il core.
+  - |-
+    Termina in sospensione controllata a braccia completamente tese prima di tornare sul supporto per la ripetizione successiva.
+cues:
+  - |-
+    Mantieni le spalle depresse e i gomiti leggermente avanti rispetto al busto mentre scendi.
+  - |-
+    Controlla la velocità in modo uniforme fino all'ultimo terzo in basso evitando di mollare alla fine.
+  - |-
+    Contrai leggermente addominali e glutei per mantenere il corpo in una linea hollow pulita.
+  - Espira in modo costante lungo tutta la fase di discesa.
+common_mistakes:
+  - |-
+    Crollare verso il basso appena il mento scende sotto la sbarra per rilassamento precoce di presa o dorsali.
+  - |-
+    Lasciare ruotare le spalle in avanti e salire verso le orecchie nella posizione alta.
+  - |-
+    Oscillare o scalciare durante il salto iniziale rendendo difficile mantenere tensione costante.
+  - |-
+    Interrompere le ripetizioni prima di distendere completamente le braccia in basso.
+search_terms:
+  - trazioni negative
+  - negative pull up
+  - trazione eccentrica
+  - discesa lenta trazioni
+  - progressione trazioni principianti
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

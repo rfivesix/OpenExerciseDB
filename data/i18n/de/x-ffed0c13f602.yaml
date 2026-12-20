@@ -1,0 +1,65 @@
+exercise_id: x-ffed0c13f602
+language: de
+status: ai_authored
+translated_from: en
+name: Kipping-Klimmzug
+description: |-
+  Ein dynamischer, turnerisch koordinierter Klimmzug mit rhythmischem Wechsel zwischen Hohlkreuz- und Hollow-Spannung sowie Hüftimpuls für flüssige Wiederholungsserien.
+instructions:
+  - |-
+    Hänge dich an eine stabile Klimmzugstange im sicheren Daumen-umfasst-Griff etwas weiter als schulterbreit und achte auf freien Raum nach vorn und hinten.
+  - |-
+    Wechsle kontrolliert zwischen einer gespannten Arch-Position (Brust nach vorn, Füße leicht zurück) und einer Hollow-Position (Rippen eingezogen, Füße leicht vor), gesteuert aus den Schultern.
+  - |-
+    Nutze den Schwung aus der Arch-Position: Ziehe die Hüfte dynamisch nach vorn oben und drücke die Stange gleichzeitig mit zunächst gestreckten Armen nach unten.
+  - |-
+    Ziehe dann kraftvoll mit Latissimus und Armen nach, sodass dein Kinn in einer flüssigen Kurve sauber über die Stange steigt.
+  - |-
+    Drücke dich oben leicht von der Stange weg nach hinten zurück, um geschmeidig in den nächsten Schwung überzugehen.
+cues:
+  - |-
+    Baue erst eine solide Basis aus strikten Klimmzügen und sauberen Kip-Schwüngen auf.
+  - |-
+    Halte beide Beine geschlossen und unter leichter Spannung, damit der Impuls sauber übertragen wird.
+  - Erzeuge den Schwung aus den Schultern statt aus unruhigem Kniebeugen.
+  - |-
+    Drücke dich beim Absenken aktiv von der Stange weg, um die Schultern zu schützen.
+common_mistakes:
+  - Einstieg ins Kipping ohne ausreichende strikte Zugkraft und Schulterkontrolle.
+  - Ungebremstes Fallenlassen in den schlaffen Hang zwischen den Wiederholungen.
+  - Wildes Strampeln oder Anziehen der Knie statt sauberer Arch-Hollow-Spannung.
+  - Griff ohne Daumen um die Stange mit erhöhtem Abrutschrisiko.
+search_terms:
+  - Kipping Pull-up
+  - Kip Pull-up
+  - dynamischer Klimmzug
+  - Schwung Klimmzug
+  - Gymnastik Klimmzug
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

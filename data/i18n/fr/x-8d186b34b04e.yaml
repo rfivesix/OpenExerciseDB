@@ -1,0 +1,56 @@
+exercise_id: x-8d186b34b04e
+language: fr
+status: ai_authored
+translated_from: en
+name: Sit-up au sol
+description: |-
+  L'exercice classique d'abdominaux à amplitude complète réalisé au sol, consistant à soulever l'ensemble du buste vers les cuisses grâce à une flexion du rachis et des hanches.
+instructions:
+  - |-
+    Allongez-vous sur le dos sur un tapis, les genoux fléchis et les pieds à plat au sol (éventuellement calés sous un support).
+  - |-
+    Croisez les bras sur la poitrine ou posez légèrement le bout des doigts près des tempes sans tirer sur la tête.
+  - |-
+    Expirez et enroulez avec fluidité la tête, les épaules et l'ensemble du buste jusqu'à ce que la poitrine se rapproche des cuisses.
+  - |-
+    Inspirez en déroulant la colonne vertèbre par vertèbre vers le tapis avec un contrôle total.
+cues:
+  - |-
+    Gardez les pieds ancrés au sol et évitez de projeter les bras vers l'avant pour tricher.
+  - Redescendez lentement en enroulant le dos au lieu de laisser tomber les épaules.
+common_mistakes:
+  - Croiser les doigts derrière la tête et tirer violemment sur la nuque.
+  - Donner un à-coup pour décoller du tapis à chaque répétition.
+search_terms:
+  - sit-up classique
+  - relevé de buste au sol
+  - sit-up au poids du corps
+  - sit-up pieds calés
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

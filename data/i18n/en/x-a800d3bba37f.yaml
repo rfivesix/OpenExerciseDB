@@ -1,0 +1,59 @@
+exercise_id: x-a800d3bba37f
+language: en
+status: ai_authored
+name: Cable Squat to Row
+description: |-
+  A fluid full-body compound exercise that blends a bodyweight-assisted squat with a standing cable row. Lowering into the squat while the arms extend allows the legs to load deeply, and rising powerfully to standing transitions seamlessly into a strong upper-back row.
+instructions:
+  - |-
+    Set a cable pulley around hip-to-waist height and attach a rope or V-handle. Grip the attachment with both hands and step back until the stack lifts with light tension.
+  - |-
+    Stand shoulder-width apart with toes slightly out, arms straight ahead of you, chest upright, and core braced.
+  - |-
+    Sit hips back and bend your knees into a deep, controlled squat while letting your arms stay extended toward the cable anchor (resist rounding forward).
+  - |-
+    Drive firmly through your whole foot to stand back up; as your hips and knees approach extension, smoothly pull the handle back toward your lower ribs while squeezing your shoulder blades together.
+  - |-
+    Pause momentarily with shoulders back and glutes squeezed at the top, then extend your arms forward again as you descend into the next squat.
+cues:
+  - Use the cable's forward pull to sit comfortably back into a tall squat.
+  - Synchronize the row pull smoothly with the final portion of standing up.
+  - Keep shoulders depressed away from your ears throughout the entire row.
+common_mistakes:
+  - Letting the cable yank the torso forward and round the thoracic or lumbar spine.
+  - Pulling the handle with your arms while still stuck at the bottom of the squat.
+  - |-
+    Rushing repetitions with momentum instead of hitting clear squat depth and full row squeeze.
+search_terms:
+  - Squat Row
+  - Cable Squat Row
+  - Rope Squat to Row
+  - Standing Cable Squat-Row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

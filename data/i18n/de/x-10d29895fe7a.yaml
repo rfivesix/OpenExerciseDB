@@ -1,0 +1,64 @@
+exercise_id: x-10d29895fe7a
+language: de
+status: ai_authored
+translated_from: en
+name: Kettlebell Clean
+description: |-
+  Eine ballistische Hüftstreck-Übung, bei der die Kettlebell aus dem Rückschwung zwischen den Beinen flüssig in die Front-Rack-Position an Unterarm und Oberkörper gebracht wird. Sie schult Explosivkraft der hinteren Kette, Griffkraft und Rumpfstabilität ohne anschließendes Überkopfdrücken.
+instructions:
+  - |-
+    Stelle dich etwas breiter als schulterbreit hin, die Kettlebell steht etwa eine Fußlänge vor dir auf dem Boden. Schiebe die Hüfte mit geradem Rücken nach hinten und greife den Griff mit einer Hand.
+  - |-
+    Ziehe die Kugel kraftvoll und hoch zwischen deine Oberschenkel zurück, um Beinbeuger und Gesäß vorzuspannen.
+  - |-
+    Strecke Hüfte und Knie explosiv in den aufrechten Stand und halte den Ellbogen nah am Brustkorb, damit die Kettlebell eng am Körper nach oben steigt.
+  - |-
+    Sobald die Kugel auf Brusthöhe schwerelos wird, drehst du die Hand geschmeidig um den Griff, sodass die Kettlebell sanft auf Unterarm und vorderer Schulter landet; das Handgelenk bleibt gerade.
+  - |-
+    Stabilisiere kurz in der Rack-Position mit festem Rumpf und tiefgezogener Schulter, kippe die Kugel dann leicht nach vorne ab und führe sie kontrolliert zurück in den nächsten Rückschwung.
+cues:
+  - Führe die Kugel wie an einem Reißverschluss dicht am Oberkörper entlang.
+  - |-
+    Schiebe die Hand aktiv durch den Griff, damit die Kugel geräuschlos am Unterarm landet.
+  - |-
+    Beende den Hüftstoß im stolzen, vollständig aufrechten Stand mit angespanntem Gesäß.
+common_mistakes:
+  - |-
+    Die Kettlebell in einem zu weiten Bogen schwingen zu lassen, sodass sie hart auf den Unterarm schlägt.
+  - |-
+    Die Kugel vorwiegend aus dem Bizeps und der Schulter hochzuziehen statt über den Hüftimpuls.
+  - |-
+    In der Rack-Position ins Hohlkreuz auszuweichen statt den Brustkorb über dem Becken zu stapeln.
+search_terms:
+  - KB Clean
+  - Kettlebell Umsetzen
+  - Einarmiger Kettlebell Clean
+  - Kettlebell Rack Clean
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-c2cbd18e0854
+language: it
+status: ai_authored
+translated_from: en
+name: Squat con Manubri
+description: |-
+  Uno squat bilaterale fondamentale eseguito impugnando una coppia di manubri ai fianchi o appoggiati sulle spalle. Rinforza tutta la parte inferiore del corpo e il core con attrezzatura minima e meccanica accessibile.
+instructions:
+  - |-
+    Posizionati con i piedi circa alla larghezza delle spalle e le punte leggermente rivolte verso l'esterno, tenendo un manubrio in ogni mano ai fianchi in presa neutra (o sulle spalle).
+  - Porta le spalle indietro, apri il petto e inspira stabilizzando il core.
+  - |-
+    Piega insieme anche e ginocchia per scendere fluidamente finché le cosce raggiungono il parallelo o poco sotto.
+  - |-
+    Tieni entrambi i manubri vicini ai lati esterni delle cosce e i piedi saldamente piatti a terra.
+  - |-
+    Spingi in modo uniforme attraverso tutta la pianta dei piedi per risalire, espirando vicino alla cima.
+cues:
+  - Mantieni i manubri fermi e vicini lungo i fianchi.
+  - Guida le ginocchia in modo fluido sopra le punte dei piedi.
+  - Siediti tra le anche mantenendo sempre il petto alto.
+  - Spingi con l'intera pianta del piede evitando di sbilanciarti sulle punte.
+common_mistakes:
+  - Lasciare collassare le ginocchia verso l'interno durante la risalita.
+  - Incurvare la parte alta o bassa della schiena sotto il carico.
+  - Lasciare oscillare i manubri in avanti trascinando giù il busto.
+  - Fermarsi troppo in alto anziché scendere a una profondità completa confortevole.
+search_terms:
+  - squat con manubri
+  - dumbbell squat
+  - squat due manubri
+  - suitcase squat manubri
+  - squat gambe manubri
+  - db squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

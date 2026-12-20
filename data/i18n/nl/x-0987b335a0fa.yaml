@@ -1,0 +1,61 @@
+exercise_id: x-0987b335a0fa
+language: nl
+status: ai_authored
+translated_from: en
+name: Kettlebell Gorilla Row
+description: |-
+  Een afwisselende voorovergebogen kettlebell row vanuit een brede heupbuiging, waarbij één bel stevig tegen de grond wordt geduwd voor stabiliteit terwijl de andere naar de heup roeit.
+instructions:
+  - |-
+    Zet twee gelijke kettlebells naast elkaar op de vloer en ga breed staan met de bellen tussen je voeten.
+  - |-
+    Scharnier diep in de heupen met zachte knieën en een vlakke, aangespannen rug en pak beide handvatten stevig vast.
+  - |-
+    Duw de niet-werkende kettlebell actief recht de vloer in om schouder- en rompstabiliteit vast te zetten.
+  - |-
+    Roei de andere kettlebell naar achteren en omhoog richting je onderste ribben en heup terwijl je je schouderblad naar je wervelkolom knijpt.
+  - |-
+    Zet de bel netjes terug op de grond, verplaats de neerwaartse druk naar die kant en herhaal met de andere arm.
+cues:
+  - Houd je borst trots en je heupen de hele set naar achteren.
+  - Duw stevig in de stilstaande bel zodat je romp niet meedraait.
+  - Trek de elleboog richting je achterzak in plaats van recht omhoog te duwen.
+common_mistakes:
+  - |-
+    De onderrug bollen doordat de heupen te hoog staan of de hamstrings te strak zijn.
+  - |-
+    De schouders tijdens het trekken opendraaien in plaats van rotatie tegen te gaan.
+  - Te rechtop staan en het gewicht met de bovenste trapezius omhoog trekken.
+search_terms:
+  - kettlebell gorilla row
+  - gorilla row
+  - afwisselende kettlebell row
+  - dubbele kettlebell vloer row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-21d9fc7c827d
+language: nl
+status: ai_authored
+translated_from: en
+name: Machine Rotary Calf Extension
+description: |-
+  Zittende kuitoefening met gestrekte benen op een horizontale of roterende kuitmachine, waarbij je via de ballen van je voeten tegen een draaiende voetplaat duwt zonder belasting van de wervelkolom.
+instructions:
+  - |-
+    Stel de zitting zo af dat je benen bijna gestrekt zijn met een lichte buiging in de knieën wanneer de ballen van je voeten stevig op de onderste helft van de voetplaat staan.
+  - |-
+    Ga rechtop tegen de rugleuning zitten, pak de zijgrepen stevig vast om je heupen vast te zetten en ontgrendel of laad het gewicht.
+  - |-
+    Laat je hielen rustig naar je toe zakken tot je een volledige, comfortabele rek in je kuiten voelt.
+  - |-
+    Duw krachtig via de ballen van je voeten en grote tenen om de voetplaat weg te kantelen, en pauzeer kort bij volledige strekking van de enkel.
+  - |-
+    Keer langzaam en gecontroleerd terug naar de diepe rek voordat je aan de volgende herhaling begint.
+cues:
+  - |-
+    Duw gelijkmatig door de bal van je voet met nadruk op de kant van de grote teen zodat je enkels neutraal blijven.
+  - Pauzeer een volle tel zowel onderin bij de rek als bovenin bij de aanspanning.
+  - Houd je knieën vast in een lichte strekking zodat de kuiten al het werk doen.
+common_mistakes:
+  - De knieën buigen en strekken om de plaat naar voren te duwen.
+  - Snel uit de onderste rek terugveren en de bovenste samentrekking inkorten.
+  - De enkels naar buiten laten rollen richting de kleine tenen.
+search_terms:
+  - rotary calf machine
+  - horizontale calf press
+  - zittende kuitextensie machine
+  - calf extension machine
+  - rotary calf press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

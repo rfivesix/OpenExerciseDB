@@ -1,0 +1,68 @@
+exercise_id: x-ca5d15a157f0
+language: it
+status: ai_authored
+translated_from: en
+name: Hip Thrust a Corpo Libero
+description: |-
+  Un esercizio bilaterale per i glutei eseguito con la parte alta della schiena appoggiata su una panca, spingendo le anche fino alla completa estensione con il solo peso corporeo.
+instructions:
+  - |-
+    Siediti a terra con la schiena appoggiata a una panca stabile in modo che il bordo cada appena sotto le scapole.
+  - |-
+    Appoggia entrambi i piedi piatti a una larghezza leggermente superiore a quella delle anche, in modo che le tibie risultino verticali a fine salita.
+  - |-
+    Appoggia delicatamente le mani sulle cosce o dietro la testa, retrai leggermente il mento e attiva il core.
+  - |-
+    Spingi in modo uniforme con talloni e centro del piede per sollevare il bacino finché busto e cosce non formano una linea orizzontale dritta.
+  - |-
+    Fai una pausa con una forte contrazione dei glutei senza inarcare la zona lombare, poi scendi fluidamente sotto controllo verso il pavimento.
+cues:
+  - |-
+    Ruota in modo pulito sul bordo della panca mantenendo lo sguardo rivolto in avanti.
+  - |-
+    Porta leggermente il bacino in retroversione in chiusura per concentrare la tensione sui glutei.
+  - |-
+    Spingi le ginocchia leggermente verso l'esterno in linea con le punte dei piedi in ogni ripetizione.
+  - |-
+    Sposta i piedi più avanti se senti prevalere i quadricipiti, o leggermente più indietro se intervengono troppo i femorali.
+common_mistakes:
+  - |-
+    Iperestendere la zona lombare in cima invece di fermarsi all'estensione neutra dell'anca.
+  - |-
+    Lasciare cadere la testa all'indietro sulla panca spingendo la gabbia toracica verso l'alto.
+  - Lasciare collassare le ginocchia verso l'interno durante la spinta.
+  - Eseguire su e giù velocemente senza mantenere la contrazione dei glutei in cima.
+search_terms:
+  - hip thrust corpo libero
+  - hip thrust senza pesi
+  - spinte bacino su panca
+  - glute thrust corpo libero
+  - bodyweight hip thrust
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

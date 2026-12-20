@@ -1,0 +1,64 @@
+exercise_id: x-192262dfff01
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat pausé à la barre
+description: |-
+  Un back squat bilatéral à la barre réalisé avec un arrêt strict et immobile en bas avant de remonter. Supprimer le réflexe d'étirement développe la force de démarrage en sortie de trou, la stabilité posturale et l'hypertrophie des jambes.
+instructions:
+  - |-
+    Placez la barre à hauteur du haut de la poitrine dans un rack, décrochez-la solidement sur le haut du dos et reculez dans votre posture habituelle.
+  - |-
+    Prenez une profonde inspiration abdominale, gainez fortement le tronc et descendez sous contrôle en fléchissant hanches et genoux ensemble.
+  - |-
+    Atteignez la pleine profondeur cuisses à la parallèle ou en dessous et figez-vous complètement pendant 1 à 3 secondes sans relâcher la tension ni vous reposer sur les mollets.
+  - |-
+    Poussez explosivement vers le haut à travers le milieu du pied en gardant la poitrine haute et les genoux dans l'axe des orteils.
+  - |-
+    Expirez près du sommet, reprenez votre gainage et répétez le nombre de répétitions prévu.
+cues:
+  - |-
+    Maîtrisez le point bas : restez gainé et totalement immobile pendant le décompte.
+  - Écartez légèrement le sol avec les pieds en sortant de la pause.
+  - Gardez la trajectoire de la barre bien verticale au-dessus du milieu du pied.
+  - Évitez de vous affaisser ou de rebondir au moment de la transition.
+common_mistakes:
+  - Écourter la pause ou dériver lentement au lieu de s'immobiliser complètement.
+  - Perdre le gainage en bas et laisser le bas du dos s'arrondir.
+  - Basculer sur les orteils ou laisser les hanches remonter avant la poitrine.
+  - Utiliser une charge trop lourde empêchant une profondeur et un gainage propres.
+search_terms:
+  - squat pausé
+  - pause squat barre
+  - back squat pause
+  - squat tempo pause
+  - squat arrêt en bas
+  - squat isométrique bas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-97fc21feb069
+language: en
+status: ai_authored
+name: Sled Pull
+description: |-
+  A versatile loaded sled exercise performed by dragging or pulling weight across a measured lane using a rope, strap, or harness. Whether executed hand-over-hand facing the sled or walking backward under tension, it builds full-body work capacity, pulling strength, and joint-friendly leg endurance.
+instructions:
+  - |-
+    Load a weight sled appropriately for the track surface and attach a thick rope, strap handles, or harness securely.
+  - |-
+    For a hand-over-hand rope pull: sit back into a low athletic quarter-squat facing the sled, brace your core, and alternate strong pulls with each hand until the sled reaches your marker.
+  - |-
+    For a backward sled drag: hold the straps with straight arms, lean slightly back with chest up and glutes engaged, and march backward in steady heel-to-toe or ball-of-foot steps.
+  - |-
+    Maintain crisp rhythm and even breathing until the target distance or time is complete.
+  - |-
+    Reset cleanly and allow the sled to come to a full stop before dropping handles or reversing direction.
+cues:
+  - Stay low and rooted with your hips loaded rather than bending at the waist.
+  - Keep continuous tension on the rope or strap—avoid letting slack snap back.
+  - Drive deliberately through each step or pull stroke without rushing balance.
+common_mistakes:
+  - Rounding the lower back and jerking the rope violently with spinal flexion.
+  - |-
+    Walking upright too tall on backward drags instead of leaning back into the load.
+  - Overloading the sled so movement stalls instead of flowing steadily.
+search_terms:
+  - Rope Sled Pull
+  - Sled Drag
+  - Prowler Pull
+  - Backward Sled Pull
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

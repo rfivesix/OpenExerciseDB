@@ -1,0 +1,60 @@
+exercise_id: x-82376d425970
+language: sv
+status: ai_authored
+translated_from: en
+name: Snowboard
+description: |-
+  Utomhussport på snö som ställer stora krav på uthållig statisk benstyrka, bålbalans, dynamisk böjning i knä och fotled samt mjuka kantövergångar.
+instructions:
+  - |-
+    Se till att boots, bindningar, bräda och skyddsutrustning som hjälm är korrekt inställda och säkrade innan du åker.
+  - |-
+    Stå centrerat över brädan med böjda knän, höfterna rakt över brädan, axlarna parallella med brädan och blicken i färdriktningen.
+  - |-
+    Inled svängar genom att mjukt skifta trycket mellan hälkant och tåkant med hjälp av fotleder, knän och höfter tillsammans.
+  - |-
+    Dämpa gupp och växlande snöförhållanden med aktiva, fjädrande ben i stället för att låsa lederna.
+  - |-
+    Ta regelbundna pauser i långa backar och drick vatten under passet för att behålla kontroll och balans.
+cues:
+  - Håll vikten lätt framåt över mitten till främre foten när du inleder svängar.
+  - Rör fotleder, knän och höfter ihop i stället för att bara svänga överkroppen.
+  - Skanna långt nedåt i backen för att förutse terräng och andra åkare.
+common_mistakes:
+  - Att luta sig bakåt mot brädans bakdel och tappa kantgreppet vid styrning.
+  - Att motrotera axlarna i stället för att styra mjukt från underkroppen.
+  - Att åka med stela, raka ben på ojämn snö.
+search_terms:
+  - snowboardåkning
+  - bräda
+  - vintersport
+  - snowboarding
+  - alpin bräda
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

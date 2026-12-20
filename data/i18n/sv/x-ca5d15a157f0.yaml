@@ -1,0 +1,64 @@
+exercise_id: x-ca5d15a157f0
+language: sv
+status: ai_authored
+translated_from: en
+name: Hip thrust med kroppsvikt
+description: |-
+  En bilateral sätesövning med övre ryggen vilande mot en bänk där du driver höften upp till full sträckning med kroppsvikten.
+instructions:
+  - |-
+    Sätt dig på golvet med ryggen mot en stabil bänk så att kanten vilar strax under skulderbladen.
+  - |-
+    Placera båda fötterna plant något bredare än höftbrett, så att smalbenen står lodrätt när höften når toppläget.
+  - |-
+    Låt händerna vila lätt på låren eller bakom huvudet, dra in hakan lätt och spänn bålen.
+  - |-
+    Tryck jämnt genom båda hälarna och mellanfötterna för att lyfta höften tills överkropp och lår bildar en rak horisontell linje.
+  - |-
+    Pausa med en stadig sätesanspänning utan att svanka i ländryggen, och sänk sedan mjukt och kontrollerat tillbaka mot golvet.
+cues:
+  - Led rörelsen rent över bänkkanten och håll blicken snett framåt.
+  - Rulla in svanskotan lätt i toppläget för att hålla spänningen i sätet.
+  - Pressa knäna lätt utåt i linje med tårna under hela repetitionen.
+  - |-
+    Flytta fötterna lite framåt om framsida lår tar över, eller något närmare om baksida lår dominerar.
+common_mistakes:
+  - |-
+    Att översträcka ländryggen i toppläget i stället för att stanna i neutral höftsträckning.
+  - Att kasta huvudet bakåt mot bänken och skjuta upp bröstkorgen.
+  - Att låta knäna falla inåt när höften drivs uppåt.
+  - Att skynda upp och ner utan att stanna och klämma ihop sätet i toppen.
+search_terms:
+  - hip thrust kroppsvikt
+  - höftlyft kroppsvikt
+  - hip thrust utan vikt
+  - säteslyft bänk
+  - bodyweight hip thrust
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

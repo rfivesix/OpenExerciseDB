@@ -1,0 +1,61 @@
+exercise_id: x-a800d3bba37f
+language: sv
+status: ai_authored
+translated_from: en
+name: Knäböj till rodd i kabelmaskin
+description: |-
+  En följsam helkroppsövning som kombinerar en assisterad knäböj med en stående kabelrodd, där du sjunker djupt ned med raka armar och driver upp till en stark rodd för övre ryggen.
+instructions:
+  - |-
+    Ställ en kabeltrissa ungefär i höft- till midjehöjd och fäst ett rep eller V-handtag. Greppa med båda händerna och kliv bakåt tills viktmagasinet lyfter med lätt spänning.
+  - |-
+    Stå axelbrett med tårna lätt utåt, raka armar framför dig, upprätt bröst och spänd bål.
+  - |-
+    Sätt dig bakåt och böj knäna till en djup, kontrollerad knäböj medan armarna hålls sträckta mot kabelns fästpunkt utan att ryggen rundas.
+  - |-
+    Tryck stadigt genom hela foten för att resa dig upp; när höfter och knän närmar sig full sträckning drar du mjukt handtaget mot nedre revbenen och klämmer ihop skulderbladen.
+  - |-
+    Pausa ett ögonblick med axlarna bakåt och sätet spänt i toppläget, och sträck sedan armarna framåt igen medan du går ned i nästa knäböj.
+cues:
+  - Använd kabelns drag framåt för att sitta bekvämt bakåt i en upprätt knäböj.
+  - Synkronisera roddraget mjukt med den sista delen av uppresningen.
+  - Håll axlarna sänkta bort från öronen genom hela rodden.
+common_mistakes:
+  - Att låta kabeln dra fram överkroppen så att bröst- eller ländrygg rundas.
+  - |-
+    Att dra in handtaget med armarna medan du fortfarande är kvar i botten av knäböjen.
+  - |-
+    Att stressa med fart i stället för att nå tydligt knäböjsdjup och full roddspänning.
+search_terms:
+  - cable squat to row
+  - squat row kabel
+  - knäböj och rodd
+  - reprodd knäböj
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

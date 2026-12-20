@@ -1,0 +1,50 @@
+exercise_id: x-582e711fbcd1
+language: ja
+status: ai_authored
+translated_from: en
+name: デュアル・ハイケーブル・オーバーヘッドカール
+description: 上腕を床と平行に上げた姿勢で行うダブルバイセップス形式のケーブルカール。上腕二頭筋に持続的な負荷と強いピーク収縮を与える。
+instructions:
+  - デュアルケーブルタワーの両プーリーを肩またはやや高めの位置に設定し、シングルDハンドルを取り付ける。
+  - スタックの中央に立って手のひらを上にして左右のハンドルを握り、両腕を真横に伸ばして床と平行に上げる。
+  - 肘を高く固定したまま、両方のハンドルを頭の両側に向かって内側へカールし、力強く収縮させる。
+  - 肘が下がらないように保ちながら、両腕を十字の開始位置までゆっくり伸ばし戻す。
+cues:
+  - フロントダブルバイセップスのポーズのように、上腕の位置を空中でピタッと固定する。
+  - ピーク収縮で小指側をわずかに内側へ向ける意識で行う。
+common_mistakes:
+  - ハンドルを内側に引くにつれて肘が下がってしまう。
+  - 重すぎる重量を使ってしまい、肩がすくんだり前に引き込まれたりする。
+search_terms:
+  - ケーブル クルシフィックスカール
+  - ダブルバイセップス ケーブルカール
+  - ハイケーブルカール
+  - オーバーヘッド ケーブルカール
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

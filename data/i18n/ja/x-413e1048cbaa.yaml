@@ -1,0 +1,56 @@
+exercise_id: x-413e1048cbaa
+language: ja
+status: ai_authored
+translated_from: en
+name: インドアサイクリング（スピニング）
+description: |-
+  ウェイトフライホイール付きインドアバイクで行う時間ベースの有酸素ワークアウト。可変抵抗、シッティングケイデンス、インターバルスプリント、スタンディングクライムを組み合わせる。
+instructions:
+  - ペダル最下点で膝にわずかな曲がりが残るよう腰骨付近の高さにサドルを合わせ、ハンドル高さと前後リーチを快適に設定する。
+  - ビンディングまたはトゥケージを確実に固定し、安全のため負荷ノブを少し締めてから5分間の軽いウォームアップペダリングを始める。
+  - 一定ペース、シッティングでのスピードプッシュ、高負荷でのダンシング（立ち漕ぎ）クライムなど、計画したメニューを進める。
+  - 立ち漕ぎで登る時はフライホイールに十分な負荷をかけ、ペダルの上へ軽く前傾してハンドルを握る手はリラックスさせる。
+  - 終了前に数分間、徐々に負荷を軽くして楽にペダルを回し、フライホイールを止める前に心拍数を落ち着かせる。
+cues:
+  - ハンドルの上で腕をロックせず、肩の力を抜いて肘を軽く曲げておく。
+  - 踏み下ろしと引き上げの両方で滑らかなペダリングを行う。
+  - サドルから立ち上がる前には必ず十分な負荷を追加する。
+common_mistakes:
+  - ほぼ無負荷でコントロール不能な高回転になり、サドルの上で体が跳ねてしまう。
+  - 丸めた肩と手首に過度の体重を預けてしまう。
+  - サドルが高すぎたり低すぎたりして、膝や股関節に違和感が出る。
+search_terms:
+  - スピニング
+  - スピンバイク
+  - インドアサイクル
+  - フィットネスバイク
+  - フライホイールバイク
+  - サイクリングレッスン
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

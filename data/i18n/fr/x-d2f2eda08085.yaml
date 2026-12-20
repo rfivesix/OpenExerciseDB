@@ -1,0 +1,62 @@
+exercise_id: x-d2f2eda08085
+language: fr
+status: ai_authored
+translated_from: en
+name: Burpees par-dessus la barre
+description: |-
+  Une variante de burpee très intense réalisée à côté ou face à une barre posée au sol. Après un burpee complet poitrine au sol, vous sautez latéralement ou de face pieds joints par-dessus la barre et enchaînez immédiatement de l'autre côté.
+instructions:
+  - |-
+    Posez une barre chargée ou à vide dans un espace dégagé des deux côtés. Placez-vous parallèlement (latéral) ou face à la barre.
+  - |-
+    Posez les mains au sol, envoyez les pieds en planche et abaissez complètement la poitrine et les cuisses au sol.
+  - |-
+    Repoussez énergiquement le sol en ramenant vivement les pieds près des mains sans perdre de temps à vous redresser entièrement.
+  - |-
+    Décollez des deux pieds ensemble et sautez proprement par-dessus la barre en atterrissant en douceur de l'autre côté.
+  - |-
+    Enchaînez immédiatement le burpee suivant sur le nouveau côté en maintenant une respiration régulière.
+cues:
+  - |-
+    Restez bas au-dessus de la barre lors du saut : passez proprement sans sauter inutilement haut.
+  - |-
+    Faites un décollage net pieds joints et une réception souple genoux légèrement fléchis.
+  - Régulez votre souffle pour rester constant sur les longues séries.
+common_mistakes:
+  - |-
+    Décaler l'impulsion un pied après l'autre alors qu'un saut pieds joints est recherché.
+  - Accrocher un orteil dans la barre par précipitation sous forte fatigue.
+  - Creuser excessivement le bas du dos en repoussant le sol.
+search_terms:
+  - burpee bar-facing
+  - burpee latéral par-dessus la barre
+  - burpee over the bar
+  - burpees saut barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,56 @@
+exercise_id: x-d2253cd0c4b2
+language: ja
+status: ai_authored
+translated_from: en
+name: バンドアシスト・プルアップ（懸垂）
+description: 鉄棒に吊るしたループバンドに足または膝をかけてボトム局面を補助する、懸垂の段階的プログレッション種目です。
+instructions:
+  - 太めのループバンドを懸垂バーの中央へ均等に垂れるよう確実に結びつけます。
+  - 必要に応じてボックスやベンチを使い、バンドの制御を保ったまま片足・両足または膝を下のループへ安全に入れます。
+  - 肩幅よりやや広いオーバーハンドグリップで握り、肩をアクティブに保って体幹を締めた腕の伸びたハング姿勢になります。
+  - 肩甲骨を下げ、肘を肋骨の方へ引き下げるようにして顎をバーの上までしっかり引き上げます。
+  - 次のレップ前に腕が真っ直ぐ伸びきるまで滑らかに下ろし、終了後は注意してバンドから足を外します。
+cues:
+  - バンドが靴から外れないよう、両脚を揃えて真っ直ぐ下へ保ちます。
+  - ボトムの伸びで反動を使わず、一瞬止めてから引き始めましょう。
+  - 胸を軽くバーへ近づけながら、肘を真下へ引き落とす意識で引きます。
+  - ストリクトな引く筋力が伸びてきたら、徐々に細いバンドへ移行しましょう。
+common_mistakes:
+  - 厚すぎるバンドを使い、ボトムの負荷がほとんどなくなってしまうこと。
+  - 引き伸ばされたバンドの反動で勢いよく跳ね上がってしまうこと。
+  - 脚の緊張を緩めてバンドが足裏や膝の裏から外れてしまうこと。
+  - ハーフレンジになり、ボトムで肘をしっかり伸ばしきらないこと。
+search_terms:
+  - チューブ懸垂
+  - バンド懸垂
+  - 補助付き懸垂
+  - バンドアシストチンニング
+  - ゴムバンドプルアップ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,62 @@
+exercise_id: x-e9d1d06da11b
+language: fr
+status: ai_authored
+translated_from: en
+name: Presse à cuisses unilatérale
+description: |-
+  Une presse à cuisses exécutée sur une seule jambe, sur machine horizontale ou inclinée à 45 degrés, pour corriger les déséquilibres droite-gauche et charger les quadriceps et fessiers avec maintien dorsal.
+instructions:
+  - |-
+    Installez-vous sur une presse horizontale ou à 45 degrés en plaçant le pied porteur légèrement vers le centre du plateau.
+  - |-
+    Laissez la jambe libre confortablement posée de côté au sol ou sur le cadre sans participer à la poussée.
+  - |-
+    Maintenez le bas du dos, les fessiers et le bassin fermement collés contre le dossier et tenez les poignées latérales.
+  - |-
+    Déverrouillez la sécurité (sur une presse à 45°) et fléchissez lentement jusqu'à une flexion profonde confortable sans décoller la hanche du coussin.
+  - |-
+    Poussez uniformément dans tout le pied porteur jusqu'à l'extension, juste avant de verrouiller le genou. Terminez toutes les répétitions avant de changer de jambe.
+cues:
+  - |-
+    Gardez le genou porteur aligné directement au-dessus des deuxième et troisième orteils.
+  - |-
+    Arrêtez la descente juste avant que le coccyx ne s'enroule ou ne décolle du siège.
+  - |-
+    Commencez par la jambe la plus faible et réalisez exactement le même nombre de répétitions de l'autre côté.
+common_mistakes:
+  - Laisser le genou porteur rentrer vers l'intérieur pendant la poussée.
+  - Laisser le bassin vriller ou se soulever du dossier au point bas.
+  - S'aider de la jambe libre ou verrouiller durement le genou porteur en haut.
+search_terms:
+  - presse à cuisses une jambe
+  - presse unilatérale machine
+  - single leg press
+  - presse 45 degrés une jambe
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

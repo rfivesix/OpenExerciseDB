@@ -1,0 +1,63 @@
+exercise_id: x-e8c7eab8416d
+language: de
+status: ai_authored
+translated_from: en
+name: Latzug-Maschine
+description: |-
+  Eine sitzende Hebelarm-Latzugmaschine mit Oberschenkelpolstern, die beide Arme auf einer geführten, oft leicht zusammenlaufenden Bahn Richtung obere Brust führt.
+instructions:
+  - |-
+    Stelle Sitzhöhe und Oberschenkelpolster so ein, dass deine Beine fest fixiert sind und du die Griffe oben mit fast gestreckten Armen erreichst.
+  - |-
+    Sitze aufrecht mit angehobener Brust und umfasse die festen oder konvergierenden Hebelgriffe sicher.
+  - |-
+    Beginne jede Wiederholung aus einer ruhigen oberen Dehnung, indem du die Schulterblätter nach unten ziehst.
+  - |-
+    Ziehe die Griffe kraftvoll Richtung obere Brust und führe die Ellbogen seitlich zu den Rippen, halte die Spannung kurz im Latissimus.
+  - |-
+    Führe die Arme kontrolliert zurück in die volle Streckung, ohne das Gewicht aufschlagen zu lassen.
+cues:
+  - |-
+    Führe die Ellbogen direkt seitlich nach unten statt aus den Handgelenken nach hinten zu ziehen.
+  - Halte den Oberkörper stabil leicht aufrecht, ohne mit Schwung zurückzufallen.
+  - Ziehe mit beiden Händen absolut gleichmäßig.
+  - Halte Kopf und Nacken ruhig in neutraler Verlängerung der Wirbelsäule.
+common_mistakes:
+  - Starkes Zurückschaukeln des Oberkörpers bei zu schwerem Gewicht.
+  - Zu locker eingestellte Oberschenkelpolster, sodass die Hüfte vom Sitz abhebt.
+  - Hochziehen der Schultern Richtung Ohren in der untersten Position.
+  - Unkontrolliertes Zurückfallenlassen der Hebelarme.
+search_terms:
+  - Machine Lat Pulldown
+  - Latzugmaschine
+  - Hebelarm Latzug
+  - Lat Maschine
+  - Plate Loaded Lat Pulldown
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

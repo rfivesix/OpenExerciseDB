@@ -1,0 +1,63 @@
+exercise_id: x-d5b68a581408
+language: fr
+status: ai_authored
+translated_from: en
+name: Tour du monde aux haltères
+description: |-
+  Un exercice d'isolation allongé sur banc plat utilisant des haltères légers pour tracer un large demi-cercle depuis les hanches jusqu'au-dessus de la tête, travaillant à la fois la mobilité d'épaule, les pectoraux et les deltoïdes antérieurs.
+instructions:
+  - |-
+    Allongez-vous à plat sur un banc avec une paire d'haltères légers, paumes vers le haut le long des hanches et pieds fermement posés au sol.
+  - |-
+    Gardez une légère flexion fixe des coudes, rétractez doucement les épaules et gainez le tronc pour stabiliser le bas du dos.
+  - |-
+    Tracez avec les deux bras un grand demi-cercle fluide parallèle au sol en passant loin sur les côtés jusqu'à ce que les haltères se rejoignent légèrement derrière la tête.
+  - |-
+    Marquez une courte pause dans l'étirement haut sans laisser les côtes se soulever.
+  - |-
+    Inversez exactement la même large trajectoire en douceur jusqu'à ramener les haltères le long des hanches.
+cues:
+  - |-
+    Utilisez des charges légères : le long bras de levier crée une forte contrainte sur les épaules.
+  - |-
+    Gardez les mains juste au-dessus du niveau du banc sur un cercle fluide et maîtrisé.
+  - Gardez les côtes basses lorsque vos bras passent au-dessus de la tête.
+common_mistakes:
+  - Prendre des haltères trop lourds et stresser l'articulation de l'épaule.
+  - |-
+    Cambrer excessivement le bas du dos en décollant du banc lorsque les bras reculent.
+  - Précipiter le demi-cercle ou trop plier et tendre les coudes.
+search_terms:
+  - around the world haltères
+  - tour du monde pectoraux
+  - écarté circulaire allongé
+  - around the world banc plat
+  - cercle pectoraux épaules
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

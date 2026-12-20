@@ -1,0 +1,63 @@
+exercise_id: x-39de6830907f
+language: nl
+status: ai_authored
+translated_from: en
+name: Schaatsen / Skaten
+description: |-
+  Recreatief of duurgericht schaatsen, skeeleren, rolschaatsen of skateboarden, gericht op afzetuithoudingsvermogen van de benen, zijwaartse heupstabiliteit, balans en conditie.
+instructions:
+  - |-
+    Zorg voor goed passende schaatsen of skates en draag beschermende uitrusting passend bij de ondergrond.
+  - |-
+    Neem een atletische houding aan met gebogen knieën, heupen licht naar achteren, gecentreerd gewicht en blik vooruit.
+  - |-
+    Zet zijwaarts en licht achterwaarts af over de hele rand van het ijzer of de wieltjes terwijl je op het andere been vooruit glijdt.
+  - |-
+    Breng het afzetbeen soepel terug onder je heupen en wissel ritmisch af met een ontspannen armzwaai.
+  - |-
+    Regel je snelheid met gecontroleerde bochten of remtechnieken en sluit af met rustig uitglijden.
+cues:
+  - Blijf laag in heupen en knieën voor betere kantencontrole en afzetkracht.
+  - Houd je borst op en kijk ver vooruit in plaats van naar je voeten.
+  - |-
+    Maak elke zijwaartse afzet netjes af voordat je het gewicht naar het glijbeen verplaatst.
+common_mistakes:
+  - Te rechtop staan met gestrekte knieën, wat balans en paslengte vermindert.
+  - Te ver naar achteren op de hielen leunen met kans op achterover vallen.
+  - |-
+    Korte, gehaaste stapjes nemen in plaats van efficiënt te glijden tussen de afzetten.
+search_terms:
+  - schaatsen
+  - skeeleren
+  - inline skaten
+  - rolschaatsen
+  - skateboarden
+  - skating cardio
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

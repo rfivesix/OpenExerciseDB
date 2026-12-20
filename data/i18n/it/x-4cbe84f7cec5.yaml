@@ -1,0 +1,64 @@
+exercise_id: x-4cbe84f7cec5
+language: it
+status: ai_authored
+translated_from: en
+name: Panca piana al multipower
+description: |-
+  Distensione su panca piana eseguita lungo la guida vincolata del multipower (Smith machine). La traiettoria fissa elimina le richieste di bilanciamento laterale permettendo di concentrarsi su forza di spinta e tensione controllata sul petto, spesso con fermi di sicurezza integrati.
+instructions:
+  - |-
+    Centra una panca piana sotto la barra del multipower in modo che la guida scorra direttamente sopra la porzione medio-inferiore del petto quando sei sdraiato. Imposta i fermi di sicurezza appena sotto il livello del petto.
+  - |-
+    Pianta saldamente i piedi, stringi le scapole indietro e in basso contro la panca e impugna la barra poco più larga delle spalle.
+  - |-
+    Ruota la barra avanti o indietro per sganciarla dai fermi e tienila stabile sopra il petto.
+  - |-
+    Abbassa la barra con controllo lungo la guida finché sfiora o si avvicina alla parte centrale del petto con i gomiti a circa 45 gradi dal busto.
+  - |-
+    Spingi con energia verso l'alto fino appena prima del blocco completo dei gomiti mantenendo attivo il petto, poi riaggancia in sicurezza a fine serie.
+cues:
+  - |-
+    Controlla la posizione della panca a bilanciere scarico affinché la traiettoria fissa cada nel punto ideale sul petto.
+  - |-
+    Spingi saldamente la parte alta della schiena nel cuscino e i piedi a terra per tutta la ripetizione.
+  - |-
+    Mantieni un tempo costante in discesa invece di lasciar cadere rapidamente il bilanciere sui fermi.
+common_mistakes:
+  - |-
+    Sistemare la panca troppo avanti o indietro facendo arrivare la barra vicino alla gola o alla pancia.
+  - Aprire i gomiti a 90 gradi creando fastidi alle spalle lungo la guida rigida.
+  - |-
+    Omettere la regolazione dei fermi di sicurezza quando ci si allena da soli vicino al cedimento.
+search_terms:
+  - panca piana Smith machine
+  - distensioni panca multipower
+  - bench press multipower
+  - petto panca guidata
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

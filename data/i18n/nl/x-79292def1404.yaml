@@ -1,0 +1,61 @@
+exercise_id: x-79292def1404
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Upright Row
+description: |-
+  Een verticale trekoefening met een rechte barbell om tegelijkertijd de middelste schouderspieren en bovenste trapezius te ontwikkelen.
+instructions:
+  - |-
+    Ga rechtop staan met voeten op heupbreedte en houd een rechte barbell voor je dijen vast met een bovenhandse greep iets smaller dan schouderbreedte (of schouderbreedte voor extra schoudercomfort).
+  - Span je core aan, trek je schouders rustig omlaag en houd je borst opgericht.
+  - |-
+    Trek de barbell verticaal dicht langs je romp omhoog door je ellebogen naar buiten en omhoog te sturen tot je bovenarmen bijna parallel aan de vloer staan.
+  - |-
+    Pauzeer kort wanneer de stang ter hoogte van je bovenborst komt zonder je polsen onnatuurlijk te buigen.
+  - |-
+    Laat de barbell langzaam langs de voorkant van je lichaam terugzakken tot gestrekte armen.
+cues:
+  - |-
+    Maak je greep iets breder richting schouderbreedte als een smalle greep vooraan in de schouder knelt.
+  - |-
+    Denk aan het optillen van je ellebogen naar buiten en omhoog in plaats van met je handen te trekken.
+  - Stop met trekken zodra je ellebogen ongeveer schouderhoogte bereiken.
+common_mistakes:
+  - |-
+    Een te smalle greep pakken en hoog tot de kin trekken, wat extra schouderinklemming geeft.
+  - Met de heupen zwaaien om de stang omhoog te gooien.
+  - De barbell ver bij de romp vandaan laten drijven.
+search_terms:
+  - barbell upright row
+  - bb upright row
+  - upright row stang
+  - staand roeien barbell
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

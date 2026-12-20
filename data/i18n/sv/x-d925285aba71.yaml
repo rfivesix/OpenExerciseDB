@@ -1,0 +1,57 @@
+exercise_id: x-d925285aba71
+language: sv
+status: ai_authored
+translated_from: en
+name: Kettlebell runt kroppen
+description: |-
+  En flytande stående uppvärmnings- och bålstabilitetsövning där en kettlebell förs mjukt i cirkel runt höfter och överkropp, vilket aktiverar axlar, grepp och antirotationsbål.
+instructions:
+  - |-
+    Stå upprätt med fötterna ungefär axelbrett isär, mjuka knän och spänd bål och säte, med en kettlebell i handtaget framför höfterna.
+  - |-
+    Börja föra kettlebellen mjukt åt ena sidan runt höften med avslappnade armar nära kroppen.
+  - Lämna över handtaget rent bakom ländryggen till motsatt hand.
+  - |-
+    För kettlebellen runt den andra höften tillbaka till framsidan och byt hand igen för att fullborda ett varv.
+  - Utför önskat antal varv åt ena hållet och byt sedan riktning.
+cues:
+  - Håll överkroppen helt rak och stilla – motstå draget att gunga eller luta.
+  - Gör överlämningen nära kroppen så att rörelsen förblir mjuk och förutsägbar.
+  - Använd en lätt kettlebell tills överlämningen bakom ryggen känns självklar.
+common_mistakes:
+  - Att svinga höfterna i cirklar i stället för att stå emot rotation.
+  - Att välja för tung vikt och fumla vid överlämningen bakom ryggen.
+  - Att dra upp axlarna spänt i stället för att låta armarna hänga lätt avslappnade.
+search_terms:
+  - kettlebell runt kroppen
+  - around the world kettlebell
+  - kb slingshot
+  - kettlebell slingshot
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

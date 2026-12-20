@@ -1,0 +1,63 @@
+exercise_id: x-dfc77d0622d3
+language: de
+status: ai_authored
+translated_from: en
+name: Front Lever Raise
+description: |-
+  Eine anspruchsvolle Calisthenics-Übung mit gestreckten Armen aus dem Hang an der Klimmzugstange. Bei vollständig gesperrten Ellbogen und festem Körperbrett hebst du den gesamten Körper kontrolliert bis in die waagerechte Front-Lever-Linie (oder darüber hinaus) an und senkst ihn langsam wieder ab.
+instructions:
+  - |-
+    Greife eine Klimmzugstange etwas breiter als schulterbreit fest im Obergriff und hänge dich mit komplett gestreckten Ellbogen aus.
+  - |-
+    Spanne Gesäß, Beine und Oberschenkel fest an und kippe das Becken leicht nach hinten in eine stabile Hollow-Body-Spannung.
+  - |-
+    Ziehe die Schulterblätter nach unten-hinten und drücke die gestreckten Arme kraftvoll nach unten gegen die Stange – wie bei einem gestreckten Überzug.
+  - |-
+    Schwenke den vollständig geraden Körper über das Schultergelenk nach oben, bis er parallel zum Boden (oder je nach Progression leicht darüber) steht.
+  - |-
+    Halte die waagerechte Position kurz sauber und senke deinen Körper anschließend langsam und kontrolliert ohne Schwung zurück in den Hang.
+cues:
+  - Halte die Ellbogen über die gesamte Bewegung hinweg vollkommen gestreckt.
+  - |-
+    Drücke die Stange kraftvoll mit dem Latissimus nach unten statt nur die Beine zu schwingen.
+  - |-
+    Bilde von Schultern bis Zehenspitzen eine gerade Linie (zum Skalieren Knie anwinkeln oder Beine grätschen).
+common_mistakes:
+  - Die Ellbogen anzuwinkeln und die Übung durch Armbeugung zu erleichtern.
+  - |-
+    In der Hüfte abzuknicken, sodass nur die Beine steigen, während der Rumpf fast senkrecht bleibt.
+  - |-
+    Aus der oberen Position unkontrolliert nach unten zu fallen statt die Abwärtsphase zu bremsen.
+search_terms:
+  - Front Lever Raise
+  - Front Lever Heben
+  - Straight-Arm Front Lever
+  - Calisthenics Front Lever
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

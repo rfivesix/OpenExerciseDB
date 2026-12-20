@@ -1,0 +1,63 @@
+exercise_id: x-bcf6bb20197b
+language: de
+status: ai_authored
+translated_from: en
+name: Vertical-Traction-Maschine
+description: |-
+  Eine geführte vertikale Zugmaschine mit unabhängigen Hebelarmen und Brust- oder Oberschenkelfixierung für gezieltes Latissimustraining.
+instructions:
+  - |-
+    Stelle die Sitzhöhe so ein, dass du sicher fixiert sitzt und beide oberen Griffe bequem mit fast gestreckten Armen erreichst.
+  - |-
+    Sitze aufrecht mit ruhiger Anlage am Brustpolster (falls vorhanden) und fasse die Griffe im neutralen oder Obergriff.
+  - |-
+    Starte jede Wiederholung aus einer kontrollierten oberen Dehnung, indem du die Schulterblätter zuerst nach unten ziehst.
+  - |-
+    Ziehe beide Hebelarme entlang der geführten Kurve abwärts bis neben Schulter und obere Brust und spanne den Latissimus fest an.
+  - |-
+    Führe die Arme kontrolliert zurück in die volle Streckung, ohne das Gewicht vollständig abzulegen.
+cues:
+  - Bewege beide Arme absolut gleichmäßig, damit keine Seite die Last übernimmt.
+  - Ziehe die Ellbogen gedanklich Richtung Hüfte statt nur aus den Unterarmen.
+  - Halte den Nacken neutral und das Brustbein aufgerichtet.
+  - Lass die Rückwärtsbewegung ruhig und kontrolliert ablaufen.
+common_mistakes:
+  - |-
+    Falsch eingestellte Sitzhöhe mit eingeschränkter Streckung oder unangenehmem Schulterdruck.
+  - Starkes Zurücklehnen weg vom Polster, um Schwung zu nutzen.
+  - Hochgezogene Schultern während der Zugphase.
+  - Lautes Aufschlagen der Gewichtsblöcke zwischen den Wiederholungen.
+search_terms:
+  - Vertical Traction
+  - Technogym Vertical Traction
+  - Latmaschine vertikal
+  - Hebelarm Latzug
+  - vertikaler Zug Maschine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

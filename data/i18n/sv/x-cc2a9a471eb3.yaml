@@ -1,0 +1,66 @@
+exercise_id: x-cc2a9a471eb3
+language: sv
+status: ai_authored
+translated_from: en
+name: Kas-höftbrygga med skivstång
+description: |-
+  En höftextensionsvariant med kort rörelseomfång där du arbetar strikt i den översta fjärdedelen av rörelsen för kontinuerlig spänning i sätet med minimalt bidrag från fram- och baksida lår.
+instructions:
+  - |-
+    Inta samma utgångsposition som vid en hip thrust med nedre skulderbladen mot en bänk, en vadderad skivstång i höftvecket och fötterna så att smalbenen står lodrätt i toppläget.
+  - |-
+    Greppa stången stadigt med båda händerna och tryck upp höften till full utsträckning för att nå startläget.
+  - |-
+    Håll smalbenen helt stilla och överkroppen låst mot bänkkanten medan du långsamt fäller höften nedåt ungefär en fjärdedel av det fulla rörelseomfånget.
+  - |-
+    Så snart sätesmusklerna når maximal aktiv spänning utan att smalbenen rör sig, kläm ihop dem mjukt och driv rakt upp igen.
+  - |-
+    Pausa kort i toppläget av varje kort repetition utan att vila eller sänka höften för lågt.
+cues:
+  - |-
+    Fokusera enbart på att rotera bäckenet uppåt med ren höftextension och håll knäna nästan helt stilla.
+  - |-
+    Behåll konstant spänning – sjunk aldrig så långt ner att fram- eller baksida lår tar över.
+  - Håll hakan lätt indragen och revbenen i linje med bäckenet.
+  - |-
+    Använd något lättare vikt och ett strikt kontrollerat tempo jämfört med en full hip thrust.
+common_mistakes:
+  - Att sänka höften för djupt och göra övningen till en vanlig full hip thrust.
+  - Att flytta smalbenen fram och tillbaka genom att gunga med knäna i sänkningen.
+  - |-
+    Att svanka överdrivet i ländryggen i jakt på höjd i stället för att spänna sätet.
+  - Att studsa snabbt genom det korta rörelseomfånget utan paus i toppläget.
+search_terms:
+  - kas glute bridge
+  - kas höftbrygga
+  - halv hip thrust
+  - kort höftbrygga
+  - höftbrygga konstant spänning
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,64 @@
+exercise_id: x-9684c6a537b2
+language: de
+status: ai_authored
+translated_from: en
+name: Kreuzheben mit Widerstandsband
+description: |-
+  Eine Hüftbeuge-Übung im Stand auf einem Widerstandsband mit progressiv ansteigendem Widerstand, der am oberen Umkehrpunkt am stärksten wirkt.
+instructions:
+  - |-
+    Stelle dich hüftbreit mittig auf ein geschlossenes Widerstandsband, sodass beide Schlaufen seitlich gleich lang sind.
+  - |-
+    Schiebe die Hüfte bei leicht gebeugten Knien nach hinten und greife das Band tief genug, damit schon unten spürbare Spannung anliegt.
+  - |-
+    Halte den Rücken gerade, ziehe die Schultern aktiv nach unten und spanne den Rumpf fest an.
+  - |-
+    Drücke dich über die gesamte Fußsohle gegen den steigenden Bandzug nach oben und strecke die Hüfte vollständig durch.
+  - |-
+    Halte oben kurz mit angespanntem Gesäß und senke dich anschließend kontrolliert zurück, ohne dich vom Band nach unten ziehen zu lassen.
+cues:
+  - |-
+    Stelle die Füße breiter oder greife tiefer ins Band, falls unten zu wenig Widerstand anliegt.
+  - Halte Wirbelsäule und Kopf in einer neutralen Linie.
+  - Streck dich oben sauber aufrecht statt ins Hohlkreuz auszuweichen.
+  - Arbeite aktiv gegen den Rückzug des Bandes bis zum tiefsten Punkt.
+common_mistakes:
+  - |-
+    Ungleicher Stand auf dem Band, wodurch beide Seiten verschieden stark belastet werden.
+  - Zu lasche Ausgangsspannung durch zu hohes Greifen.
+  - Einrunden des unteren Rückens in der tiefen Position.
+  - Unkontrolliertes Nach-unten-Ziehenlassen durch die Bandspannung.
+search_terms:
+  - Band Deadlift
+  - Kreuzheben mit Band
+  - Thera-Band Kreuzheben
+  - Widerstandsband Hip Hinge
+  - Home Workout Kreuzheben
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

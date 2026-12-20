@@ -1,0 +1,61 @@
+exercise_id: x-91f59bea31ff
+language: es
+status: ai_authored
+translated_from: en
+name: Arrancada colgante con barra (hang snatch)
+description: |-
+  Una arrancada olímpica iniciada desde la posición colgante —a mitad del muslo o justo sobre las rodillas— y recibida con brazos bloqueados sobre la cabeza en sentadilla de arranque completa. Eliminar el tirón del suelo enfatiza la aceleración del segundo tirón y la velocidad de caída bajo la barra.
+instructions:
+  - |-
+    Ponte erguido sujetando la barra con agarre ancho de arrancada (se recomienda agarre gancho) apoyada en el pliegue de la cadera, con pies al ancho de las caderas.
+  - |-
+    Lleva la cadera atrás con espalda neutra y firme y rodillas algo flexionadas deslizando la barra hasta medio muslo o justo sobre las rodillas, con los hombros sobre la barra.
+  - |-
+    Explota hacia arriba con tobillos, rodillas y caderas a la vez mientras encoges fuerte los hombros y tiras recto manteniendo la barra pegada al torso.
+  - |-
+    Cuando la barra alcance su altura máxima, cae rápido debajo de ella en una sentadilla de arranque profunda empujando los codos rectos a un bloqueo sólido sobre la cabeza.
+  - |-
+    Pausa un instante abajo para confirmar equilibrio y tensión escapular, ponte erguido con la barra bloqueada arriba y bájala con seguridad a posición colgante.
+cues:
+  - Mantén la barra rozando los muslos y el torso durante toda la aceleración.
+  - Ten paciencia hasta acabar la extensión de piernas antes de bajar bajo la barra.
+  - Recibe la barra de forma activa con los brazos firmes y bloqueados arriba.
+common_mistakes:
+  - |-
+    Balancear la barra hacia delante desde la cadera en vez de impulsarla recto arriba.
+  - Tirar pronto doblando los codos antes de completar la triple extensión.
+  - |-
+    Bajar de forma pasiva con codos blandos causando inestabilidad en la sentadilla sobre la cabeza.
+search_terms:
+  - hang snatch
+  - arrancada colgante
+  - arrancada desde medio muslo
+  - snatch colgante con barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

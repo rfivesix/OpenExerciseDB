@@ -1,0 +1,64 @@
+exercise_id: x-22116913bcc9
+language: sv
+status: ai_authored
+translated_from: en
+name: Good morning med skivstång
+description: |-
+  En belastad höftfällningsövning med skivstången vilande över övre ryggen för att stärka baksida lår, säte och ryggsträckare.
+instructions:
+  - |-
+    Lyft av skivstången från en knäböjsställning mot övre ryggen eller bakre axlarna och greppa stadigt för att låsa stången på plats.
+  - |-
+    Ta ett steg bakåt till höftbrett fotavstånd, håll revbenen neddragna mot bäckenet och behåll en lätt mjuk böjning i knäna.
+  - |-
+    Starta rörelsen genom att skjuta höften rakt bakåt medan ryggen hålls rak och stången pressas fast mot ryggen.
+  - |-
+    Sänk överkroppen tills du känner en tydlig stretch i baksida lår eller strax innan ländryggen börjar tappa sitt neutrala läge.
+  - |-
+    Driv höften kraftfullt framåt för att återgå till upprätt läge och avsluta med en stadig sätesanspänning.
+cues:
+  - |-
+    Håll exakt samma lätta knävinkel från start till mål i stället för att sätta dig i en knäböj.
+  - Ta ett djupt bålandetag före fällningen och håll buktrycket genom bottenläget.
+  - |-
+    Dra skivstången lätt nedåt in mot övre ryggen så att den aldrig rullar mot nacken.
+  - Avbryt sänkningen i samma ögonblick som höften slutar röra sig bakåt.
+common_mistakes:
+  - Att böja knäna för mycket och förvandla fällningen till en grund knäböj.
+  - Att lägga stången för högt upp mot nackkotan så att den glider framåt i botten.
+  - Att använda för tung vikt så att ländryggen rundas under belastning.
+  - Att jaga djup mot golvet förbi aktiv rörlighet i baksida lår.
+search_terms:
+  - good morning
+  - good mornings skivstång
+  - höftfällning skivstång
+  - baksida lår skivstång
+  - stående good morning
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

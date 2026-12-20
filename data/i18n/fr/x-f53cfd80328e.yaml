@@ -1,0 +1,64 @@
+exercise_id: x-f53cfd80328e
+language: fr
+status: ai_authored
+translated_from: en
+name: Squat avec élastique
+description: |-
+  Un squat bilatéral réalisé debout sur un élastique en boucle passé sur les épaules ou maintenu à hauteur d'épaules. La tension progressive augmente en montant, idéal pour les articulations, le voyage ou le renforcement accessoire.
+instructions:
+  - |-
+    Placez-vous bien à plat sur un élastique fermé, pieds environ à la largeur des épaules, orteils légèrement ouverts.
+  - |-
+    Passez prudemment le haut de la bande sur l'arrière des épaules ou tenez-la fermement devant vous à hauteur des épaules.
+  - |-
+    Gainez le tronc, gardez la poitrine sortie et descendez en squat jusqu'à ce que les cuisses atteignent la parallèle ou légèrement en dessous.
+  - |-
+    Contrôlez la traction de l'élastique à la descente au lieu de vous laisser tirer vers le bas.
+  - |-
+    Poussez fort dans les deux pieds contre la tension élastique croissante et contractez les fessiers en haut.
+cues:
+  - Maîtrisez la tension de l'élastique autant à la descente qu'à la montée.
+  - Gardez la poitrine haute pour ne pas laisser la bande arrondir le haut du dos.
+  - Ouvrez les genoux dans l'axe des orteils.
+  - |-
+    Utilisez un élastique plus épais ou écartez légèrement les pieds pour augmenter la résistance.
+common_mistakes:
+  - Descendre trop vite en laissant l'élastique vous tirer sèchement en bas.
+  - Arrondir les épaules ou le bas du dos sous la traction descendante de la bande.
+  - Être placé de façon asymétrique sur l'élastique, créant une tension inégale.
+  - Écourter la profondeur au lieu de descendre avec contrôle jusqu'à la parallèle.
+search_terms:
+  - squat élastique
+  - squat bande élastique
+  - band squat
+  - squat maison élastique
+  - back squat élastique
+  - squat résistance progressive
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

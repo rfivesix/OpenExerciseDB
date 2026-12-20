@@ -1,0 +1,57 @@
+exercise_id: x-6bc2784a6afe
+language: en
+status: ai_authored
+name: Machine Shrug
+description: |-
+  A guided shoulder-elevation exercise performed on a dedicated shrug machine to heavily load the upper trapezius with a fixed, balanced path.
+instructions:
+  - |-
+    Adjust the seat or platform height of the shrug machine so you can grip the handles solidly with arms hanging straight.
+  - Stand tall or sit upright with your chest lifted, neutral neck, and core braced.
+  - |-
+    Keeping your elbows completely straight, elevate your shoulders straight upward toward your ears (or slightly up and back depending on handle angle).
+  - Hold the top squeeze for a full beat without jutting your chin forward.
+  - |-
+    Lower your shoulders slowly into a controlled stretch before starting the next repetition.
+cues:
+  - Keep your arms acting purely as straight hooks—do not bend the elbows.
+  - Let the traps stretch fully at the bottom before shrugging again.
+  - Use lifting straps if grip gives out before your upper traps.
+common_mistakes:
+  - |-
+    Rolling the shoulders in circles instead of elevating cleanly along the line of pull.
+  - Pushing the head forward or tucking the chin excessively at the top.
+  - Using bounce and shortened half-reps with far too much weight.
+search_terms:
+  - machine shrug
+  - plate-loaded shrug machine
+  - selectorized shrug
+  - trap shrug machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

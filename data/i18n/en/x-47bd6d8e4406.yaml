@@ -1,0 +1,59 @@
+exercise_id: x-47bd6d8e4406
+language: en
+status: ai_authored
+name: Weight Plate Biceps Curl
+description: |-
+  Standing biceps curl performed by gripping a single weight plate by its outer edges (or holding one plate per hand), combining elbow flexion with extra demand on forearm and pinch-grip strength.
+instructions:
+  - |-
+    Stand tall with feet hip-width apart, core braced, and grip a weight plate firmly at the 3 and 9 o'clock positions (or hold one plate in each hand).
+  - |-
+    Start with your arms extended in front of your thighs and your elbows tucked close to your ribs.
+  - |-
+    Curl the plate upward in a smooth arc by flexing solely at the elbows until it approaches chest level.
+  - |-
+    Pause briefly at the top while squeezing your biceps and maintaining a tight grip on the plate.
+  - |-
+    Lower the plate slowly back down to the starting position without letting your elbows drift backward or your shoulders slump forward.
+cues:
+  - Pin your upper arms along your sides throughout every rep.
+  - Squeeze the plate edges actively to keep wrists neutral and forearms engaged.
+  - Control the lowering phase for two to three seconds.
+common_mistakes:
+  - Swinging the torso or using hip drive to heave the plate upward.
+  - Allowing the elbows to travel far forward to borrow help from the front delts.
+  - Dropping the plate rapidly during the eccentric phase.
+search_terms:
+  - plate curl
+  - plate biceps curl
+  - bumper plate curl
+  - weight plate arm curl
+  - grip plate curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

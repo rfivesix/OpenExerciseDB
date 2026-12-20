@@ -1,0 +1,54 @@
+exercise_id: x-9c1e33ed977e
+language: sv
+status: ai_authored
+translated_from: en
+name: Hammarcurl med gummiband
+description: |-
+  En ledvänlig curl med neutralt grepp mot progressivt gummibandsmotstånd som tränar brachialis, brachioradialis och biceps.
+instructions:
+  - |-
+    Stå rakt med båda fötterna stadigt över mitten av ett träningsband och greppa ändarna med neutralt grepp (handflatorna mot varandra).
+  - |-
+    Håll armbågarna intill sidorna och ta bort allt slack i bandet innan du påbörjar repetitionen.
+  - Curla händerna uppåt mot axlarna medan tummarna pekar uppåt under hela bågen.
+  - |-
+    Sänk mjukt tillbaka mot bandets drag tills armarna är raka utan att spänningen helt försvinner.
+cues:
+  - Håll överarmarna stadigt mot revbenen så att spänningen stannar i armbågsleden.
+  - Pausa kort i toppläget där det elastiska motståndet är som störst.
+common_mistakes:
+  - Att låta armarna snärta tillbaka nedåt när bandet drar ihop sig.
+  - Att stå med slakt band så att den nedre halvan saknar motstånd.
+search_terms:
+  - hammer curl gummiband
+  - träningsband hammarcurl
+  - gummiband neutral curl
+  - band hammer curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

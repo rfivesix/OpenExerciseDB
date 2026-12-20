@@ -1,0 +1,63 @@
+exercise_id: x-97fc21feb069
+language: fr
+status: ai_authored
+translated_from: en
+name: Tirage de traîneau (Sled Pull)
+description: |-
+  Un exercice polyvalent avec traîneau lesté consistant à tirer ou tracter une charge sur un couloir mesuré à l'aide d'une corde, de sangles ou d'un harnais. En tirant main après main face au traîneau ou en marchant à reculons sous tension, il renforce la capacité de travail, le dos et l'endurance des jambes sans impact articulaire.
+instructions:
+  - |-
+    Chargez un traîneau de façon adaptée à la surface et attachez solidement une corde épaisse, des poignées à sangles ou un harnais.
+  - |-
+    Pour un tirage main après main à la corde : fléchissez en quart de squat athlétique bas face au traîneau, gainez et alternez des tractions puissantes de chaque main jusqu'à votre repère.
+  - |-
+    Pour une marche arrière tractée : tenez les sangles bras tendus, inclinez-vous légèrement en arrière poitrine haute et fessiers engagés, puis marchez à reculons d'un pas régulier.
+  - |-
+    Maintenez un rythme net et une respiration régulière jusqu'à la distance ou la durée cible.
+  - |-
+    Arrêtez-vous proprement et laissez le traîneau s'immobiliser complètement avant de lâcher les poignées ou d'inverser la direction.
+cues:
+  - |-
+    Restez bas et bien ancré, hanches chargées, plutôt que de vous casser au niveau de la taille.
+  - |-
+    Conservez une tension continue sur la corde ou la sangle sans laisser le mou claquer.
+  - Poussez de façon posée à chaque pas ou tirage sans précipiter l'équilibre.
+common_mistakes:
+  - |-
+    Arrondir le bas du dos et donner des à-coups violents sur la corde avec le rachis.
+  - |-
+    Marcher trop droit à la verticale en marche arrière au lieu de s'incliner contre la charge.
+  - Surcharger le traîneau jusqu'à bloquer la fluidité du déplacement.
+search_terms:
+  - sled pull
+  - tirage traîneau corde
+  - prowler pull
+  - marche arrière traîneau
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

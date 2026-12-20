@@ -1,0 +1,63 @@
+exercise_id: x-9832bb40a764
+language: it
+status: ai_authored
+translated_from: en
+name: Dip per il petto assistiti alla macchina
+description: |-
+  Dip alle parallele assistiti da contrappeso eseguiti con busto inclinato in avanti e presa più larga per spostare il focus sul petto inferiore riducendo il carico corporeo effettivo. Maggiore è il peso selezionato, maggiore è l'assistenza.
+instructions:
+  - |-
+    Seleziona il contrappeso sul pacco pesi: ricorda che un numero più alto alleggerisce maggiormente il tuo peso corporeo rendendo la ripetizione più facile.
+  - |-
+    Ruota le maniglie nella posizione più larga se disponibile, impugnale saldamente e appoggia ginocchia o piedi con cura sulla pedana assistita.
+  - |-
+    Inclina il busto avanti di circa 20–30 gradi, abbassa le spalle lontano dalle orecchie e contrai il core.
+  - |-
+    Scendi in modo fluido piegando i gomiti moderatamente verso l'esterno finché senti un comodo allungamento nel petto con le braccia circa parallele a terra.
+  - |-
+    Spingi con decisione sulle maniglie per risalire mantenendo l'inclinazione del petto avanti e fermandoti appena prima di bloccare duramente i gomiti.
+cues:
+  - |-
+    Mantieni la leggera inclinazione anteriore del busto per tutta la serie così la tensione resta sui pettorali.
+  - Deprimi le scapole affinché il collo resti lungo e libero.
+  - Monitora i progressi riducendo gradualmente il peso di assistenza nel tempo.
+common_mistakes:
+  - |-
+    Scendere diritti verticalmente spostando quasi tutto il lavoro sui tricipiti anziché sul petto.
+  - Alzare le spalle verso le orecchie nel punto di massimo allungamento in basso.
+  - |-
+    Scendere oltre la profondità confortevole della spalla stressando la parte anteriore dell'articolazione.
+search_terms:
+  - dip assistiti macchina
+  - dip petto gravitron
+  - parallele assistite pettorali
+  - chest dip macchina contrappeso
+  - assisted dip machine
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

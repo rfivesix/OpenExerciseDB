@@ -1,0 +1,61 @@
+exercise_id: x-47b51d31c740
+language: sv
+status: ai_authored
+translated_from: en
+name: Grodhopp
+description: |-
+  En explosiv plyometrisk kroppsviktsövning som utförs från en djup bred knäböj med hopp framåt och uppåt. Den bygger explosiv benstyrka, atletisk landningskontroll och kondition.
+instructions:
+  - |-
+    Ställ fötterna något bredare än axelbrett med tårna lätt utåtvinklade och böj ner tills fingertopparna nuddar golvet lätt mellan fötterna.
+  - Håll bröstet uppe och ryggen neutral när du laddar höfter, lår och vader.
+  - |-
+    Tryck ifrån explosivt med fötterna och svinga armarna framåt och uppåt för att hoppa snett uppåt och framåt.
+  - |-
+    Landa mjukt på främre delen av fötterna och rulla direkt ner på hälarna medan du fångar upp stöten i en djup knäböj.
+  - Nudda golvet kort, behåll balansen och gå rent över i nästa hopp.
+cues:
+  - Landa tyst som en fjäder genom att böja höfter och knän samtidigt.
+  - Håll bröstet vänt framåt i stället för att buga mot golvet.
+  - Pressa knäna utåt både i frånskjut och landning.
+  - Prioritera rena landningar framför maximal hopplängd.
+common_mistakes:
+  - Att landa med stela ben och slå i hälarna hårt mot golvet.
+  - Att runda ryggen för att nå ner med fingrarna i stället för att sänka höften.
+  - Att låta knäna falla inåt i landningen.
+  - Att hasta igenom repetitionerna när tröttheten kommer och tappa landningsteknik.
+search_terms:
+  - grodhopp
+  - frog jumps
+  - plyometrisk knäböj med hopp
+  - längdhopp från knäböj
+  - grodhopp kroppsvikt
+  - explosiva knäböjshopp
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

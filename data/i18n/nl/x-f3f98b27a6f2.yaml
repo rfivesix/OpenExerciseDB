@@ -1,0 +1,63 @@
+exercise_id: x-f3f98b27a6f2
+language: nl
+status: ai_authored
+translated_from: en
+name: Klimmen (Rotsklimmen)
+description: |-
+  Binnen- of buitenklimmen — zoals boulderen, top-rope en voorklimmen — voor uithoudingsvermogen van de grijpkracht, trekkracht van de bovenrug, core-spanning en technisch bewegingsinzicht.
+instructions:
+  - |-
+    Warm grondig op met schoudermobiliteit, licht hangen of rustig traverseren en bouw de moeilijkheid geleidelijk op voor je zware routes probeert.
+  - |-
+    Volg de juiste veiligheidscontroles voor gordel, knoop, zekeringssysteem of valmatten, passend bij de klimvorm.
+  - |-
+    Houd je heupen dicht bij de wand en beweeg vooral omhoog door met nauwkeurig voetenwerk af te zetten terwijl je armen zo recht mogelijk blijven.
+  - |-
+    Beweeg doelbewust van greep naar greep met spanning in je core en pauzeer op rustposities om je onderarmen uit te schudden en rustig te ademen.
+  - |-
+    Sluit af met lichte rek- of mobiliteitsoefeningen voor onderarmen, schouders en heupbuigers.
+cues:
+  - |-
+    Vertrouw op je voeten en duw met je benen in plaats van overmatig te trekken met gebogen armen.
+  - Houd je armen tussen bewegingen gestrekt om grip en bicepskracht te sparen.
+  - Adem rustig uit bij lastige passages in plaats van je adem vast te zetten.
+common_mistakes:
+  - Opwarmroutes overslaan en vingerpezen te vroeg zwaar belasten op kleine randjes.
+  - Elke greep maximaal fijnknijpen waardoor je onderarmen snel vollopen.
+  - |-
+    Je heupen ver van de wand laten hangen waardoor de belasting op je armen sterk toeneemt.
+search_terms:
+  - klimmen
+  - boulderen
+  - rotsklimmen
+  - top-rope klimmen
+  - voorklimmen
+  - indoorklimmen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

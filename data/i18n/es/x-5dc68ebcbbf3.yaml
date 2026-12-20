@@ -1,0 +1,65 @@
+exercise_id: x-5dc68ebcbbf3
+language: es
+status: ai_authored
+translated_from: en
+name: Sentadilla lateral con peso corporal
+description: |-
+  Una sentadilla en el plano frontal con peso corporal desde una postura amplia fija trasladando el peso de un lado a otro. Desarrolla fuerza a una pierna, estabilidad de cadera y movilidad de aductores sin necesidad de dar pasos.
+instructions:
+  - |-
+    Colócate con los pies bien separados —aproximadamente el doble del ancho de hombros— y las puntas mirando al frente o ligeramente abiertas.
+  - Mantén ambos pies planos y anclados al suelo durante toda la serie.
+  - |-
+    Desplaza las caderas atrás y hacia un lado flexionando esa rodilla mientras conservas totalmente estirada la pierna contraria.
+  - |-
+    Extiende los brazos hacia delante como contrapeso y mantén el torso erguido al descender con control.
+  - |-
+    Empuja con toda la planta de la pierna flexionada para volver al centro y repite con fluidez hacia el lado opuesto.
+cues:
+  - |-
+    Sienta las caderas hacia atrás sobre la pierna de trabajo en vez de lanzar la rodilla muy adelante.
+  - Conserva la pierna pasiva recta y con toda su planta apoyada.
+  - Desplázate suavemente a la misma altura sin subir y bajar demasiado.
+  - Mantén el pecho abierto y la columna neutra en todo momento.
+common_mistakes:
+  - Levantar el talón de la pierna de trabajo o dejar volcar el pie hacia dentro.
+  - |-
+    Flexionar la rodilla de la pierna que debería permanecer recta durante la transición.
+  - Redondear la zona lumbar o inclinar demasiado el torso hacia delante.
+  - |-
+    Adoptar una postura demasiado estrecha impidiendo un buen estiramiento y desplazamiento.
+search_terms:
+  - sentadilla lateral
+  - sentadilla lado a lado
+  - sentadilla cosaca preparación
+  - zancada lateral estática
+  - sentadilla plano frontal
+  - sentadilla lateral sin peso
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

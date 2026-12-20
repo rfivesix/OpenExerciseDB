@@ -1,0 +1,64 @@
+exercise_id: x-b6acae5846f0
+language: sv
+status: ai_authored
+translated_from: en
+name: Bulgarisk utfallsböj med skivstång
+description: |-
+  En tung unilateral split squat med bakre foten upphöjd och skivstången över övre ryggen. Den tillåter betydande belastning för att bygga enbensstyrka, sätesvolym och höftstabilitet.
+instructions:
+  - |-
+    Placera en plan bänk några steg bakom knäböjsställningen, lyft av skivstången mot övre trapezius och kliv ut rent.
+  - |-
+    Placera främre foten stadigt på golvet och vila ovansidan av bakre foten (skosnörena nedåt) lätt på bänken bakom dig.
+  - |-
+    Håll höfterna riktade rakt framåt, spänn bålen hårt och sänk bakre knät mjukt mot golvet genom att böja främre knä och höft.
+  - |-
+    Sänk tills främre låret når parallellt läge eller strax under utan att låta bakre foten bära tung last.
+  - |-
+    Tryck stadigt genom hela främre foten tillbaka till stående, gör klart alla repetitioner på ena benet och byt sedan sida.
+cues:
+  - Håll främre hälen i golvet och låt knät följa tårnas riktning.
+  - Se bänken som ett balansstöd – merparten av vikten ligger på främre benet.
+  - Håll spänning i övre ryggen så att stången aldrig glider i sidled.
+  - Ställ in säkerhetsarmar eller stopp för trygghet vid tunga set.
+common_mistakes:
+  - Att stå för nära bänken, vilket ger för stor knäskjutning och hällyft.
+  - Att vrida upp höften åt sidan i stället för att hålla den rakt fram.
+  - Att låta skivstången tippa åt ena sidan när balansen gungar.
+  - |-
+    Att skjuta ifrån hårt med den upphöjda bakre foten i stället för att driva med främre benet.
+search_terms:
+  - bulgarisk utfallsböj skivstång
+  - bulgarian split squat skivstång
+  - bulgariska utfall skivstång
+  - RFESS skivstång
+  - split squat bänk skivstång
+  - enbensknäböj på bänk
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

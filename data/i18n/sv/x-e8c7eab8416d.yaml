@@ -1,0 +1,63 @@
+exercise_id: x-e8c7eab8416d
+language: sv
+status: ai_authored
+translated_from: en
+name: Latsdrag i maskin
+description: |-
+  En sittande hävstångsmaskin för latsdrag med lårdynor som styr händerna längs en konvergerande vertikal båge mot övre bröstet.
+instructions:
+  - |-
+    Justera sitthöjd och lårdynor så att benen låses fast bekvämt och du når handtagen ovanför dig med nästan raka armar.
+  - |-
+    Sitt upprätt med lyft bröst och ta ett stadigt grepp om de fasta eller konvergerande hävstångshandtagen.
+  - |-
+    Starta varje repetition genom att mjukt dra ner skulderbladen ur en kontrollerad stretch.
+  - |-
+    Dra handtagen nedåt mot övre bröstet medan du driver armbågarna ner mot sidorna av revbenen och pausa för att spänna latsen.
+  - |-
+    För tillbaka armarna mjukt uppåt till full stretch utan att låta viktmagasinet slå i eller axlarna rycka uppåt.
+cues:
+  - Driv armbågarna rakt ner längs sidorna i stället för att vika handlederna bakåt.
+  - |-
+    Behåll en lätt, stadig vinkel i överkroppen i stället för att gunga bakåt för tyngre vikter.
+  - Dra jämnt i båda handtagen för att träna båda latsen symmetriskt.
+  - Håll blicken rakt fram och nacken neutral under hela setet.
+common_mistakes:
+  - Att gunga långt bakåt med överkroppen på tunga repetitioner.
+  - Att lämna lårdynorna lösa så att höften lyfter från sitsen.
+  - Att dra upp axlarna mot öronen i topplägets anspänning.
+  - Att släppa upp stretchen abrupt i stället för att kontrollera återgången.
+search_terms:
+  - latsdrag maskin
+  - hävstång latsdrag
+  - plate-loaded latsdrag
+  - konvergerande latsdrag
+  - sittande latsdragsmaskin
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,61 @@
+exercise_id: x-aca83166956b
+language: fr
+status: ai_authored
+translated_from: en
+name: Tirage menton à la poulie basse
+description: |-
+  Un tirage menton vertical exécuté à la poulie basse pour une résistance fluide et continue ciblant les deltoïdes latéraux et les trapèzes supérieurs.
+instructions:
+  - |-
+    Fixez une barre droite, une barre EZ ou une corde à une poulie basse et tenez-vous face à la machine.
+  - |-
+    Reculez d'un petit pas pour avoir une légère tension bras tendus, prise légèrement plus serrée que les épaules (ou largeur d'épaules / corde pour plus de confort).
+  - |-
+    Gainez le tronc, sortez la poitrine et tirez l'accessoire verticalement près du corps en montant les coudes sur les côtés.
+  - |-
+    Arrêtez-vous dès que les coudes atteignent environ la hauteur des épaules et maintenez brièvement la contraction.
+  - |-
+    Redescendez lentement jusqu'à la position de départ sans laisser la pile de poids reposer.
+cues:
+  - |-
+    La corde permet aux mains de s'écarter naturellement pour ménager davantage les épaules.
+  - Guidez le geste avec les coudes tout en gardant les poignets neutres.
+  - Conservez une posture stable sans basculer en arrière pour tricher en haut.
+common_mistakes:
+  - |-
+    Saisir trop serré et tirer jusqu'au menton, ce qui irrite l'articulation de l'épaule.
+  - Reculer trop loin et transformer le tirage en face pull haut.
+  - Donner un à-coup du buste vers l'arrière pour initier les répétitions lourdes.
+search_terms:
+  - tirage menton poulie basse
+  - rowing menton poulie
+  - tirage menton corde
+  - cable upright row
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

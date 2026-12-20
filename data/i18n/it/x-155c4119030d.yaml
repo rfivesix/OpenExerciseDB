@@ -1,0 +1,60 @@
+exercise_id: x-155c4119030d
+language: it
+status: ai_authored
+translated_from: en
+name: Leg Press Orizzontale da Seduto alla Macchina
+description: |-
+  Una leg press da seduto con pacco pesi in cui spingi orizzontalmente una pedana lontano dal corpo, offrendo un carico per quadricipiti e glutei con supporto per la schiena.
+instructions:
+  - |-
+    Regola la posizione del sedile in modo che le ginocchia siano piegate circa a 90 gradi con i piedi piatti e alla larghezza delle spalle sulla pedana.
+  - |-
+    Mantieni zona lombare, glutei e testa comodamente appoggiati al supporto e afferra saldamente le maniglie laterali.
+  - |-
+    Attiva il core e spingi in modo uniforme con tutta la pianta dei piedi per allontanare orizzontalmente la pedana (o far scorrere indietro il sedile, a seconda della macchina).
+  - |-
+    Fermati appena prima di bloccare le ginocchia per mantenere tensione continua sulle gambe.
+  - |-
+    Inverti fluidamente il movimento tornando alla posizione iniziale senza lasciar sbattere il pacco pesi.
+cues:
+  - Mantieni le ginocchia allineate alle punte dei piedi per tutta la ripetizione.
+  - Ancora saldamente il coccige allo schienale nel punto di massima flessione.
+  - Controlla la fase di ritorno anziché far crollare rapidamente il pacco pesi.
+common_mistakes:
+  - Estendere violentemente le ginocchia in iperestensione a fine spinta.
+  - Lasciare sollevare i talloni dalla pedana perché il sedile è troppo vicino.
+  - |-
+    Permettere alle ginocchia di collassare verso l'interno durante le ripetizioni pesanti.
+search_terms:
+  - leg press orizzontale
+  - leg press da seduto
+  - pressa orizzontale gambe
+  - seated horizontal leg press
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

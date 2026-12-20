@@ -1,0 +1,61 @@
+exercise_id: x-2b7ffa78ab1c
+language: de
+status: ai_authored
+translated_from: en
+name: Einarmiges Überkopf-Trizepsdrücken mit Kurzhantel
+description: |-
+  Eine einseitige Isolationsübung für den Trizeps über Kopf, die besonders den langen Kopf stark dehnt und Kraftunterschiede zwischen links und rechts ausgleicht.
+instructions:
+  - |-
+    Stelle dich aufrecht hin oder setze dich gerade auf eine Bank und halte eine einzelne Kurzhantel mit gestrecktem Arm über dem Kopf.
+  - |-
+    Halte den Oberarm ruhig dicht neben dem Ohr und spanne den Rumpf an, damit die Rippen über der Hüfte bleiben.
+  - |-
+    Beuge ausschließlich den Ellbogen, um die Kurzhantel kontrolliert hinter dem Kopf abzusenken, bis der Trizeps deutlich gedehnt ist.
+  - |-
+    Strecke den Ellbogen kraftvoll wieder nach oben durch, während der Oberarm unverändert stabil steht.
+  - Absolviere erst alle Wiederholungen einer Seite und wechsle dann den Arm.
+cues:
+  - |-
+    Der Ellbogen zeigt während der gesamten Wiederholung möglichst senkrecht zur Decke.
+  - |-
+    Nutze die freie Hand zur Rumpfkontrolle oder stabilisiere den arbeitenden Oberarm leicht.
+  - Halte den Kopf gerade und schiebe das Kinn nicht nach vorne.
+common_mistakes:
+  - |-
+    Den Ellbogen weit nach außen abspreizen, wodurch die Dehnung sinkt und die Schulter belastet wird.
+  - Bei fehlender Schultermobilität stark ins Hohlkreuz ausweichen.
+  - Mit zu schwerer Hantel arbeiten und den tiefen Dehnungsbereich abschneiden.
+search_terms:
+  - einarmiges Überkopf Trizepsdrücken
+  - Trizepsdrücken über Kopf einarmig
+  - Single-Arm Overhead Triceps Extension
+  - French Press einarmig Kurzhantel
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

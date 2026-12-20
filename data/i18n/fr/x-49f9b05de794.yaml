@@ -1,0 +1,68 @@
+exercise_id: x-49f9b05de794
+language: fr
+status: ai_authored
+translated_from: en
+name: Traction aux anneaux
+description: |-
+  Une traction verticale au poids du corps exécutée sur des anneaux de gymnastique suspendus librement, permettant une rotation naturelle des poignets et des épaules tout au long du mouvement.
+instructions:
+  - |-
+    Suspendez-vous bras tendus à des anneaux réglés assez haut pour décoller les pieds du sol, paumes vers l'avant ou légèrement orientées vers l'intérieur.
+  - |-
+    Gainez les abdominaux et les fessiers pour stabiliser le corps et limiter le balancement des sangles.
+  - |-
+    Initiez la traction en abaissant les omoplates, puis tirez les coudes vers les côtes tandis que les anneaux pivotent naturellement en prise neutre ou légère supination.
+  - |-
+    Montez fluidement jusqu'à ce que le menton ou le haut de la poitrine arrive au niveau des anneaux, poignées proches des épaules.
+  - |-
+    Redescendez sous contrôle complet jusqu'à l'extension des bras en laissant les poignets revenir doucement vers la position de départ.
+cues:
+  - |-
+    Laissez les anneaux suivre la rotation naturelle de vos coudes au lieu de figer les poignets.
+  - |-
+    Ouvrez légèrement la poitrine vers l'espace entre les anneaux en haut du mouvement.
+  - |-
+    Gardez les épaules basses et éloignées des oreilles tout au long de la transition.
+  - |-
+    Marquez un court arrêt en suspension basse pour démarrer chaque répétition sans rebond.
+common_mistakes:
+  - |-
+    Balancer les jambes ou les hanches vers l'avant pour compenser l'instabilité des anneaux.
+  - Hausser les épaules en tirant gauchement le menton au-dessus des poignées.
+  - Écourter la descente sans atteindre l'extension complète des coudes.
+  - |-
+    Laisser les anneaux s'écarter trop loin de la poitrine, créant une contrainte inutile sur les épaules.
+search_terms:
+  - traction aux anneaux
+  - tractions anneaux gymnastique
+  - ring pull-up
+  - traction rotative
+  - traction sangles anneaux
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

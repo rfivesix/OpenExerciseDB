@@ -1,0 +1,62 @@
+exercise_id: x-8c3468229050
+language: de
+status: ai_authored
+translated_from: en
+name: Kettlebell Snatch
+description: |-
+  Eine ballistische, einarmige Kettlebell-Übung, bei der die Kugel aus dem Rückschwung zwischen den Beinen in einer flüssigen Bewegung direkt über Kopf in die gestreckte Armposition beschleunigt wird. Sie fordert explosive Hüftkraft, sauberes Durchtauchen der Hand, Griffausdauer und Rumpfstabilität.
+instructions:
+  - |-
+    Stelle dich etwas breiter als schulterbreit hinter die Kettlebell auf dem Boden. Gehe mit geradem Rücken in die Hüftbeuge, greife den Griff fest mit einer Hand und spanne den Rumpf an.
+  - |-
+    Schwinge die Kugel kraftvoll und hoch zwischen die Beine zurück, um Gesäß und Beinbeuger maximal vorzuspannen.
+  - |-
+    Streck Hüfte und Knie explosiv in den aufrechten Stand, damit die Kettlebell eng am Körper steil nach oben steigt statt in einem weiten Bogen nach vorne zu fliegen.
+  - |-
+    Sobald die Kugel auf Brusthöhe schwerelos wird, stichst du die Hand gerade Richtung Decke durch den Griff, sodass die Kugel sanft über das Handgelenk in die stabile Überkopfposition (Oberarm neben dem Ohr) rollt.
+  - |-
+    Stabilisiere oben kurz mit tiefgezogener Schulter und festem Rumpf. Lasse die Kugel danach eng am Körper wieder zurück nach unten zwischen die Oberschenkel pendeln und starte die nächste Wiederholung, bevor du die Seite wechselst.
+cues:
+  - |-
+    Schiebe die Hand auf Kopfhöhe aktiv Richtung Decke, damit die Kugel nicht hart auf den Unterarm schlägt.
+  - Halte die Zugbahn dicht am Körper wie bei einem High Pull.
+  - Ziehe die Schulter oben tief ins Gelenk und strecke den Ellbogen sauber durch.
+common_mistakes:
+  - |-
+    Die Kugel zu weit vorne herumschwingen zu lassen, wodurch sie schmerzhaft auf das Handgelenk knallt.
+  - Mehr aus Arm und Schulter zu ziehen als aus dem kraftvollen Hüftstoß.
+  - |-
+    Am obersten Punkt ins Hohlkreuz zu fallen statt den Brustkorb stabil über dem Becken zu halten.
+search_terms:
+  - KB Snatch
+  - Kettlebell Reißen
+  - Einarmiger Kettlebell Snatch
+  - Kettlebell Überkopf-Reißen
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

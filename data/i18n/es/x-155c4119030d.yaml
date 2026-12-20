@@ -1,0 +1,60 @@
+exercise_id: x-155c4119030d
+language: es
+status: ai_authored
+translated_from: en
+name: Prensa de piernas horizontal sentada
+description: |-
+  Una prensa de piernas sentada con selector de placas donde empujas la plataforma horizontalmente lejos del cuerpo, ofreciendo carga con apoyo lumbar principalmente para cuádriceps y glúteos.
+instructions:
+  - |-
+    Ajusta la distancia del asiento para que las rodillas queden flexionadas cerca de 90 grados con los pies planos y al ancho de los hombros en la plataforma.
+  - |-
+    Mantén la zona lumbar, glúteos y cabeza apoyados cómodamente en el respaldo y agarra firme las asas laterales.
+  - |-
+    Activa el abdomen y empuja de forma pareja con todo el pie para alejar la plataforma horizontalmente (o deslizar el asiento atrás según el diseño).
+  - |-
+    Detente justo antes de bloquear las rodillas para mantener tensión continua en las piernas.
+  - |-
+    Regresa con suavidad a la posición inicial sin dejar que las placas golpeen abajo.
+cues:
+  - Mantén las rodillas siguiendo la línea de las puntas en cada repetición.
+  - Ancla el coxis pegado al asiento en el punto de máxima flexión.
+  - Controla el retorno en vez de dejar caer la columna de pesas rápido.
+common_mistakes:
+  - Bloquear las rodillas con hiperextensión brusca al final del empuje.
+  - |-
+    Dejar que los talones se despeguen de la plataforma por llevar el asiento demasiado cerca.
+  - Permitir que las rodillas se junten hacia dentro en repeticiones pesadas.
+search_terms:
+  - prensa horizontal sentada
+  - prensa de piernas horizontal
+  - prensa sentada máquina
+  - prensa de placas
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

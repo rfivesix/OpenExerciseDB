@@ -1,0 +1,67 @@
+exercise_id: x-34e3016faef1
+language: it
+status: ai_authored
+translated_from: en
+name: Stacco Rumeno al Multipower
+description: |-
+  Uno stacco rumeno guidato eseguito al Multipower che mantiene la barra su una traiettoria verticale fissa per colpire in modo mirato femorali e glutei.
+instructions:
+  - |-
+    Regola i fermi di sicurezza appena sotto il tuo punto più basso controllato e posizionati vicino alla sbarra con i piedi alla larghezza delle anche.
+  - |-
+    Afferra la sbarra appena fuori dalle cosce con presa prona, attiva il tronco e ruota il bilanciere per sganciarlo all'altezza delle anche.
+  - |-
+    Mantieni una leggera flessione fissa delle ginocchia e spingi le anche indietro mentre la sbarra scende lungo cosce e tibie.
+  - |-
+    Scendi sotto controllo finché non senti un profondo allungamento nei femorali — di solito intorno a metà tibia — senza incurvare la zona lombare.
+  - |-
+    Spingi le anche in avanti per tornare eretto e contrai i glutei senza sporgerti indietro, poi riaggancia la sbarra al termine della serie.
+cues:
+  - |-
+    Posiziona i piedi in modo che la barra guidata sfiori le cosce senza urtare le ginocchia.
+  - Tieni i dorsali attivi e le spalle tirate indietro per tutta la fase di discesa.
+  - |-
+    Mantieni lo stesso leggero angolo alle ginocchia dall'alto al basso per lasciare la tensione sui femorali.
+  - Pensa di spingere i glutei verso la parete dietro di te.
+common_mistakes:
+  - |-
+    Posizionarsi troppo avanti o troppo indietro rispetto alla traiettoria fissa, sovraccaricando la zona lombare.
+  - |-
+    Arrotondare la colonna per scendere oltre la propria reale mobilità di hip hinge.
+  - |-
+    Piegare progressivamente le ginocchia in basso trasformando il movimento in uno squat.
+  - Iperestendere la schiena in cima anziché fermarsi in posizione neutra eretta.
+search_terms:
+  - stacco rumeno multipower
+  - RDL multipower
+  - stacco rumeno smith machine
+  - RDL guidato
+  - smith machine RDL
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

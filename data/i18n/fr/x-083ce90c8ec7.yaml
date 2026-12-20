@@ -1,0 +1,60 @@
+exercise_id: x-083ce90c8ec7
+language: fr
+status: ai_authored
+translated_from: en
+name: Élévations frontales à la barre
+description: |-
+  Un exercice d'isolation des épaules debout consistant à lever une barre droit devant soi pour cibler les deltoïdes antérieurs avec une charge bilatérale symétrique.
+instructions:
+  - |-
+    Tenez-vous droit, pieds à la largeur des hanches, barre devant les cuisses en prise pronation largeur d'épaules.
+  - |-
+    Gainez le tronc, les fessiers et les quadriceps en conservant une légère flexion souple des coudes.
+  - |-
+    Buste immobile et épaules abaissées, élevez la barre de façon fluide vers l'avant et le haut en arc jusqu'à hauteur d'épaules.
+  - Marquez une courte pause en haut sans cambrer le bas du dos.
+  - |-
+    Redescendez lentement la barre sur la même trajectoire vers les cuisses sans la reposer complètement afin de garder la tension.
+cues:
+  - |-
+    Gardez les côtes empilées au-dessus du bassin pour éviter de vous pencher en arrière.
+  - Initiez la montée avec l'avant des épaules plutôt qu'en haussant les trapèzes.
+  - Contrôlez la phase de descente pendant deux à trois secondes.
+common_mistakes:
+  - Utiliser un balancement des hanches ou du buste pour projeter la barre.
+  - |-
+    Lever nettement au-dessus des yeux, ce qui surcharge les trapèzes supérieurs et le conflit sous-acromial.
+  - Choisir une charge trop lourde empêchant de contrôler la descente.
+search_terms:
+  - élévation frontale barre
+  - élévations frontales épaules
+  - barbell front raise
+  - deltoïde antérieur barre
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

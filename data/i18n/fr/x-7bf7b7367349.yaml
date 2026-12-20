@@ -1,0 +1,64 @@
+exercise_id: x-7bf7b7367349
+language: fr
+status: ai_authored
+translated_from: en
+name: Tirage haut unilatéral à la machine (High Row)
+description: |-
+  Une machine de tirage à charges libres avec appui pectoral où des bras de levier indépendants descendent vers l'arrière sur un arc diagonal pour muscler les grands dorsaux et le milieu du dos.
+instructions:
+  - |-
+    Réglez la hauteur du siège pour que le coussin thoracique repose confortablement contre le sternum et que vous puissiez saisir les poignées hautes bras presque tendus.
+  - |-
+    Bloquez fermement les cuisses sous les boudins ou ancrez les pieds à plat, tenez-vous droit et saisissez les poignées indépendantes.
+  - |-
+    Laissez légèrement les omoplates monter pour étirer les dorsaux avant de démarrer le tirage.
+  - |-
+    Tirez les coudes vers le bas et l'arrière le long de l'arc de la machine vers le bas des côtes, en contractant fort les dorsaux et le milieu du dos.
+  - |-
+    Accompagnez le retour des bras sur la même trajectoire guidée jusqu'à extension complète sans faire claquer les disques.
+cues:
+  - |-
+    Pensez à guider les coudes vers les hanches plutôt qu'à tirer les poignées avec les biceps.
+  - Gardez la poitrine doucement collée au coussin pendant toute l'amplitude.
+  - Tirez de façon symétrique des deux côtés pour éviter que le bras fort ne domine.
+  - |-
+    Marquez une pause nette en bas du tirage pour accentuer la contraction des dorsaux.
+common_mistakes:
+  - Décoller la poitrine du coussin et basculer en arrière pour soulever plus lourd.
+  - Hausser les épaules en fin de tirage au lieu de les garder basses.
+  - Raccourcir l'étirement haut et négliger la mobilité complète des omoplates.
+  - Laisser les bras repartir brusquement pendant la phase excentrique.
+search_terms:
+  - high row machine
+  - tirage haut iso-latéral
+  - rowing haut machine
+  - hammer high row
+  - tirage convergent charges libres
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

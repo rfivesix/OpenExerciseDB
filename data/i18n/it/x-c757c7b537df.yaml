@@ -1,0 +1,61 @@
+exercise_id: x-c757c7b537df
+language: it
+status: ai_authored
+translated_from: en
+name: Wrist curl con bilanciere dietro la schiena
+description: |-
+  Esercizio di isolamento per gli avambracci eseguito in piedi impugnando un bilanciere dietro i glutei con palmi rivolti indietro. Lasciar scorrere con cura l'asta verso le dita prima di flettere i polsi verso l'alto allena i flessori del polso senza bisogno di una panca.
+instructions:
+  - |-
+    Stai dritto impugnando un bilanciere dietro cosce/glutei con presa supina alla larghezza delle spalle (palmi rivolti indietro) e braccia distese verso il basso.
+  - |-
+    Mantieni il busto eretto, spalle rilassate verso il basso e gomiti completamente tesi lungo i fianchi.
+  - |-
+    Apri leggermente e lentamente la presa affinché il bilanciere scenda comodamente lungo i palmi fino alla punta delle dita.
+  - |-
+    Richiudi saldamente le dita attorno alla barra e fletti con forza i polsi verso l'alto in direzione del retro degli avambracci.
+  - |-
+    Fai una breve pausa nel picco di contrazione stringendo forte gli avambracci, poi riabbassa sotto pieno controllo.
+cues:
+  - Mantieni il busto fermo affinché gli avambracci eseguano il 100% del lavoro.
+  - |-
+    Usa uno scorrimento controllato sulle dita per massimizzare in sicurezza l'escursione.
+  - Contrai forte in cima a ogni ripetizione prima di riaprire nuovamente le mani.
+common_mistakes:
+  - Piegare i gomiti trasformando l'esercizio in una mezza scrollata o un curl.
+  - |-
+    Usare troppo carico facendo scivolare il bilanciere dalle dita o rimbalzare sui glutei.
+  - Affrettare le ripetizioni eseguendo solo metà escursione.
+search_terms:
+  - wrist curl dietro la schiena
+  - flessione polsi bilanciere in piedi
+  - behind-the-back wrist curl
+  - avambracci bilanciere posteriore
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

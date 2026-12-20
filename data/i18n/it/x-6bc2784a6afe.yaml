@@ -1,0 +1,60 @@
+exercise_id: x-6bc2784a6afe
+language: it
+status: ai_authored
+translated_from: en
+name: Scrollate alla Macchina
+description: |-
+  Un esercizio guidato di elevazione delle spalle eseguito su una macchina dedicata per caricare intensamente il trapezio superiore lungo una traiettoria fissa e bilanciata.
+instructions:
+  - |-
+    Regola il sedile o la pedana della macchina per scrollate in modo da impugnare saldamente le maniglie a braccia distese.
+  - Stai eretto o siedi dritto con il petto aperto, collo neutro e core attivo.
+  - |-
+    Mantenendo i gomiti completamente tesi, solleva le spalle dritte verso le orecchie (o leggermente su e indietro in base all'angolo delle maniglie).
+  - |-
+    Mantieni la contrazione in cima per un istante pieno senza spingere avanti il mento.
+  - |-
+    Abbassa lentamente le spalle in un allungamento controllato prima della ripetizione successiva.
+cues:
+  - 'Usa le braccia unicamente come ganci dritti: non piegare i gomiti.'
+  - |-
+    Lascia allungare completamente i trapezi in basso prima di ripetere la scrollata.
+  - Usa delle fascette se la presa cede prima dei trapezi superiori.
+common_mistakes:
+  - |-
+    Far ruotare le spalle in cerchio anziché sollevarle pulitamente lungo la linea di trazione.
+  - Spingere la testa avanti o retrarre troppo il mento in cima.
+  - Usare rimbalzi e mezze ripetizioni con carichi eccessivi.
+search_terms:
+  - scrollate alla macchina
+  - shrug macchina
+  - scrollate trapezi macchina
+  - machine shrug
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

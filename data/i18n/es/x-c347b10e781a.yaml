@@ -1,0 +1,60 @@
+exercise_id: x-c347b10e781a
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación de gemelos de pie con mancuernas
+description: |-
+  Elevación bilateral sencilla y accesible de gemelos de pie con mancuernas a los lados para desarrollar fuerza de flexión plantar y tamaño del gastrocnemio sin necesidad de máquina.
+instructions:
+  - |-
+    Coge un par de mancuernas y déjalas colgar cómodamente a los lados (o sujétalas con firmeza a la altura de los hombros si lo prefieres).
+  - |-
+    Ponte erguido con los pies al ancho de las caderas sobre el suelo plano o con los metatarsos apoyados en el borde de un escalón estable.
+  - |-
+    Mantén las rodillas suavemente extendidas, los hombros atrás y el core ligeramente activo.
+  - |-
+    Baja los talones con constancia hasta notar un estiramiento cómodo en los gemelos y luego empuja recto hacia arriba con la parte anterior de los pies todo lo alto posible.
+  - |-
+    Haz una pausa un momento arriba para apretar los gemelos antes de volver a bajar despacio.
+cues:
+  - Empuja con suavidad a través de la zona del dedo gordo en cada pie.
+  - Mantén las mancuernas quietas a los lados, sin balancearlas hacia arriba.
+  - |-
+    Haz una breve pausa tanto arriba como abajo para conseguir una tensión más limpia.
+common_mistakes:
+  - Rebotar rápido en la parte baja aprovechando el retroceso elástico.
+  - Encoger los hombros para ayudar en la subida.
+  - Permitir que los pies giren hacia fuera en la parte alta de la repetición.
+search_terms:
+  - gemelos de pie con mancuernas
+  - elevación de talones con mancuernas
+  - pantorrillas con mancuernas
+  - gemelos con peso de pie
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

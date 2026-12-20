@@ -1,0 +1,61 @@
+exercise_id: x-91fd1cc5011e
+language: sv
+status: ai_authored
+translated_from: en
+name: Aerobicspass
+description: |-
+  Rytmisk, sammanhängande konditionsträning med låg till måttlig belastning som kombinerar stegmönster, armrörelser och helkroppskoordination för att höja puls och uthållighet.
+instructions:
+  - |-
+    Rensa ett fritt golvutrymme runt dig och använd stödjande träningsskor som passar för steg i sidled.
+  - |-
+    Värm upp i 3 till 5 minuter med lätt marsch på stället, axelrullningar och lugna steg från sida till sida.
+  - |-
+    Rör dig kontinuerligt genom rytmiska steg, knälyft, sidoförflyttningar och koordinerade armrörelser i ett jämnt, hållbart tempo.
+  - |-
+    Landa mjukt genom mellanfot till häl med avslappnade knän för att dämpa stötar smidigt.
+  - |-
+    Varva ned under de sista minuterna med långsammare steg, djup kontrollerad andning och lätt rörlighet.
+cues:
+  - Håll dig lätt på fötterna och låt knäna följa tårnas riktning.
+  - Justera rörelsehöjden eller ta bort hopp när du vill ha lägre belastning.
+  - Håll andningen jämn i takt med passets rytm.
+common_mistakes:
+  - Att landa tungt på stela, låsta ben vid steg eller hopp.
+  - Att glömma att röra armarna aktivt eller spänna nacken.
+  - |-
+    Att starta i ett ohållbart tempo i stället för att bygga upp intensiteten gradvis.
+search_terms:
+  - aerobics
+  - gruppträning kondition
+  - step aerobics
+  - konditionspass
+  - lågintensiv aerobics
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

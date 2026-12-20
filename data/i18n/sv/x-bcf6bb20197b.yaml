@@ -1,0 +1,64 @@
+exercise_id: x-bcf6bb20197b
+language: sv
+status: ai_authored
+translated_from: en
+name: Vertikalt drag i maskin
+description: |-
+  En styrd sittande dragmaskin med oberoende armar och bröst- eller lårstöd som tränar latsen genom en fast vertikal båge.
+instructions:
+  - |-
+    Justera sitthöjden så att bröst- eller lårdynorna håller dig stadigt och du bekvämt når båda handtagen ovanför dig med nästan raka armar.
+  - |-
+    Sitt upprätt med bröstet lätt mot stöddynan om sådan finns, och ta ett neutralt eller överhandsgrepp på de oberoende handtagen.
+  - Börja med att dra ner skulderbladen mjukt ur en full stretch ovanför huvudet.
+  - |-
+    Dra båda hävstångsarmarna nedåt längs den styrda bågen tills händerna hamnar vid axlarna och övre bröstet, och spänn latsen ordentligt.
+  - |-
+    Kontrollera återgången uppåt tills armbågarna rätas ut helt medan viktmagasinet hålls strax ovanför viloläget.
+cues:
+  - Låt båda armarna röra sig symmetriskt så att den starkare sidan inte dominerar.
+  - |-
+    Tänk på att driva armbågarna nedåt mot höfterna i stället för att dra med underarmarna.
+  - Håll nacken neutral och bröstet stolt mot maskindynan.
+  - Använd en mjuk, lugn tillbakagång för maximal spänning i latsen.
+common_mistakes:
+  - |-
+    Att ställa in sitsen för högt eller för lågt så att axlarna kläms eller armarna inte når full stretch.
+  - |-
+    Att luta långt bakåt bort från dynan för att göra om draget till en kroppsviktshävning.
+  - Att dra upp axlarna mot öronen under draget.
+  - Att låta viktmagasinet smälla högt mellan repetitionerna.
+search_terms:
+  - vertikalt drag maskin
+  - vertical traction
+  - technogym vertical traction
+  - hävstång drag maskin
+  - sittande vertikalt drag
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

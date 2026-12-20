@@ -1,0 +1,57 @@
+exercise_id: x-fb75f9afd36e
+language: ja
+status: ai_authored
+translated_from: en
+name: ライイング・ネックカール
+description: 重力に逆らって首の前側（頚部屈筋群）を鍛える仰向けの自重アイソレーション種目です。首の筋力・安定性・姿勢の持久力を安全に養う基礎として最適です。
+instructions:
+  - フラットベンチに仰向けになり、頭と首が縁から自由に外へ出る位置に肩を合わせて横になります。
+  - 体幹・腕・肩は力を抜いてベンチに平らに乗せたまま保ちます。
+  - 首に負担のない心地よい範囲で、頭をゆっくりと後方へ下げて軽く伸展させます。
+  - 首の前側に強い収縮を感じるまで、顎を滑らかに上・胸の方へ巻き込みます。
+  - トップで一瞬止め、常にコントロールしながらゆっくりと元の位置へ下ろします。
+cues:
+  - 背中上部をパッドから浮かさず、肩をベンチに平らにつけたまま保ちましょう。
+  - 反動や急な動きを一切使わず、ゆっくり滑らかに動かします。
+  - 首や喉に違和感が出る少し手前で動きを止めます。
+  - セット中は一定のペースで呼吸を続けます。
+common_mistakes:
+  - 勢いを使ったり、顎を素早く上下に振ったりすること。
+  - クランチのように肩や上半身をベンチから浮かせてしまうこと。
+  - 頭を後方へ落としすぎて過度に伸展させてしまうこと。
+  - 呼吸を止めて不必要に歯を食いしばってしまうこと。
+search_terms:
+  - 自重ネックカール
+  - ライイングネックフレクション
+  - 仰向けネックカール
+  - 首前トレーニング
+  - 頚部屈筋エクササイズ
+  - ネックトレーニング自重
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

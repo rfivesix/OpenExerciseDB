@@ -1,0 +1,53 @@
+exercise_id: x-57c27473a869
+language: ja
+status: ai_authored
+translated_from: en
+name: シングルレッグ・ダンベルスタンディングカーフレイズ
+description: 動作側の手にダンベルを持ち、必要に応じて反対の手でバランスを取って行う片足スタンディングカーフレイズ。ふくらはぎの左右差を解消するのに最適。
+instructions:
+  - 動作側の脚と同じ側の手でダンベルを持ち、必要に応じて空いている手を壁やラック、ベンチに軽く添えてバランスを取る。
+  - 平らな床または安定したステップの縁に動作側の母趾球で真っ直ぐ立ち、非動作側の足を反対の足首の後ろに添える。
+  - 膝が折れないように保ちながら、ふくらはぎ全体に十分なストレッチを感じるまでかかとをゆっくり下ろす。
+  - 母趾球と親指で滑らかに押し上げてかかとをできるだけ高く上げ、トップの収縮で一瞬静止する。
+  - コントロールしてボトムのストレッチまで戻し、片側の回数を終えたら反対側も同じように行う。
+cues:
+  - 空いている手は軽いバランス保持だけに使用し、腕で体を引き上げない。
+  - 動作側の膝はわずかに緩めた安定した位置でほぼ伸ばし続ける。
+  - 毎レップ、トップとボトムの両方で1拍静止する。
+common_mistakes:
+  - コントロールされた静止をせず、足首のバウンドで急いで回数をこなす。
+  - 親指側で均等に押さず、小指側へ重心が逃げてしまう。
+  - 挙上中に骨盤がねじれたり傾いたりする。
+search_terms:
+  - 片足 ダンベル カーフレイズ
+  - シングルレッグ カーフレイズ
+  - ワンレッグ ダンベル カーフレイズ
+  - ユニラテラル カーフレイズ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,58 @@
+exercise_id: x-84ae5d82fac7
+language: fr
+status: ai_authored
+translated_from: en
+name: V-up
+description: |-
+  Un exercice exigeant au poids du corps qui replie simultanément les jambes tendues et le buste droit en une forme de V nette, en bref équilibre sur les ischions.
+instructions:
+  - |-
+    Allongez-vous sur le dos sur un tapis, les jambes tendues jointes et les bras allongés au-dessus de la tête.
+  - |-
+    Contractez fortement les abdominaux et soulevez simultanément le buste droit et les jambes tendues du sol.
+  - |-
+    Tendez les doigts vers les pointes de pieds en haut en maintenant un V haut et équilibré sur les ischions un bref instant.
+  - |-
+    Redescendez lentement avec contrôle sans laisser claquer les talons ni les épaules au sol.
+cues:
+  - Gardez les deux genoux bien tendus et la poitrine ouverte pendant la montée.
+  - |-
+    Marquez une fraction de seconde en V afin que le contrôle, et non l'élan, mène la répétition.
+common_mistakes:
+  - |-
+    Fléchir nettement les genoux pour raccourcir le levier au lieu de rester allongé.
+  - |-
+    Arrondir le haut du dos et laisser tomber les jambes de façon asymétrique à la descente.
+search_terms:
+  - V-sit up
+  - crunch en V
+  - V-up poids du corps
+  - abdos en V
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

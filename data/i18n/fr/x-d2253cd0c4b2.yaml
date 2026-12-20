@@ -1,0 +1,67 @@
+exercise_id: x-d2253cd0c4b2
+language: fr
+status: ai_authored
+translated_from: en
+name: Traction assistée à l'élastique
+description: |-
+  Une progression de traction verticale réalisée avec un élastique fermé fixé à la barre sous les pieds ou les genoux afin d'alléger la partie basse du mouvement.
+instructions:
+  - |-
+    Nouez solidement un élastique résistant en boucle au centre de la barre de traction afin qu'il pende de façon symétrique.
+  - |-
+    À l'aide d'un banc ou d'une caisse si besoin, placez un pied, les deux pieds ou les genoux dans la boucle inférieure en gardant le contrôle de la bande.
+  - |-
+    Adoptez une prise en pronation un peu plus large que les épaules et suspendez-vous bras tendus, épaules actives et tronc gainé.
+  - |-
+    Abaissez les omoplates puis tirez les coudes vers les côtes pour amener nettement le menton au-dessus de la barre.
+  - |-
+    Redescendez lentement jusqu'à l'extension complète des bras avant la répétition suivante, puis sortez prudemment de l'élastique à la fin.
+cues:
+  - |-
+    Gardez les jambes serrées bien droites pour que l'élastique ne glisse jamais de vos chaussures.
+  - |-
+    Évitez de rebondir sur la tension basse : marquez un court arrêt avant de remonter.
+  - |-
+    Guidez la montée en abaissant les coudes et en ouvrant légèrement la poitrine vers la barre.
+  - Passez à un élastique plus léger au fil des progrès en traction stricte.
+common_mistakes:
+  - |-
+    Choisir un élastique trop épais qui supprime presque tout effort en bas du mouvement.
+  - Rebondir violemment hors de l'élastique tendu au lieu de tirer avec contrôle.
+  - Relâcher les jambes et laisser l'élastique glisser derrière le pied ou le genou.
+  - |-
+    Faire des demi-répétitions sans tendre complètement les coudes en position basse.
+search_terms:
+  - traction assistée élastique
+  - tractions bande élastique
+  - pull-up assisté
+  - progression traction
+  - traction débutant élastique
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,55 @@
+exercise_id: x-7bbd2da4d658
+language: en
+status: ai_authored
+name: Barbell Preacher Curl
+description: |-
+  A strict seated barbell curl performed on a preacher bench pad that prevents shoulder swing and isolates the biceps short head and brachialis.
+instructions:
+  - |-
+    Adjust the preacher bench seat so your armpits rest snugly over the top edge of the angled pad with your chest supported.
+  - |-
+    Grip a straight barbell with a shoulder-width underhand grip and rest the backs of both upper arms flat along the pad.
+  - |-
+    Curl the barbell upward smoothly toward shoulder height, keeping your elbows pressed into the pad.
+  - |-
+    Lower the bar slowly under control until your arms are nearly straight, stopping just shy of snapping into lockout.
+cues:
+  - |-
+    Keep both armpits anchored firmly to the top of the pad so your torso stays still.
+  - Control the bottom stretch closely to protect your elbows and biceps tendons.
+common_mistakes:
+  - Heaving the torso backward off the pad to lift heavier weight.
+  - Dropping rapidly into hyperextension at the bottom of each repetition.
+search_terms:
+  - Scott bench barbell curl
+  - straight-bar preacher curl
+  - preacher bench curl
+  - barbell Scott curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

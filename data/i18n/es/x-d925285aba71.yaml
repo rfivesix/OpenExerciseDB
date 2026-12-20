@@ -1,0 +1,61 @@
+exercise_id: x-d925285aba71
+language: es
+status: ai_authored
+translated_from: en
+name: Vueltas al mundo con pesa rusa
+description: |-
+  Un ejercicio fluido de calentamiento y estabilidad de tronco de pie en el que la pesa rusa orbita alrededor de caderas y torso, activando hombros, agarre y musculatura antirrotacional.
+instructions:
+  - |-
+    Ponte erguido con los pies al ancho de los hombros, rodillas suaves, abdomen y glúteos activos, sosteniendo la pesa rusa por el asa delante de las caderas.
+  - |-
+    Comienza a moverla suavemente hacia un lado alrededor de la cadera con brazos relajados y cerca del cuerpo.
+  - Pasa el asa con limpieza detrás de la zona lumbar hacia la otra mano.
+  - |-
+    Lleva la pesa rusa alrededor de la otra cadera hasta el frente y vuelve a cambiar de mano para completar una vuelta.
+  - |-
+    Haz las repeticiones previstas en un sentido y luego invierte la dirección del círculo.
+cues:
+  - |-
+    Mantén el torso completamente erguido y quieto: resiste el impulso de balancearte o inclinarte.
+  - |-
+    Haz el cambio de mano cerca del cuerpo para que la inercia sea fluida y predecible.
+  - |-
+    Empieza con una pesa rusa ligera hasta dominar con soltura el traspaso por detrás.
+common_mistakes:
+  - Girar las caderas en círculos en lugar de resistir la rotación.
+  - Usar demasiado peso y perder el control en el cambio detrás de la espalda.
+  - Encoger tensamente los hombros en vez de dejar los brazos ligeramente sueltos.
+search_terms:
+  - vueltas al mundo pesa rusa
+  - alrededor del cuerpo pesa rusa
+  - pase circular pesa rusa
+  - estabilidad tronco pesa rusa
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

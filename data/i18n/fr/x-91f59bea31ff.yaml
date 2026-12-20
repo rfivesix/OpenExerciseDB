@@ -1,0 +1,62 @@
+exercise_id: x-91f59bea31ff
+language: fr
+status: ai_authored
+translated_from: en
+name: Arraché en suspension à la barre (Hang Snatch)
+description: |-
+  Un arraché d'haltérophilie amorcé depuis la position suspendue — mi-cuisse ou juste au-dessus des genoux — et réceptionné bras verrouillés au-dessus de la tête en squat d'arraché complet. Supprimer le départ au sol accentue l'accélération du second tirage et la vitesse de chute sous la barre.
+instructions:
+  - |-
+    Tenez-vous droit avec la barre en prise large d'arraché (hook grip recommandé) posée proprement dans le pli des hanches, pieds largeur des hanches.
+  - |-
+    Reculez les hanches avec un dos neutre gainé et genoux légèrement fléchis pour faire glisser la barre à mi-cuisse ou juste au-dessus des genoux, épaules directement au-dessus.
+  - |-
+    Explosez vers le haut par les chevilles, genoux et hanches simultanément en haussant fort et en tirant la barre tout près du buste.
+  - |-
+    Lorsque la barre atteint son point haut, chutez rapidement en dessous en squat d'arraché profond tout en verrouillant vivement les bras tendus au-dessus de la tête.
+  - |-
+    Marquez une courte pause en bas pour vérifier l'équilibre et la solidité des épaules, remontez debout barre verrouillée, puis redescendez prudemment en suspension.
+cues:
+  - Gardez la barre au ras des cuisses et du buste pendant toute l'explosion.
+  - |-
+    Soyez patient jusqu'à la fin de l'extension des jambes avant de chuter en dessous.
+  - |-
+    Accueillez activement la barre avec des bras raides et verrouillés au-dessus de la tête.
+common_mistakes:
+  - Balancer la barre vers l'avant loin des hanches au lieu de monter droit.
+  - Tirer trop tôt bras fléchis avant le pic de triple extension.
+  - |-
+    Chuter passivement avec des coudes mous, causant de l'instabilité en overhead squat.
+search_terms:
+  - hang snatch
+  - arraché en suspension
+  - hang squat snatch
+  - arraché mi-cuisse
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

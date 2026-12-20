@@ -1,0 +1,63 @@
+exercise_id: x-8914fdbf3196
+language: it
+status: ai_authored
+translated_from: en
+name: Curl bicipiti a un braccio al cavo
+description: |-
+  Curl unilaterale in piedi alla puleggia bassa con maniglia a D, che mantiene una tensione fluida e costante sul bicipite lungo l'intero arco di flessione del gomito.
+instructions:
+  - |-
+    Imposta la puleggia del cavo nella posizione più bassa e aggancia una maniglia singola a D.
+  - |-
+    Mettiti rivolto verso il pacco pesi, afferra la maniglia con presa supina e fai un piccolo passo indietro in modo che il cavo abbia una leggera tensione a braccio disteso.
+  - |-
+    Stai dritto con i piedi alla larghezza delle anche, core contratto, mano libera sul fianco o lungo il corpo e gomito che lavora vicino alle costole.
+  - |-
+    Solleva la maniglia con un arco controllato verso la spalla piegando esclusivamente il gomito e contraendo forte il bicipite in alto.
+  - |-
+    Riabbassa lentamente la maniglia fino alla completa estensione controllata mantenendo tensione sul cavo, poi completa tutte le ripetizioni prima di cambiare braccio.
+cues:
+  - |-
+    Tieni la parte superiore del braccio fissa verticalmente lungo il fianco senza farla avanzare.
+  - |-
+    Ruota leggermente il mignolo verso l'interno in cima per accentuare il picco di contrazione del bicipite.
+  - Non lasciare mai che il pacco pesi sbatta o perda tensione in basso.
+common_mistakes:
+  - Inclinarsi indietro e ruotare il busto per slanciare la maniglia verso l'alto.
+  - Lasciare che la spalla si chiuda in avanti nel punto più alto della ripetizione.
+  - |-
+    Posizionarsi troppo vicini alla puleggia annullando la tensione a braccio disteso.
+search_terms:
+  - curl unilaterale al cavo
+  - curl un braccio cavo basso
+  - bicipiti cavo singolo
+  - curl maniglia a D
+  - single-arm cable curl
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

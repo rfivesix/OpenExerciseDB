@@ -1,0 +1,65 @@
+exercise_id: x-1970a3e6be27
+language: it
+status: ai_authored
+translated_from: en
+name: Power snatch con bilanciere (strappo di potenza)
+description: |-
+  Variante del sollevamento pesi olimpico tirata da terra con presa larga da snatch e ricevuta a braccia bloccate sopra la testa in un quarto di squat sopra il parallelo. Sviluppa massima rapidità di espressione della forza, velocità della barra e stabilità overhead.
+instructions:
+  - |-
+    Avvicinati al bilanciere con piedi alla larghezza delle anche e punte leggermente aperte. Impugna con presa larga da snatch (spesso hook grip) affinché la barra cada nella piega dell'anca stando in piedi.
+  - |-
+    Imposta la schiena piatta con petto alto, spalle leggermente avanti rispetto alla barra e dorsali attivi per tenerla vicina.
+  - |-
+    Spingi fluidamente da terra mantenendo l'angolo del busto finché la barra supera le ginocchia, poi accompagnala rasente alle cosce fino alla piega dell'anca.
+  - |-
+    Esplodi simultaneamente con caviglie, ginocchia e anche scrollando forte e tirando i gomiti verso l'alto mentre il bilanciere sale verticalmente.
+  - |-
+    Apri leggermente i piedi e infilati rapidamente sotto la barra spingendo gomiti tesi in un saldo blocco sopra la testa e assorbendo la ricezione in un quarto di squat sopra il parallelo.
+  - |-
+    Stabilizza il bilanciere in alto, poi estendi completamente le gambe prima di riabbassarlo in sicurezza.
+cues:
+  - |-
+    Resta paziente nella prima fase da terra ed esplodi solo quando la barra raggiunge la coscia alta.
+  - Mantieni la barra vicina al corpo per non doverla inseguire avanti.
+  - |-
+    Spingi aggressivamente verso l'alto contro l'asta per bloccare saldamente i gomiti in ricezione.
+common_mistakes:
+  - |-
+    Piegare le braccia prima della fine della tripla estensione disperdendo spinta delle gambe.
+  - Lanciare il bilanciere in avanti dalle anche invece di guidarlo verticalmente.
+  - |-
+    Scendere sotto il parallelo (trasformandolo in uno snatch completo) o completare spingendo gli ultimi centimetri con le braccia.
+search_terms:
+  - power snatch
+  - strappo di potenza bilanciere
+  - snatch sopra il parallelo
+  - olympic power snatch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

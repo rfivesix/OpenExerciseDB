@@ -1,0 +1,66 @@
+exercise_id: x-34e3016faef1
+language: fr
+status: ai_authored
+translated_from: en
+name: Soulevé de terre roumain à la barre guidée (Smith)
+description: |-
+  Un soulevé de terre roumain guidé sur Smith machine qui maintient la barre sur un axe vertical fixe pour cibler précisément les ischio-jambiers et les fessiers.
+instructions:
+  - |-
+    Placez les sécurités juste sous votre point bas contrôlé et tenez-vous près de la barre, pieds à la largeur des hanches.
+  - |-
+    Saisissez la barre en pronation juste à l'extérieur des cuisses, gainez le tronc et tournez-la pour la décrocher à hauteur des hanches.
+  - |-
+    Gardez les genoux légèrement fléchis à angle fixe et poussez les hanches droit vers l'arrière tandis que la barre longe l'avant des cuisses et des tibias.
+  - |-
+    Descendez sous contrôle jusqu'à ressentir un profond étirement des ischio-jambiers — souvent à mi-tibia — sans arrondir le bas du dos.
+  - |-
+    Ramenez les hanches vers l'avant pour vous redresser et serrer les fessiers sans cambrer, puis raccrochez la barre en fin de série.
+cues:
+  - |-
+    Réglez le placement des pieds pour que la barre guidée effleure les cuisses sans cogner les genoux.
+  - |-
+    Gardez les grands dorsaux engagés et les épaules tirées en arrière pendant toute la descente.
+  - |-
+    Conservez le même léger angle de genou de haut en bas pour garder la tension dans les ischio-jambiers.
+  - Pensez à faire glisser vos fesses vers le mur derrière vous.
+common_mistakes:
+  - |-
+    Se tenir trop en avant ou trop en arrière de la trajectoire, transférant la tension sur les lombaires.
+  - Arrondir la colonne pour descendre plus bas que sa mobilité active de hanche.
+  - Fléchir de plus en plus les genoux en bas et transformer le mouvement en squat.
+  - Partir en hyperextension en haut au lieu de s'arrêter debout en position neutre.
+search_terms:
+  - RDL smith
+  - soulevé de terre roumain barre guidée
+  - soulevé roumain multipress
+  - smith machine RDL
+  - soulevé jambes tendues smith
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

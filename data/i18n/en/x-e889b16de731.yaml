@@ -1,0 +1,61 @@
+exercise_id: x-e889b16de731
+language: en
+status: ai_authored
+name: Double Kettlebell Thruster
+description: |-
+  A demanding bilateral full-body power movement combining a deep double-kettlebell front squat directly into an explosive overhead press. The seamless transfer of momentum from hips and knees turns it into a cornerstone conditioning and total-body strength exercise.
+instructions:
+  - |-
+    Clean a pair of matched kettlebells smoothly into the front-rack position, wrists straight, thumbs tucked near the collarbone, and elbows pinned close in front of your torso.
+  - |-
+    Take a shoulder-width squat stance with toes turned slightly outward and brace your core firmly.
+  - |-
+    Sit down into a full, upright front squat while keeping your chest lifted and heels grounded until hips reach parallel or slightly below.
+  - |-
+    Drive explosively upward through both feet; carry the momentum straight through standing to press both kettlebells overhead until arms lock out firmly beside your ears.
+  - |-
+    Lower both bells smoothly back into the front-rack position as you immediately absorb the load into the next squat.
+cues:
+  - |-
+    Keep elbows tight and chest upright so the bells don't pull you forward in the squat.
+  - |-
+    Finish driving hard through your legs so the shoulders only ride the momentum overhead.
+  - Exhale sharply on the overhead press and keep your ribs locked down at lockout.
+common_mistakes:
+  - |-
+    Pausing at the top of the squat and turning the movement into separate squats and strict presses.
+  - Dropping elbows low in the hole, rounding the upper back.
+  - Hyperextending the lumbar spine when pressing both kettlebells overhead.
+search_terms:
+  - Double KB Thruster
+  - Kettlebell Squat to Press
+  - Dual Kettlebell Thrusters
+  - Bilateral KB Thruster
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

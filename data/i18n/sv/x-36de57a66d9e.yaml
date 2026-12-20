@@ -1,0 +1,63 @@
+exercise_id: x-36de57a66d9e
+language: sv
+status: ai_authored
+translated_from: en
+name: Sumoknäböj med hantel
+description: |-
+  En bredstående knäböj där du håller en hantel lodrätt mellan benen eller i brösthöjd. De utåtvridna tårna betonar insida lår och säte tillsammans med stark aktivering av framsida lår.
+instructions:
+  - |-
+    Ställ dig betydligt bredare än axelbrett och vinkla tårna utåt ungefär 35 till 45 grader.
+  - |-
+    Håll en tung hantel lodrätt i den övre viktskivan med båda händerna rakt ner mellan benen (eller i brösthöjd).
+  - |-
+    Håll bröstet stolt, spänn bålen och sänk höften rakt ner medan du pressar knäna utåt över tårna.
+  - Sänk tills låren är minst parallella med golvet utan att låta hanteln svinga.
+  - |-
+    Pressa jämnt genom båda fötterna för att resa dig upp och spänn sätet i toppläget.
+cues:
+  - Låt knäna följa de utåtvinklade tårna rakt i linje.
+  - Håll överkroppen upprätt i stället för att fälla framåt.
+  - Låt hanteln färdas rakt upp och ner mitt mellan fötterna.
+  - Tryck golvet isär med fötterna när du reser dig upp.
+common_mistakes:
+  - Att låta knäna falla inåt mot mittlinjen.
+  - |-
+    Att runda ländryggen eller luta överdrivet framåt för att nudda golvet med hanteln.
+  - Att stå för brett för att nå fullt djup bekvämt.
+  - Att låta hälarna lyfta från golvet.
+search_terms:
+  - sumoknäböj hantel
+  - bred knäböj hantel
+  - db sumo squat
+  - pliéknäböj hantel
+  - knäböj insida lår hantel
+  - sumo goblet squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

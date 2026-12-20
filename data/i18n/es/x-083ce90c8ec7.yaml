@@ -1,0 +1,59 @@
+exercise_id: x-083ce90c8ec7
+language: es
+status: ai_authored
+translated_from: en
+name: Elevación frontal con barra
+description: |-
+  Un ejercicio de aislamiento de hombro de pie que levanta una barra recta frente al cuerpo para trabajar los deltoides anteriores con carga bilateral uniforme.
+instructions:
+  - |-
+    Ponte erguido con los pies al ancho de las caderas sosteniendo una barra frente a los muslos con agarre prono al ancho de los hombros.
+  - |-
+    Activa abdomen, glúteos y cuádriceps manteniendo una ligera microflexión en los codos.
+  - |-
+    Con el torso inmóvil y los hombros bajos, eleva la barra suavemente adelante y arriba en un arco hasta la altura de los hombros.
+  - Haz una breve pausa arriba sin arquear la zona lumbar.
+  - |-
+    Desciende la barra despacio por la misma trayectoria hacia los muslos deteniéndote justo antes de apoyarla para conservar tensión.
+cues:
+  - Mantén las costillas alineadas sobre la pelvis para no inclinarte atrás.
+  - Dirige la subida con los deltoides anteriores en vez de encoger los trapecios.
+  - Controla la bajada durante dos o tres segundos.
+common_mistakes:
+  - Usar impulso de cadera o balanceo del torso para lanzar la barra arriba.
+  - |-
+    Subir muy por encima de los ojos, desviando carga al trapecio superior y aumentando riesgo de pinzamiento.
+  - Elegir un peso demasiado grande que impide controlar el descenso.
+search_terms:
+  - elevación frontal con barra
+  - frontal con barra hombros
+  - deltoides anterior con barra
+  - elevación hombro de pie barra
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

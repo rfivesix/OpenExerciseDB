@@ -1,0 +1,61 @@
+exercise_id: x-fb4d5c98c789
+language: de
+status: ai_authored
+translated_from: en
+name: Pilates-Einheit
+description: |-
+  Eine zeitgesteuerte, frei gestaltbare Pilates-Einheit mit Fokus auf tief liegende Rumpfkontrolle, bewusste Wirbelsäulen-Artikulation, Hüftstabilität und koordinierte Atmung. Ideal für gelenkschonendes Core-Training, aktive Regeneration oder Haltungstraining.
+instructions:
+  - |-
+    Lege eine bequeme Gymnastikmatte bereit, auf der du dich in Rücken-, Seiten- und Bauchlage frei bewegen kannst.
+  - |-
+    Beginne mit ruhiger Atmung und kleinen Becken-Ausrichtungsübungen, um die tiefe Bauchmuskulatur (Transversus) sanft zu aktivieren und die Wirbelsäule zu längen.
+  - |-
+    Arbeite dich kontrolliert durch eine ausgewogene Abfolge aus Core-, Gesäß- und Mobilisationsübungen – etwa Hundred, Roll-up, Schulterbrücke, seitliche Beinarbeit und Wirbelsäulen-Rotation.
+  - |-
+    Kopple jede Belastungsphase an eine ruhige Ausatmung und führe alle Bewegungen weich, präzise und ohne Schwung aus.
+  - |-
+    Beende die Einheit mit einer kurzen Lockerung für Rücken und Hüfte und lasse Atmung und Puls zur Ruhe kommen.
+cues:
+  - Qualität und Kontrolle gehen immer vor Tempo oder Wiederholungszahl.
+  - Denke an Länge durch den Scheitel bei entspannten, tiefen Schultern.
+  - |-
+    Verbinde jeden Übergang fließend mit deiner Atmung, damit der Nacken locker bleibt.
+common_mistakes:
+  - |-
+    Übungen mit Schwung abzuspulen statt die tiefe Rumpfmuskulatur bewusst zu steuern.
+  - Bei anstrengenden Halteübungen den Atem anzuhalten.
+  - In Rückenlage am Kopf zu ziehen oder die Schultern zu den Ohren hochzuziehen.
+search_terms:
+  - Pilates
+  - Matten-Pilates
+  - Pilates-Training
+  - Pilates Session
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

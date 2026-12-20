@@ -1,0 +1,63 @@
+exercise_id: x-8e245958cfc9
+language: nl
+status: ai_authored
+translated_from: en
+name: Skiën
+description: |-
+  Wintersport buitenshuis die zowel alpineskiën als langlaufen omvat, met een combinatie van langdurige cardio, beenuithoudingsvermogen, balans en kantencoördinatie.
+instructions:
+  - |-
+    Controleer bindingen, skischoenen, stokken, kledinglagen en bescherming zoals een helm voordat je de sneeuw op gaat.
+  - |-
+    Begin op licht terrein met een rustige afdaling of inloopronde om heupen, knieën en enkels op te warmen.
+  - |-
+    Blijf bij alpineskiën gecentreerd boven je ski's met gebogen enkels en knieën, en zet soepele bochten in met je bovenlichaam richting het dal.
+  - |-
+    Koppel bij langlaufen ritmische beenafzetten aan gecoördineerde stoksteken en een lange, ontspannen houding.
+  - |-
+    Beheer vermoeidheid met geplande pauzes en voldoende drinken om scherp te blijven.
+cues:
+  - |-
+    Druk je schenen licht tegen de voorkant van je skischoenen in plaats van achterover te hangen.
+  - Houd je handen zichtbaar voor je romp voor betere balans.
+  - Kijk ver vooruit langs de piste of loipe om soepel te anticiperen.
+common_mistakes:
+  - |-
+    Achterover in de 'backseat' leunen waardoor de bovenbenen snel verzuren en de controle afneemt.
+  - Met stijve benen skiën in plaats van oneffenheden dynamisch op te vangen.
+  - Aan het eind van de dag oververmoeid doorgaan wanneer het blessurerisico stijgt.
+search_terms:
+  - skiën
+  - alpineskiën
+  - langlaufen
+  - nordic skiën
+  - skisessie
+  - wintersport
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

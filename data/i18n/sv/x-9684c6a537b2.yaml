@@ -1,0 +1,64 @@
+exercise_id: x-9684c6a537b2
+language: sv
+status: ai_authored
+translated_from: en
+name: Marklyft med gummiband
+description: |-
+  Ett höftfällningsmarklyft där du står på ett slutet gummiband som ger progressivt ökande motstånd med toppbelastning när höften sträcks ut.
+instructions:
+  - |-
+    Ställ dig på ett slutet gummiband med fötterna höftbrett isär så att lika mycket band sticker ut på varje sida.
+  - |-
+    Fäll höften bakåt med lätt böjda knän och greppa bandet så långt ner att du känner tydlig spänning i bottenläget.
+  - |-
+    Räta ut ryggen, dra ner axlarna och spänn bålen ordentligt innan du påbörjar lyftet.
+  - |-
+    Tryck genom hela foten och driv höften framåt mot det ökande elastiska motståndet tills du står helt rak.
+  - |-
+    Pausa kort i toppläget med spänt säte och fäll sedan långsamt bakåt med kontroll så att bandet inte rycker dig framåt.
+cues:
+  - |-
+    Bredda fotplaceringen eller greppa längre ner på bandet om bottenläget känns för lätt.
+  - Håll ryggraden rak och blicken snett nedåt i linje med överkroppen.
+  - Avsluta rent med starkt säte i stället för att luta bakåt vid maxspänning.
+  - Håll emot bandets nedåtdrag jämnt hela vägen ner till botten.
+common_mistakes:
+  - |-
+    Att stå snett på bandet så att ena handen drar mot betydligt mer motstånd än den andra.
+  - Att starta med slappt band och tappa spänning i baksidan nära golvet.
+  - Att runda ländryggen för att nå längre ner för mer stretch.
+  - Att låta bandet rycka överkroppen snabbt nedåt på vägen tillbaka.
+search_terms:
+  - marklyft gummiband
+  - band marklyft
+  - träningsband marklyft
+  - hemmaträning marklyft
+  - höftfällning gummiband
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

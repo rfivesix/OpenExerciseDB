@@ -1,0 +1,58 @@
+exercise_id: x-d869c431c6d6
+language: fr
+status: ai_authored
+translated_from: en
+name: Waiter curl avec haltère
+description: |-
+  Un curl réalisé à deux mains avec un seul haltère tenu paumes ouvertes vers le haut sous le disque supérieur, mettant l'accent sur une supination stricte et le pic de contraction du biceps.
+instructions:
+  - |-
+    Tenez-vous droit, pieds largeur des hanches, et tenez un haltère à la verticale en plaçant vos paumes ouvertes à plat sous la face intérieure du disque supérieur.
+  - |-
+    Rentrez proprement les coudes contre vos flancs, la partie inférieure de l'haltère pendant droit vers le bas.
+  - |-
+    Montez l'haltère devant le buste en gardant les paumes complètement plates et orientées vers le plafond.
+  - |-
+    Contractez fortement vers le haut de la poitrine, puis redescendez lentement jusqu'aux bras tendus sans refermer fortement les doigts.
+cues:
+  - |-
+    Imaginez tenir un plateau lourd parfaitement à plat sur vos paumes pendant toute la répétition.
+  - |-
+    Gardez les épaules fixées vers le bas et l'arrière pour éviter de soulever avec les deltoïdes antérieurs.
+common_mistakes:
+  - |-
+    Tenir la barre mollement ou incliner l'haltère de sorte que les poignets roulent vers l'intérieur.
+  - Hausser les épaules ou pousser les coudes droit devant en haut du mouvement.
+search_terms:
+  - curl serveur
+  - curl plateau haltère
+  - waiter curl haltère
+  - curl un haltère à deux mains
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

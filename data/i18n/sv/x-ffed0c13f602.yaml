@@ -1,0 +1,65 @@
+exercise_id: x-ffed0c13f602
+language: sv
+status: ai_authored
+translated_from: en
+name: Kipping pull-up
+description: |-
+  En dynamisk gymnastisk vertikal dragövning som använder koordinerade båge-till-hollow-svingar och höftdriv för att klara höga repetitionsantal över en pull-up-stång.
+instructions:
+  - |-
+    Häng i en stadig pull-up-stång med tummen omsluten runt stången något bredare än axelbrett och se till att det är fritt utrymme framåt och bakåt.
+  - |-
+    Växla mjukt mellan en spänd båge (bröstet fram, fötterna lätt bakåt) och en hollow-position (revbenen in, fötterna lätt framåt) styrd från axlarna i stället för knäna.
+  - |-
+    När du går ur bakåtbågen med höfterna på väg framåt, snärta höften uppåt samtidigt som du trycker ner mot stången med raka armar.
+  - |-
+    Dra skarpt med lats och armar så att hakan kommer rent över stången i en flytande båge uppåt.
+  - |-
+    Tryck bröstet lätt bort från stången i toppläget för att falla tillbaka genom bågsvingen rakt in i nästa sammanhängande repetition.
+cues:
+  - |-
+    Bygg en stabil grund av strikta pull-ups och kontrollerade kippsvingar innan du kopplar ihop fulla repetitioner.
+  - Håll benen tätt ihoppressade och tårna lätt spända för ren kraftöverföring.
+  - Skapa svingen från aktiv axelrörelse i stället för att böja knäna vilt.
+  - Tryck dig mjukt bort från stången på vägen ner för att skona axellederna.
+common_mistakes:
+  - |-
+    Att försöka sig på kipping pull-ups utan tillräcklig strikt dragstyrka och axelstabilitet.
+  - Att falla rakt ner i ett slappt häng i stället för att trycka sig bort mjukt.
+  - |-
+    Att sprattla eller cykla med benen i stället för att hålla en sammanhållen båge-hollow-form.
+  - Att använda ett grepp utan tumme runt stången med risk att glida av.
+search_terms:
+  - kipping pull-up
+  - kippade pull-ups
+  - gymnastisk pull-up
+  - cross-training pull-up
+  - svingande pull-up
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

@@ -1,0 +1,59 @@
+exercise_id: x-c347b10e781a
+language: it
+status: ai_authored
+translated_from: en
+name: Calf raise in piedi con manubri
+description: |-
+  Sollevamento polpacci bilaterale semplice e accessibile eseguito in piedi con manubri lungo i fianchi, ideale per sviluppare forza in flessione plantare e volume del gastrocnemio senza macchinari dedicati.
+instructions:
+  - |-
+    Prendi due manubri e lasciali pendere comodamente lungo i fianchi (oppure tienili saldamente appoggiati alle spalle se preferisci).
+  - |-
+    Stai dritto con i piedi alla larghezza delle anche su pavimento piano oppure con gli avampiedi sul bordo di un gradino stabile.
+  - |-
+    Mantieni le ginocchia distese ma non bloccate rigidamente, spalle indietro e core leggermente attivo.
+  - |-
+    Abbassa con controllo i talloni finché avverti un comodo allungamento dei polpacci, poi spingi dritto verso l'alto sugli avampiedi più che puoi.
+  - |-
+    Fai una breve pausa in cima per contrarre bene i polpacci prima di riabbassarti lentamente.
+cues:
+  - Spingi fluidamente dal lato dell'alluce di ciascun avampiede.
+  - Tieni i manubri fermi lungo i fianchi evitando di farli oscillare verso l'alto.
+  - Fai una breve pausa sia in alto che in basso per una tensione più pulita.
+common_mistakes:
+  - Rimbalzare velocemente dal basso sfruttando l'elasticità tendinea.
+  - Scrollare le spalle per aiutarsi nella salita.
+  - Lasciare che i piedi ruotino verso l'esterno nel punto più alto.
+search_terms:
+  - polpacci in piedi manubri
+  - standing calf raise manubri
+  - calf con manubri
+  - sollevamento polpacci manubri
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

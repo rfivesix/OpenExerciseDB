@@ -1,0 +1,61 @@
+exercise_id: x-eb4f4d1c7661
+language: nl
+status: ai_authored
+translated_from: en
+name: Barbell Clean Pull
+description: |-
+  Een olympische gewichthef-ondersteuningsoefening die de eerste en tweede trek van de clean vanaf de vloer nabootst zonder de stang op te vangen. Zo kun je zwaarder belasten voor explosieve triple extension, rugkracht en een verticale shrug.
+instructions:
+  - |-
+    Ga boven de barbell staan met je voeten op heupbreedte, tenen licht naar buiten, en een clean-greep op schouderbreedte (hook grip of straps bij zwaardere sets).
+  - |-
+    Neem een strakke rechte rug aan, til je borst op, houd je schouders iets voor de stang en activeer je lats om de speling uit de stang te halen.
+  - |-
+    Druk vloeiend met je benen van de vloer terwijl je je rughoek constant houdt tot de stang voorbij je knieën komt.
+  - |-
+    Veeg de stang dicht langs je bovenbenen omhoog en explodeer krachtig verticaal door enkels, knieën en heupen in een volledige triple extension.
+  - |-
+    Sluit af met een felle schoudershrug recht richting je oren met gestrekte armen zonder te trekken vanuit gebogen ellebogen, en breng de stang gecontroleerd terug naar de vloer.
+cues:
+  - |-
+    Druk geduldig met je benen van de vloer — bewaar maximale snelheid voor je bovenbenen.
+  - Drijf verticaal omhoog; leun nooit ver achterover voorbij je hielen.
+  - Houd je armen lang en gestrekt tot en met de piek van de shrug.
+common_mistakes:
+  - De ellebogen te vroeg buigen en de trek veranderen in een slordige upright row.
+  - De heupen als eerste omhoog schieten terwijl de borst laag blijft.
+  - |-
+    De stang horizontaal naar voren tegen de bovenbenen slaan in plaats van recht omhoog te bewegen.
+search_terms:
+  - clean pull
+  - olympic clean pull
+  - barbell clean pull
+  - voortrek clean
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

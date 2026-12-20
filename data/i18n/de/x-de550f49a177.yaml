@@ -1,0 +1,61 @@
+exercise_id: x-de550f49a177
+language: de
+status: ai_authored
+translated_from: en
+name: Nackenstrecken liegend
+description: |-
+  Eine isolierende Körpergewichtsübung in Bauchlage zur Kräftigung der hinteren Nackenmuskulatur gegen die Schwerkraft. Sie eignet sich ideal als kontrollierter Einstieg für Ausdauer, Haltung und Stabilität der Halswirbelsäule.
+instructions:
+  - |-
+    Lege dich bäuchlings auf eine Flachbank, sodass Brust und Schultern aufliegen und Kopf sowie Nacken frei über das Ende hinausragen.
+  - |-
+    Halte dich locker seitlich an der Bank fest oder lege die Hände auf den Rücken; die Schultern bleiben entspannt tief.
+  - |-
+    Senke das Kinn langsam in Richtung Brust ab, bis eine leichte Dehnung im Nacken spürbar ist.
+  - |-
+    Hebe den Kopf gleichmäßig gegen die Schwerkraft bis leicht über die neutrale Position hinaus an und halte die Spannung kurz.
+  - Senke den Kopf langsam und ohne Schwung zurück in die Ausgangsposition.
+cues:
+  - Brustkorb und Schultern ruhig auf der Bank liegen lassen
+  - Langsam und gleichmäßig arbeiten—niemals reißen
+  - Nur im schmerzfreien Bewegungsradius arbeiten
+  - Kiefer locker lassen und ruhig weiteratmen
+common_mistakes:
+  - Den Kopf ruckartig zu weit in den Nacken werfen
+  - Die Schultern zu den Ohren hochziehen
+  - Die Brust von der Bank abheben und aus dem oberen Rücken nachhelfen
+  - Die Wiederholungen hastig statt kontrolliert ausführen
+search_terms:
+  - Nackenstrecken Bauchlage
+  - Lying Neck Extension
+  - Nackenstrecker Körpergewicht
+  - Nackenübung ohne Gewicht
+  - Halsstrecker liegend
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

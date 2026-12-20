@@ -1,0 +1,67 @@
+exercise_id: x-ff696f5032e4
+language: fr
+status: ai_authored
+translated_from: en
+name: Hip Thrust à la barre guidée (Smith)
+description: |-
+  Un hip thrust lourd et guidé effectué sous une barre Smith avec le haut du dos appuyé sur un banc, offrant une mise en place rapide et une trajectoire verticale stable.
+instructions:
+  - |-
+    Placez un banc plat solide perpendiculairement derrière la Smith machine et ajoutez un épais manchon en mousse au centre de la barre.
+  - |-
+    Asseyez-vous sous la barre de façon à ce qu'elle repose directement dans le pli des hanches tandis que vos omoplates inférieures s'appuient fermement sur le bord du banc.
+  - |-
+    Posez les pieds à plat un peu plus large que les hanches pour avoir les tibias verticaux en haut, puis décrochez la barre des deux mains.
+  - |-
+    Gainez le tronc, rentrez doucement le menton et poussez dans les talons et le milieu des pieds jusqu'à aligner buste et cuisses à l'horizontale.
+  - |-
+    Contractez fort les fessiers un instant en haut, redescendez avec contrôle sans perdre la tension, puis verrouillez de nouveau la barre sur les crochets en fin de série.
+cues:
+  - |-
+    Réglez les butées de sécurité juste en dessous de votre point bas avant de charger lourd.
+  - Calez le banc contre un rack ou un mur s'il a tendance à glisser vers l'arrière.
+  - |-
+    Pivotez fluidement contre le bord du banc en gardant le regard vers l'avant plutôt que droit au plafond.
+  - |-
+    Faites une légère rétroversion du bassin en haut pour isoler les fessiers plutôt que cambrer le dos.
+common_mistakes:
+  - Laisser le banc reculer pendant les répétitions lourdes.
+  - |-
+    Placer les pieds trop près ou trop loin du banc, transférant l'effort aux quadriceps ou aux ischio-jambiers.
+  - |-
+    Cambrer fortement le bas du dos au lieu de s'arrêter en extension neutre des hanches.
+  - Descendre trop brusquement en bas sans contrôler le tempo.
+search_terms:
+  - hip thrust smith
+  - hip thrust barre guidée
+  - hip thrust multipress
+  - smith machine hip thrust
+  - poussée de hanches guidée
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

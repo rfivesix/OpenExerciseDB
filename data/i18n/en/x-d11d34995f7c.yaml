@@ -1,0 +1,62 @@
+exercise_id: x-d11d34995f7c
+language: en
+status: ai_authored
+name: Barbell Sumo Squat
+description: |-
+  A wide-stance barbell back squat with toes rotated outward to increase hip adductor and glute recruitment alongside quadriceps drive. It allows heavy lower-body loading with a relatively upright torso.
+instructions:
+  - |-
+    Set the barbell in a squat rack, wedge underneath with the bar solidly across your upper back, unrack, and step back.
+  - |-
+    Take a wide stance significantly outside shoulder width and flare your toes outward roughly 35 to 45 degrees.
+  - |-
+    Brace your abdomen hard, push your knees actively outward in line with your toes, and descend under control.
+  - |-
+    Lower until your thighs are at or slightly below parallel without losing lower-back neutrality.
+  - |-
+    Drive through your whole feet to stand up, finishing tall by locking out hips and knees.
+cues:
+  - Actively pry your knees outward throughout the entire descent and ascent
+  - Keep the bar path straight down over the center of your feet
+  - Maintain strong upper-back tightness against the barbell
+  - Find a wide stance that still lets you hit solid depth comfortably
+common_mistakes:
+  - Letting the knees cave inward toward each other on the way up
+  - Going wider than hip mobility allows, causing groin strain or heel lift
+  - Rounding the lower back sharply at the bottom of the rep
+  - Shifting forward onto the toes instead of pressing evenly through the full foot
+search_terms:
+  - wide stance barbell squat
+  - barbell sumo back squat
+  - sumo back squat
+  - barbell plie squat
+  - wide squat barbell
+  - adductor barbell squat
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

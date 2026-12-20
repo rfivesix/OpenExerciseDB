@@ -1,0 +1,58 @@
+exercise_id: x-91f59bea31ff
+language: en
+status: ai_authored
+name: Barbell Hang Snatch
+description: |-
+  An Olympic snatch initiated from the hang position—at mid-thigh or just above the knees—and caught locked out overhead in a full overhead squat. Removing the pull from the floor emphasizes explosive second-pull acceleration and rapid drop speed beneath the bar.
+instructions:
+  - |-
+    Stand tall holding the barbell in a wide snatch grip (hook grip recommended) so it rests cleanly in your hip crease, feet hip-width apart.
+  - |-
+    Hinge hips back with a neutral, braced spine and slightly bent knees to slide the bar smoothly down your thighs to mid-thigh or just above the knees, keeping shoulders directly over the bar.
+  - |-
+    Explode upward through ankles, knees, and hips simultaneously while shrugging hard and pulling the bar straight up close to your torso.
+  - |-
+    As the bar reaches peak height, drop rapidly underneath it into a deep overhead squat while punching straight elbows to a rigid overhead lockout.
+  - |-
+    Pause briefly at the bottom to confirm balance and shoulder tension, then stand tall with the bar locked overhead before lowering safely back to the hang position.
+cues:
+  - Keep the bar skimming your thighs and torso throughout the explosion.
+  - Stay patient until full leg extension finishes before dropping underneath.
+  - Meet the bar actively with stiff, locked-out arms overhead.
+common_mistakes:
+  - Swinging the barbell forward off the hips instead of driving straight up.
+  - Pulling early with bent elbows before triple extension peaks.
+  - Dropping passively with soft elbows, causing instability in the overhead squat.
+search_terms:
+  - Hang Snatch
+  - Hang Squat Snatch
+  - Barbell Mid-Thigh Snatch
+  - Olympic Hang Snatch
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

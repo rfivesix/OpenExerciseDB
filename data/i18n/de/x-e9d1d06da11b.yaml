@@ -1,0 +1,60 @@
+exercise_id: x-e9d1d06da11b
+language: de
+status: ai_authored
+translated_from: en
+name: Einbeinige Beinpresse (Maschine)
+description: |-
+  Eine einseitige Ausführung der Beinpresse an einer horizontalen oder 45-Grad-Maschine, um Kraftunterschiede zwischen beiden Beinen auszugleichen und Quadrizeps sowie Gesäß gezielt zu belasten.
+instructions:
+  - |-
+    Positioniere den arbeitenden Fuß stabil und etwas mittig auf der Fußplatte einer horizontalen oder 45-Grad-Beinpresse.
+  - |-
+    Stelle den freien Fuß seitlich bequem ab oder halte ihn entspannt neben der Platte, ohne dass er mithilft.
+  - |-
+    Drücke unteren Rücken, Gesäß und Becken fest an das Polster und umfasse die seitlichen Griffe.
+  - |-
+    Löse bei einer 45-Grad-Presse die Sicherung und beuge das Bein kontrolliert so weit, wie dein Becken fest im Sitz liegen bleibt.
+  - |-
+    Drücke die Platte gleichmäßig über den ganzen Fuß zurück, ohne das Knie ganz durchzudrücken. Absolviere erst alle Wiederholungen einer Seite, bevor du wechselst.
+cues:
+  - Halte das arbeitende Knie sauber in Linie mit der Fußmitte.
+  - Stoppe die Abwärtsbewegung, bevor sich Steißbein oder Gesäß vom Polster lösen.
+  - |-
+    Starte idealerweise mit dem schwächeren Bein und passe die Wiederholungszahl der stärkeren Seite an.
+common_mistakes:
+  - Das Knie während der Druckphase nach innen wegknicken lassen.
+  - In der tiefsten Position das Becken verdrehen oder vom Polster abheben.
+  - Mit dem freien Bein mithelfen oder das Knie oben ruckartig überstrecken.
+search_terms:
+  - einbeinige Beinpresse
+  - Beinpresse einbeinig
+  - Single-Leg Press
+  - unilaterale Beinpresse
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

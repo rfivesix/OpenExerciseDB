@@ -1,0 +1,56 @@
+exercise_id: x-32a8f701a659
+language: de
+status: ai_authored
+translated_from: en
+name: Hollow Rock (Bauchschaukel)
+description: |-
+  Dynamische Körperspannungsübung aus dem Turnen, bei der eine feste Hollow-Body-Position gehalten und gleichmäßig vor- und zurückgeschaukelt wird.
+instructions:
+  - |-
+    Lege dich rücklings auf eine Matte, presse den unteren Rücken fest in den Boden und strecke Arme und Beine geschlossen in einer Linie aus.
+  - |-
+    Hebe Schulterblätter und gestreckte Beine leicht an, bis dein Körper eine kompakte, flache Bogenform bildet.
+  - |-
+    Halte Hüft-, Knie- und Schulterwinkel starr und leite eine ruhige Schaukelbewegung über die gerundete Rückenlinie ein.
+  - |-
+    Schaukle kontrolliert für die vorgegebene Zeit weiter, ohne die Körperspannung oder die Krümmung im unteren Rücken zu verlieren.
+cues:
+  - |-
+    Drücke Oberschenkel und Gesäß fest zusammen, damit sich der Körper als eine Einheit bewegt.
+  - Ziehe die unteren Rippen aktiv in Richtung Becken.
+common_mistakes:
+  - Durchhängen im unteren Rücken, wodurch die Bewegung ruckartig aufschlägt.
+  - Schwung holen mit den Armen oder Einknicken in der Hüfte.
+search_terms:
+  - Hollow Body Rock
+  - Bauchschaukel
+  - Turnen Hollow Rock
+  - Rumpfspannung Schaukeln
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

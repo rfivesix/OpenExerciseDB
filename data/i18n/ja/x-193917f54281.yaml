@@ -1,0 +1,53 @@
+exercise_id: x-193917f54281
+language: ja
+status: ai_authored
+translated_from: en
+name: スミスマシン・ベントオーバーロウ
+description: スミスマシンの固定レールを使って行うベントオーバーロウで、バー軌道が安定するため背中上部と広背筋の追い込みに集中できます。
+instructions:
+  - スミスマシンのバーを膝のすぐ下（またはやや下）にセットし、腰幅でバーの近くに立ちます。
+  - 膝をわずかに曲げ平らな背中でヒップヒンジを取り、肩幅よりやや広いオーバーハンドまたはアンダーハンドグリップで握ります。
+  - バーを外し、水平から約30〜45度ほどの上体前傾角度を確立します。
+  - 肘を後ろへ駆動させ肩甲骨を引き寄せながら、固定レールに沿って下部胸部〜上腹部へ向けて真っ直ぐ引き上げます。
+  - 次のレップ前に、腕が伸びきる位置までレールに沿って滑らかにバーを下ろします。
+cues:
+  - 垂直レールがへそまたは下部肋骨へ向かって真っ直ぐ動く位置に立ちます。
+  - 最初のレップから最後の一回まで上体角度をピタッと固定します。
+  - ストッパーにバウンドさせず、トップの収縮で一瞬止めましょう。
+common_mistakes:
+  - 立ち位置が前すぎ・後ろすぎでレールに対して不自然な引き軌道になること。
+  - バーを動かすために体幹の大きな反動を使ってしまうこと。
+  - 高重量の下で腰椎が丸まってしまうこと。
+search_terms:
+  - スミスマシンベントオーバーロウ
+  - スミスマシンロウ
+  - ガイド付きバーベルロウ
+  - マルチプレスベントオーバーロウ
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

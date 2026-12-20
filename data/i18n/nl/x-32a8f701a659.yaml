@@ -1,0 +1,57 @@
+exercise_id: x-32a8f701a659
+language: nl
+status: ai_authored
+translated_from: en
+name: Hollow Rock
+description: |-
+  Een dynamische turn- en core-oefening waarbij je een strakke holle lichaamshouding (hollow body) vasthoudt terwijl je soepel heen en weer schommelt om anti-extensiekracht te trainen.
+instructions:
+  - |-
+    Ga op je rug op een matje liggen, druk je onderrug stevig in de vloer en strek je armen boven je hoofd met je benen recht tegen elkaar aan.
+  - |-
+    Til je schouderbladen en gestrekte benen enkele centimeters van de grond om een vloeiende banaanvorm te maken.
+  - |-
+    Houd je heupen, knieën en ellebogen in precies dezelfde hoek en zet een lichte schommelbeweging in van je bovenrug naar je billen.
+  - |-
+    Blijf soepel doorrollen gedurende de gewenste tijd zonder je onderrug van de mat te laten komen of je ledematen te buigen.
+cues:
+  - |-
+    Knijp je bovenbenen en billen samen zodat je lichaam als één strak geheel beweegt.
+  - Trek je ribben omlaag richting je bekken voordat je de eerste schommel inzet.
+common_mistakes:
+  - |-
+    Contact met de onderrug verliezen waardoor je romp plat neerkomt in plaats van soepel door te rollen.
+  - Met je armen zwaaien of je heupen buigen om schommelmomentum op te wekken.
+search_terms:
+  - hollow body rock
+  - hollow rock
+  - banaan schommelen
+  - hollow hold rock
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB

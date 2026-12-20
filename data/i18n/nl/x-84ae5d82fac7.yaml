@@ -1,0 +1,57 @@
+exercise_id: x-84ae5d82fac7
+language: nl
+status: ai_authored
+translated_from: en
+name: V-up
+description: |-
+  Een uitdagende core-oefening met eigen lichaamsgewicht waarbij je gestrekte benen en een rechte romp gelijktijdig optrekt tot een scherpe V-vorm in balans op je zitbotten.
+instructions:
+  - |-
+    Ga op je rug op een matje liggen met je benen gestrekt tegen elkaar en je armen recht boven je hoofd uitgestrekt.
+  - |-
+    Span je core stevig aan en til tegelijkertijd je rechte romp en gestrekte benen van de grond.
+  - |-
+    Reik bovenin met je vingers richting je tenen terwijl je heel even een hoge, stabiele V-positie op je zitbotten vasthoudt.
+  - |-
+    Laat jezelf soepel en gecontroleerd terugzakken zonder dat je hielen of schouders op de vloer ploffen.
+cues:
+  - Houd beide knieën gestrekt en je borst open terwijl je omhoog komt.
+  - |-
+    Pauzeer een fractie van een seconde in de V-vorm zodat controle — niet momentum — de herhaling bepaalt.
+common_mistakes:
+  - |-
+    De knieën sterk buigen om de hefboom kleiner te maken in plaats van lang te blijven.
+  - Je bovenrug bollen en je benen ongelijk laten zakken tijdens de terugweg.
+search_terms:
+  - V-sit up
+  - pike crunch
+  - bodyweight V-up
+  - V-up buikspieren
+provenance:
+  name:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  description:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  instructions:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  cues:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  common_mistakes:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+  search_terms:
+    source: ai
+    model: gemini-3.1-pro
+    at: '2026-12-20'
+upstream:
+  license: CC-BY-SA-4.0
+  license_author: OpenExerciseDB
