@@ -6,6 +6,7 @@
   "fork_repo": "https://github.com/rfivesix/human-muscle-rig",
   "release_tag": "v1.2.0",
   "upstream_commit": "971cb4c6a417d7db42b3cbc0a333b3f65b25aa2f",
+  "fork_commit": "9cfb1e08e5f829d6c95272b384cd2bbd0bccf961",
   "code_license": "MIT",
   "assets_license": "CC-BY-4.0",
   "attribution": "human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/).",
@@ -17,6 +18,8 @@
       "structure_count": 328,
       "glb_meshopt": "human-muscle-rig.meshopt.glb",
       "metadata": "human-muscle-rig.json",
+      "morphs": "human-muscle-rig.morphs.bin",
+      "morphs_sha256": "e3e2f120bef06e8aa738b6fbde7ae3549b8d90beb6ab840b98a1d2393c2a41fc",
       "status": "pinned"
     },
     "female": {
@@ -25,6 +28,8 @@
       "structure_count": 328,
       "glb_meshopt": "human-muscle-rig.female.meshopt.glb",
       "metadata": "human-muscle-rig.female.json",
+      "morphs": "human-muscle-rig.female.morphs.bin",
+      "morphs_sha256": "b87ed477c1d0ade5a381234c8c4a5bc3b3accd6f56c97efef3c598eac89be4ac",
       "status": "pinned"
     }
   },

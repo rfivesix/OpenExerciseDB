@@ -183,6 +183,47 @@ class AnimationsSidecarTestCase(unittest.TestCase):
         )
         self.assertTrue(any(f.rule == "A3" and "latissimus_dorsi" in f.message for f in report.errors))
 
+    def test_detects_mismatched_morph_pack_checksum_when_rig_dir_given(self) -> None:
+        rig_dir = Path(self.tmp.name) / "fake_rig"
+        (rig_dir / "catalog").mkdir(parents=True)
+        # Minimal valid structures.yaml matching muscle-map.yaml leaves
+        map_data = yamlio.read(self.anim_dir / "muscle-map.yaml")
+        all_structs = sorted(
+            {sid for leaf in map_data["leaves"].values() for sid in leaf["rig_structures"]}
+        )
+        yamlio.write(
+            rig_dir / "catalog" / "structures.yaml",
+            {"structures": [{"id": sid, "layer": "muscles"} for sid in all_structs]},
+        )
+        (rig_dir / "dist").mkdir(parents=True)
+        (rig_dir / "dist" / "human-muscle-rig.morphs.bin").write_bytes(b"corrupted-morph-bytes")
+
+        report = validate_animations_mod.validate_animations(
+            animations_dir=self.anim_dir,
+            exercises_dir=self.ex_dir,
+            i18n_dir=self.i18n_dir,
+            rig_dir=rig_dir,
+        )
+        self.assertTrue(any(f.rule == "A2" and "morphs.bin" in f.message for f in report.errors))
+
+    def test_build_animations_bundles_morph_packs_from_rig_bundle(self) -> None:
+        rig_bundle = Path(self.tmp.name) / "viewer_dist"
+        (rig_bundle / "model").mkdir(parents=True)
+        (rig_bundle / "index.html").write_text("<html></html>", encoding="utf-8")
+        (rig_bundle / "model" / "human-muscle-rig.morphs.bin").write_bytes(b"HMRM-test")
+        (rig_bundle / "model" / "human-muscle-rig.female.morphs.bin").write_bytes(b"HMRM-female")
+
+        out_anim = Path(self.tmp.name) / "site" / "animations"
+        out_viewer = Path(self.tmp.name) / "site" / "3d"
+        build_animations_mod.build_animations(
+            animations_dir=self.anim_dir,
+            output_dir=out_anim,
+            rig_bundle=rig_bundle,
+            viewer_out=out_viewer,
+        )
+        self.assertTrue((out_viewer / "model" / "human-muscle-rig.morphs.bin").is_file())
+        self.assertTrue((out_viewer / "model" / "human-muscle-rig.female.morphs.bin").is_file())
+
 
 if __name__ == "__main__":
     unittest.main()

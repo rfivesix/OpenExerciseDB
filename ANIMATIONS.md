@@ -1,6 +1,6 @@
 # 3D Exercise Animations — Architecture & Specification
 
-Status: **Scaffold ready (`schema_version: 1`)** · No production clips published yet.
+Status: **Active (`schema_version: 1`)** · First 4 exercise clips validated + parametric male/female physique morph sliders ready.
 
 This document specifies how OpenExerciseDB pairs stable catalog exercise IDs with interactive, anatomically accurate 3D animations built on [`human-muscle-rig`](https://github.com/robin38n/human-muscle-rig) — designed to run **offline-first on smartphones** (such as Train Libre) and interactively in the static OpenExerciseDB web explorer.
 
@@ -13,7 +13,7 @@ This document specifies how OpenExerciseDB pairs stable catalog exercise IDs wit
 ```mermaid
 flowchart LR
     UP["robin38n/human-muscle-rig<br/>(Upstream)"]
-    FORK["rfivesix/human-muscle-rig<br/>(Local/GitHub Fork)<br/>• Body profiles (male, female, athletic)<br/>• Generic rig, prop & viewer extensions"]
+    FORK["rfivesix/human-muscle-rig<br/>(Local/GitHub Fork)<br/>• Untouched male/female base GLBs<br/>• Parametric physique morph packs (*.morphs.bin)<br/>• Embed URL params & live physique sliders"]
     OEDB["OpenExerciseDB (this repo)<br/>• animations/rig-lock.json<br/>• animations/manifest.json<br/>• animations/muscle-map.yaml<br/>• animations/clips/*.json (~2 KB/clip)"]
     SITE["OpenExerciseDB Explorer (_site/)<br/>• Shared body GLB (~2 MB)<br/>• Interactive 3D viewer (/3d/)<br/>• On-demand clip JSONs"]
     APP["Train Libre (Offline Mobile)<br/>• catalog.db (4.6 MB)<br/>• Shared body GLB + props (~2.5 MB)<br/>• motions.pack.deflate (~2 MB / 1,000 clips)"]
@@ -28,7 +28,7 @@ flowchart LR
 
 | Concern | Repository | Rationale |
 |---|---|---|
-| Body geometry (`male`, `female`, future `athletic` & `female_athletic`), skeletal rig, generic props, WebGL/USDZ viewer | `rfivesix/human-muscle-rig` | Keeps diffs against upstream minimal and isolates BodyParts3D CC BY 4.0 asset generation. |
+| Body geometry (`male`, `female`), parametric physique morph packs (`*.morphs.bin`), skeletal rig, generic props, WebGL/USDZ viewer | `rfivesix/human-muscle-rig` | Keeps diffs against upstream minimal and isolates BodyParts3D CC BY 4.0 asset generation without duplicating static body models. |
 | Exercise-to-clip mapping, per-exercise keyframe clips, muscle map, review status, offline motion pack, explorer integration | `OpenExerciseDB` | Binds animations to immutable exercise IDs (`SCHEMA.md §3`) without modifying `data/` or the SQLite schema. |
 
 ---
@@ -37,7 +37,8 @@ flowchart LR
 
 Body geometry, equipment props, and movement data are strictly separated — **a body mesh is never duplicated per exercise**:
 
-- **Shared body mesh (`*.meshopt.glb`, Full 118 joints / 328 structures):** ~2.0 MB per body profile (~4.0 MB for male + female). Note: upstream deprecated the `lite` variant in v1.2.0.
+- **Shared body mesh (`*.meshopt.glb`, Full 118 joints / 328 structures):** ~2.0 MB per base sex (~4.0 MB for male + female).
+- **Parametric physique morph packs (`*.morphs.bin`):** ~1.2 MB per base sex (~2.4 MB total) for continuous real-time control of muscle mass (including sculpted `rectus_abdominis` separation), clavicle width, waist, and hip width across both full and lite models — replacing separate static athletic body models and eliminating ~16 MB of duplicated baked motions.
 - **Shared metadata & equipment setups:** ~0.15 MB compressed metadata + ~15–50 KB per prop setup (~0.5 MB total for common gym props).
 - **Per-exercise animations (keyframe motion JSON, not 30 fps baked frames):**
   - Pre-baked 30 fps `.json.deflate` frames average ~60–95 KB per clip (~65–95 MB for 1,000 exercises).
@@ -86,7 +87,7 @@ Core catalog files (`data/exercises/`, `data/i18n/`, `vocab/`, and `artifacts/ca
 - `human-muscle-rig` computes **stretch** geometrically in runtime/pipeline, while its example `use`/`effort` values are external inverse-dynamics/static-optimization estimates (see upstream ADR 11). Any visualization using estimated intensities must display its provenance and never present estimates as measured EMG or training prescriptions.
 
 ### 4.3 Separation of Body Shape, Kinematics, Props, and Load Model
-1. **Visual body shape** (`male`, `female`, planned `athletic` & `female_athletic` in the rig fork) is decoupled from strength and segment-mass mechanics.
+1. **Visual body shape** (`male`, `female`, plus parametric physique morph axes `muscle`, `shoulders`, `waist`, `hips` — and future `skin` / body-fat layers — in the rig fork) is decoupled from strength and segment-mass mechanics.
 2. **Kinematics** (`animations/clips/*.json`) encode joint angles, contacts (`hold`), reach, and timing.
 3. **Visual equipment** (`setup` / `setup_file`) defines rendered 3D geometry.
 4. **External load model** (`load_model` in `manifest.json`: `bodyweight`, `gravity_external`, `cable`, `guided_machine`, `band`, optional `attachment` & `reference_mass_kg`) captures force-line semantics separately from visual props, because the same joint trajectory under a dumbbell, cable, or cam machine produces different joint-torque profiles.
@@ -115,6 +116,15 @@ python3 build/validate_animations.py
 # Optional cross-check of muscle-map.yaml against the local human-muscle-rig checkout:
 python3 build/validate_animations.py --rig-dir ../human-muscle-rig
 ```
+
+### Build viewer & morph packs in the local rig fork
+```bash
+cd ../human-muscle-rig
+node tools/last-release.mjs --repo robin38n/human-muscle-rig --tag v1.2.0
+uv run python -m pipeline morphs        # builds dist*/human-muscle-rig*.morphs.bin + build/SHA256SUMS.morphs
+pnpm viewer:build                       # bundles GLBs + *.morphs.bin into viewer/dist/
+```
+*(See `../human-muscle-rig/docs/PHYSIQUE_MORPHS.md` for full reproduction and GitHub Release publishing details. `.github/workflows/deploy-explorer.yml` builds and bundles `_rig/viewer/dist` into `_site/3d/` automatically using `animations/rig-lock.json`.)*
 
 ### Build offline animation artifacts & static explorer
 ```bash

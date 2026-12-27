@@ -30,6 +30,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import sys
 from dataclasses import dataclass, field
@@ -211,6 +212,25 @@ def validate_animations(
                     f"default_body {default_body!r} is not listed in bodies",
                     _relative(rig_lock_path),
                 )
+            if rig_dir is not None:
+                for body_id, bspec in bodies.items():
+                    if not isinstance(bspec, dict):
+                        continue
+                    morph_name = bspec.get("morphs")
+                    want_sha = bspec.get("morphs_sha256")
+                    if not (morph_name and want_sha):
+                        continue
+                    dist_name = "dist" if body_id == "male" else f"dist-{body_id}"
+                    morph_path = rig_dir / dist_name / morph_name
+                    if morph_path.is_file():
+                        got_sha = hashlib.sha256(morph_path.read_bytes()).hexdigest()
+                        if got_sha != want_sha:
+                            report.add(
+                                "A2",
+                                ERROR,
+                                f"Body {body_id!r} morph pack {morph_name} sha256 {got_sha[:12]} != pinned {want_sha[:12]}",
+                                _relative(rig_lock_path),
+                            )
         known_setups = set(rig_lock.get("shared_setups") or [])
 
     # A3 — muscle-map completeness, disjointness, and optional rig cross-check

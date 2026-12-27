@@ -27,6 +27,7 @@
     "fork_repo": { "type": "string", "format": "uri" },
     "release_tag": { "type": "string", "minLength": 1 },
     "upstream_commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "fork_ref": { "type": "string", "minLength": 1 },
     "fork_commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
     "code_license": { "type": "string", "minLength": 1 },
     "assets_license": { "type": "string", "minLength": 1 },
@@ -55,6 +56,8 @@
           "glb_meshopt_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
           "metadata": { "type": "string", "minLength": 1 },
           "metadata_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "morphs": { "type": "string", "minLength": 1 },
+          "morphs_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
           "status": { "type": "string", "enum": ["pinned", "experimental"] }
         }
       }

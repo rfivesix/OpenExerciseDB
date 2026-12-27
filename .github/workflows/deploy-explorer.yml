@@ -12,6 +12,7 @@ on:
       - 'build/build_animations.py'
       - 'build/build_explorer_site.py'
       - 'build/build_ai_catalog.py'
+      - 'build/validate_animations.py'
       - 'web/**'
       - 'requirements.txt'
       - '.github/workflows/deploy-explorer.yml'
@@ -38,8 +39,43 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
+      - name: Read pinned rig lockfile
+        id: rig
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          lock = json.load(open("animations/rig-lock.json", encoding="utf-8"))
+          fork = lock["fork_repo"].rstrip("/").split("github.com/", 1)[1]
+          upstream = lock["upstream_repo"].rstrip("/").split("github.com/", 1)[1]
+          print(f"fork={fork}")
+          print(f"upstream={upstream}")
+          print(f"ref={lock.get('fork_commit') or lock.get('fork_ref') or 'main'}")
+          print(f"tag={lock['release_tag']}")
+          PY
+      - name: Checkout human-muscle-rig fork
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ steps.rig.outputs.fork }}
+          ref: ${{ steps.rig.outputs.ref }}
+          path: _rig
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build human-muscle-rig viewer bundle
+        working-directory: _rig
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          npm install --global "$(jq -r .packageManager package.json)"
+          pnpm install --frozen-lockfile
+          # Prefer fork release (base GLBs + *.morphs.bin); fall back to pinned upstream release if fork has no release yet
+          if ! node tools/last-release.mjs --repo "${{ steps.rig.outputs.fork }}" --tag "${{ steps.rig.outputs.tag }}"; then
+            node tools/last-release.mjs --repo "${{ steps.rig.outputs.upstream }}" --tag "${{ steps.rig.outputs.tag }}"
+          fi
+          pnpm viewer:build
+      - run: python build/validate_animations.py --rig-dir _rig
       - run: python build/build_db.py --db-out artifacts/catalog.db
-      - run: python build/build_explorer_site.py --db artifacts/catalog.db --out _site
+      - run: python build/build_explorer_site.py --db artifacts/catalog.db --out _site --rig-bundle _rig/viewer/dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
