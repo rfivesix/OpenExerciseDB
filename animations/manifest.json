@@ -3,5 +3,183 @@
   "schema_version": 1,
   "rig_lock": "rig-lock.json",
   "muscle_map": "muscle-map.yaml",
-  "exercises": {}
+  "exercises": {
+    "475": {
+      "clip_file": "clips/475-pull-up.json",
+      "clip_name": "pull_up",
+      "variant_label": "Pronated medium-width pull-up to chin over bar",
+      "setup": "pullup_bar",
+      "bodies": ["male", "female"],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Unweighted reference clip; weighted dip-belt variant planned separately."
+      },
+      "roles_overlay": {
+        "source": "hmr_estimate",
+        "confidence": "medium",
+        "drives": {
+          "latissimus_dorsi": 1.0,
+          "teres_major": 0.6,
+          "biceps_brachii_long": 0.6,
+          "biceps_brachii_short": 0.6,
+          "brachialis": 0.66,
+          "brachioradialis": 0.6,
+          "trapezius_lower": 0.48,
+          "trapezius_middle": 0.6,
+          "rhomboids": 0.6
+        },
+        "assists": {
+          "infraspinatus": 0.3,
+          "deltoid_posterior": 0.67,
+          "flexor_digitorum_profundus": 0.75,
+          "flexor_digitorum_superficialis": 0.68,
+          "flexor_pollicis_longus": 0.3,
+          "pectoralis_major_sternocostal": 0.58,
+          "pectoralis_major_abdominal": 0.47
+        },
+        "holds": {
+          "rectus_abdominis": 0.47,
+          "gluteus_maximus": 0.21
+        },
+        "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11). Note pectoralis_major adduction/extension contribution near deadhang and known scapular/biceps model caveats."
+      },
+      "source": "human-muscle-rig/motion/bars.json",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review",
+      "notes": "Compare grip width, hand contact, scapular elevation/depression, and ROM directly beside chin-up (#152)."
+    },
+    "152": {
+      "clip_file": "clips/152-chin-up.json",
+      "clip_name": "chin_up",
+      "variant_label": "Supinated shoulder-width chin-up",
+      "setup": "pullup_bar",
+      "bodies": ["male", "female"],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Unweighted reference clip."
+      },
+      "roles_overlay": {
+        "source": "hmr_estimate",
+        "confidence": "medium",
+        "drives": {
+          "latissimus_dorsi": 1.0,
+          "biceps_brachii_long": 0.6,
+          "biceps_brachii_short": 0.6,
+          "brachialis": 0.93,
+          "pectoralis_major_sternocostal": 0.66
+        },
+        "assists": {
+          "pectoralis_major_abdominal": 0.53,
+          "trapezius_lower": 0.3,
+          "rhomboids": 0.44,
+          "teres_major": 0.61,
+          "flexor_digitorum_profundus": 0.75,
+          "flexor_digitorum_superficialis": 0.75,
+          "flexor_pollicis_longus": 0.3
+        },
+        "holds": {
+          "rectus_abdominis": 0.54,
+          "gluteus_maximus": 0.23
+        },
+        "notes": "Upstream estimate (ADR 11). Biceps intensity (0.60) is known to read conservatively relative to brachialis (0.93) and sternocostal pec (0.66); catalog primary/secondary remains unchanged."
+      },
+      "source": "human-muscle-rig v1.2.0 example clip",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review",
+      "notes": "Base clip chin_up (5.5 s); check supinated grip contact and elbow path beside pull-up (#475)."
+    },
+    "1551": {
+      "clip_file": "clips/1551-push-up.json",
+      "clip_name": "push_up",
+      "variant_label": "Standard floor push-up",
+      "setup": null,
+      "bodies": ["male", "female"],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight"
+      },
+      "roles_overlay": {
+        "source": "hmr_estimate",
+        "confidence": "medium",
+        "drives": {
+          "pectoralis_major_sternocostal": 0.84,
+          "pectoralis_major_clavicular": 0.6,
+          "triceps_long": 0.6,
+          "triceps_lateral": 0.9,
+          "triceps_medial": 0.86,
+          "deltoid_anterior": 1.0
+        },
+        "assists": {
+          "pectoralis_major_abdominal": 0.6,
+          "serratus_anterior": 0.73,
+          "pectoralis_minor": 0.3
+        },
+        "holds": {
+          "rectus_abdominis": 0.52,
+          "external_oblique": 0.45,
+          "internal_oblique": 0.25,
+          "transversus_abdominis": 0.25,
+          "gluteus_maximus": 0.25,
+          "erector_spinae": 0.25
+        },
+        "notes": "Upstream estimate (ADR 11). Deltoid anterior peaks at 1.0 relative to pec sternocostal (0.84); verify visually alongside catalog primary/secondary."
+      },
+      "source": "human-muscle-rig v1.2.0 example clip",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review",
+      "notes": "Check wrist contact, trunk alignment, and shoulder tracking at bottom position."
+    },
+    "1312": {
+      "clip_file": "clips/1312-bodyweight-squat-hd.json",
+      "clip_name": "squat",
+      "variant_label": "Full-depth bodyweight squat (arms forward)",
+      "setup": null,
+      "bodies": ["male", "female"],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight"
+      },
+      "roles_overlay": {
+        "source": "hmr_estimate",
+        "confidence": "medium",
+        "drives": {
+          "vastus_lateralis": 1.0,
+          "vastus_medialis": 0.74,
+          "vastus_intermedius": 0.6,
+          "gluteus_maximus": 0.83,
+          "adductor_magnus": 0.61
+        },
+        "assists": {
+          "rectus_femoris": 0.56,
+          "adductor_longus": 0.46,
+          "adductor_brevis": 0.35,
+          "gluteus_medius": 0.3,
+          "soleus": 0.36,
+          "gastrocnemius_medial": 0.3,
+          "gastrocnemius_lateral": 0.3
+        },
+        "holds": {
+          "biceps_femoris_long": 0.25,
+          "biceps_femoris_short": 0.25,
+          "semitendinosus": 0.25,
+          "semimembranosus": 0.52,
+          "erector_spinae": 0.65,
+          "deep_spinal_muscles": 0.65,
+          "rectus_abdominis": 0.25,
+          "transversus_abdominis": 0.25,
+          "tibialis_anterior": 0.25,
+          "deltoid_anterior": 0.38,
+          "serratus_anterior": 0.32,
+          "trapezius_upper": 0.39
+        },
+        "notes": "Upstream estimate (ADR 11). Arm/shoulder holds reflect outstretched counterbalance arms in this clip, not general squat targets."
+      },
+      "source": "human-muscle-rig v1.2.0 example clip",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review",
+      "notes": "Check stance width, heel contact, hip crease depth, and camera angle."
+    }
+  }
 }

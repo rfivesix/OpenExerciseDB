@@ -50,6 +50,11 @@ class AnimationsSidecarTestCase(unittest.TestCase):
         self.ex_dir = self.root / "exercises"
         self.i18n_dir = self.root / "i18n"
         shutil.copytree(ANIMATIONS_DIR, self.anim_dir)
+        # Start each fixture test from an empty manifest so tests stay independent of catalog clip count.
+        manifest_path = self.anim_dir / "manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        manifest["exercises"] = {}
+        manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
         self.ex_dir.mkdir(parents=True)
         self.i18n_dir.mkdir(parents=True)
         yamlio.write(self.ex_dir / "475.yaml", MINIMAL_EXERCISE)

@@ -58,10 +58,14 @@ function renderAnimationSection(id) {
     clip: entry.clip_name,
     motion: `../animations/${entry.clip_file}`,
     body: entry.bodies?.[0] || rig.default_body || 'male',
+    use: '1',
   });
-  const viewerUrl = viewerEntry ? `${viewerEntry}?${params.toString()}` : null;
-  const stage = viewerUrl
-    ? `<div class="animation-stage"><iframe src="${escapeHtml(viewerUrl)}" title="Interactive 3D animation for exercise #${escapeHtml(id)}" loading="lazy" allowfullscreen></iframe></div><p class="animation-actions"><a href="${escapeHtml(viewerUrl)}" target="_blank" rel="noopener">Open full 3D viewer</a></p>`
+  const embedParams = new URLSearchParams(params);
+  embedParams.set('embed', '1');
+  const fullViewerUrl = viewerEntry ? `${viewerEntry}?${params.toString()}` : null;
+  const embedViewerUrl = viewerEntry ? `${viewerEntry}?${embedParams.toString()}` : null;
+  const stage = embedViewerUrl
+    ? `<div class="animation-stage"><iframe src="${escapeHtml(embedViewerUrl)}" title="Interactive 3D animation for exercise #${escapeHtml(id)}" loading="lazy" allowfullscreen></iframe></div><p class="animation-actions"><a href="${escapeHtml(fullViewerUrl)}" target="_blank" rel="noopener">Open full 3D viewer</a></p>`
     : `<p class="hint">3D clip metadata is registered (<code>${escapeHtml(entry.clip_file)}</code>). Build the site with <code>--rig-bundle</code> to enable interactive 3D playback.</p>`;
   const roleSource = entry.roles_overlay?.source
     ? `${entry.roles_overlay.source} (${entry.roles_overlay.confidence || 'unspecified'})`
