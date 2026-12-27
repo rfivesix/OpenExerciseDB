@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/rig-lock.schema.json",
+  "schema_version": 1,
+  "rig_name": "human-muscle-rig",
+  "upstream_repo": "https://github.com/robin38n/human-muscle-rig",
+  "fork_repo": "https://github.com/rfivesix/human-muscle-rig",
+  "release_tag": "v1.2.0",
+  "upstream_commit": "971cb4c6a417d7db42b3cbc0a333b3f65b25aa2f",
+  "code_license": "MIT",
+  "assets_license": "CC-BY-4.0",
+  "attribution": "human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/).",
+  "default_body": "male",
+  "bodies": {
+    "male": {
+      "skeleton_sha256": "826d98c36da711fac5bd90d74309460c67ffbe505864b0c1ad9fcca12ebed5e4",
+      "joint_count": 118,
+      "structure_count": 328,
+      "glb_meshopt": "human-muscle-rig.meshopt.glb",
+      "metadata": "human-muscle-rig.json",
+      "status": "pinned"
+    },
+    "female": {
+      "skeleton_sha256": "2d67389a8e1d891e6a21ee38a8f7cd6e30bc1beb876ebd972b1c3d21fef03507",
+      "joint_count": 118,
+      "structure_count": 328,
+      "glb_meshopt": "human-muscle-rig.female.meshopt.glb",
+      "metadata": "human-muscle-rig.female.json",
+      "status": "pinned"
+    }
+  },
+  "shared_setups": [
+    "doorway",
+    "pole",
+    "pullup_bar",
+    "rings",
+    "wall"
+  ]
+}

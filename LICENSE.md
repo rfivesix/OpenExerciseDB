@@ -31,6 +31,16 @@ The tooling is separate from the data on purpose: a permissive license lets
 other projects reuse the build pipeline and library modules without inheriting ShareAlike
 obligations on their own software.
 
+## 3D Animation Assets & Sidecar — CC BY 4.0 / MIT
+
+The sidecar schemas, validators, and build scripts for `animations/` are MIT-licensed
+tooling. Any 3D body models, equipment setups, metadata, or motion clips derived from
+[human-muscle-rig](https://github.com/robin38n/human-muscle-rig) and
+[BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/) remain under
+**CC BY 4.0** with full upstream attribution preserved in `animations/rig-lock.json`
+and the shipped `human-muscle-rig.NOTICE.md` (see [ANIMATIONS.md](ANIMATIONS.md#5-licensing--attribution)).
+They are kept structurally separate from OpenExerciseDB's `data/` CC BY-SA 4.0 catalog.
+
 ---
 
 ## Upstream provenance

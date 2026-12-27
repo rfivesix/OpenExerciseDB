@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schema/animation-manifest.schema.json",
+  "title": "OpenExerciseDB 3D animation sidecar manifest",
+  "description": "Maps stable OpenExerciseDB exercise IDs to compact keyframe motion clips, equipment setups, optional load models, muscle role overlays, provenance, and review status.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "rig_lock",
+    "muscle_map",
+    "exercises"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema_version": { "type": "integer", "const": 1 },
+    "rig_lock": { "type": "string", "minLength": 1 },
+    "muscle_map": { "type": "string", "minLength": 1 },
+    "exercises": {
+      "type": "object",
+      "propertyNames": { "pattern": "^([0-9]+|x-[a-z0-9]{12})$" },
+      "additionalProperties": { "$ref": "#/$defs/exerciseAnimation" }
+    }
+  },
+  "$defs": {
+    "roleIntensities": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "loadModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode"],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["bodyweight", "gravity_external", "cable", "guided_machine", "band"]
+        },
+        "attachment": { "type": "string", "minLength": 1 },
+        "reference_mass_kg": { "type": "number", "minimum": 0 },
+        "notes": { "type": "string" }
+      }
+    },
+    "rolesOverlay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "confidence"],
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "catalog_derived",
+            "hmr_estimate",
+            "opensim_so",
+            "emg_reviewed",
+            "human_curated"
+          ]
+        },
+        "confidence": {
+          "type": "string",
+          "enum": ["low", "medium", "high"]
+        },
+        "drives": { "$ref": "#/$defs/roleIntensities" },
+        "assists": { "$ref": "#/$defs/roleIntensities" },
+        "holds": { "$ref": "#/$defs/roleIntensities" },
+        "notes": { "type": "string" }
+      }
+    },
+    "exerciseAnimation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clip_file",
+        "clip_name",
+        "bodies",
+        "source",
+        "license",
+        "review_status"
+      ],
+      "properties": {
+        "clip_file": {
+          "type": "string",
+          "pattern": "^clips/[a-z0-9][a-z0-9._-]*\\.json$"
+        },
+        "clip_name": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "variant_label": { "type": "string" },
+        "setup": {
+          "type": ["string", "null"],
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "setup_file": {
+          "type": ["string", "null"],
+          "pattern": "^setups/[a-z0-9][a-z0-9._-]*\\.json$"
+        },
+        "bodies": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" }
+        },
+        "mirror_supported": { "type": "boolean" },
+        "load_model": { "$ref": "#/$defs/loadModel" },
+        "roles_overlay": { "$ref": "#/$defs/rolesOverlay" },
+        "source": { "type": "string", "minLength": 1 },
+        "license": { "type": "string", "minLength": 1 },
+        "attribution": { "type": "string" },
+        "review_status": {
+          "type": "string",
+          "enum": ["draft", "needs_review", "reviewed", "approved"]
+        },
+        "reviewer": { "type": "string" },
+        "reviewed_at": { "type": "string", "format": "date" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

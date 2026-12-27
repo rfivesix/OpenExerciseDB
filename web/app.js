@@ -11,6 +11,7 @@ const tableCount = document.querySelector('#table-count');
 const tableView = document.querySelector('#table-view');
 let database;
 let selectedExercise;
+let animationIndex = null;
 
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#039;' })[char]);
 const query = (sql, params = []) => {
@@ -29,7 +30,9 @@ function renderSummary() {
   const translations = scalar('SELECT COUNT(*) AS value FROM exercise_translations');
   const languages = scalar('SELECT COUNT(*) AS value FROM languages');
   const version = scalar("SELECT value FROM metadata WHERE key = 'version'") || 'local build';
-  summary.innerHTML = `<span class="stat"><strong>${exercises}</strong> exercises</span><span class="stat"><strong>${translations}</strong> translations</span><span class="stat"><strong>${languages}</strong> languages</span><span class="stat">version <strong>${escapeHtml(version)}</strong></span>`;
+  const animCount = animationIndex ? Object.keys(animationIndex.exercises || {}).length : 0;
+  const animStat = animCount ? `<span class="stat"><strong>${animCount}</strong> 3D animations</span>` : '';
+  summary.innerHTML = `<span class="stat"><strong>${exercises}</strong> exercises</span><span class="stat"><strong>${translations}</strong> translations</span><span class="stat"><strong>${languages}</strong> languages</span>${animStat}<span class="stat">version <strong>${escapeHtml(version)}</strong></span>`;
 }
 
 function findExercises() {
@@ -45,6 +48,27 @@ function findExercises() {
   results.querySelectorAll('button').forEach(button => button.addEventListener('click', () => showExercise(button.dataset.id)));
 }
 
+function renderAnimationSection(id) {
+  const entry = animationIndex?.exercises?.[id];
+  if (!entry) return '';
+  const rig = animationIndex.rig || {};
+  const viewerEntry = animationIndex.viewer?.bundled ? animationIndex.viewer.entry : null;
+  const params = new URLSearchParams({
+    exercise: id,
+    clip: entry.clip_name,
+    motion: `../animations/${entry.clip_file}`,
+    body: entry.bodies?.[0] || rig.default_body || 'male',
+  });
+  const viewerUrl = viewerEntry ? `${viewerEntry}?${params.toString()}` : null;
+  const stage = viewerUrl
+    ? `<div class="animation-stage"><iframe src="${escapeHtml(viewerUrl)}" title="Interactive 3D animation for exercise #${escapeHtml(id)}" loading="lazy" allowfullscreen></iframe></div><p class="animation-actions"><a href="${escapeHtml(viewerUrl)}" target="_blank" rel="noopener">Open full 3D viewer</a></p>`
+    : `<p class="hint">3D clip metadata is registered (<code>${escapeHtml(entry.clip_file)}</code>). Build the site with <code>--rig-bundle</code> to enable interactive 3D playback.</p>`;
+  const roleSource = entry.roles_overlay?.source
+    ? `${entry.roles_overlay.source} (${entry.roles_overlay.confidence || 'unspecified'})`
+    : 'catalog_derived';
+  return `<section class="animation-card"><h3>3D Animation</h3>${stage}<div class="data-grid"><div class="field"><small>clip</small>${display(entry.clip_name)}</div><div class="field"><small>setup</small>${display(entry.setup || 'floor')}</div><div class="field"><small>bodies</small>${display((entry.bodies || []).join(', '))}</div><div class="field"><small>review_status</small>${display(entry.review_status)}</div><div class="field"><small>muscle_roles_source</small>${display(roleSource)}</div><div class="field"><small>license</small>${display(entry.license)}</div></div>${rig.attribution ? `<p class="hint animation-credit">${escapeHtml(rig.attribution)}</p>` : ''}</section>`;
+}
+
 function listValues(sql, id, formatter) { return query(sql, [id]).map(formatter).join('') || '<span class="tag">None</span>'; }
 function showExercise(id) {
   selectedExercise = id;
@@ -55,8 +79,9 @@ function showExercise(id) {
   const equipment = listValues('SELECT equipment_id, kind FROM exercise_equipment WHERE exercise_id = ? ORDER BY kind, equipment_id', id, row => `<span class="tag">${escapeHtml(row.equipment_id)} · ${escapeHtml(row.kind)}</span>`);
   const tags = listValues('SELECT tag FROM exercise_tags WHERE exercise_id = ? ORDER BY tag', id, row => `<span class="tag">${escapeHtml(row.tag)}</span>`);
   const factKeys = ['id','slug','status','merged_into','modality','mechanic','force_vector','movement_pattern','laterality','difficulty','tracking_type','load_mode','supports_added_weight','primary_equipment','body_region','category_name','muscles_primary','muscles_secondary','image_path','is_custom','created_by','source','upstream_source','upstream_id','upstream_license','upstream_license_author'];
+  const animationHtml = renderAnimationSection(id);
   detail.classList.remove('empty');
-  detail.innerHTML = `<h2>${escapeHtml(translations.find(t => t.language_code === 'en')?.name || exercise.slug)}</h2><p class="meta">Exercise #${escapeHtml(id)} · complete database record</p><h3>Exercise record</h3><div class="data-grid">${factKeys.map(key => `<div class="field"><small>${escapeHtml(key)}</small>${display(exercise[key])}</div>`).join('')}</div><h3>Muscles</h3><div class="relation-list">${muscles}</div><h3>Equipment</h3><div class="relation-list">${equipment}</div><h3>Usage tags</h3><div class="relation-list">${tags}</div><h3>Translations (${translations.length})</h3>${translations.map(t => `<section class="translation"><strong>${escapeHtml(t.language_code)} · ${escapeHtml(t.name)}</strong><div class="data-grid"><div class="field"><small>status</small>${display(t.status)}</div><div class="field"><small>source_lang</small>${display(t.source_lang)}</div><div class="field"><small>license</small>${display(t.license)}</div><div class="field"><small>license_author</small>${display(t.license_author)}</div></div>${t.description ? `<p><small>Description</small><br>${display(t.description)}</p>` : ''}${t.instructions ? `<p><small>Instructions</small><br>${display(t.instructions)}</p>` : ''}${t.cues ? `<p><small>Cues</small><br>${display(t.cues)}</p>` : ''}${t.common_mistakes ? `<p><small>Common mistakes</small><br>${display(t.common_mistakes)}</p>` : ''}${t.search_terms ? `<p><small>Search terms</small><br>${display(t.search_terms)}</p>` : ''}</section>`).join('')}`;
+  detail.innerHTML = `<h2>${escapeHtml(translations.find(t => t.language_code === 'en')?.name || exercise.slug)}</h2><p class="meta">Exercise #${escapeHtml(id)} · complete database record</p>${animationHtml}<h3>Exercise record</h3><div class="data-grid">${factKeys.map(key => `<div class="field"><small>${escapeHtml(key)}</small>${display(exercise[key])}</div>`).join('')}</div><h3>Muscles</h3><div class="relation-list">${muscles}</div><h3>Equipment</h3><div class="relation-list">${equipment}</div><h3>Usage tags</h3><div class="relation-list">${tags}</div><h3>Translations (${translations.length})</h3>${translations.map(t => `<section class="translation"><strong>${escapeHtml(t.language_code)} · ${escapeHtml(t.name)}</strong><div class="data-grid"><div class="field"><small>status</small>${display(t.status)}</div><div class="field"><small>source_lang</small>${display(t.source_lang)}</div><div class="field"><small>license</small>${display(t.license)}</div><div class="field"><small>license_author</small>${display(t.license_author)}</div></div>${t.description ? `<p><small>Description</small><br>${display(t.description)}</p>` : ''}${t.instructions ? `<p><small>Instructions</small><br>${display(t.instructions)}</p>` : ''}${t.cues ? `<p><small>Cues</small><br>${display(t.cues)}</p>` : ''}${t.common_mistakes ? `<p><small>Common mistakes</small><br>${display(t.common_mistakes)}</p>` : ''}${t.search_terms ? `<p><small>Search terms</small><br>${display(t.search_terms)}</p>` : ''}</section>`).join('')}`;
   findExercises();
 }
 
@@ -69,9 +94,21 @@ function tableRows(name) {
 }
 
 function bindTabs() { document.querySelectorAll('.tab').forEach(tab => tab.addEventListener('click', () => { document.querySelectorAll('.tab,.panel').forEach(item => item.classList.remove('active')); tab.classList.add('active'); document.querySelector(`#${tab.dataset.panel}`).classList.add('active'); })); }
+async function loadAnimationIndex() {
+  try {
+    const response = await fetch('animations/animations-index.json');
+    if (response.ok) animationIndex = await response.json();
+  } catch {
+    animationIndex = null;
+  }
+}
+
 async function start() {
-  const SQL = await initSqlJs({ locateFile: file => `https://cdn.jsdelivr.net/npm/sql.js@1.12.0/dist/${file}` });
-  const response = await fetch('catalog.db');
+  const [SQL, response] = await Promise.all([
+    initSqlJs({ locateFile: file => `https://cdn.jsdelivr.net/npm/sql.js@1.12.0/dist/${file}` }),
+    fetch('catalog.db'),
+    loadAnimationIndex(),
+  ]);
   if (!response.ok) throw new Error(`catalog.db could not be loaded (${response.status})`);
   database = new SQL.Database(new Uint8Array(await response.arrayBuffer()));
   renderSummary();

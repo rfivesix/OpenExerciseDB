@@ -15,9 +15,19 @@ SNAPSHOT_DIR = ROOT / "snapshot"
 EXAMPLES_DIR = ROOT / "examples"
 GOLDEN_DIR = ROOT / "test" / "golden"
 ARTIFACTS_DIR = ROOT / "artifacts"
+ANIMATIONS_DIR = ROOT / "animations"
+ANIMATIONS_CLIPS_DIR = ANIMATIONS_DIR / "clips"
+ANIMATIONS_SETUPS_DIR = ANIMATIONS_DIR / "setups"
+ANIMATIONS_MANIFEST = ANIMATIONS_DIR / "manifest.json"
+ANIMATIONS_RIG_LOCK = ANIMATIONS_DIR / "rig-lock.json"
+ANIMATIONS_MUSCLE_MAP = ANIMATIONS_DIR / "muscle-map.yaml"
 
 EXERCISE_SCHEMA = SCHEMA_DIR / "exercise.schema.json"
 TRANSLATION_SCHEMA = SCHEMA_DIR / "translation.schema.json"
+RIG_LOCK_SCHEMA = SCHEMA_DIR / "rig-lock.schema.json"
+ANIMATION_MANIFEST_SCHEMA = SCHEMA_DIR / "animation-manifest.schema.json"
+ANIMATION_CLIP_SCHEMA = SCHEMA_DIR / "animation-clip.schema.json"
+ANIMATION_MUSCLE_MAP_SCHEMA = SCHEMA_DIR / "animation-muscle-map.schema.json"
 
 
 def exercise_path(exercise_id: str) -> Path:

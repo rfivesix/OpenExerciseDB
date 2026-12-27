@@ -51,16 +51,21 @@ python3 build/build_explorer_site.py --db artifacts/catalog.db --out _site
 ```
 
 The site builder calls `build/build_ai_catalog.py` to export `exercises.json`
-and `exercise-search.html` from that SQLite database. It also writes
-`sitemap.xml` and `robots.txt` using the GitHub Pages URL derived from the
-repository’s GitHub origin (or the `--site-url` override). The `_site` directory
-contains those files together with `index.html`, `catalog.db`, the existing
-explorer assets, and `.nojekyll`.
+and `exercise-search.html` from that SQLite database, and calls
+`build/build_animations.py` to publish `animations/animations-index.json`,
+`animations/motions.pack.deflate`, and individual clip files when
+`animations/manifest.json` is present. Pass `--rig-bundle <dir>` to also bundle
+a prebuilt `human-muscle-rig` viewer and shared body models under `_site/3d/`.
+It also writes `sitemap.xml` and `robots.txt` using the GitHub Pages URL derived
+from the repository’s GitHub origin (or the `--site-url` override). The `_site`
+directory contains those files together with `index.html`, `catalog.db`, the
+existing explorer assets, `animations/`, and `.nojekyll`.
 
 Before submitting data changes, run the repository validation and tests:
 
 ```bash
 python3 build/validate.py
+python3 build/validate_animations.py
 cd test && python3 -m unittest discover -p 'test_*.py'
 ```
 

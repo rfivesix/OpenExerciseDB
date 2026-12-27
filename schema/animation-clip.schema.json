@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schema/animation-clip.schema.json",
+  "title": "OpenExerciseDB keyframe motion clip",
+  "description": "Compact keyframe motion file compatible with human-muscle-rig motion.schema.json. Stored as diffable source JSON and packed with DEFLATE for offline mobile distribution.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["poses", "clips"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "body": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+    "poses": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": { "type": "object" }
+    },
+    "clips": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["keys"],
+        "properties": {
+          "keys": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["time", "pose"],
+              "properties": {
+                "time": { "type": "number", "minimum": 0 },
+                "pose": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "setup": { "type": "string" },
+          "loop": { "type": "boolean" },
+          "checkAt": {
+            "type": "array",
+            "items": { "type": "number", "minimum": 0 }
+          },
+          "use": { "type": "object" },
+          "effort": { "type": "object" }
+        }
+      }
+    },
+    "setups": { "type": "object" },
+    "anchors": { "type": "object" }
+  }
+}

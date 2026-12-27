@@ -1,0 +1,7 @@
+{
+  "$schema": "../schema/animation-manifest.schema.json",
+  "schema_version": 1,
+  "rig_lock": "rig-lock.json",
+  "muscle_map": "muscle-map.yaml",
+  "exercises": {}
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schema/animation-muscle-map.schema.json",
+  "title": "OpenExerciseDB to human-muscle-rig muscle map",
+  "description": "Maps leaf nodes of vocab/muscles.yaml onto disjoint base structure IDs in human-muscle-rig.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "rig_name", "rig_release", "leaves"],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "rig_name": { "type": "string", "minLength": 1 },
+    "rig_release": { "type": "string", "minLength": 1 },
+    "leaves": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["rig_structures"],
+        "properties": {
+          "rig_structures": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" }
+          },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

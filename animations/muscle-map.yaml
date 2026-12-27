@@ -1,0 +1,204 @@
+# Mapping from OpenExerciseDB leaf muscle nodes (vocab/muscles.yaml) to
+# human-muscle-rig base structure IDs (catalog/structures.yaml, without _r/_l).
+#
+# Rules:
+#   1. Only LEAF nodes of vocab/muscles.yaml are mapped here (heads where a
+#      muscle has heads, otherwise the muscle itself). Parent muscles and groups
+#      are resolved automatically from vocab/muscles.yaml to avoid double-counting.
+#   2. Every human-muscle-rig structure ID may appear in AT MOST ONE leaf entry,
+#      guaranteeing disjoint partitions across the catalog vocabulary.
+#   3. Bilateral expansion (_r / _l) is handled at runtime based on exercise
+#      laterality or explicit per-side role overlays.
+#   4. A mapping conveys anatomical membership only — never equal activation,
+#      force share, or training volume weights.
+
+version: 1
+rig_name: human-muscle-rig
+rig_release: v1.2.0
+
+leaves:
+  # ---------------- Chest ----------------
+  pecs_clavicular:
+    rig_structures:
+      - pectoralis_major_clavicular
+  pecs_sternocostal:
+    rig_structures:
+      - pectoralis_major_sternocostal
+      - pectoralis_major_abdominal
+    notes: OpenExerciseDB groups mid/lower chest under pecs_sternocostal; includes abdominal head in rig.
+  pectoralis_minor:
+    rig_structures:
+      - pectoralis_minor
+  serratus_anterior:
+    rig_structures:
+      - serratus_anterior
+
+  # ---------------- Back ----------------
+  latissimus_dorsi:
+    rig_structures:
+      - latissimus_dorsi
+  traps_upper:
+    rig_structures:
+      - trapezius_upper
+  traps_middle:
+    rig_structures:
+      - trapezius_middle
+  traps_lower:
+    rig_structures:
+      - trapezius_lower
+  rhomboids:
+    rig_structures:
+      - rhomboids
+  teres_major:
+    rig_structures:
+      - teres_major
+
+  # ---------------- Lower back ----------------
+  erector_spinae:
+    rig_structures:
+      - erector_spinae
+      - deep_spinal_muscles
+  quadratus_lumborum:
+    rig_structures:
+      - quadratus_lumborum
+
+  # ---------------- Shoulders ----------------
+  delt_anterior:
+    rig_structures:
+      - deltoid_anterior
+  delt_lateral:
+    rig_structures:
+      - deltoid_lateral
+  delt_posterior:
+    rig_structures:
+      - deltoid_posterior
+  rotator_cuff:
+    rig_structures:
+      - supraspinatus
+      - infraspinatus
+      - teres_minor
+      - subscapularis
+
+  # ---------------- Arms ----------------
+  biceps_long_head:
+    rig_structures:
+      - biceps_brachii_long
+  biceps_short_head:
+    rig_structures:
+      - biceps_brachii_short
+  brachialis:
+    rig_structures:
+      - brachialis
+  triceps_long_head:
+    rig_structures:
+      - triceps_long
+  triceps_lateral_head:
+    rig_structures:
+      - triceps_lateral
+  triceps_medial_head:
+    rig_structures:
+      - triceps_medial
+  brachioradialis:
+    rig_structures:
+      - brachioradialis
+  wrist_flexors:
+    rig_structures:
+      - flexor_carpi_radialis
+      - flexor_carpi_ulnaris
+      - palmaris_longus
+      - flexor_digitorum_superficialis
+      - flexor_digitorum_profundus
+      - flexor_pollicis_longus
+    notes: Includes finger flexors for grip visualization; distinguish wrist flexion vs. isometric grip in role overlays.
+  wrist_extensors:
+    rig_structures:
+      - extensor_carpi_radialis_longus
+      - extensor_carpi_radialis_brevis
+      - extensor_carpi_ulnaris
+      - extensor_digitorum
+      - thumb_extensors
+
+  # ---------------- Core ----------------
+  rectus_abdominis:
+    rig_structures:
+      - rectus_abdominis
+  obliques_external:
+    rig_structures:
+      - external_oblique
+  obliques_internal:
+    rig_structures:
+      - internal_oblique
+  transversus_abdominis:
+    rig_structures:
+      - transversus_abdominis
+  diaphragm:
+    rig_structures: []
+    notes: Internal respiratory muscle not present as a separate surface structure in human-muscle-rig v1.2.0.
+  hip_flexors:
+    rig_structures:
+      - psoas_major
+      - iliacus
+    notes: Excludes rectus_femoris to avoid overlap with quadriceps.
+
+  # ---------------- Hips & legs ----------------
+  gluteus_maximus:
+    rig_structures:
+      - gluteus_maximus
+  gluteus_medius:
+    rig_structures:
+      - gluteus_medius
+  gluteus_minimus:
+    rig_structures:
+      - gluteus_minimus
+  rectus_femoris:
+    rig_structures:
+      - rectus_femoris
+  vastus_lateralis:
+    rig_structures:
+      - vastus_lateralis
+  vastus_medialis:
+    rig_structures:
+      - vastus_medialis
+  vastus_intermedius:
+    rig_structures:
+      - vastus_intermedius
+  biceps_femoris:
+    rig_structures:
+      - biceps_femoris_long
+      - biceps_femoris_short
+  semitendinosus:
+    rig_structures:
+      - semitendinosus
+  semimembranosus:
+    rig_structures:
+      - semimembranosus
+  hip_adductors:
+    rig_structures:
+      - adductor_magnus
+      - adductor_longus
+      - adductor_brevis
+      - gracilis
+      - pectineus
+  gastrocnemius:
+    rig_structures:
+      - gastrocnemius_medial
+      - gastrocnemius_lateral
+  soleus:
+    rig_structures:
+      - soleus
+  tibialis_anterior:
+    rig_structures:
+      - tibialis_anterior
+
+  # ---------------- Neck ----------------
+  neck_flexors:
+    rig_structures:
+      - sternocleidomastoid
+      - scalenes
+      - infrahyoid_muscles
+      - suprahyoid_muscles
+  neck_extensors:
+    rig_structures:
+      - splenius
+      - semispinalis_capitis
+      - levator_scapulae

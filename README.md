@@ -174,10 +174,11 @@ loud, and every generated value is gated by CI invariants and human review.
 data/exercises/<id>.yaml      Language-neutral facts, one file per exercise
 data/i18n/<lang>/<id>.yaml    Text, one file per exercise per language
 vocab/                        Closed vocabularies: muscles, equipment, classification, languages, licenses
+animations/                   Versioned 3D animation sidecar (rig lock, muscle map, compact keyframe clips)
 schema/                       JSON Schemas + the CI invariants
 snapshot/                     The frozen upstream snapshot the import was built from
 oedb/                         Shared library used by the import, build and validator
-build/                        YAML -> SQLite + manifest + reports
+build/                        YAML -> SQLite + manifest + animations pack + reports
 import/                       One-time upstream importer
 test/                         Acceptance and rule tests; test/golden/ is the phase 2 eval set
 reports/                      Generated review reports: outliers, name changes, language checks
@@ -270,6 +271,8 @@ part of the inherited data and the main reason this fork exists.
 Do not edit `id` or `slug` — see [SCHEMA.md §3](SCHEMA.md) for why.
 
 ## Roadmap
+
+- **Interactive 3D exercise animations** built on a forked [`human-muscle-rig`](https://github.com/rfivesix/human-muscle-rig) with shared body geometry (~2 MB) and compact offline keyframe motion packs (~2 KB/exercise). The sidecar scaffold, schemas, muscle map, validator, and pack builder are in place — see [ANIMATIONS.md](ANIMATIONS.md).
 
 ## License
 

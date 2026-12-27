@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schema/rig-lock.schema.json",
+  "title": "Human Muscle Rig lockfile",
+  "description": "Pins the compatible human-muscle-rig fork version, skeleton hashes, and attribution metadata consumed by OpenExerciseDB animations.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "rig_name",
+    "upstream_repo",
+    "fork_repo",
+    "release_tag",
+    "upstream_commit",
+    "code_license",
+    "assets_license",
+    "attribution",
+    "default_body",
+    "bodies",
+    "shared_setups"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema_version": { "type": "integer", "const": 1 },
+    "rig_name": { "type": "string", "minLength": 1 },
+    "upstream_repo": { "type": "string", "format": "uri" },
+    "fork_repo": { "type": "string", "format": "uri" },
+    "release_tag": { "type": "string", "minLength": 1 },
+    "upstream_commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "fork_commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "code_license": { "type": "string", "minLength": 1 },
+    "assets_license": { "type": "string", "minLength": 1 },
+    "attribution": { "type": "string", "minLength": 1 },
+    "default_body": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+    "bodies": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "skeleton_sha256",
+          "joint_count",
+          "structure_count",
+          "glb_meshopt",
+          "metadata",
+          "status"
+        ],
+        "properties": {
+          "skeleton_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "joint_count": { "type": "integer", "minimum": 1 },
+          "structure_count": { "type": "integer", "minimum": 1 },
+          "glb_meshopt": { "type": "string", "minLength": 1 },
+          "glb_meshopt_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "metadata": { "type": "string", "minLength": 1 },
+          "metadata_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "status": { "type": "string", "enum": ["pinned", "experimental"] }
+        }
+      }
+    },
+    "shared_setups": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" }
+    }
+  }
+}

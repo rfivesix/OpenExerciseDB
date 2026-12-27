@@ -17,12 +17,14 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from build_ai_catalog import export_catalog
+from build_animations import build_animations
 
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DB = ROOT / "artifacts" / "openexercisedb.db"
 DEFAULT_OUTPUT = ROOT / "artifacts" / "explorer-site"
 SOURCE = ROOT / "web"
+ANIMATIONS_SOURCE = ROOT / "animations"
 
 
 def default_site_url() -> str:
@@ -67,6 +69,12 @@ def main() -> None:
     parser.add_argument("--db", type=Path, default=DEFAULT_DB, help="SQLite catalog to publish")
     parser.add_argument("--out", type=Path, default=DEFAULT_OUTPUT, help="Output directory")
     parser.add_argument("--site-url", help="Canonical GitHub Pages URL (default: derived from repository)")
+    parser.add_argument(
+        "--rig-bundle",
+        type=Path,
+        default=None,
+        help="Optional prebuilt human-muscle-rig viewer+model bundle to publish under <out>/3d/",
+    )
     args = parser.parse_args()
 
     database = args.db.resolve()
@@ -79,6 +87,13 @@ def main() -> None:
         shutil.copy2(SOURCE / name, output / name)
     shutil.copy2(database, output / "catalog.db")
     export_catalog(database, output)
+    if (ANIMATIONS_SOURCE / "manifest.json").is_file():
+        build_animations(
+            animations_dir=ANIMATIONS_SOURCE,
+            output_dir=output / "animations",
+            rig_bundle=args.rig_bundle,
+            viewer_out=output / "3d",
+        )
     write_sitemap(output, args.site_url or default_site_url())
     (output / ".nojekyll").touch()
     try:
