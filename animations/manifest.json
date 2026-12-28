@@ -678,6 +678,186 @@
         "confidence": "medium",
         "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
       }
+    },
+    "458": {
+      "clip_file": "clips/458-plank.json",
+      "clip_name": "plank",
+      "variant_label": "Standard high/straight-arm plank hold",
+      "setup": null,
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Static isometric hold wrapped as a 2-keyframe looping clip."
+      },
+      "source": "human-muscle-rig v1.2.0 example pose",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "718": {
+      "clip_file": "clips/718-wall-sit.json",
+      "clip_name": "wall_sit",
+      "variant_label": "Isometric 90-degree wall sit hold",
+      "setup": "wall",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Static isometric hold wrapped as a 2-keyframe looping clip."
+      },
+      "source": "human-muscle-rig v1.2.0 example pose",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "265": {
+      "clip_file": "clips/265-glute-bridge.json",
+      "clip_name": "glute_bridge",
+      "variant_label": "Isometric supine glute bridge hold",
+      "setup": null,
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Static isometric hold wrapped as a 2-keyframe looping clip."
+      },
+      "source": "human-muscle-rig v1.2.0 example pose",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1742": {
+      "clip_file": "clips/1742-back-lever.json",
+      "clip_name": "back_lever",
+      "variant_label": "Strict horizontal back lever hold on bar",
+      "setup": "pullup_bar",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Static isometric hold wrapped as a 2-keyframe looping clip."
+      },
+      "source": "human-muscle-rig/motion/bars.json",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review",
+      "roles_overlay": {
+        "source": "hmr_estimate",
+        "confidence": "medium",
+        "drives": {
+          "latissimus_dorsi": 0.6,
+          "teres_major": 0.6,
+          "deltoid_anterior": 1.0,
+          "pectoralis_major_sternocostal": 0.71,
+          "trapezius_lower": 0.6,
+          "serratus_anterior": 0.71
+        },
+        "assists": {
+          "pectoralis_major_abdominal": 0.48,
+          "biceps_brachii_long": 0.3,
+          "biceps_brachii_short": 0.36,
+          "flexor_digitorum_profundus": 0.33,
+          "flexor_digitorum_superficialis": 0.3,
+          "flexor_pollicis_longus": 0.3
+        },
+        "holds": {
+          "erector_spinae": 0.27,
+          "gluteus_maximus": 0.25,
+          "rectus_abdominis": 0.25
+        },
+        "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
+      }
+    },
+    "1245": {
+      "clip_file": "clips/1245-front-lever.json",
+      "clip_name": "front_lever",
+      "variant_label": "Strict horizontal front lever hold on bar",
+      "setup": "pullup_bar",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Static isometric hold wrapped as a 2-keyframe looping clip."
+      },
+      "source": "human-muscle-rig/motion/bars.json",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review",
+      "roles_overlay": {
+        "source": "hmr_estimate",
+        "confidence": "medium",
+        "drives": {
+          "latissimus_dorsi": 0.76,
+          "teres_major": 1.0,
+          "deltoid_posterior": 0.98,
+          "trapezius_lower": 0.6
+        },
+        "assists": {
+          "biceps_brachii_long": 0.3,
+          "biceps_brachii_short": 0.3,
+          "flexor_digitorum_profundus": 0.47,
+          "flexor_digitorum_superficialis": 0.4,
+          "flexor_pollicis_longus": 0.3,
+          "triceps_long": 0.75,
+          "rhomboids": 0.75,
+          "serratus_anterior": 0.6
+        },
+        "holds": {
+          "rectus_abdominis": 0.65,
+          "iliacus": 0.25,
+          "psoas_major": 0.25,
+          "erector_spinae": 0.25,
+          "gluteus_maximus": 0.25
+        },
+        "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
+      }
+    },
+    "2527": {
+      "clip_file": "clips/2527-front-split.json",
+      "clip_name": "front_split",
+      "variant_label": "Isometric front split stretch hold",
+      "setup": null,
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Static isometric hold wrapped as a 2-keyframe looping clip."
+      },
+      "source": "human-muscle-rig v1.2.0 example pose",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1846": {
+      "clip_file": "clips/1846-side-split.json",
+      "clip_name": "side_split",
+      "variant_label": "Isometric side/middle split stretch hold",
+      "setup": null,
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Static isometric hold wrapped as a 2-keyframe looping clip."
+      },
+      "source": "human-muscle-rig v1.2.0 example pose",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
     }
   }
 }
