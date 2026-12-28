@@ -1,0 +1,22 @@
+{
+  "wall_in_front": {
+    "props": [
+      {
+        "id": "wall",
+        "kind": "box",
+        "at": [
+          0.0,
+          1.2,
+          0.9
+        ],
+        "size": [
+          1.6,
+          2.4,
+          0.1
+        ],
+        "finish": "concrete",
+        "edge": 0.01
+      }
+    ]
+  }
+}

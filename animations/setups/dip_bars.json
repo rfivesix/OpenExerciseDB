@@ -1,0 +1,90 @@
+{
+  "dip_bars": {
+    "props": [
+      {
+        "id": "dip_r",
+        "kind": "cylinder",
+        "at": [
+          -0.25,
+          1.1,
+          0.05
+        ],
+        "axis": "z",
+        "radius": 0.014,
+        "length": 1.4,
+        "finish": "steel",
+        "bend": 0.12
+      },
+      {
+        "id": "dip_l",
+        "kind": "cylinder",
+        "at": [
+          0.25,
+          1.1,
+          0.05
+        ],
+        "axis": "z",
+        "radius": 0.014,
+        "length": 1.4,
+        "finish": "steel",
+        "bend": 0.12
+      },
+      {
+        "id": "post_rf",
+        "kind": "cylinder",
+        "at": [
+          -0.25,
+          0.55,
+          0.75
+        ],
+        "axis": "y",
+        "radius": 0.014,
+        "length": 1.1,
+        "finish": "steel",
+        "bend": 0.12
+      },
+      {
+        "id": "post_lf",
+        "kind": "cylinder",
+        "at": [
+          0.25,
+          0.55,
+          0.75
+        ],
+        "axis": "y",
+        "radius": 0.014,
+        "length": 1.1,
+        "finish": "steel",
+        "bend": 0.12
+      },
+      {
+        "id": "post_rb",
+        "kind": "cylinder",
+        "at": [
+          -0.25,
+          0.55,
+          -0.65
+        ],
+        "axis": "y",
+        "radius": 0.014,
+        "length": 1.1,
+        "finish": "steel",
+        "bend": 0.12
+      },
+      {
+        "id": "post_lb",
+        "kind": "cylinder",
+        "at": [
+          0.25,
+          0.55,
+          -0.65
+        ],
+        "axis": "y",
+        "radius": 0.014,
+        "length": 1.1,
+        "finish": "steel",
+        "bend": 0.12
+      }
+    ]
+  }
+}

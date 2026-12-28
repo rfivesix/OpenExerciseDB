@@ -1,0 +1,75 @@
+{
+  "low_bar": {
+    "props": [
+      {
+        "id": "bar",
+        "kind": "cylinder",
+        "at": [
+          0.0,
+          0.95,
+          0.0
+        ],
+        "axis": "x",
+        "radius": 0.014,
+        "length": 1.2,
+        "finish": "steel"
+      },
+      {
+        "id": "post_r",
+        "kind": "cylinder",
+        "at": [
+          -0.64,
+          0.52,
+          0.0
+        ],
+        "axis": "y",
+        "radius": 0.0375,
+        "length": 1.04,
+        "finish": "steel",
+        "edge": 0.0375
+      },
+      {
+        "id": "post_l",
+        "kind": "cylinder",
+        "at": [
+          0.64,
+          0.52,
+          0.0
+        ],
+        "axis": "y",
+        "radius": 0.0375,
+        "length": 1.04,
+        "finish": "steel",
+        "edge": 0.0375
+      },
+      {
+        "id": "collar_r",
+        "kind": "cylinder",
+        "at": [
+          -0.64,
+          0.95,
+          0.0
+        ],
+        "axis": "y",
+        "radius": 0.044,
+        "length": 0.06,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "collar_l",
+        "kind": "cylinder",
+        "at": [
+          0.64,
+          0.95,
+          0.0
+        ],
+        "axis": "y",
+        "radius": 0.044,
+        "length": 0.06,
+        "finish": "steel",
+        "edge": 0.004
+      }
+    ]
+  }
+}
