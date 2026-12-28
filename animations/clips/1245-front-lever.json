@@ -230,6 +230,7 @@
   },
   "clips": {
     "front_lever": {
+      "setup": "pullup_bar",
       "loop": true,
       "keys": [
         {

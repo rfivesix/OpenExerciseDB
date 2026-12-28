@@ -53,13 +53,16 @@ python3 build/build_explorer_site.py --db artifacts/catalog.db --out _site
 The site builder calls `build/build_ai_catalog.py` to export `exercises.json`
 and `exercise-search.html` from that SQLite database, and calls
 `build/build_animations.py` to publish `animations/animations-index.json`,
-`animations/motions.pack.deflate`, and individual clip files when
+`animations/motions.pack.deflate`, and individual male/female clip files when
 `animations/manifest.json` is present. Pass `--rig-bundle <dir>` to also bundle
 a prebuilt `human-muscle-rig` viewer and shared body models under `_site/3d/`.
+To build and smoke-test the standalone offline packages (`viewer.zip` and
+`animations.zip`), run `python3 build/prepare_viewer.py --rig ../human-muscle-rig --smoke`.
 It also writes `sitemap.xml` and `robots.txt` using the GitHub Pages URL derived
 from the repository’s GitHub origin (or the `--site-url` override). The `_site`
 directory contains those files together with `index.html`, `catalog.db`, the
-existing explorer assets, `animations/`, and `.nojekyll`.
+existing explorer assets, `animations/`, and `.nojekyll` (plus `viewer.zip` and
+`animations.zip` in the Pages workflow).
 
 Before submitting data changes, run the repository validation and tests:
 

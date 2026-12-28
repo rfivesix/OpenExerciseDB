@@ -1,62 +1,85 @@
-# 3D Exercise Animations — Architecture & Specification
+# 3D Exercise Animations — Architecture & Developer Guide
 
-Status: **Active (`schema_version: 1`)** · First 4 exercise clips validated + parametric male/female physique morph sliders ready.
+Status: **Active (`schema_version: 1`, Viewer API `v2`)** · 23 exercises validated across both `male` and `female` body models, with parametric physique morphs, mannequin surface/body-fat layers, data-only OTA mobile updates, and standalone offline viewer packaging.
 
-This document specifies how OpenExerciseDB pairs stable catalog exercise IDs with interactive, anatomically accurate 3D animations built on [`human-muscle-rig`](https://github.com/robin38n/human-muscle-rig) — designed to run **offline-first on smartphones** (such as Train Libre) and interactively in the static OpenExerciseDB web explorer.
+This document specifies how OpenExerciseDB pairs stable catalog exercise IDs with interactive, anatomically accurate 3D animations built on [`human-muscle-rig`](https://github.com/rfivesix/human-muscle-rig) — designed to run **offline-first on smartphones** (such as Train Libre), interactively in the static OpenExerciseDB web explorer, and as a standalone offline bundle for third-party apps.
 
 ---
 
-## 1. Two-Repository Architecture
+## 1. Three-Repository Architecture
 
-`human-muscle-rig` is actively developed upstream and requires Blender, Node, pnpm, and BodyParts3D source meshes. Copying its source tree into OpenExerciseDB would break clean upstream merges and mix licensing boundaries. Instead, the system is split into two loosely coupled repositories connected by a checksum-pinned contract:
+`human-muscle-rig` is actively developed upstream and requires Blender, Node, pnpm, and BodyParts3D source meshes. Copying its source tree into OpenExerciseDB or Train Libre would break clean upstream merges and mix licensing boundaries. Instead, the system is split into three loosely coupled repositories connected by checksum-pinned contracts:
 
 ```mermaid
-flowchart LR
-    UP["robin38n/human-muscle-rig<br/>(Upstream)"]
-    FORK["rfivesix/human-muscle-rig<br/>(Local/GitHub Fork)<br/>• Untouched male/female base GLBs<br/>• Parametric physique morph packs (*.morphs.bin)<br/>• Embed URL params & live physique sliders"]
-    OEDB["OpenExerciseDB (this repo)<br/>• animations/rig-lock.json<br/>• animations/manifest.json<br/>• animations/muscle-map.yaml<br/>• animations/clips/*.json (~2 KB/clip)"]
-    SITE["OpenExerciseDB Explorer (_site/)<br/>• Shared body GLB (~2 MB)<br/>• Interactive 3D viewer (/3d/)<br/>• On-demand clip JSONs"]
-    APP["Train Libre (Offline Mobile)<br/>• catalog.db (4.6 MB)<br/>• Shared body GLB + props (~2.5 MB)<br/>• motions.pack.deflate (~2 MB / 1,000 clips)"]
-
-    UP -->|"git merge upstream/main"| FORK
-    FORK -->|"pinned version + skeletonSha256"| OEDB
-    OEDB --> SITE
-    OEDB --> APP
+flowchart TD
+    UP["robin38n/human-muscle-rig (Upstream)"] --> FORK["rfivesix/human-muscle-rig (Fork)<br/>• Versioned WebGL viewer (window.hmr API v2)<br/>• Male & female GLBs + morphs + surface packs"]
+    FORK -->|"pinned commit, versions & SHA-256"| OEDB["OpenExerciseDB (this repo)<br/>• animations/rig-lock.json + cameras.json<br/>• animations/manifest.json + muscle-map.yaml<br/>• animations/clips/*.json + animations/female/*.json"]
+    OEDB -->|"catalog.db + animations.json"| TL["Train Libre (Offline Mobile)<br/>• Bundled viewer + models + animations<br/>• Data-only OTA animation updates"]
+    OEDB -->|"catalog.db + 3d/ + animations/"| SITE["OpenExerciseDB Explorer (GitHub Pages)<br/>• Interactive web viewer & downloads"]
+    OEDB -->|"animations.zip + viewer.zip"| EXT["Third-Party Apps & Developers"]
+    FORK -->|"sync_3d.sh --all"| TL
+    FORK -->|"prepare_viewer.py"| SITE
 ```
 
 ### Responsibility boundary
 
-| Concern | Repository | Rationale |
+| Concern | Repository | Update channel |
 |---|---|---|
-| Body geometry (`male`, `female`), parametric physique morph packs (`*.morphs.bin`), skeletal rig, generic props, WebGL/USDZ viewer | `rfivesix/human-muscle-rig` | Keeps diffs against upstream minimal and isolates BodyParts3D CC BY 4.0 asset generation without duplicating static body models. |
-| Exercise-to-clip mapping, per-exercise keyframe clips, muscle map, review status, offline motion pack, explorer integration | `OpenExerciseDB` | Binds animations to immutable exercise IDs (`SCHEMA.md §3`) without modifying `data/` or the SQLite schema. |
+| Body geometry (`male`, `female`), physique morphs (`*.morphs.bin`), mannequin skin & body fat (`*.surface.bin`), WebGL viewer (`window.hmr` v2) | `rfivesix/human-muscle-rig` | App release (`sync_3d.sh --all`) / Pages rebuild |
+| Exercise-to-clip mapping, male & female keyframe clips, custom setups, camera framing, muscle map, review status, OTA update packs | `OpenExerciseDB` | Catalog release (`catalog_manifest.json["animations"]` -> `animations.json`) |
+| Embedded `Body3dController` abstraction, warm WebView cache, fail-closed OTA ingestion, 2D fallback | `Train Libre` | App release |
 
 ---
 
-## 2. Offline Storage Budget
+## 2. Versioning & Compatibility Contract
 
-Body geometry, equipment props, and movement data are strictly separated — **a body mesh is never duplicated per exercise**:
+`animations/rig-lock.json` pins both the exact model checksums and the semantic capability versions shared across all three repositories:
 
-- **Shared body mesh (`*.meshopt.glb`, Full 118 joints / 328 structures):** ~2.0 MB per base sex (~4.0 MB for male + female).
-- **Parametric physique morph packs (`*.morphs.bin`):** ~1.2 MB per base sex (~2.4 MB total) for continuous real-time control of muscle mass (including sculpted `rectus_abdominis` separation), clavicle width, waist, and hip width across both full and lite models — replacing separate static athletic body models and eliminating ~16 MB of duplicated baked motions.
-- **Shared metadata & equipment setups:** ~0.15 MB compressed metadata + ~15–50 KB per prop setup (~0.5 MB total for common gym props).
-- **Per-exercise animations (keyframe motion JSON, not 30 fps baked frames):**
-  - Pre-baked 30 fps `.json.deflate` frames average ~60–95 KB per clip (~65–95 MB for 1,000 exercises).
-  - Compact **keyframe motion files** (joint angles + `hold` + `reach` + optional `use`/`effort`) compress with raw DEFLATE to **~1.4–2.3 KB per exercise** — roughly **1.5–2.5 MB total for 1,000 exercises** in a single `motions.pack.deflate` archive.
-  - The `human-muscle-rig` runtime solver (`Rig.solve`, `Holds`, `playClip`, `Stretch`) solves frames on the fly on the device, keeping the full offline bundle (body + props + all motions) around **~5–7 MB** on top of `catalog.db`.
+| Key | Location | Responsibility |
+|---|---|---|
+| `versions.api` (`2`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Public embedded viewer JS API contract |
+| `versions.motion` (`1`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Keyframe motion JSON schema |
+| `versions.skeleton` (`1`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Joint hierarchy contract (paired with per-body `skeleton_sha256`) |
+| `versions.morph` (`1`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Parametric physique morph pack (`HMRM`) |
+| `versions.surface` (`1`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Mannequin skin & body-fat pack (`HMS2`/`HMS1`) |
+| `schema_version` (`1`) | `animations-index.json`, `animations-manifest.json` | Animation pack & manifest structure version |
+
+Every body entry in `animations/rig-lock.json` pins SHA-256 digests for `skeleton_sha256`, `glb_meshopt_sha256`, `metadata_sha256`, `morphs_sha256`, and `surface_sha256`. Clients fail closed if any version or `skeleton_sha256` disagrees.
 
 ---
 
-## 3. Repository Layout
+## 3. Distribution Packages & Offline Storage Budget
+
+Body meshes, equipment props, and movement data are strictly separated — a body mesh is never duplicated per exercise:
+
+- **Shared body models (`*.meshopt.glb`):** ~2.0 MB per sex.
+- **Parametric physique morphs (`*.morphs.bin`):** ~1.2 MB per sex (`muscle`, `shoulders`, `waist`, `hips`).
+- **Mannequin surface & body fat (`*.surface.bin`):** ~1.4 MB per sex.
+- **Keyframe clips (`clips/*.json` & `female/*.json`):** Compact JSON (~1.4–2.3 KB compressed per exercise), solved on-device by the viewer runtime.
+
+OpenExerciseDB builds four complementary release/Pages artifacts:
+
+| Artifact | Produced by | Purpose |
+|---|---|---|
+| `catalog.db` + `catalog_manifest.json` | `build/build_db.py`, `build/build_catalog_manifest.py` | Core SQLite catalog; `catalog_manifest.json["animations"]` embeds `animations-manifest.json` |
+| `animations.json` + `animations-manifest.json` | `build/distribute_animations.py` | Bounded, SHA-256-verified, data-only JSON pack (`<= 32 MiB`) for mobile OTA updates without client-side ZIP extraction |
+| `animations.zip` | `build/distribute_animations.py` | Standalone archive of `animations-index.json`, `motions.pack.deflate`, `clips/` (male + female), and `setups/` |
+| `viewer.zip` | `build/prepare_viewer.py` / `build/distribute_animations.py --viewer` | Self-contained offline 3D viewer (`3d/` + `animations/` + `index.html` launcher for every mapped exercise & sex) |
+
+---
+
+## 4. Repository Layout
 
 ```text
 animations/
 ├── README.md                 # Quick contributor guide
-├── rig-lock.json             # Pinned fork/upstream commit, release tag, body skeletonSha256 & attribution
-├── manifest.json             # Versioned map: exercise_id -> clip, setup, bodies, load_model, roles_overlay, review_status
-├── muscle-map.yaml           # Complete, disjoint leaf mapping: vocab/muscles.yaml <-> human-muscle-rig structures
-├── clips/                    # One compact keyframe motion JSON per exercise (<id>-<slug>.json)
-└── setups/                   # Custom OpenExerciseDB equipment setup JSONs (when not in rig shared_setups)
+├── rig-lock.json             # Pinned rig fork commit, versions, body SHA-256s & attribution
+├── cameras.json              # Default camera framing (span, targetY) per setup
+├── manifest.json             # Exercise ID -> clip, setup, camera override, bodies, load_model, roles_overlay
+├── muscle-map.yaml           # Complete, disjoint leaf mapping: vocab/muscles.yaml <-> rig structures
+├── clips/                    # Male keyframe motion JSON files (<id>-<slug>.json)
+├── female/                   # Female keyframe motion JSON files (<id>-<slug>.json, body: "female")
+└── setups/                   # Custom OpenExerciseDB equipment setup JSONs
 
 schema/
 ├── rig-lock.schema.json
@@ -65,78 +88,146 @@ schema/
 └── animation-muscle-map.schema.json
 
 build/
-├── validate_animations.py    # Structural, schema, vocabulary, and optional cross-repo rig checks
-└── build_animations.py       # Generates animations-index.json + motions.pack.deflate (+ optional --rig-bundle)
+├── validate_animations.py    # Schema, muscle-map, joint, timing, camera & rig hash validator
+├── build_animations.py       # Generates animations-index.json, clips/ (male+female) & motions.pack.deflate
+├── distribute_animations.py  # Builds animations.json, animations-manifest.json, animations.zip & viewer.zip
+└── prepare_viewer.py         # Reproduces viewer.zip from locked fork or local --rig (+ --smoke / --pin)
 ```
 
-Core catalog files (`data/exercises/`, `data/i18n/`, `vocab/`, and `artifacts/catalog.db`) remain untouched and backwards-compatible with existing Train Libre releases.
+Core catalog files (`data/exercises/`, `data/i18n/`, `vocab/`, and `catalog.db`) remain untouched and backwards-compatible.
 
 ---
 
-## 4. Anatomical & Biomechanical Contracts
+## 5. Fresh-Clone Setup & Local Preview
 
-### 4.1 Muscle Mapping (`animations/muscle-map.yaml`)
-- Only **leaf nodes** of [`vocab/muscles.yaml`](vocab/muscles.yaml) (heads when a muscle has heads, otherwise the muscle itself) are mapped. Parent muscles and groups resolve automatically from `vocab/muscles.yaml`.
-- Every `human-muscle-rig` base structure ID may appear in **at most one** leaf entry (`validate_animations.py` rule `A3`), preventing double-counting of heads and parent muscles.
-- Left/right suffixes (`_r`, `_l`) are expanded at runtime from exercise `laterality` or explicit per-side entries in `roles_overlay`.
-- Mapping expresses anatomical membership only — never equal contribution, activation percentage, or training volume weights.
+### Reproduce the full offline viewer & Explorer from a fresh clone
 
-### 4.2 Catalog Roles vs. Visualization Overlays
-- **Catalog truth (`data/exercises/<id>.yaml`):** `primary` and `secondary` remain curated exercise metadata used for training volume and recovery calculations. Nothing in `animations/` modifies them automatically.
-- **Animation overlay (`roles_overlay` in `manifest.json` + optional `effort` curves in clips):** Stores visual `drives`, `assists`, and `holds` with explicit `source` (`catalog_derived`, `hmr_estimate`, `opensim_so`, `emg_reviewed`, `human_curated`) and `confidence` (`low`, `medium`, `high`).
-- `human-muscle-rig` computes **stretch** geometrically in runtime/pipeline, while its example `use`/`effort` values are external inverse-dynamics/static-optimization estimates (see upstream ADR 11). Any visualization using estimated intensities must display its provenance and never present estimates as measured EMG or training prescriptions.
+```bash
+pip install -r requirements.txt
 
-### 4.3 Separation of Body Shape, Kinematics, Props, and Load Model
-1. **Visual body shape** (`male`, `female`, plus parametric physique morph axes `muscle`, `shoulders`, `waist`, `hips` — and future `skin` / body-fat layers — in the rig fork) is decoupled from strength and segment-mass mechanics.
-2. **Kinematics** (`animations/clips/*.json`) encode joint angles, contacts (`hold`), reach, and timing.
-3. **Visual equipment** (`setup` / `setup_file`) defines rendered 3D geometry.
-4. **External load model** (`load_model` in `manifest.json`: `bodyweight`, `gravity_external`, `cable`, `guided_machine`, `band`, optional `attachment` & `reference_mass_kg`) captures force-line semantics separately from visual props, because the same joint trajectory under a dumbbell, cable, or cam machine produces different joint-torque profiles.
+# 1. Build & validate catalog database
+python3 build/validate.py --profile phase1
+python3 build/build_db.py --db-out artifacts/catalog.db
+
+# 2. Reproduce the pinned viewer + models + animations (clones fork_commit from rig-lock.json)
+python3 build/prepare_viewer.py --smoke
+
+# Or use an existing sibling human-muscle-rig checkout:
+python3 build/prepare_viewer.py --rig ../human-muscle-rig --smoke
+
+# 3. Build the static Explorer site with embedded 3D viewer
+python3 build/build_explorer_site.py \
+  --db artifacts/catalog.db \
+  --out _site \
+  --rig-bundle ../human-muscle-rig/viewer/dist
+python3 -m http.server 8842 --bind 127.0.0.1 --directory _site
+```
+
+*(Note: `prepare_viewer.py` without `--rig` requires `gh`, `node`/`pnpm`, and a published fork release carrying `*.morphs.bin` and `*.surface.bin`. When `--smoke` is passed, Playwright headless Chromium verifies all male and female clips.)*
 
 ---
 
-## 5. Licensing & Attribution
+## 6. Adding a New Exercise Animation
 
-- Tooling (`build/validate_animations.py`, `build/build_animations.py`, `schema/animation-*.json`, `web/`) is **MIT** (see [`LICENSE.md`](LICENSE.md)).
-- `human-muscle-rig` generated models, setups, metadata, and derived clips are **CC BY 4.0** (© Robin Neubauer, adapted from BodyParts3D © Database Center for Life Science, CC BY 4.0).
-- Attribution metadata travels inside `animations/rig-lock.json`, `animations-index.json`, and every published viewer bundle (`human-muscle-rig.NOTICE.md`), kept cleanly distinct from OpenExerciseDB's `CC BY-SA 4.0` exercise catalog data.
+New exercises using existing equipment require **zero Flutter code changes**:
+
+1. **Author the male clip** in `animations/clips/<id>-<slug>.json` (conforming to `schema/animation-clip.schema.json`). Make sure every pose's `setup` matches the clip's `setup`, and keyframe `time` values are non-decreasing (`0 <= time <= 3600`).
+2. **Author the matching female clip** in `animations/female/<id>-<slug>.json` with `"body": "female"` (motion baked/adapted for the female skeleton).
+3. **Register the exercise** in `animations/manifest.json` under its immutable OpenExerciseDB exercise ID (`clip_file`, `clip_name`, `setup` or `setup_file`, `bodies: ["male", "female"]`, optional `camera: {"span": ..., "targetY": ...}`, `load_model`, `roles_overlay`, `source`, `license`, `review_status`).
+4. **Validate everything locally:**
+   ```bash
+   python3 build/validate_animations.py --rig-dir ../human-muscle-rig
+   python3 -m unittest discover -s test -p 'test_*.py'
+   ```
+5. **Run headless rendering smoke tests** across both `male` and `female` models:
+   ```bash
+   python3 build/prepare_viewer.py --rig ../human-muscle-rig --smoke
+   ```
+6. **Sync into Train Libre (optional local preview):**
+   ```bash
+   cd ../train-libre
+   ./script/sync_3d.sh --animations
+   ./script/sync_3d.sh --preview   # opens http://127.0.0.1:8866 without modifying assets/3d
+   ```
 
 ---
 
-## 6. Local Developer Workflow
+## 7. Adding a New Equipment Setup
 
-### Keep the local rig fork up to date
-```bash
-git -C ../human-muscle-rig fetch upstream
-git -C ../human-muscle-rig merge --ff-only upstream/main
-```
+- **Custom setup inside OpenExerciseDB:** Place the prop definition JSON under `animations/setups/<name>.json`, reference it via `"setup": "<name>"` and `"setup_file": "setups/<name>.json"` in `animations/manifest.json`, and add a default camera entry under `<name>` in `animations/cameras.json` (`span` in `0.1..12`, `targetY` in `-5..5`).
+- **Shared setup promoted into `human-muscle-rig`:** Add the setup in `human-muscle-rig`, rebuild/release the rig models, add the setup name to `shared_setups` in `animations/rig-lock.json`, and add default framing in `animations/cameras.json`.
 
-### Validate the animation sidecar
-```bash
-python3 build/validate_animations.py
-# Optional cross-check of muscle-map.yaml against the local human-muscle-rig checkout:
-python3 build/validate_animations.py --rig-dir ../human-muscle-rig
-```
+---
 
-### Build viewer & morph packs in the local rig fork
-```bash
-cd ../human-muscle-rig
-node tools/last-release.mjs --repo robin38n/human-muscle-rig --tag v1.2.0
-uv run python -m pipeline morphs        # builds dist*/human-muscle-rig*.morphs.bin + build/SHA256SUMS.morphs
-pnpm viewer:build                       # bundles GLBs + *.morphs.bin into viewer/dist/
-```
-*(See `../human-muscle-rig/docs/PHYSIQUE_MORPHS.md` for full reproduction and GitHub Release publishing details. `.github/workflows/deploy-explorer.yml` builds and bundles `_rig/viewer/dist` into `_site/3d/` automatically using `animations/rig-lock.json`.)*
+## 8. Updating & Pinning `human-muscle-rig`
 
-### Build offline animation artifacts & static explorer
-```bash
-python3 build/build_animations.py --out artifacts/animations
-python3 build/build_explorer_site.py --db artifacts/catalog.db --out _site
-# Once a viewer+model bundle is built in ../human-muscle-rig:
-python3 build/build_explorer_site.py --db artifacts/catalog.db --out _site --rig-bundle ../human-muscle-rig/viewer/dist
-```
+1. In `../human-muscle-rig`:
+   ```bash
+   git fetch upstream && git merge --ff-only upstream/main
+   uv run python -m pipeline morphs
+   uv run python -m pipeline.surface
+   node tools/model-pack.mjs artifacts/model   # stages *.morphs.bin, *.surface.bin & SHA256SUMS.*
+   pnpm check && pnpm test && pnpm viewer:build
+   ```
+2. Update body SHA-256 hashes (and `versions.*` if any contract changed) in `animations/rig-lock.json`, commit cleanly in `human-muscle-rig`, and verify & pin from `OpenExerciseDB`:
+   ```bash
+   python3 build/prepare_viewer.py --rig ../human-muscle-rig --smoke --pin
+   ```
+3. In `../train-libre`, update the bundled viewer + animations and verify:
+   ```bash
+   ./script/sync_3d.sh --all
+   ./script/sync_3d.sh --verify
+   ```
 
-### Run all tests
-```bash
-python3 build/validate.py
-python3 build/validate_animations.py
-python3 -m unittest discover -s test -p 'test_*.py'
-```
+---
+
+## 9. Publishing New Animation Releases
+
+Pushing changes under `animations/**` to `main` triggers:
+
+1. **`.github/workflows/build-and-release.yml`:** Runs unit tests, `validate.py`, `validate_animations.py`, and `distribute_animations.py`, merges `animations-manifest.json` into `catalog_manifest.json["animations"]`, and publishes `animations-manifest.json`, `animations.json`, and `animations.zip` alongside `openexercisedb.db`.
+2. **`.github/workflows/deploy-explorer.yml`:** Downloads the pinned rig release (`--surface`), runs `prepare_viewer.py --rig _rig --smoke`, builds the Explorer site with `_site/3d/` and `_site/animations/`, and publishes `viewer.zip` and `animations.zip` at the root of GitHub Pages.
+
+Compatible Train Libre installations automatically discover `catalog_manifest.json["animations"]`, verify SHA-256, version contract, skeleton hashes, and motion structure fail-closed, and persist the updated JSON pack atomically for offline use.
+
+---
+
+## 10. Third-Party App Usage
+
+External apps can consume OpenExerciseDB 3D animations in two ways:
+
+- **Drop-in WebView / iframe (`viewer.zip`):** Unpack `viewer.zip` and serve it over localhost or static hosting. Drive the viewer through the documented **`window.hmr` v2 API** (`../human-muscle-rig/docs/VIEWER_API.md`):
+  - `await window.hmr.ready`
+  - `window.hmr.getCapabilities()` -> `{ api: 2, motion: 1, skeleton: 1, morph: 1, surface: 1 }`
+  - `await window.hmr.loadExercise("./animations/clips/475-pull-up.json", "pull_up", true)`
+  - `window.hmr.setBodyComposition("athletic")`, `window.hmr.setBodyFat(14, false)`, `await window.hmr.setSurface(true)`
+  - `window.hmr.setMuscleHighlights({ drives: [...], assists: [...] })`, `window.hmr.setRecoveryColors({ ... })`
+  - `window.hmr.suspend(true/false)`, `window.hmr.dispose()`, `window.hmr.performanceStats()`
+- **Custom renderer (`animations.zip` / `animations.json`):** Read `animations-index.json` for `rig.versions`, per-body `skeleton_sha256`, `muscle_map.leaves`, `camera`, and per-exercise male (`clip_file`) & female (`female_file`) keyframe JSONs.
+
+---
+
+## 11. Anatomical Contracts, Licensing & Attribution
+
+### Muscle mapping & overlays
+- `animations/muscle-map.yaml` maps every leaf node in `vocab/muscles.yaml` disjointly (`validate_animations.py` rule `A3`) to `human-muscle-rig` base structure IDs.
+- Catalog `primary`/`secondary` roles (`data/exercises/<id>.yaml`) remain the source of truth for training volume and recovery; `roles_overlay` in `manifest.json` is an annotated visualization overlay with explicit `source` and `confidence`.
+
+### Licensing
+- **Build tooling, schemas & web explorer (`build/`, `schema/`, `web/`):** MIT ([`LICENSE.md`](LICENSE.md)).
+- **Exercise catalog data (`data/`, `vocab/`):** CC BY-SA 4.0 ([`ATTRIBUTION.md`](ATTRIBUTION.md)).
+- **`human-muscle-rig` models, setups, metadata & derived motion clips:** CC BY 4.0 (© Robin Neubauer, adapted from BodyParts3D © Database Center for Life Science, CC BY 4.0). Attribution travels inside `rig-lock.json`, `animations-index.json`, `human-muscle-rig.NOTICE.md`, and `rig-license.txt` in every published viewer bundle.
+
+---
+
+## 12. Troubleshooting
+
+| Symptom | Cause & Fix |
+|---|---|
+| `pose or setup mismatch` in `validate_animations.py` | A pose referenced by a clip declares a different `setup` than the clip itself (or omits `setup` on the clip). Align `setup` on the clip and its keyframe poses. |
+| `Missing female clip` / `Incompatible female motion` | Exercise lists `"female"` in `bodies`, but `animations/female/<clip>.json` is missing or lacks `"body": "female"`. Add the female-skeleton clip or remove `"female"` from `bodies`. |
+| `sha256 ... != pinned` in `validate_animations.py --rig-dir` or `distribute_animations.py` | Local `human-muscle-rig` assets were rebuilt without updating `animations/rig-lock.json`. Refresh hashes in `rig-lock.json` and re-run `prepare_viewer.py --rig ../human-muscle-rig --smoke`. |
+| `Stale viewer or animation files` in `train-libre/script/sync_3d.sh --verify` | `train-libre/assets/3d/` is behind `OpenExerciseDB` or `human-muscle-rig`. Run `./script/sync_3d.sh --animations` or `--all`. |
+| `Bundle checksum mismatch` in `train-libre/script/sync_3d.sh --bundle-only` | A file inside `assets/3d/` was edited manually without regenerating `assets/3d/checksums.json`. Re-run `./script/sync_3d.sh --animations` or `--all`. |
+| `exercise-smoke.mjs` fails to launch Chromium locally | Install Playwright Chromium (`pnpm exec playwright install --only-shell chromium`) or set `CHROMIUM=/path/to/chrome-headless-shell`. |
+| `Animation update skipped: FormatException` in Train Libre | Remote `animations.json` failed SHA-256, size (`<= 32 MiB`), `versions`, `skeleton_sha256`, or keyframe validation; the app safely stays on its last valid/bundled pack. |

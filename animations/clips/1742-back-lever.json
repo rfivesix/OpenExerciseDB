@@ -222,6 +222,7 @@
   },
   "clips": {
     "back_lever": {
+      "setup": "pullup_bar",
       "loop": true,
       "keys": [
         {

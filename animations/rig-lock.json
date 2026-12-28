@@ -20,7 +20,11 @@
       "metadata": "human-muscle-rig.json",
       "morphs": "human-muscle-rig.morphs.bin",
       "morphs_sha256": "87fb47c6d3fdfb8463dd7005ee4eea2e9de41bbce8b3be1ebcc88e48f25071b9",
-      "status": "pinned"
+      "status": "pinned",
+      "surface": "human-muscle-rig.surface.bin",
+      "surface_sha256": "81d74dbf5efe58346cee4a8169d959a63c01bdbee6a8d716eb3dcea64fd838e0",
+      "glb_meshopt_sha256": "a41891629234240cd418a8c48e0d4a25ba03b93dc39bacaf3af12647ea91faf0",
+      "metadata_sha256": "af8f8c68a553cf2c05461464741ecd70be9febe4d5170eacf2639b27291d2da1"
     },
     "female": {
       "skeleton_sha256": "2d67389a8e1d891e6a21ee38a8f7cd6e30bc1beb876ebd972b1c3d21fef03507",
@@ -30,7 +34,11 @@
       "metadata": "human-muscle-rig.female.json",
       "morphs": "human-muscle-rig.female.morphs.bin",
       "morphs_sha256": "1376dc5c65edade94f40fe150b28685c5c6ebc3897ed3a2ba786df5f3c4472ae",
-      "status": "pinned"
+      "status": "pinned",
+      "surface": "human-muscle-rig.female.surface.bin",
+      "surface_sha256": "4dc229cdaa3127b4b1e383d6fed6026ba3c5b51fcafd82fb96d9833dfdcd6a6e",
+      "glb_meshopt_sha256": "db54175e3742b8d50c0d8ea44ea1e00d9238c0c111168eb49b46ba599a72c8c8",
+      "metadata_sha256": "a3244c8206a26d7a765fe76d0bd09f6f327b8ce729aa593df35c1fcf62199309"
     }
   },
   "shared_setups": [
@@ -39,5 +47,12 @@
     "pullup_bar",
     "rings",
     "wall"
-  ]
+  ],
+  "versions": {
+    "api": 2,
+    "motion": 1,
+    "skeleton": 1,
+    "morph": 1,
+    "surface": 1
+  }
 }

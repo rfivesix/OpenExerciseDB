@@ -2,18 +2,21 @@
 """Tests for the 3D animation sidecar validator and offline pack builder."""
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from zipfile import ZipFile
 
 import support
 from oedb import yamlio
-from oedb.paths import ANIMATIONS_DIR
+from oedb.paths import ANIMATIONS_DIR, ROOT
 
 validate_animations_mod = support.load_script("build/validate_animations.py")
 build_animations_mod = support.load_script("build/build_animations.py")
+distribute_animations_mod = support.load_script("build/distribute_animations.py")
 
 MINIMAL_EXERCISE = {
     "id": "475",
@@ -113,6 +116,25 @@ class AnimationsSidecarTestCase(unittest.TestCase):
         decoded = json.loads(build_animations_mod.inflate_raw(pack_bytes).decode("utf-8"))
         self.assertIn("475", decoded["clips"])
         self.assertEqual(MINIMAL_CLIP, decoded["clips"]["475"])
+
+    def test_rejects_pose_without_clip_setup(self):
+        motion = json.loads(json.dumps(MINIMAL_CLIP))
+        for pose in motion["poses"].values():
+            pose["setup"] = "wall"
+        self._write_clip(payload=motion)
+        self._write_manifest_entry()
+        report = validate_animations_mod.validate_animations(
+            animations_dir=self.anim_dir, exercises_dir=self.ex_dir, i18n_dir=self.i18n_dir)
+        self.assertTrue(any("setup mismatch" in e.message for e in report.errors))
+
+    def test_female_motion_is_packed_with_matching_body(self):
+        dest = self.root / "all"
+        index = build_animations_mod.build_animations(output_dir=dest)
+        for eid, entry in index["exercises"].items():
+            if "female" in entry["bodies"]:
+                content = (dest / entry["female_file"]).read_bytes()
+                self.assertEqual(entry["female_sha256"], build_animations_mod.sha256_bytes(content))
+                self.assertEqual("female", json.loads(content)["body"])
 
     def test_empty_pack_builds_cleanly(self) -> None:
         out_dir = self.root / "out-empty"
@@ -223,6 +245,141 @@ class AnimationsSidecarTestCase(unittest.TestCase):
         )
         self.assertTrue((out_viewer / "model" / "human-muscle-rig.morphs.bin").is_file())
         self.assertTrue((out_viewer / "model" / "human-muscle-rig.female.morphs.bin").is_file())
+
+    def test_schemas_have_no_duplicate_json_keys(self) -> None:
+        def no_duplicates(pairs: list[tuple[str, object]]) -> dict[str, object]:
+            result: dict[str, object] = {}
+            for key, value in pairs:
+                self.assertNotIn(key, result, f"Duplicate JSON key {key!r}")
+                result[key] = value
+            return result
+
+        for schema_file in sorted((ROOT / "schema").glob("*.json")):
+            with self.subTest(schema=schema_file.name):
+                json.loads(schema_file.read_text(encoding="utf-8"), object_pairs_hook=no_duplicates)
+
+    def test_rejects_non_monotonic_keyframe_times(self) -> None:
+        bad = json.loads(json.dumps(MINIMAL_CLIP))
+        bad["clips"]["pull_up"]["keys"] = [
+            {"time": 0.0, "pose": "hang"},
+            {"time": 2.0, "pose": "top"},
+            {"time": 1.0, "pose": "hang"},
+        ]
+        self._write_clip(payload=bad)
+        self._write_manifest_entry()
+        report = validate_animations_mod.validate_animations(
+            animations_dir=self.anim_dir,
+            exercises_dir=self.ex_dir,
+            i18n_dir=self.i18n_dir,
+        )
+        self.assertTrue(any("non-monotonic" in e.message for e in report.errors))
+
+    def test_rejects_invalid_cameras_json(self) -> None:
+        cameras_path = self.anim_dir / "cameras.json"
+        cameras_path.write_text(json.dumps({"default": {"span": 99.0, "targetY": 0.9}}), encoding="utf-8")
+        report = validate_animations_mod.validate_animations(
+            animations_dir=self.anim_dir,
+            exercises_dir=self.ex_dir,
+            i18n_dir=self.i18n_dir,
+        )
+        self.assertTrue(any(f.rule == "A2" and "span" in f.message for f in report.errors))
+
+    def test_per_exercise_camera_overrides_default_camera(self) -> None:
+        self._write_clip()
+        self._write_manifest_entry(camera={"span": 4.2, "targetY": 1.4})
+        out_dir = self.root / "out-cam"
+        index = build_animations_mod.build_animations(animations_dir=self.anim_dir, output_dir=out_dir)
+        self.assertEqual({"span": 4.2, "targetY": 1.4}, index["exercises"]["475"]["camera"])
+
+    def test_rejects_unknown_joint_and_surface_mismatch_with_rig_dir(self) -> None:
+        rig_dir = self.root / "fake_rig_full"
+        (rig_dir / "catalog").mkdir(parents=True)
+        map_data = yamlio.read(self.anim_dir / "muscle-map.yaml")
+        all_structs = sorted({sid for leaf in map_data["leaves"].values() for sid in leaf["rig_structures"]})
+        yamlio.write(
+            rig_dir / "catalog" / "structures.yaml",
+            {"structures": [{"id": sid, "layer": "muscles"} for sid in all_structs]},
+        )
+        rig_lock = json.loads((self.anim_dir / "rig-lock.json").read_text(encoding="utf-8"))
+        male_spec = rig_lock["bodies"]["male"]
+        (rig_dir / "dist").mkdir(parents=True)
+        (rig_dir / "dist" / male_spec["surface"]).write_bytes(b"wrong-surface")
+        meta = {
+            "compatibility": {"skeletonSha256": "0" * 64},
+            "joints": [{"name": "upper_arm"}],
+        }
+        (rig_dir / "dist" / male_spec["metadata"]).write_text(json.dumps(meta), encoding="utf-8")
+        self._write_clip()
+        self._write_manifest_entry()
+        report = validate_animations_mod.validate_animations(
+            animations_dir=self.anim_dir,
+            exercises_dir=self.ex_dir,
+            i18n_dir=self.i18n_dir,
+            rig_dir=rig_dir,
+        )
+        messages = [e.message for e in report.errors]
+        self.assertTrue(any("surface" in m for m in messages), messages)
+        self.assertTrue(any("skeletonSha256" in m for m in messages), messages)
+        self.assertTrue(any("unknown rig joint" in m and "forearm" in m for m in messages), messages)
+
+    def test_distribute_animations_packages_data_and_verifies_viewer(self) -> None:
+        out_dir = self.root / "dist-out"
+        distribute_animations_mod.package(out_dir)
+        manifest = json.loads((out_dir / "animations-manifest.json").read_text(encoding="utf-8"))
+        payload = (out_dir / "animations.json").read_bytes()
+        self.assertEqual(1, manifest["schema_version"])
+        self.assertEqual(len(payload), manifest["bytes"])
+        self.assertEqual(hashlib.sha256(payload).hexdigest(), manifest["sha256"])
+        decoded = json.loads(payload.decode("utf-8"))
+        self.assertEqual(manifest["count"], len(decoded["clips"]))
+        self.assertEqual(manifest["count"], len(decoded["female"]))
+        with ZipFile(out_dir / "animations.zip") as zf:
+            names = set(zf.namelist())
+            self.assertIn("animations-index.json", names)
+            self.assertIn("motions.pack.deflate", names)
+            self.assertIn("clips/475-pull-up.json", names)
+            self.assertIn("clips/female-475-pull-up.json", names)
+
+        # Verify standalone viewer.zip packaging and tamper rejection against a fixture viewer
+        self._write_clip()
+        self._write_manifest_entry()
+        rig_lock_path = self.anim_dir / "rig-lock.json"
+        rig_lock = json.loads(rig_lock_path.read_text(encoding="utf-8"))
+        rig_lock["bodies"] = {"male": dict(rig_lock["bodies"]["male"])}
+        viewer_dir = self.root / "fixture_viewer"
+        model_dir = viewer_dir / "model"
+        model_dir.mkdir(parents=True)
+        (viewer_dir / "index.html").write_text("<html></html>", encoding="utf-8")
+        male = rig_lock["bodies"]["male"]
+        meta_bytes = json.dumps(
+            {
+                "compatibility": {"skeletonSha256": male["skeleton_sha256"]},
+                "joints": [{"name": "upper_arm"}, {"name": "forearm"}],
+            }
+        ).encode("utf-8")
+        for key, raw in (
+            ("morphs", b"morphs-fixture"),
+            ("surface", b"surface-fixture"),
+            ("glb_meshopt", b"glb-fixture"),
+            ("metadata", meta_bytes),
+        ):
+            (model_dir / male[key]).write_bytes(raw)
+            male[f"{key}_sha256"] = hashlib.sha256(raw).hexdigest()
+        rig_lock_path.write_text(json.dumps(rig_lock, indent=2), encoding="utf-8")
+
+        pkg_out = self.root / "pkg-viewer"
+        distribute_animations_mod.package(pkg_out, viewer=viewer_dir, animations_dir=self.anim_dir)
+        self.assertTrue((pkg_out / "viewer.zip").is_file())
+        with ZipFile(pkg_out / "viewer.zip") as zf:
+            names = set(zf.namelist())
+            self.assertIn("index.html", names)
+            self.assertIn("3d/index.html", names)
+            self.assertIn("animations/animations-index.json", names)
+
+        # Corrupting surface pack must fail verification
+        (model_dir / male["surface"]).write_bytes(b"tampered")
+        with self.assertRaises(ValueError):
+            distribute_animations_mod.package(pkg_out, viewer=viewer_dir, animations_dir=self.anim_dir)
 
 
 if __name__ == "__main__":

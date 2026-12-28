@@ -1,0 +1,34 @@
+{
+  "default": {
+    "span": 2.35,
+    "targetY": 0.88
+  },
+  "pullup_bar": {
+    "span": 3.25,
+    "targetY": 1.25
+  },
+  "rings": {
+    "span": 3.25,
+    "targetY": 1.25
+  },
+  "wall": {
+    "span": 2.85,
+    "targetY": 1.05
+  },
+  "doorway": {
+    "span": 2.85,
+    "targetY": 1.05
+  },
+  "pole": {
+    "span": 2.85,
+    "targetY": 1.05
+  },
+  "dip_bars": {
+    "span": 2.6,
+    "targetY": 0.95
+  },
+  "low_bar": {
+    "span": 2.6,
+    "targetY": 0.95
+  }
+}

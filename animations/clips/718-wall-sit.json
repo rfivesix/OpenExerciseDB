@@ -66,6 +66,7 @@
   },
   "clips": {
     "wall_sit": {
+      "setup": "wall",
       "loop": true,
       "keys": [
         {

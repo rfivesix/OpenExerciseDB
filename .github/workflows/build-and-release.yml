@@ -21,6 +21,7 @@ name: Build and release catalog
     branches: [main]
     paths:
       - "data/**"
+      - "animations/**"
       - "ATTRIBUTION.md"
       - "vocab/**"
       - "schema/**"
@@ -33,6 +34,7 @@ name: Build and release catalog
   pull_request:
     paths:
       - "data/**"
+      - "animations/**"
       - "ATTRIBUTION.md"
       - "vocab/**"
       - "schema/**"
@@ -234,7 +236,17 @@ jobs:
 
       - name: Build catalog manifest
         if: steps.generator_status.outputs.generator_success == 'true'
-        run: python build/build_catalog_manifest.py
+        run: |
+          python build/build_catalog_manifest.py
+          python build/validate_animations.py
+          python build/distribute_animations.py
+          python - <<'PYTHON'
+          import json, pathlib
+          p = pathlib.Path("artifacts/catalog_manifest.json")
+          catalog = json.loads(p.read_text())
+          catalog["animations"] = json.loads(p.with_name("animations-manifest.json").read_text())
+          p.write_text(json.dumps(catalog, indent=2) + "\n")
+          PYTHON
 
       - name: Build release notes
         if: steps.generator_status.outputs.generator_success == 'true'
@@ -252,6 +264,9 @@ jobs:
             ${{ env.DB_CHECK_REPORT_PATH }}
             ${{ env.DIFF_REPORT_PATH }}
             ${{ env.MANIFEST_PATH }}
+            artifacts/animations-manifest.json
+            artifacts/animations.json
+            artifacts/animations.zip
             ${{ env.RELEASE_NOTES_PATH }}
           if-no-files-found: error
 
@@ -277,6 +292,9 @@ jobs:
             ${{ env.BUILD_REPORT_PATH }}
             ${{ env.DIFF_REPORT_PATH }}
             ${{ env.MANIFEST_PATH }}
+            artifacts/animations-manifest.json
+            artifacts/animations.json
+            artifacts/animations.zip
           bodyFile: ${{ env.RELEASE_NOTES_PATH }}
 
       # Post-release: record newly published IDs into the registry.

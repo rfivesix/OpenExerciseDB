@@ -53,19 +53,28 @@ function renderAnimationSection(id) {
   if (!entry) return '';
   const rig = animationIndex.rig || {};
   const viewerEntry = animationIndex.viewer?.bundled ? animationIndex.viewer.entry : null;
-  const params = new URLSearchParams({
-    exercise: id,
-    clip: entry.clip_name,
-    motion: `../animations/${entry.clip_file}`,
-    body: entry.bodies?.[0] || rig.default_body || 'male',
-    use: '1',
-  });
+  const primaryBody = entry.bodies?.[0] || rig.default_body || 'male';
+  const motionFor = (body) =>
+    body === 'female' && entry.female_file ? entry.female_file : entry.clip_file;
+  const paramsFor = (body) =>
+    new URLSearchParams({
+      exercise: id,
+      clip: entry.clip_name,
+      motion: `../animations/${motionFor(body)}`,
+      sex: body,
+      use: '1',
+    });
+  const params = paramsFor(primaryBody);
   const embedParams = new URLSearchParams(params);
   embedParams.set('embed', '1');
   const fullViewerUrl = viewerEntry ? `${viewerEntry}?${params.toString()}` : null;
   const embedViewerUrl = viewerEntry ? `${viewerEntry}?${embedParams.toString()}` : null;
+  const femaleViewerUrl =
+    viewerEntry && primaryBody !== 'female' && entry.bodies?.includes('female') && entry.female_file
+      ? `${viewerEntry}?${paramsFor('female').toString()}`
+      : null;
   const stage = embedViewerUrl
-    ? `<div class="animation-stage"><iframe src="${escapeHtml(embedViewerUrl)}" title="Interactive 3D animation for exercise #${escapeHtml(id)}" loading="lazy" allowfullscreen></iframe></div><p class="animation-actions"><a href="${escapeHtml(fullViewerUrl)}" target="_blank" rel="noopener">Open full 3D viewer</a></p>`
+    ? `<div class="animation-stage"><iframe src="${escapeHtml(embedViewerUrl)}" title="Interactive 3D animation for exercise #${escapeHtml(id)}" loading="lazy" allowfullscreen></iframe></div><p class="animation-actions"><a href="${escapeHtml(fullViewerUrl)}" target="_blank" rel="noopener">Open full 3D viewer</a>${femaleViewerUrl ? ` · <a href="${escapeHtml(femaleViewerUrl)}" target="_blank" rel="noopener">Female model</a>` : ''}</p>`
     : `<p class="hint">3D clip metadata is registered (<code>${escapeHtml(entry.clip_file)}</code>). Build the site with <code>--rig-bundle</code> to enable interactive 3D playback.</p>`;
   const roleSource = entry.roles_overlay?.source
     ? `${entry.roles_overlay.source} (${entry.roles_overlay.confidence || 'unspecified'})`

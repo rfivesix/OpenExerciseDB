@@ -272,7 +272,7 @@ Do not edit `id` or `slug` — see [SCHEMA.md §3](SCHEMA.md) for why.
 
 ## Roadmap
 
-- **Interactive 3D exercise animations** built on a forked [`human-muscle-rig`](https://github.com/rfivesix/human-muscle-rig) with shared body geometry (~2 MB) and compact offline keyframe motion packs (~2 KB/exercise). The sidecar scaffold, schemas, muscle map, validator, and pack builder are in place — see [ANIMATIONS.md](ANIMATIONS.md).
+- **Interactive 3D exercise animations** built on a forked [`human-muscle-rig`](https://github.com/rfivesix/human-muscle-rig) with shared male & female body geometry (~2 MB/body), parametric physique morphs, mannequin skin/body-fat layers, and compact offline keyframe packs (`animations.json`, `animations.zip`, `viewer.zip`). 23 exercises are currently mapped and smoke-tested across both body models — see [ANIMATIONS.md](ANIMATIONS.md).
 
 ## License
 

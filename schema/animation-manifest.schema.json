@@ -83,6 +83,15 @@
         "review_status"
       ],
       "properties": {
+        "camera": {
+          "type": "object",
+          "required": ["span", "targetY"],
+          "additionalProperties": false,
+          "properties": {
+            "span": { "type": "number", "minimum": 0.1, "maximum": 12 },
+            "targetY": { "type": "number", "minimum": -5, "maximum": 5 }
+          }
+        },
         "clip_file": {
           "type": "string",
           "pattern": "^clips/[a-z0-9][a-z0-9._-]*\\.json$"

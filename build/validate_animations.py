@@ -147,6 +147,93 @@ def _oedb_leaf_muscles(vocab: Vocabularies) -> set[str]:
     return leaves
 
 
+def _find_rig_body_file(rig_dir: Path, body_id: str, filename: str) -> Path | None:
+    dist_name = "dist" if body_id == "male" else f"dist-{body_id}"
+    for candidate in (
+        rig_dir / dist_name / filename,
+        rig_dir / "viewer" / "dist" / "model" / filename,
+    ):
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def _validate_camera_spec(camera: Any, label: str, location: str, report: Report, rule: str = "A2") -> None:
+    if not isinstance(camera, dict):
+        report.add(rule, ERROR, f"Camera {label!r} must be an object with 'span' and 'targetY'", location)
+        return
+    span = camera.get("span")
+    target_y = camera.get("targetY")
+    if isinstance(span, bool) or not isinstance(span, (int, float)) or not (0.1 <= span <= 12):
+        report.add(rule, ERROR, f"Camera {label!r} span must be between 0.1 and 12 (got {span!r})", location)
+    if isinstance(target_y, bool) or not isinstance(target_y, (int, float)) or not (-5 <= target_y <= 5):
+        report.add(
+            rule,
+            ERROR,
+            f"Camera {label!r} targetY must be between -5 and 5 (got {target_y!r})",
+            location,
+        )
+
+
+def _validate_clip_motion(
+    clip_data: dict[str, Any],
+    clip_name: str | None,
+    location: str,
+    report: Report,
+    known_joints: set[str] | None = None,
+) -> None:
+    clip_map = clip_data.get("clips") or {}
+    poses = clip_data.get("poses") or {}
+    if isinstance(clip_map, dict) and clip_name and clip_name in clip_map:
+        clip_obj = clip_map[clip_name] or {}
+        keys = clip_obj.get("keys") or []
+        if not isinstance(keys, list) or len(keys) < 2 or len(keys) > 4096:
+            report.add(
+                "A4",
+                ERROR,
+                f"Clip {clip_name!r} must define between 2 and 4096 keys",
+                location,
+            )
+        else:
+            prev_time = -1.0
+            for key in keys:
+                if not isinstance(key, dict):
+                    continue
+                t = key.get("time")
+                if isinstance(t, bool) or not isinstance(t, (int, float)) or not (0 <= t <= 3600):
+                    report.add(
+                        "A4",
+                        ERROR,
+                        f"Clip {clip_name!r} has out-of-range key time {t!r}",
+                        location,
+                    )
+                elif t < prev_time:
+                    report.add(
+                        "A4",
+                        ERROR,
+                        f"Clip {clip_name!r} has non-monotonic key time {t} < {prev_time}",
+                        location,
+                    )
+                else:
+                    prev_time = float(t)
+
+    if known_joints is not None and isinstance(poses, dict):
+        for pose_name, pose_obj in sorted(poses.items()):
+            if not isinstance(pose_obj, dict):
+                continue
+            angles = pose_obj.get("angles") or {}
+            if not isinstance(angles, dict):
+                continue
+            unknown_joints = sorted(set(angles.keys()) - known_joints)
+            if unknown_joints:
+                report.add(
+                    "A4",
+                    ERROR,
+                    f"Pose {pose_name!r} references unknown rig joint(s): {', '.join(unknown_joints)}",
+                    location,
+                )
+
+
 def _load_rig_muscle_structures(rig_dir: Path) -> set[str] | None:
     structures_path = rig_dir / "catalog" / "structures.yaml"
     if not structures_path.is_file():
@@ -200,6 +287,7 @@ def validate_animations(
     # A2 — rig-lock internal consistency
     known_bodies: set[str] = set()
     known_setups: set[str] = set()
+    rig_joints_by_body: dict[str, set[str]] = {}
     if rig_lock is not None:
         bodies = rig_lock.get("bodies") or {}
         if isinstance(bodies, dict):
@@ -216,22 +304,60 @@ def validate_animations(
                 for body_id, bspec in bodies.items():
                     if not isinstance(bspec, dict):
                         continue
-                    morph_name = bspec.get("morphs")
-                    want_sha = bspec.get("morphs_sha256")
-                    if not (morph_name and want_sha):
-                        continue
-                    dist_name = "dist" if body_id == "male" else f"dist-{body_id}"
-                    morph_path = rig_dir / dist_name / morph_name
-                    if morph_path.is_file():
-                        got_sha = hashlib.sha256(morph_path.read_bytes()).hexdigest()
-                        if got_sha != want_sha:
-                            report.add(
-                                "A2",
-                                ERROR,
-                                f"Body {body_id!r} morph pack {morph_name} sha256 {got_sha[:12]} != pinned {want_sha[:12]}",
-                                _relative(rig_lock_path),
-                            )
+                    for asset_key in ("morphs", "surface", "metadata", "glb_meshopt"):
+                        asset_name = bspec.get(asset_key)
+                        want_sha = bspec.get(f"{asset_key}_sha256")
+                        if not (asset_name and want_sha):
+                            continue
+                        asset_path = _find_rig_body_file(rig_dir, body_id, asset_name)
+                        if asset_path is not None:
+                            got_sha = hashlib.sha256(asset_path.read_bytes()).hexdigest()
+                            if got_sha != want_sha:
+                                report.add(
+                                    "A2",
+                                    ERROR,
+                                    f"Body {body_id!r} {asset_key} {asset_name} sha256 {got_sha[:12]} != pinned {want_sha[:12]}",
+                                    _relative(rig_lock_path),
+                                )
+                    meta_name = bspec.get("metadata")
+                    if meta_name:
+                        meta_path = _find_rig_body_file(rig_dir, body_id, meta_name)
+                        if meta_path is not None:
+                            try:
+                                meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                            except (OSError, json.JSONDecodeError) as exc:
+                                report.add(
+                                    "A2",
+                                    ERROR,
+                                    f"Invalid rig metadata {meta_name}: {exc}",
+                                    _relative(rig_lock_path),
+                                )
+                            else:
+                                want_skel = bspec.get("skeleton_sha256")
+                                got_skel = (meta.get("compatibility") or {}).get("skeletonSha256")
+                                if want_skel and got_skel and got_skel != want_skel:
+                                    report.add(
+                                        "A2",
+                                        ERROR,
+                                        f"Body {body_id!r} skeletonSha256 {got_skel[:12]} != pinned {want_skel[:12]}",
+                                        _relative(rig_lock_path),
+                                    )
+                                joints = meta.get("joints") or []
+                                if isinstance(joints, list) and joints:
+                                    rig_joints_by_body[body_id] = {
+                                        str(j["name"]) for j in joints if isinstance(j, dict) and j.get("name")
+                                    }
         known_setups = set(rig_lock.get("shared_setups") or [])
+
+    # Validate optional cameras.json defaults
+    cameras_path = animations_dir / "cameras.json"
+    if cameras_path.is_file():
+        cameras_data = _load_json(cameras_path, report, rule="A2")
+        if cameras_data is not None:
+            if "default" not in cameras_data:
+                report.add("A2", ERROR, "cameras.json must define a 'default' camera entry", _relative(cameras_path))
+            for cam_key, cam_val in sorted(cameras_data.items()):
+                _validate_camera_spec(cam_val, cam_key, _relative(cameras_path), report, rule="A2")
 
     # A3 — muscle-map completeness, disjointness, and optional rig cross-check
     rig_muscles = _load_rig_muscle_structures(rig_dir) if rig_dir is not None else None
@@ -369,6 +495,40 @@ def validate_animations(
                                     f"Key references undefined pose {pose_name!r} in {clip_rel}",
                                     _relative(clip_path),
                                 )
+                    _validate_clip_motion(
+                        clip_data,
+                        clip_name,
+                        _relative(clip_path),
+                        report,
+                        known_joints=rig_joints_by_body.get(clip_data.get("body", "male")),
+                    )
+
+            if (rig_lock or {}).get("versions") and isinstance(clip_rel, str):
+                for body in entry.get("bodies", []):
+                    file = animations_dir / ("female" if body == "female" else "clips") / Path(clip_rel).name
+                    variant = _load_json(file, report, rule="A4")
+                    if not variant:
+                        continue
+                    if body == "female":
+                        _validate_schema(variant, ANIMATION_CLIP_SCHEMA, _relative(file), report, rule="A1")
+                        _validate_clip_motion(
+                            variant,
+                            clip_name,
+                            _relative(file),
+                            report,
+                            known_joints=rig_joints_by_body.get("female"),
+                        )
+                    clip = variant.get("clips", {}).get(clip_name)
+                    if not clip or variant.get("body", "male") != body:
+                        report.add("A4", ERROR, f"Missing {body} clip {clip_name}", loc)
+                        continue
+                    for frame in clip.get("keys", []):
+                        pose = variant.get("poses", {}).get(frame.get("pose"))
+                        if pose is None or pose.get("setup", clip.get("setup")) != clip.get("setup"):
+                            report.add("A4", ERROR, f"{body} pose or setup mismatch: {frame}", loc)
+
+            if "camera" in entry and entry["camera"] is not None:
+                _validate_camera_spec(entry["camera"], exercise_id, loc, report, rule="A4")
 
             # Setup check
             setup_name = entry.get("setup")
@@ -403,6 +563,13 @@ def validate_animations(
                             )
                         else:
                             seen_roles[structure_id] = role
+                        if rig_muscles is not None and structure_id not in rig_muscles:
+                            report.add(
+                                "A4",
+                                ERROR,
+                                f"roles_overlay structure {structure_id!r} not found in rig catalog/structures.yaml",
+                                loc,
+                            )
 
     return report
 

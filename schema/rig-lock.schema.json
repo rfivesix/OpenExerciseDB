@@ -22,6 +22,11 @@
   "properties": {
     "$schema": { "type": "string" },
     "schema_version": { "type": "integer", "const": 1 },
+    "versions": {
+      "type": "object",
+      "required": ["api", "motion", "skeleton", "morph", "surface"],
+      "additionalProperties": { "type": "integer", "minimum": 1 }
+    },
     "rig_name": { "type": "string", "minLength": 1 },
     "upstream_repo": { "type": "string", "format": "uri" },
     "fork_repo": { "type": "string", "format": "uri" },
@@ -58,6 +63,8 @@
           "metadata_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
           "morphs": { "type": "string", "minLength": 1 },
           "morphs_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "surface": { "type": "string", "minLength": 1 },
+          "surface_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
           "status": { "type": "string", "enum": ["pinned", "experimental"] }
         }
       }

@@ -22,6 +22,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import re
 import hashlib
 import json
 import shutil
@@ -68,12 +69,17 @@ def build_animations(
         shutil.rmtree(clips_out)
     clips_out.mkdir(parents=True, exist_ok=True)
 
+    cameras_path = animations_dir / "cameras.json"
+    cameras = json.loads(cameras_path.read_text()) if cameras_path.exists() else {}
+    female_clips = {}
     packed_clips: dict[str, Any] = {}
     index_exercises: dict[str, Any] = {}
     total_raw_bytes = 0
 
     for exercise_id, entry in sorted((manifest.get("exercises") or {}).items()):
         clip_rel = entry["clip_file"]
+        if not re.fullmatch(r"clips/[a-zA-Z0-9_-]+[.]json", clip_rel):
+            raise ValueError(f"Invalid clip path {clip_rel}")
         clip_src = animations_dir / clip_rel
         clip_obj = json.loads(clip_src.read_text(encoding="utf-8"))
         minified = json.dumps(clip_obj, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
@@ -83,8 +89,24 @@ def build_animations(
         clip_dest.parent.mkdir(parents=True, exist_ok=True)
         clip_dest.write_bytes(minified)
 
+        entry = dict(entry)
+        variant = animations_dir / "female" / clip_src.name
+        if "female" in entry.get("bodies", []):
+            if variant.is_file():
+                female = json.loads(variant.read_text(encoding="utf-8"))
+                if female.get("body") != "female" or entry["clip_name"] not in female["clips"]:
+                    raise ValueError(f"Incompatible female motion {variant}")
+                female_clips[exercise_id] = female
+                name = "clips/female-" + clip_src.name
+                raw = json.dumps(female, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+                (output_dir / name).write_bytes(raw)
+                entry["female_file"] = name
+                entry["female_sha256"] = sha256_bytes(raw)
+            elif (animations_dir / "female").is_dir():
+                raise ValueError(f"Missing female motion {variant}")
         packed_clips[exercise_id] = clip_obj
         index_exercises[exercise_id] = {
+            "camera": cameras.get(entry.get("setup"), cameras.get("default")),
             **entry,
             "clip_bytes": len(minified),
             "clip_sha256": sha256_bytes(minified),
@@ -96,6 +118,7 @@ def build_animations(
             "rig_release": rig_lock["release_tag"],
             "upstream_commit": rig_lock["upstream_commit"],
             "clips": packed_clips,
+            "female": female_clips,
         },
         separators=(",", ":"),
         ensure_ascii=False,
@@ -118,6 +141,8 @@ def build_animations(
     index = {
         "schema_version": 1,
         "rig": {
+            "versions": rig_lock.get("versions", {}),
+            "fork_commit": rig_lock.get("fork_commit"),
             "name": rig_lock["rig_name"],
             "upstream_repo": rig_lock["upstream_repo"],
             "fork_repo": rig_lock["fork_repo"],

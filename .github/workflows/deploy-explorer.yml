@@ -8,6 +8,8 @@ on:
       - 'vocab/**'
       - 'animations/**'
       - 'oedb/**'
+      - 'build/prepare_viewer.py'
+      - 'build/distribute_animations.py'
       - 'build/build_db.py'
       - 'build/build_animations.py'
       - 'build/build_explorer_site.py'
@@ -68,14 +70,12 @@ jobs:
         run: |
           npm install --global "$(jq -r .packageManager package.json)"
           pnpm install --frozen-lockfile
-          # Prefer fork release (base GLBs + *.morphs.bin); fall back to pinned upstream release if fork has no release yet
-          if ! node tools/last-release.mjs --repo "${{ steps.rig.outputs.fork }}" --tag "${{ steps.rig.outputs.tag }}"; then
-            node tools/last-release.mjs --repo "${{ steps.rig.outputs.upstream }}" --tag "${{ steps.rig.outputs.tag }}"
-          fi
-          pnpm viewer:build
-      - run: python build/validate_animations.py --rig-dir _rig
+          node tools/last-release.mjs --repo "${{ steps.rig.outputs.fork }}" --tag "${{ steps.rig.outputs.tag }}" --surface
+          pnpm exec playwright install --with-deps --only-shell chromium
+      - run: python build/prepare_viewer.py --rig _rig --smoke
       - run: python build/build_db.py --db-out artifacts/catalog.db
       - run: python build/build_explorer_site.py --db artifacts/catalog.db --out _site --rig-bundle _rig/viewer/dist
+      - run: cp artifacts/viewer.zip artifacts/animations.zip _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
