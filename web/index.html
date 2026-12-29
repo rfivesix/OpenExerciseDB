@@ -3,61 +3,287 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Search OpenExerciseDB exercises and inspect stable IDs, names, muscles, equipment, and training details.">
-    <title>OpenExerciseDB Explorer</title>
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="OpenExerciseDB Database Explorer — search exercises across every language, filter by 3D animations, muscles, and equipment, and inspect the complete published SQLite catalog.">
+    <title>OpenExerciseDB — Database Explorer</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <header class="site-header">
-      <div>
-        <p class="eyebrow">OpenExerciseDB</p>
-        <h1>Database Explorer</h1>
-        <p class="subhead">Search titles across every language and inspect the complete published SQLite catalog.</p>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="sidebar-toggle" class="raw-btn mobile-only" type="button" aria-label="Toggle exercise list" aria-expanded="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <a class="brand" href="./">
+          <span class="brand-name">OpenExerciseDB</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Database Explorer</span>
+        </a>
       </div>
-      <a class="download" href="catalog.db" download>Download catalog.db</a>
+
+      <nav class="topbar-nav" aria-label="Views">
+        <button class="nav-pill active" data-view="exercises" type="button" aria-pressed="true">Exercises</button>
+        <button class="nav-pill" data-view="tables" type="button" aria-pressed="false">Tables</button>
+      </nav>
+
+      <div class="topbar-right">
+        <span id="topbar-stats" class="topbar-stats" aria-live="polite"></span>
+        <a class="raw-btn" href="catalog.db" download>catalog.db</a>
+        <a class="raw-btn" href="exercises.json" download>JSON</a>
+        <a class="raw-btn" href="https://github.com/rfivesix/OpenExerciseDB" target="_blank" rel="noopener" aria-label="OpenExerciseDB on GitHub">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
     </header>
 
-    <main>
-      <section class="notice ai-catalog" aria-labelledby="ai-catalog-heading">
-        <h2 id="ai-catalog-heading">AI-assisted exercise lookup</h2>
-        <p>Search by exercise name in any available language, stable ID, muscle, or equipment. For routines, use only active records and copy the catalog ID exactly into Train Libre’s <code>uuid</code> field.</p>
-        <p><a href="exercise-search.html">Browse the searchable, no-JavaScript exercise index</a> · <a href="exercises.json">Download the machine-readable JSON catalog</a> · <a href="https://trainlibre.com/docs/user-guide/ai-workout-routines/">Read the Train Libre AI routine guide</a></p>
-      </section>
-      <section id="loading" class="notice" aria-live="polite">Loading catalog.db…</section>
-      <section id="app" hidden>
-        <div id="summary" class="summary" aria-label="Database summary"></div>
-        <nav class="tabs" aria-label="Explorer sections">
-          <button class="tab active" data-panel="exercises">Exercises</button>
-          <button class="tab" data-panel="tables">All database tables</button>
-        </nav>
+    <div id="loading" class="loading-state" aria-live="polite">Loading catalog.db…</div>
 
-        <section id="exercises" class="panel active">
-          <label class="search-label" for="search">Search titles in every language, or enter an exercise ID</label>
-          <input id="search" type="search" autocomplete="off" placeholder="e.g. squat, Kniebeuge, sentadilla…">
-          <p id="result-count" class="hint"></p>
-          <div class="exercise-layout">
-            <div id="results" class="result-list" aria-label="Search results"></div>
-            <article id="exercise-detail" class="detail empty">Select an exercise to inspect all its data.</article>
+    <div id="workspace" class="workspace" hidden>
+      <!-- Fixed Left Sidebar -->
+      <aside id="sidebar" class="sidebar" aria-label="Exercise browser">
+        <div class="sidebar-controls" id="exercise-controls">
+          <div class="search-wrap">
+            <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="search" type="search" autocomplete="off" placeholder="Search name (any language) or ID…" aria-label="Search exercises">
           </div>
+
+          <div class="seg-group" role="group" aria-label="3D animation filter">
+            <button class="seg-btn active" data-anim="all" type="button" aria-pressed="true">All</button>
+            <button class="seg-btn" data-anim="has" type="button" aria-pressed="false">3D Animation</button>
+            <button class="seg-btn" data-anim="none" type="button" aria-pressed="false">No 3D</button>
+          </div>
+
+          <div class="filter-grid">
+            <select id="filter-equipment" aria-label="Equipment filter">
+              <option value="">All equipment</option>
+            </select>
+            <select id="filter-category" aria-label="Category filter">
+              <option value="">All categories</option>
+            </select>
+            <select id="filter-muscle" aria-label="Muscle filter">
+              <option value="">All muscles</option>
+            </select>
+            <select id="filter-status" aria-label="Status filter">
+              <option value="active" selected>Active only</option>
+              <option value="">All statuses</option>
+              <option value="merged">Merged</option>
+              <option value="deprecated">Deprecated</option>
+            </select>
+          </div>
+
+          <details class="more-filters">
+            <summary>More filters</summary>
+            <div class="filter-grid more-filters-body">
+              <select id="filter-region" aria-label="Body region filter">
+                <option value="">All body regions</option>
+              </select>
+              <select id="filter-mechanic" aria-label="Mechanic filter">
+                <option value="">All mechanics</option>
+              </select>
+              <select id="filter-difficulty" aria-label="Difficulty filter">
+                <option value="">All difficulties</option>
+              </select>
+              <select id="filter-modality" aria-label="Modality filter">
+                <option value="">All modalities</option>
+              </select>
+            </div>
+          </details>
+
+          <div class="results-meta">
+            <span id="result-count"></span>
+            <button id="reset-filters" class="text-btn" type="button" hidden>Reset</button>
+          </div>
+        </div>
+
+        <div class="sidebar-controls" id="table-controls" hidden>
+          <p class="sidebar-heading">SQLite Tables</p>
+          <p class="sidebar-hint">Select a table from <code>catalog.db</code>.</p>
+        </div>
+
+        <div id="results" class="result-list" role="listbox" aria-label="Exercises"></div>
+        <div id="table-list" class="result-list" role="listbox" aria-label="Database tables" hidden></div>
+      </aside>
+
+      <!-- Scrollable Main Content -->
+      <main id="main-pane" class="main-pane">
+        <section id="exercises-view" class="content-wrap">
+          <div id="exercise-empty" class="empty-state">Select an exercise from the sidebar to inspect its 3D animation and database record.</div>
+          <article id="exercise-detail" class="exercise-detail" hidden>
+            <header class="detail-header">
+              <div>
+                <h1 id="detail-title"></h1>
+                <p id="detail-subtitle" class="detail-subtitle"></p>
+              </div>
+              <div id="detail-badges" class="badge-row"></div>
+            </header>
+
+            <!-- Full 3D Stage + Integrated Controls Sidebar + Timeline Player -->
+            <section id="stage-section" class="stage-section" hidden>
+              <div class="stage-shell">
+                <div class="stage-canvas-col">
+                  <div class="stage-viewport">
+                    <iframe id="viewer-iframe" title="Interactive 3D exercise animation" allowfullscreen></iframe>
+                    <div id="stage-status" class="stage-status" hidden>Loading 3D animation…</div>
+                    <button id="panel-toggle" class="panel-toggle-btn" type="button" aria-expanded="true" title="Toggle viewer controls">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+                      <span>Controls</span>
+                    </button>
+                  </div>
+
+                  <!-- Bottom Play Bar (Full-Viewer style, pure OLED monochrome) -->
+                  <div class="player-bar">
+                    <button id="btn-play" class="play-circle" type="button" aria-label="Pause" aria-pressed="true">
+                      <svg id="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+                      <svg id="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" hidden><polygon points="6,4 20,12 6,20"/></svg>
+                    </button>
+
+                    <div class="timeline-col">
+                      <div id="keyframe-markers" class="keyframe-markers" aria-label="Keyframes"></div>
+                      <input id="timeline-scrubber" class="timeline-scrubber" type="range" min="0" max="1" step="0.01" value="0" aria-label="Animation timeline">
+                    </div>
+
+                    <span id="time-readout" class="time-readout">0.00 / 0.00 s</span>
+
+                    <div class="speed-group" role="group" aria-label="Playback speed">
+                      <button class="speed-btn" data-speed="0.25" type="button">0.25×</button>
+                      <button class="speed-btn" data-speed="0.5" type="button">0.5×</button>
+                      <button class="speed-btn active" data-speed="1" type="button">1×</button>
+                    </div>
+
+                    <button id="btn-loop" class="loop-btn active" type="button" aria-label="Loop animation" aria-pressed="true" title="Loop">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Integrated Full-Viewer Controls Sidebar (raw monochrome) -->
+                <aside id="stage-panel" class="stage-panel" aria-label="3D viewer controls">
+                  <div class="panel-group">
+                    <span class="panel-label">Model</span>
+                    <div class="seg-group seg-2" role="group" aria-label="Body model">
+                      <button class="seg-btn active" data-sex="male" type="button" aria-pressed="true">Male</button>
+                      <button class="seg-btn" data-sex="female" type="button" aria-pressed="false">Female</button>
+                    </div>
+                  </div>
+
+                  <div class="panel-group">
+                    <span class="panel-label">View</span>
+                    <div class="seg-group" role="group" aria-label="View mode">
+                      <button class="seg-btn active" data-view-mode="anatomy" type="button" aria-pressed="true">Anatomy</button>
+                      <button class="seg-btn" data-view-mode="skin" type="button" aria-pressed="false">Skin</button>
+                      <button class="seg-btn" data-view-mode="xray" type="button" aria-pressed="false">X-Ray</button>
+                    </div>
+                    <label id="row-bodyfat" class="slider-row" hidden>
+                      <span>Body fat <strong id="val-bodyfat">14%</strong></span>
+                      <input id="opt-bodyfat" type="range" min="4" max="35" step="1" value="14">
+                    </label>
+                    <label id="row-opacity" class="slider-row" hidden>
+                      <span>Opacity <strong id="val-opacity">25%</strong></span>
+                      <input id="opt-opacity" type="range" min="5" max="100" step="5" value="25">
+                    </label>
+                  </div>
+
+                  <div class="panel-group">
+                    <span class="panel-label">Physique</span>
+                    <div class="seg-group" role="group" aria-label="Physique preset">
+                      <button class="seg-btn" data-preset="default" type="button">Default</button>
+                      <button class="seg-btn active" data-preset="athletic" type="button">Athletic</button>
+                      <button class="seg-btn" data-preset="classic" type="button">Classic</button>
+                    </div>
+                  </div>
+
+                  <div class="panel-group">
+                    <span class="panel-label">Scene &amp; Overlays</span>
+                    <label class="toggle-row">
+                      <span>Centre of mass</span>
+                      <input id="opt-com" type="checkbox">
+                    </label>
+                    <label class="toggle-row">
+                      <span>Muscle activation</span>
+                      <input id="opt-use" type="checkbox" checked>
+                    </label>
+                    <label class="toggle-row">
+                      <span>Stretched muscles</span>
+                      <input id="opt-stretch" type="checkbox">
+                    </label>
+                    <label class="toggle-row">
+                      <span>Mirror side</span>
+                      <input id="opt-mirror" type="checkbox">
+                    </label>
+                    <div class="seg-group" role="group" aria-label="Floor style" style="margin-top: 6px">
+                      <button class="seg-btn active" data-floor="grid" type="button">Grid</button>
+                      <button class="seg-btn" data-floor="shadow" type="button">Shadow</button>
+                      <button class="seg-btn" data-floor="off" type="button">Off</button>
+                    </div>
+                  </div>
+
+                  <div class="panel-group">
+                    <span class="panel-label">Camera</span>
+                    <div class="cam-grid" role="group" aria-label="Camera angle">
+                      <button class="cam-btn active" data-cam="threequarter" type="button">3/4</button>
+                      <button class="cam-btn" data-cam="front" type="button">Front</button>
+                      <button class="cam-btn" data-cam="right" type="button">Side R</button>
+                      <button class="cam-btn" data-cam="left" type="button">Side L</button>
+                      <button class="cam-btn" data-cam="back" type="button">Back</button>
+                      <button class="cam-btn" data-cam="top" type="button">Top</button>
+                    </div>
+                  </div>
+
+                  <div class="panel-group">
+                    <span class="panel-label">Weights &amp; Equipment</span>
+                    <label class="slider-row">
+                      <span>Barbell plates / side <strong id="val-barbell">2 (100 kg)</strong></span>
+                      <input id="opt-barbell" type="range" min="1" max="6" step="1" value="2">
+                    </label>
+                    <label class="slider-row">
+                      <span>Cable stack <strong id="val-stack">6 plates</strong></span>
+                      <input id="opt-stack" type="range" min="1" max="20" step="1" value="6">
+                    </label>
+                    <label class="slider-row">
+                      <span>Dumbbell Ø <strong id="val-db-dia">18 cm</strong></span>
+                      <input id="opt-db-dia" type="range" min="12" max="32" step="1" value="18">
+                    </label>
+                    <label class="slider-row">
+                      <span>Dumbbell length <strong id="val-db-len">7.5 cm</strong></span>
+                      <input id="opt-db-len" type="range" min="4" max="18" step="0.5" value="7.5">
+                    </label>
+                  </div>
+                </aside>
+              </div>
+
+              <div id="stage-meta" class="stage-meta"></div>
+            </section>
+
+            <!-- Dynamic Exercise Details -->
+            <div id="detail-body"></div>
+          </article>
+
+          <footer class="page-footer">
+            <div class="footer-links">
+              <a href="exercise-search.html">No-JS Exercise Index</a>
+              <a href="exercises.json" download>exercises.json</a>
+              <a href="catalog.db" download>catalog.db</a>
+              <a href="https://github.com/rfivesix/OpenExerciseDB" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://trainlibre.com/docs/user-guide/ai-workout-routines/" target="_blank" rel="noopener">AI Routine Guide</a>
+              <a href="legal.html">Legal Notice</a>
+              <a href="legal.html#privacy-policy">Privacy Policy</a>
+            </div>
+            <p class="footer-note">AI lookup: query active records by name in any language or stable ID and copy the catalog ID verbatim into Train Libre's <code>uuid</code> field.</p>
+          </footer>
         </section>
 
-        <section id="tables" class="panel">
-          <div class="table-controls">
-            <label for="table-select">Database table</label>
-            <select id="table-select"></select>
-            <span id="table-count" class="hint"></span>
+        <section id="tables-view" class="content-wrap" hidden>
+          <div class="table-header">
+            <h1 id="table-title">Table</h1>
+            <span id="table-count" class="table-count"></span>
           </div>
-          <p class="hint">Every table in <code>catalog.db</code> is available here. Results are capped at 300 rows for readability.</p>
-          <div id="table-view" class="table-view"></div>
+          <div id="table-view" class="table-wrap"></div>
         </section>
-      </section>
-    </main>
+      </main>
+    </div>
 
-    <footer class="site-footer">
-      <a href="legal.html">Legal Notice</a>
-      <a href="legal.html#privacy-policy">Privacy Policy</a>
-    </footer>
-
+    <script src="gym-equipment.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sql.js@1.12.0/dist/sql-wasm.js"></script>
     <script src="app.js"></script>
   </body>

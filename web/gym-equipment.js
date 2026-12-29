@@ -13,12 +13,13 @@ function configurePreviewEquipment(motion, settings) {
         }
       }
     }
-    if (["dumbbells_pair", "incline_bench_db", "upright_bench_db"].includes(name)) {
+    if (["dumbbells_pair", "incline_bench_db", "upright_bench_db", "dumbbell_sumo_vertical"].includes(name)) {
+      const handleHalf = name === "dumbbell_sumo_vertical" ? 0.098 : 0.073;
       for (const prop of props.filter((p) => p.id.startsWith("db_head_"))) {
         const sign = prop.at[0] < 0 ? -1 : 1;
         prop.radius = settings.dumbbellRadius;
         prop.length = settings.dumbbellLength;
-        prop.at[0] = sign * (0.073 + prop.length / 2);
+        prop.at[0] = sign * (handleHalf + prop.length / 2);
       }
     }
     if (name === "cable_tower_high_bar" || name.startsWith("dual_cable_crossover")) {
