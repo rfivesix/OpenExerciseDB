@@ -2519,6 +2519,56 @@
         "targetY": 0.92
       },
       "notes": "Barbell Pause Squat with 1.8s isometric hold at the bottom before driving up"
+    },
+    "73": {
+      "clip_file": "clips/73-bench-press.json",
+      "clip_name": "barbell_bench_press",
+      "variant_label": "Flat barbell bench press on competition flat bench with rack",
+      "setup": "flat_bench_bb",
+      "setup_file": "setups/flat_bench_bb.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 80,
+        "notes": "20 kg olympic barbell loaded with 20 kg + 10 kg plates per side."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "high",
+        "drives": {
+          "pectoralis_major_sternocostal": 1.0,
+          "pectoralis_major_clavicular": 0.82,
+          "pectoralis_major_abdominal": 0.78,
+          "triceps_lateral": 0.78,
+          "triceps_medial": 0.74,
+          "triceps_long": 0.64,
+          "deltoid_anterior": 0.72
+        },
+        "assists": {
+          "serratus_anterior": 0.42,
+          "pectoralis_minor": 0.3
+        },
+        "holds": {
+          "infraspinatus": 0.28,
+          "subscapularis": 0.3,
+          "flexor_digitorum_superficialis": 0.4,
+          "flexor_digitorum_profundus": 0.4,
+          "rectus_abdominis": 0.25
+        },
+        "notes": "Biomechanically solved flat barbell bench press with J-curve bar path and fixed grip."
+      },
+      "camera": {
+        "span": 3.05,
+        "targetY": 0.62
+      },
+      "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
     }
   }
 }
