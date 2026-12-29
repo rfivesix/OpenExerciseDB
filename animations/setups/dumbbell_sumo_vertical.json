@@ -1,0 +1,60 @@
+{
+  "dumbbell_sumo_vertical": {
+    "props": [
+      {
+        "id": "db_handle",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.016,
+        "length": 0.2,
+        "finish": "steel",
+        "edge": 0.003
+      },
+      {
+        "id": "db_head_f",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          -0.145,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_head_b",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0.145,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      }
+    ]
+  }
+}

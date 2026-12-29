@@ -298,7 +298,7 @@
         </div>
 
         <div class="filter-bar" role="group" aria-label="Übungsfilter">
-          <button class="pill" id="filter-showcase" aria-pressed="true">13 neue Gym-Übungen</button>
+          <button class="pill" id="filter-showcase" aria-pressed="true">26 neue Gym-Übungen</button>
           <button class="pill" id="filter-all" aria-pressed="false">Alle Animationen</button>
         </div>
 
@@ -358,6 +358,20 @@
     <script src="gym-equipment.js"></script>
     <script>
       const SHOWCASE_ORDER = [
+        "184",
+        "604",
+        "189",
+        "507",
+        "627",
+        "630",
+        "x-6e70c95014e2",
+        "1688",
+        "x-4340f96ca6e7",
+        "1370",
+        "1652",
+        "1088",
+        "1736",
+        "1388",
         "237",
         "1690",
         "1691",
@@ -370,9 +384,78 @@
         "660",
         "537",
         "538",
-        "184",
       ];
       const SHOWCASE_META = {
+        "184": {
+          de: "Kreuzheben (Langhantel)",
+          en: "Conventional Barbell Deadlift",
+          equipment: "Langhantel + 45 cm IPF-Scheiben",
+        },
+        "604": {
+          de: "Speed-Kreuzheben (Langhantel)",
+          en: "Speed Deadlift",
+          equipment: "Langhantel · explosives Tempo",
+        },
+        "189": {
+          de: "Defizit-Kreuzheben (Langhantel)",
+          en: "Deficit Deadlift",
+          equipment: "8 cm Defizit-Block + Langhantel",
+        },
+        "507": {
+          de: "Rumänisches Kreuzheben (RDL)",
+          en: "Romanian Deadlift (RDL)",
+          equipment: "Langhantel · weiche Knie · auch #1700",
+        },
+        "627": {
+          de: "Gestrecktes Kreuzheben (SLDL)",
+          en: "Stiff-Legged Deadlifts",
+          equipment: "Langhantel · fast gestreckte Knie",
+        },
+        "630": {
+          de: "Sumo-Kreuzheben (Langhantel)",
+          en: "Sumo Deadlift",
+          equipment: "Langhantel · breiter Sumo-Stand, enger Griff",
+        },
+        "x-6e70c95014e2": {
+          de: "Sumo Deadlift High Pull",
+          en: "Barbell Sumo Deadlift High Pull",
+          equipment: "Langhantel · Sumo + High Pull bis Brust",
+        },
+        "1688": {
+          de: "Stützbein-RDL (Kickstand RDL)",
+          en: "Kickstand RDL",
+          equipment: "Langhantel · versetzter Stützbein-Stand",
+        },
+        "x-4340f96ca6e7": {
+          de: "Einbeiniges RDL (Langhantel)",
+          en: "Single-Leg Barbell RDL",
+          equipment: "Langhantel · einbeinig auf rechtem Bein",
+        },
+        "1370": {
+          de: "Kurzhantel-Kreuzheben",
+          en: "Dumbbell Deadlift",
+          equipment: "2× Kurzhantel · konventionell",
+        },
+        "1652": {
+          de: "Rumänisches Kreuzheben (Kurzhantel)",
+          en: "Dumbbell Romanian Deadlift",
+          equipment: "2× Kurzhantel · RDL",
+        },
+        "1088": {
+          de: "Sumo-Kreuzheben (Kurzhantel)",
+          en: "Dumbbell Sumo Deadlift",
+          equipment: "1× vertikale Kurzhantel · breiter Sumo-Stand",
+        },
+        "1736": {
+          de: "Einbeiniges Kreuzheben (Kurzhantel)",
+          en: "Single-Leg Deadlift with Dumbbell",
+          equipment: "2× Kurzhantel · einbeinig",
+        },
+        "1388": {
+          de: "Einbeiniges RDL (Bodyweight)",
+          en: "Single Leg RDL",
+          equipment: "Ohne Gerät · einbeinig gestreckt",
+        },
         "237": {
           de: "Kabelzug-Fliegende (Mittlere Brust)",
           en: "Dual-Tower Cable Chest Fly (Mid)",
@@ -432,11 +515,6 @@
           de: "Langhantel-Schrägbankdrücken",
           en: "Incline Barbell Bench Press",
           equipment: "Schrägbank (35°) + Rack + Langhantel + Scheiben",
-        },
-        "184": {
-          de: "Kreuzheben (Langhantel)",
-          en: "Conventional Barbell Deadlift",
-          equipment: "Langhantel + 45 cm IPF-Scheiben",
         },
       };
 

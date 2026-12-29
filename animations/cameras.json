@@ -82,5 +82,13 @@
   "dual_cable_crossover_single": {
     "span": 3.95,
     "targetY": 1.08
+  },
+  "barbell_deadlift_deficit": {
+    "span": 3.05,
+    "targetY": 0.82
+  },
+  "dumbbell_sumo_vertical": {
+    "span": 2.45,
+    "targetY": 0.86
   }
 }
