@@ -41,7 +41,7 @@
         },
         "thigh_r": {
           "flexion": 16,
-          "abduction": 3,
+          "abduction": -6,
           "rotation": 4
         },
         "thigh_l": {
@@ -56,8 +56,8 @@
           "flexion": 22
         },
         "foot_r": {
-          "dorsiflexion": -3,
-          "inversion": 4
+          "dorsiflexion": 7,
+          "inversion": -2
         },
         "foot_l": {
           "dorsiflexion": -18
@@ -143,7 +143,7 @@
         },
         "thigh_r": {
           "flexion": 58,
-          "abduction": 3,
+          "abduction": -6,
           "rotation": 4
         },
         "thigh_l": {
@@ -158,8 +158,8 @@
           "flexion": 6
         },
         "foot_r": {
-          "dorsiflexion": -1,
-          "inversion": 4
+          "dorsiflexion": 9,
+          "inversion": -2
         },
         "foot_l": {
           "dorsiflexion": -18
@@ -245,7 +245,7 @@
         },
         "thigh_r": {
           "flexion": 94,
-          "abduction": 3,
+          "abduction": -6,
           "rotation": 4
         },
         "thigh_l": {
@@ -260,8 +260,8 @@
           "flexion": 6
         },
         "foot_r": {
-          "dorsiflexion": -1,
-          "inversion": 4
+          "dorsiflexion": 9,
+          "inversion": -2
         },
         "foot_l": {
           "dorsiflexion": -18
