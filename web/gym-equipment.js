@@ -3,7 +3,7 @@ function configurePreviewEquipment(motion, settings) {
   const copy = structuredClone(motion);
   for (const [name, setup] of Object.entries(copy.setups || {})) {
     let props = setup.props;
-    if (name === "barbell_deadlift" || name === "barbell_deadlift_deficit" || name === "incline_bench_bb") {
+    if (name === "barbell_deadlift" || name === "barbell_deadlift_deficit" || name === "barbell_squat" || name === "incline_bench_bb") {
       props = props.filter((p) => !p.id.startsWith("plate_"));
       for (const [side, sign] of [["r", -1], ["l", 1]]) {
         for (let i = 0; i < settings.barbellPlates; i++) {
