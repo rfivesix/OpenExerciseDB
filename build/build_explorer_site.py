@@ -83,7 +83,7 @@ def main() -> None:
         raise SystemExit(f"Database not found: {database}. Run build/build_db.py first.")
 
     output.mkdir(parents=True, exist_ok=True)
-    for name in ("index.html", "legal.html", "app.js", "style.css"):
+    for name in ("index.html", "gym-preview.html", "gym-equipment.js", "legal.html", "app.js", "style.css"):
         shutil.copy2(SOURCE / name, output / name)
     shutil.copy2(database, output / "catalog.db")
     export_catalog(database, output)

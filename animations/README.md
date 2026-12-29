@@ -14,6 +14,30 @@ See [`ANIMATIONS.md`](../ANIMATIONS.md) for the complete 3-repo architecture, ve
 - `female/` — Female keyframe motion JSON files (`<id>-<slug>.json`, `"body": "female"`).
 - `setups/` — Custom OpenExerciseDB prop setup files not shipped in the rig's `shared_setups`.
 
+## Gym equipment configuration
+
+`gym-preview.html` has controls for the number of barbell plates per side, the
+number of selected cable-stack plates, and dumbbell head diameter and length.
+Those controls affect the preview only. They do not change the stored clips or
+the physical load metadata.
+
+To change the default appearance in the source files, run
+
+```bash
+python3 build/configure_gym_equipment.py --barbell-plates 3 --stack-plates 6 \
+  --dumbbell-radius 0.105 --dumbbell-length 0.095
+```
+
+The dimensions are in metres. The command synchronizes the reusable setup files
+with the copies embedded in both bodies' clips. Rebuild the viewer bundle and
+the consuming app after changing these defaults.
+
+Motion format 2 adds an optional `fixedGrip` flag on a clip and a `pulley`
+description on a cable. `fixedGrip` keeps the distance between the palm anchors
+at its starting value while leaving the bar path animated. A pulley's `wheel`,
+`radius`, and `feed` identify the swivelling wheel and its incoming cable. Older
+viewers must not be sent these clips as compatible format-1 updates.
+
 ## Validate, Package & Smoke-Test
 
 ```bash

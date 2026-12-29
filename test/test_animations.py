@@ -381,6 +381,67 @@ class AnimationsSidecarTestCase(unittest.TestCase):
         with self.assertRaises(ValueError):
             distribute_animations_mod.package(pkg_out, viewer=viewer_dir, animations_dir=self.anim_dir)
 
+    def test_gym_equipment_setups_and_showcase_clips_are_valid(self) -> None:
+        expected_setups = {
+            "flat_bench",
+            "dumbbells_pair",
+            "upright_bench_db",
+            "incline_bench_db",
+            "incline_bench_bb",
+            "barbell_deadlift",
+            "cable_tower_high_bar",
+            "dual_cable_crossover",
+        }
+        cameras = json.loads((ANIMATIONS_DIR / "cameras.json").read_text(encoding="utf-8"))
+        for name in expected_setups:
+            setup_path = ANIMATIONS_DIR / "setups" / f"{name}.json"
+            self.assertTrue(setup_path.is_file(), f"Missing reusable setup {name}")
+            doc = json.loads(setup_path.read_text(encoding="utf-8"))
+            self.assertIn(name, doc)
+            self.assertGreater(len(doc[name]["props"]), 0)
+            self.assertIn(name, cameras)
+
+        manifest = json.loads((ANIMATIONS_DIR / "manifest.json").read_text(encoding="utf-8"))
+        showcase_ids = ("567", "1567", "660", "537", "538", "237", "184")
+        for eid in showcase_ids:
+            self.assertIn(eid, manifest["exercises"])
+            entry = manifest["exercises"][eid]
+            self.assertEqual(["male", "female"], entry["bodies"])
+            self.assertTrue((ANIMATIONS_DIR / entry["setup_file"]).is_file())
+            male = json.loads((ANIMATIONS_DIR / entry["clip_file"]).read_text(encoding="utf-8"))
+            female = json.loads((ANIMATIONS_DIR / "female" / Path(entry["clip_file"]).name).read_text(encoding="utf-8"))
+            self.assertIn(entry["setup"], male.get("setups", {}))
+            self.assertIn(entry["setup"], female.get("setups", {}))
+            self.assertEqual("female", female.get("body"))
+
+    def test_rejects_setup_file_with_unknown_slide_cable(self) -> None:
+        bad_setup = {
+            "bad_cable": {
+                "props": [
+                    {
+                        "id": "stack",
+                        "kind": "box",
+                        "at": [0, 0.5, 1.0],
+                        "size": [0.3, 0.2, 0.1],
+                        "slide": {"cable": "missing_cable", "rest": 0.5},
+                    }
+                ]
+            }
+        }
+        setup_path = self.anim_dir / "setups" / "bad_cable.json"
+        setup_path.parent.mkdir(parents=True, exist_ok=True)
+        setup_path.write_text(json.dumps(bad_setup), encoding="utf-8")
+        clip = json.loads(json.dumps(MINIMAL_CLIP))
+        clip["clips"]["pull_up"]["setup"] = "bad_cable"
+        self._write_clip(payload=clip)
+        self._write_manifest_entry(setup="bad_cable", setup_file="setups/bad_cable.json")
+        report = validate_animations_mod.validate_animations(
+            animations_dir=self.anim_dir,
+            exercises_dir=self.ex_dir,
+            i18n_dir=self.i18n_dir,
+        )
+        self.assertTrue(any("missing_cable" in e.message for e in report.errors), report.errors)
+
 
 if __name__ == "__main__":
     unittest.main()

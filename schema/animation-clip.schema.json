@@ -37,6 +37,7 @@
           },
           "setup": { "type": "string" },
           "loop": { "type": "boolean" },
+          "fixedGrip": { "type": "boolean" },
           "checkAt": {
             "type": "array",
             "items": { "type": "number", "minimum": 0 }

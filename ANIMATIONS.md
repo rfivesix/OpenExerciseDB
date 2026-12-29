@@ -38,7 +38,7 @@ flowchart TD
 | Key | Location | Responsibility |
 |---|---|---|
 | `versions.api` (`2`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Public embedded viewer JS API contract |
-| `versions.motion` (`1`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Keyframe motion JSON schema |
+| `versions.motion` (`2`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Keyframe motion JSON schema, including swivelling pulleys |
 | `versions.skeleton` (`1`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Joint hierarchy contract (paired with per-body `skeleton_sha256`) |
 | `versions.morph` (`1`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Parametric physique morph pack (`HMRM`) |
 | `versions.surface` (`1`) | `rig-lock.json`, `window.hmr.getCapabilities()`, `AnimationPack.versions` | Mannequin skin & body-fat pack (`HMS2`/`HMS1`) |
@@ -198,7 +198,7 @@ External apps can consume OpenExerciseDB 3D animations in two ways:
 
 - **Drop-in WebView / iframe (`viewer.zip`):** Unpack `viewer.zip` and serve it over localhost or static hosting. Drive the viewer through the documented **`window.hmr` v2 API** (`../human-muscle-rig/docs/VIEWER_API.md`):
   - `await window.hmr.ready`
-  - `window.hmr.getCapabilities()` -> `{ api: 2, motion: 1, skeleton: 1, morph: 1, surface: 1 }`
+  - `window.hmr.getCapabilities()` -> `{ api: 2, motion: 2, skeleton: 1, morph: 1, surface: 1 }`
   - `await window.hmr.loadExercise("./animations/clips/475-pull-up.json", "pull_up", true)`
   - `window.hmr.setBodyComposition("athletic")`, `window.hmr.setBodyFat(14, false)`, `await window.hmr.setSurface(true)`
   - `window.hmr.setMuscleHighlights({ drives: [...], assists: [...] })`, `window.hmr.setRecoveryColors({ ... })`

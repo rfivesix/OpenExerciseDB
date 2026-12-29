@@ -1,0 +1,269 @@
+{
+  "upright_bench_db": {
+    "props": [
+      {
+        "id": "seat",
+        "kind": "box",
+        "at": [
+          0,
+          0.39,
+          0.11
+        ],
+        "size": [
+          0.3,
+          0.06,
+          0.38
+        ],
+        "finish": "padding",
+        "edge": 0.015
+      },
+      {
+        "id": "backrest",
+        "kind": "box",
+        "at": [
+          0,
+          0.8119,
+          -0.1654
+        ],
+        "rotate": [
+          -8,
+          0,
+          0
+        ],
+        "size": [
+          0.3,
+          0.8,
+          0.06
+        ],
+        "finish": "padding",
+        "edge": 0.015
+      },
+      {
+        "id": "backrest_rail",
+        "kind": "box",
+        "at": [
+          0,
+          0.8057,
+          -0.2099
+        ],
+        "rotate": [
+          -8,
+          0,
+          0
+        ],
+        "size": [
+          0.07,
+          0.74,
+          0.03
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "frame_spine",
+        "kind": "box",
+        "at": [
+          0,
+          0.22,
+          -0.08
+        ],
+        "size": [
+          0.06,
+          0.06,
+          0.66
+        ],
+        "finish": "plain",
+        "edge": 0.006
+      },
+      {
+        "id": "seat_riser",
+        "kind": "box",
+        "at": [
+          0,
+          0.305,
+          0.11
+        ],
+        "size": [
+          0.06,
+          0.11,
+          0.24
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "strut_back",
+        "kind": "cylinder",
+        "at": [
+          0,
+          0.49,
+          -0.27
+        ],
+        "rotate": [
+          16,
+          0,
+          0
+        ],
+        "axis": "y",
+        "radius": 0.018,
+        "length": 0.56,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "leg_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.19,
+          0.22
+        ],
+        "size": [
+          0.06,
+          0.34,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "leg_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.19,
+          -0.38
+        ],
+        "size": [
+          0.06,
+          0.34,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "foot_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.0225,
+          0.22
+        ],
+        "size": [
+          0.46,
+          0.045,
+          0.06
+        ],
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "foot_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.0225,
+          -0.38
+        ],
+        "size": [
+          0.54,
+          0.045,
+          0.06
+        ],
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_handle_r",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.015,
+        "length": 0.145,
+        "finish": "steel",
+        "edge": 0.003
+      },
+      {
+        "id": "db_handle_l",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.015,
+        "length": 0.145,
+        "finish": "steel",
+        "edge": 0.003
+      },
+      {
+        "id": "db_head_r_a",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          -0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_head_r_b",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_head_l_a",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          -0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_head_l_b",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      }
+    ]
+  }
+}

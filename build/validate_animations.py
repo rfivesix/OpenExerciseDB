@@ -175,6 +175,93 @@ def _validate_camera_spec(camera: Any, label: str, location: str, report: Report
         )
 
 
+VALID_PROP_KINDS = {"box", "cylinder", "ring", "band", "cable"}
+
+
+def _validate_setup_props(
+    setup_name: str,
+    setup_obj: Any,
+    location: str,
+    report: Report,
+    rule: str = "A4",
+) -> None:
+    if not isinstance(setup_obj, dict) or not isinstance(setup_obj.get("props"), list) or not setup_obj["props"]:
+        report.add(rule, ERROR, f"Setup {setup_name!r} must define a non-empty 'props' array", location)
+        return
+    props = setup_obj["props"]
+    seen_ids: set[str] = set()
+    cable_ids: set[str] = set()
+    for p in props:
+        if not isinstance(p, dict):
+            report.add(rule, ERROR, f"Setup {setup_name!r} prop must be an object", location)
+            continue
+        pid = p.get("id")
+        kind = p.get("kind")
+        if not isinstance(pid, str) or not pid or pid == "floor":
+            report.add(rule, ERROR, f"Setup {setup_name!r} has invalid prop id {pid!r}", location)
+        elif pid in seen_ids:
+            report.add(rule, ERROR, f"Setup {setup_name!r} has duplicate prop id {pid!r}", location)
+        else:
+            seen_ids.add(pid)
+        if kind not in VALID_PROP_KINDS:
+            report.add(rule, ERROR, f"Setup {setup_name!r} prop {pid!r} has invalid kind {kind!r}", location)
+        if kind == "cable" and isinstance(pid, str):
+            cable_ids.add(pid)
+    for p in props:
+        if not isinstance(p, dict):
+            continue
+        pid = p.get("id")
+        kind = p.get("kind")
+        if kind == "box":
+            size = p.get("size")
+            edge = p.get("edge", 0)
+            if isinstance(size, list) and len(size) == 3 and all(isinstance(x, (int, float)) and x > 0 for x in size):
+                if isinstance(edge, (int, float)) and edge > min(size) / 2:
+                    report.add(
+                        rule,
+                        ERROR,
+                        f"Setup {setup_name!r} box {pid!r} edge {edge} exceeds half its thinnest dimension",
+                        location,
+                    )
+            slide = p.get("slide")
+            if isinstance(slide, dict):
+                cable = slide.get("cable")
+                if cable not in cable_ids:
+                    report.add(
+                        rule,
+                        ERROR,
+                        f"Setup {setup_name!r} box {pid!r} slides with unknown cable {cable!r}",
+                        location,
+                    )
+        elif kind == "cylinder":
+            radius = p.get("radius")
+            length = p.get("length")
+            edge = p.get("edge", 0)
+            if (
+                isinstance(radius, (int, float))
+                and isinstance(length, (int, float))
+                and isinstance(edge, (int, float))
+                and edge > min(radius, length / 2)
+            ):
+                report.add(
+                    rule,
+                    ERROR,
+                    f"Setup {setup_name!r} cylinder {pid!r} edge {edge} exceeds radius or half length",
+                    location,
+                )
+        elif kind == "cable" and "pulley" in p:
+            pulley = p["pulley"]
+            wheel = pulley.get("wheel") if isinstance(pulley, dict) else None
+            radius = pulley.get("radius") if isinstance(pulley, dict) else None
+            feed = pulley.get("feed") if isinstance(pulley, dict) else None
+            if not any(item.get("id") == wheel and item.get("kind") == "cylinder" for item in props if isinstance(item, dict)):
+                report.add(rule, ERROR, f"Setup {setup_name!r} cable {pid!r} has no pulley wheel {wheel!r}", location)
+            if not isinstance(radius, (int, float)) or isinstance(radius, bool) or radius <= 0:
+                report.add(rule, ERROR, f"Setup {setup_name!r} cable {pid!r} has an invalid pulley radius", location)
+            if not isinstance(feed, list) or len(feed) != 3 or not all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in feed):
+                report.add(rule, ERROR, f"Setup {setup_name!r} cable {pid!r} has an invalid pulley feed", location)
+
+
 def _validate_clip_motion(
     clip_data: dict[str, Any],
     clip_name: str | None,
@@ -535,8 +622,17 @@ def validate_animations(
             setup_file = entry.get("setup_file")
             if setup_file:
                 setup_path = animations_dir / setup_file
-                if not setup_path.is_file():
-                    report.add("A4", ERROR, f"Missing setup_file {setup_file!r}", loc)
+                setup_doc = _load_json(setup_path, report, rule="A4")
+                if setup_doc is not None and setup_name:
+                    if setup_name not in setup_doc:
+                        report.add(
+                            "A4",
+                            ERROR,
+                            f"Setup {setup_name!r} not found in setup_file {setup_file!r}",
+                            _relative(setup_path),
+                        )
+                    else:
+                        _validate_setup_props(setup_name, setup_doc[setup_name], _relative(setup_path), report)
             elif setup_name and known_setups and setup_name not in known_setups:
                 report.add(
                     "A4",

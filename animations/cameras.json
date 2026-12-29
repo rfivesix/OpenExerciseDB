@@ -30,5 +30,37 @@
   "low_bar": {
     "span": 2.6,
     "targetY": 0.95
+  },
+  "flat_bench": {
+    "span": 2.55,
+    "targetY": 0.72
+  },
+  "dumbbells_pair": {
+    "span": 2.35,
+    "targetY": 0.92
+  },
+  "upright_bench_db": {
+    "span": 2.65,
+    "targetY": 0.92
+  },
+  "incline_bench_db": {
+    "span": 2.65,
+    "targetY": 0.82
+  },
+  "incline_bench_bb": {
+    "span": 3.15,
+    "targetY": 0.85
+  },
+  "barbell_deadlift": {
+    "span": 2.95,
+    "targetY": 0.78
+  },
+  "cable_tower_high_bar": {
+    "span": 3.05,
+    "targetY": 1.05
+  },
+  "dual_cable_crossover": {
+    "span": 3.95,
+    "targetY": 1.08
   }
 }

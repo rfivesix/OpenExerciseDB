@@ -1,0 +1,96 @@
+{
+  "dumbbells_pair": {
+    "props": [
+      {
+        "id": "db_handle_r",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.015,
+        "length": 0.145,
+        "finish": "steel",
+        "edge": 0.003
+      },
+      {
+        "id": "db_handle_l",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.015,
+        "length": 0.145,
+        "finish": "steel",
+        "edge": 0.003
+      },
+      {
+        "id": "db_head_r_a",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          -0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_head_r_b",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_head_l_a",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          -0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_head_l_b",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      }
+    ]
+  }
+}

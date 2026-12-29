@@ -6,7 +6,7 @@
   "fork_repo": "https://github.com/rfivesix/human-muscle-rig",
   "release_tag": "v1.2.0",
   "upstream_commit": "971cb4c6a417d7db42b3cbc0a333b3f65b25aa2f",
-  "fork_commit": "0ca5c02f0473045b25f585571f7c724ef46cbcee",
+  "fork_commit": "9eb228737b77832330d79922ef1b1761b75d6853",
   "code_license": "MIT",
   "assets_license": "CC-BY-4.0",
   "attribution": "human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/).",
@@ -50,7 +50,7 @@
   ],
   "versions": {
     "api": 2,
-    "motion": 1,
+    "motion": 2,
     "skeleton": 1,
     "morph": 1,
     "surface": 1
