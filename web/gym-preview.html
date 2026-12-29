@@ -298,7 +298,7 @@
         </div>
 
         <div class="filter-bar" role="group" aria-label="Übungsfilter">
-          <button class="pill" id="filter-showcase" aria-pressed="true">7 neue Gym-Übungen</button>
+          <button class="pill" id="filter-showcase" aria-pressed="true">13 neue Gym-Übungen</button>
           <button class="pill" id="filter-all" aria-pressed="false">Alle Animationen</button>
         </div>
 
@@ -357,8 +357,57 @@
 
     <script src="gym-equipment.js"></script>
     <script>
-      const SHOWCASE_ORDER = ["567", "1567", "660", "537", "538", "237", "184"];
+      const SHOWCASE_ORDER = [
+        "237",
+        "1690",
+        "1691",
+        "1469",
+        "1484",
+        "1922",
+        "x-07b3b67d10b8",
+        "567",
+        "1567",
+        "660",
+        "537",
+        "538",
+        "184",
+      ];
       const SHOWCASE_META = {
+        "237": {
+          de: "Kabelzug-Fliegende (Mittlere Brust)",
+          en: "Dual-Tower Cable Chest Fly (Mid)",
+          equipment: "2× Kabelturm Mitte (1,32 m) + D-Griffe",
+        },
+        "1690": {
+          de: "Kabelzug-Fly Obere Brust (Low-to-High)",
+          en: "Cable Fly Upper Chest (Low-to-High)",
+          equipment: "2× Kabelturm Unten (0,28 m) + D-Griffe · auch #1270, #1296",
+        },
+        "1691": {
+          de: "Kabelzug-Fly Untere Brust (High-to-Low)",
+          en: "Cable Fly Lower Chest (High-to-Low)",
+          equipment: "2× Kabelturm Oben (1,92 m) + D-Griffe",
+        },
+        "1469": {
+          de: "Vorgebeugte Kabelzug-Fliegende",
+          en: "Bent-Over Cable Flye",
+          equipment: "2× Kabelturm Oben (1,92 m) + ~42° Vorbeuge",
+        },
+        "1484": {
+          de: "Omni Cable Crossover (Kombi)",
+          en: "Omni Cable Crossover",
+          equipment: "Rechts Oben (1,92 m) + Links Unten (0,28 m)",
+        },
+        "1922": {
+          de: "Kabelzug-Flyes im Sitzen",
+          en: "Seated Cable Chest Fly",
+          equipment: "Hochkant-Bank + 2× Kabelturm (1,12 m)",
+        },
+        "x-07b3b67d10b8": {
+          de: "Einarmiges Kabelzug-Crossover",
+          en: "Single-Arm Cable Crossover",
+          equipment: "1× Kabelturm Mitte (1,32 m) · über Mittellinie",
+        },
         "567": {
           de: "Schulterdrücken mit Kurzhanteln",
           en: "Dumbbell Shoulder Press",
@@ -383,11 +432,6 @@
           de: "Langhantel-Schrägbankdrücken",
           en: "Incline Barbell Bench Press",
           equipment: "Schrägbank (35°) + Rack + Langhantel + Scheiben",
-        },
-        "237": {
-          de: "Butterfly am Kabelturm (Cable Fly)",
-          en: "Dual-Tower Cable Chest Fly",
-          equipment: "2× Kabelturm (Crossover) + D-Griffe + 2× Steckgewicht",
         },
         "184": {
           de: "Kreuzheben (Langhantel)",
@@ -571,6 +615,8 @@
           const adjusted = configurePreviewEquipment(await source.json(), settings);
           const url = URL.createObjectURL(new Blob([JSON.stringify(adjusted)], { type: "application/json" }));
           try {
+            state.hmr.pause?.();
+            if (state.hmr.setPose) await state.hmr.setPose({ pose: "stand" });
             await state.hmr.loadExercise(url, entry.clip_name, state.useShown);
           } finally {
             URL.revokeObjectURL(url);

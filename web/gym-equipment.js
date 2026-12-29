@@ -21,8 +21,9 @@ function configurePreviewEquipment(motion, settings) {
         prop.at[0] = sign * (0.073 + prop.length / 2);
       }
     }
-    if (name === "cable_tower_high_bar" || name === "dual_cable_crossover") {
-      for (const side of name === "dual_cable_crossover" ? ["_r", "_l"] : [""]) {
+    if (name === "cable_tower_high_bar" || name.startsWith("dual_cable_crossover")) {
+      const sides = name === "dual_cable_crossover_single" ? ["_r"] : name.startsWith("dual_cable_crossover") ? ["_r", "_l"] : [""];
+      for (const side of sides) {
         const cable = side ? `cable${side}` : "cable_main";
         for (let i = 1; i <= 20; i++) {
           const plate = props.find((p) => p.id === `stack_plate_${i}${side}`);

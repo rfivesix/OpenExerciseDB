@@ -62,5 +62,25 @@
   "dual_cable_crossover": {
     "span": 3.95,
     "targetY": 1.08
+  },
+  "dual_cable_crossover_low": {
+    "span": 3.95,
+    "targetY": 1.08
+  },
+  "dual_cable_crossover_high": {
+    "span": 3.95,
+    "targetY": 1.08
+  },
+  "dual_cable_crossover_omni": {
+    "span": 3.95,
+    "targetY": 1.08
+  },
+  "dual_cable_crossover_seated": {
+    "span": 3.95,
+    "targetY": 1.02
+  },
+  "dual_cable_crossover_single": {
+    "span": 3.95,
+    "targetY": 1.08
   }
 }

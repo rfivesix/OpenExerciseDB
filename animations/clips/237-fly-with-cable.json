@@ -14,22 +14,22 @@
       },
       "angles": {
         "root": {
-          "flexion": 14
+          "flexion": 20
         },
         "spine_01": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_02": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_03": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_04": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_05": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "neck_01": {
           "flexion": -6
@@ -41,29 +41,29 @@
           "flexion": -6
         },
         "thigh_r": {
-          "flexion": 28,
-          "abduction": 5,
-          "rotation": 6
+          "flexion": 42,
+          "abduction": 9,
+          "rotation": 8
         },
         "shin_r": {
-          "flexion": 26
+          "flexion": 38
         },
         "foot_r": {
           "dorsiflexion": 12
         },
         "thigh_l": {
-          "flexion": -6.5,
-          "abduction": 5,
-          "rotation": 6
+          "flexion": 2,
+          "abduction": 9,
+          "rotation": 8
         },
         "shin_l": {
-          "flexion": 5.5
+          "flexion": 18
         },
         "foot_l": {
-          "dorsiflexion": -30
+          "dorsiflexion": -10
         },
         "toes_l": {
-          "extension": 42
+          "extension": 34
         },
         "scapula_r": {
           "protraction": -12,
@@ -74,16 +74,16 @@
           "elevation": -2
         },
         "upper_arm_r": {
-          "horizontal": -14,
-          "flexion": 18,
-          "abduction": 60,
-          "rotation": 30
+          "horizontal": -19,
+          "flexion": 71,
+          "abduction": 64,
+          "rotation": -64
         },
         "upper_arm_l": {
-          "horizontal": -14,
-          "flexion": 18,
-          "abduction": 60,
-          "rotation": 30
+          "horizontal": -19,
+          "flexion": 71,
+          "abduction": 64,
+          "rotation": -64
         },
         "forearm_r": {
           "flexion": 28
@@ -92,16 +92,18 @@
           "flexion": 28
         },
         "radius_r": {
-          "supination": -80
+          "supination": -5
         },
         "radius_l": {
-          "supination": -80
+          "supination": -5
         },
         "hand_r": {
-          "flexion": 0
+          "flexion": -4,
+          "deviation": 0
         },
         "hand_l": {
-          "flexion": 0
+          "flexion": -4,
+          "deviation": 0
         },
         "index_01_r": {
           "flexion": 76
@@ -212,22 +214,22 @@
       },
       "angles": {
         "root": {
-          "flexion": 14
+          "flexion": 20
         },
         "spine_01": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_02": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_03": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_04": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_05": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "neck_01": {
           "flexion": -6
@@ -239,67 +241,69 @@
           "flexion": -6
         },
         "thigh_r": {
-          "flexion": 28,
-          "abduction": 5,
-          "rotation": 6
+          "flexion": 42,
+          "abduction": 9,
+          "rotation": 8
         },
         "shin_r": {
-          "flexion": 26
+          "flexion": 38
         },
         "foot_r": {
           "dorsiflexion": 12
         },
         "thigh_l": {
-          "flexion": -6.5,
-          "abduction": 5,
-          "rotation": 6
+          "flexion": 2,
+          "abduction": 9,
+          "rotation": 8
         },
         "shin_l": {
-          "flexion": 5.5
+          "flexion": 18
         },
         "foot_l": {
-          "dorsiflexion": -30
+          "dorsiflexion": -10
         },
         "toes_l": {
-          "extension": 42
+          "extension": 34
         },
         "scapula_r": {
-          "protraction": 0,
+          "protraction": 2,
           "elevation": -2
         },
         "scapula_l": {
-          "protraction": 0,
+          "protraction": 2,
           "elevation": -2
         },
         "upper_arm_r": {
-          "horizontal": 6,
-          "flexion": 46,
-          "abduction": 42,
-          "rotation": 8
+          "horizontal": -4,
+          "flexion": 89,
+          "abduction": 34,
+          "rotation": -70
         },
         "upper_arm_l": {
-          "horizontal": 6,
-          "flexion": 46,
-          "abduction": 42,
-          "rotation": 8
+          "horizontal": -4,
+          "flexion": 89,
+          "abduction": 34,
+          "rotation": -70
         },
         "forearm_r": {
-          "flexion": 28
+          "flexion": 26
         },
         "forearm_l": {
-          "flexion": 28
+          "flexion": 26
         },
         "radius_r": {
-          "supination": -78
+          "supination": -5
         },
         "radius_l": {
-          "supination": -78
+          "supination": -5
         },
         "hand_r": {
-          "flexion": 0
+          "flexion": -16,
+          "deviation": 0
         },
         "hand_l": {
-          "flexion": 0
+          "flexion": -16,
+          "deviation": 0
         },
         "index_01_r": {
           "flexion": 76
@@ -410,22 +414,22 @@
       },
       "angles": {
         "root": {
-          "flexion": 14
+          "flexion": 20
         },
         "spine_01": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_02": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_03": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_04": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "spine_05": {
-          "flexion": -1.0
+          "flexion": -1
         },
         "neck_01": {
           "flexion": -6
@@ -437,67 +441,69 @@
           "flexion": -6
         },
         "thigh_r": {
-          "flexion": 28,
-          "abduction": 5,
-          "rotation": 6
+          "flexion": 42,
+          "abduction": 9,
+          "rotation": 8
         },
         "shin_r": {
-          "flexion": 26
+          "flexion": 38
         },
         "foot_r": {
           "dorsiflexion": 12
         },
         "thigh_l": {
-          "flexion": -6.5,
-          "abduction": 5,
-          "rotation": 6
+          "flexion": 2,
+          "abduction": 9,
+          "rotation": 8
         },
         "shin_l": {
-          "flexion": 5.5
+          "flexion": 18
         },
         "foot_l": {
-          "dorsiflexion": -30
+          "dorsiflexion": -10
         },
         "toes_l": {
-          "extension": 42
+          "extension": 34
         },
         "scapula_r": {
-          "protraction": 10,
+          "protraction": 14,
           "elevation": -2
         },
         "scapula_l": {
-          "protraction": 10,
+          "protraction": 14,
           "elevation": -2
         },
         "upper_arm_r": {
-          "horizontal": 12,
-          "flexion": 70,
-          "abduction": 14,
-          "rotation": -14
+          "horizontal": 0,
+          "flexion": 86,
+          "abduction": 2,
+          "rotation": -60
         },
         "upper_arm_l": {
-          "horizontal": 12,
-          "flexion": 70,
-          "abduction": 14,
-          "rotation": -14
+          "horizontal": 0,
+          "flexion": 86,
+          "abduction": 2,
+          "rotation": -60
         },
         "forearm_r": {
-          "flexion": 26
+          "flexion": 24
         },
         "forearm_l": {
-          "flexion": 26
+          "flexion": 24
         },
         "radius_r": {
-          "supination": -75
+          "supination": -15
         },
         "radius_l": {
-          "supination": -75
+          "supination": -15
         },
         "hand_r": {
-          "flexion": 0
+          "flexion": -16,
+          "deviation": -8
         },
         "hand_l": {
-          "flexion": 0
+          "flexion": -16,
+          "deviation": -8
         },
         "index_01_r": {
           "flexion": 76
@@ -630,7 +636,7 @@
       ],
       "use": {
         "drives": {
-          "pectoralis_major_sternocostal": 1.0,
+          "pectoralis_major_sternocostal": 1,
           "pectoralis_major_clavicular": 0.82,
           "pectoralis_major_abdominal": 0.76
         },
