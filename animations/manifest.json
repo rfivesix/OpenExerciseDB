@@ -2569,6 +2569,53 @@
       "source": "openexercisedb/gym-equipment-v1",
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
+    },
+    "1012": {
+      "clip_file": "clips/1012-alternating-bicep-curls.json",
+      "clip_name": "alternating_bicep_curl",
+      "variant_label": "Standing alternating dumbbell bicep curl with active supination",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "hands",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells, alternating bilateral with supination."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "high",
+        "drives": {
+          "biceps_brachii_long": 1.0,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.82,
+          "brachioradialis": 0.64
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.34
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Standing alternating dumbbell bicep curl with neutral start and active supination into peak contraction."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
     }
   }
 }
