@@ -1,0 +1,179 @@
+{
+  "flat_bench_db_single": {
+    "props": [
+      {
+        "id": "pad",
+        "kind": "box",
+        "at": [
+          0,
+          0.39,
+          -0.25
+        ],
+        "size": [
+          0.3,
+          0.06,
+          1.22
+        ],
+        "finish": "padding",
+        "edge": 0.015
+      },
+      {
+        "id": "frame_spine",
+        "kind": "box",
+        "at": [
+          0,
+          0.24,
+          -0.25
+        ],
+        "size": [
+          0.06,
+          0.06,
+          1.06
+        ],
+        "finish": "plain",
+        "edge": 0.006
+      },
+      {
+        "id": "riser_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.315,
+          0.2
+        ],
+        "size": [
+          0.06,
+          0.09,
+          0.14
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "riser_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.315,
+          -0.7
+        ],
+        "size": [
+          0.06,
+          0.09,
+          0.14
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "leg_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.19,
+          0.22
+        ],
+        "size": [
+          0.06,
+          0.34,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "leg_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.19,
+          -0.72
+        ],
+        "size": [
+          0.06,
+          0.34,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "foot_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.0225,
+          0.22
+        ],
+        "size": [
+          0.46,
+          0.045,
+          0.06
+        ],
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "foot_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.0225,
+          -0.72
+        ],
+        "size": [
+          0.54,
+          0.045,
+          0.06
+        ],
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_handle_r",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.015,
+        "length": 0.145,
+        "finish": "steel",
+        "edge": 0.003
+      },
+      {
+        "id": "db_head_r_a",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          -0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_head_r_b",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          0.1205,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.105,
+        "length": 0.095,
+        "finish": "rubber",
+        "edge": 0.008
+      }
+    ]
+  }
+}

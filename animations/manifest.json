@@ -4,6 +4,287 @@
   "rig_lock": "rig-lock.json",
   "muscle_map": "muscle-map.yaml",
   "exercises": {
+    "48": {
+      "clip_file": "clips/48-barbell-reverse-wrist-curl.json",
+      "clip_name": "barbell_reverse_wrist_curl",
+      "variant_label": "Seated pronated barbell reverse wrist curl (wrist extension on thighs)",
+      "setup": "flat_bench_bb_light",
+      "setup_file": "setups/flat_bench_bb_light.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 20,
+        "notes": "Light 20 kg barbell for seated wrist extension."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "extensor_carpi_radialis_longus": 1,
+          "extensor_carpi_radialis_brevis": 0.96,
+          "extensor_carpi_ulnaris": 0.94,
+          "extensor_digitorum": 0.82
+        },
+        "assists": {
+          "brachioradialis": 0.42,
+          "thumb_extensors": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.46,
+          "flexor_digitorum_profundus": 0.46,
+          "erector_spinae": 0.3,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated pronated barbell reverse wrist curl (wrist extension on thighs); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.85,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "51": {
+      "clip_file": "clips/51-barbell-wrist-curl.json",
+      "clip_name": "barbell_wrist_curl",
+      "variant_label": "Seated supinated barbell wrist curl (forearms braced on thighs)",
+      "setup": "flat_bench_bb_light",
+      "setup_file": "setups/flat_bench_bb_light.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 20,
+        "notes": "Light 20 kg barbell for seated wrist flexion."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "flexor_carpi_radialis": 1,
+          "flexor_carpi_ulnaris": 0.96,
+          "palmaris_longus": 0.88,
+          "flexor_digitorum_superficialis": 0.78,
+          "flexor_digitorum_profundus": 0.74
+        },
+        "assists": {
+          "flexor_pollicis_longus": 0.44,
+          "brachioradialis": 0.28
+        },
+        "holds": {
+          "erector_spinae": 0.3,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated supinated barbell wrist curl (forearms braced on thighs); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.85,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "73": {
+      "clip_file": "clips/73-bench-press.json",
+      "clip_name": "barbell_bench_press",
+      "variant_label": "Flat barbell bench press on competition flat bench with rack",
+      "setup": "flat_bench_bb",
+      "setup_file": "setups/flat_bench_bb.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 80,
+        "notes": "20 kg olympic barbell loaded with 20 kg + 10 kg plates per side."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "high",
+        "drives": {
+          "pectoralis_major_sternocostal": 1,
+          "pectoralis_major_clavicular": 0.82,
+          "pectoralis_major_abdominal": 0.78,
+          "triceps_lateral": 0.78,
+          "triceps_medial": 0.74,
+          "triceps_long": 0.64,
+          "deltoid_anterior": 0.72
+        },
+        "assists": {
+          "serratus_anterior": 0.42,
+          "pectoralis_minor": 0.3
+        },
+        "holds": {
+          "infraspinatus": 0.28,
+          "subscapularis": 0.3,
+          "flexor_digitorum_superficialis": 0.4,
+          "flexor_digitorum_profundus": 0.4,
+          "rectus_abdominis": 0.25
+        },
+        "notes": "Biomechanically solved flat barbell bench press with J-curve bar path and fixed grip."
+      },
+      "camera": {
+        "span": 3.05,
+        "targetY": 0.62
+      },
+      "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "91": {
+      "clip_file": "clips/91-barbell-biceps-curl.json",
+      "clip_name": "barbell_biceps_curl",
+      "variant_label": "Standing bilateral supinated Olympic barbell biceps curl",
+      "setup": "barbell_curl",
+      "setup_file": "setups/barbell_curl.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 30,
+        "notes": "Olympic barbell with light plates (30 kg total)."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.82,
+          "brachioradialis": 0.66
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.42,
+          "deltoid_anterior": 0.34
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.6,
+          "flexor_digitorum_profundus": 0.6,
+          "flexor_pollicis_longus": 0.35,
+          "rectus_abdominis": 0.28,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved standing bilateral supinated Olympic barbell biceps curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.75,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "92": {
+      "clip_file": "clips/92-dumbbell-biceps-curl.json",
+      "clip_name": "dumbbell_biceps_curl",
+      "variant_label": "Standing bilateral supinated dumbbell biceps curl",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells, bilateral standing curl."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.82,
+          "brachioradialis": 0.6
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.38,
+          "deltoid_anterior": 0.32
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing bilateral supinated dumbbell biceps curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "95": {
+      "clip_file": "clips/95-cable-biceps-curl.json",
+      "clip_name": "cable_biceps_curl",
+      "variant_label": "Standing low-pulley straight-bar cable biceps curl (supinated grip)",
+      "setup": "cable_tower_low_bar",
+      "setup_file": "setups/cable_tower_low_bar.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "straight_bar",
+        "reference_mass_kg": 20,
+        "notes": "Low cable tower pulley with straight bar attachment."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.72
+        },
+        "assists": {
+          "brachioradialis": 0.56,
+          "deltoid_anterior": 0.28
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.48,
+          "flexor_digitorum_profundus": 0.48,
+          "flexor_pollicis_longus": 0.35,
+          "rectus_abdominis": 0.38,
+          "erector_spinae": 0.34
+        },
+        "notes": "Biomechanically solved standing low-pulley straight-bar cable biceps curl (supinated grip); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.05,
+        "targetY": 1.05
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "152": {
       "clip_file": "clips/152-chin-up.json",
       "clip_name": "chin_up",
@@ -238,6 +519,99 @@
         "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
       }
     },
+    "202": {
+      "clip_file": "clips/202-dumbbell-concentration-curl.json",
+      "clip_name": "dumbbell_concentration_curl",
+      "variant_label": "Seated unilateral dumbbell concentration curl (elbow braced on inner thigh)",
+      "setup": "flat_bench_db_single",
+      "setup_file": "setups/flat_bench_db_single.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "single_dumbbell",
+        "reference_mass_kg": 10,
+        "notes": "Single 10 kg dumbbell, supinated unilateral concentration curl."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_short": 1,
+          "biceps_brachii_long": 0.94,
+          "brachialis": 0.88,
+          "brachioradialis": 0.62
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.28
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.26,
+          "erector_spinae": 0.28
+        },
+        "notes": "Biomechanically solved seated unilateral dumbbell concentration curl (elbow braced on inner thigh); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "204": {
+      "clip_file": "clips/204-dumbbell-incline-curl.json",
+      "clip_name": "dumbbell_incline_curl",
+      "variant_label": "Seated reclined supinated dumbbell incline curl on 55-deg bench",
+      "setup": "incline_bench_db",
+      "setup_file": "setups/incline_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells on incline bench."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.9,
+          "brachialis": 0.82,
+          "brachioradialis": 0.6
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.38,
+          "deltoid_anterior": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated reclined supinated dumbbell incline curl on 55-deg bench; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.82
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "237": {
       "clip_file": "clips/237-fly-with-cable.json",
       "clip_name": "cable_fly",
@@ -298,6 +672,54 @@
         "notes": "Static isometric hold wrapped as a 2-keyframe looping clip."
       },
       "source": "human-muscle-rig v1.2.0 example pose",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "272": {
+      "clip_file": "clips/272-hammer-curls.json",
+      "clip_name": "dumbbell_hammer_curl",
+      "variant_label": "Standing bilateral neutral-grip dumbbell hammer curl",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells in neutral grip."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachioradialis": 1,
+          "brachialis": 0.92,
+          "biceps_brachii_long": 0.74,
+          "biceps_brachii_short": 0.68
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.42,
+          "extensor_carpi_radialis_longus": 0.46,
+          "deltoid_anterior": 0.3
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing bilateral neutral-grip dumbbell hammer curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
@@ -487,6 +909,52 @@
         "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
       }
     },
+    "439": {
+      "clip_file": "clips/439-overhand-cable-curl.json",
+      "clip_name": "overhand_cable_curl",
+      "variant_label": "Standing mid-pulley pronated overhand cable curl toward upper chest",
+      "setup": "cable_tower_mid_bar",
+      "setup_file": "setups/cable_tower_mid_bar.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "straight_bar",
+        "reference_mass_kg": 15,
+        "notes": "Chest-height cable tower pulley with pronated straight bar."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 0.9,
+          "biceps_brachii_short": 0.94,
+          "brachialis": 0.88
+        },
+        "assists": {
+          "brachioradialis": 0.72,
+          "deltoid_anterior": 0.56,
+          "extensor_carpi_radialis_longus": 0.34
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.48,
+          "flexor_digitorum_profundus": 0.48,
+          "rectus_abdominis": 0.4,
+          "erector_spinae": 0.36
+        },
+        "notes": "Biomechanically solved standing mid-pulley pronated overhand cable curl toward upper chest; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.05,
+        "targetY": 1.08
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "454": {
       "clip_file": "clips/454-pike-push-up.json",
       "clip_name": "pike_push_up",
@@ -597,6 +1065,55 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review",
       "notes": "Compare grip width, hand contact, scapular elevation/depression, and ROM directly beside chin-up (#152)."
+    },
+    "495": {
+      "clip_file": "clips/495-reverse-curl.json",
+      "clip_name": "barbell_reverse_curl",
+      "variant_label": "Standing bilateral pronated barbell reverse curl",
+      "setup": "barbell_curl",
+      "setup_file": "setups/barbell_curl.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 20,
+        "notes": "Olympic barbell with pronated overhand grip (20 kg)."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachioradialis": 1,
+          "brachialis": 0.94,
+          "biceps_brachii_long": 0.66,
+          "biceps_brachii_short": 0.62
+        },
+        "assists": {
+          "extensor_carpi_radialis_longus": 0.54,
+          "extensor_carpi_radialis_brevis": 0.48,
+          "extensor_carpi_ulnaris": 0.42,
+          "extensor_digitorum": 0.38
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.58,
+          "flexor_digitorum_profundus": 0.58,
+          "flexor_pollicis_longus": 0.34,
+          "rectus_abdominis": 0.28,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved standing bilateral pronated barbell reverse curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.75,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
     },
     "507": {
       "clip_file": "clips/507-romanian-deadlift.json",
@@ -843,6 +1360,114 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
+    "615": {
+      "clip_file": "clips/615-squats.json",
+      "clip_name": "barbell_back_squat",
+      "variant_label": "Conventional barbell deadlift from floor (45 cm IPF bumper plates)",
+      "setup": "barbell_deadlift",
+      "setup_file": "setups/barbell_deadlift.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 120,
+        "notes": "20 kg olympic barbell loaded with 45 cm IPF bumper plates resting on floor."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "gluteus_maximus": 1,
+          "biceps_femoris_long": 0.88,
+          "semitendinosus": 0.84,
+          "semimembranosus": 0.84,
+          "erector_spinae": 0.92,
+          "deep_spinal_muscles": 0.86,
+          "adductor_magnus": 0.72
+        },
+        "assists": {
+          "vastus_lateralis": 0.62,
+          "vastus_medialis": 0.58,
+          "vastus_intermedius": 0.54,
+          "rectus_femoris": 0.46,
+          "biceps_femoris_short": 0.42,
+          "latissimus_dorsi": 0.56,
+          "trapezius_upper": 0.62,
+          "trapezius_middle": 0.52,
+          "rhomboids": 0.46
+        },
+        "holds": {
+          "flexor_digitorum_profundus": 0.78,
+          "flexor_digitorum_superficialis": 0.74,
+          "flexor_pollicis_longus": 0.45,
+          "rectus_abdominis": 0.5,
+          "external_oblique": 0.44,
+          "transversus_abdominis": 0.42,
+          "quadratus_lumborum": 0.45,
+          "soleus": 0.32
+        },
+        "notes": "Biomechanically authored gym equipment showcase clip; verify visually in 3D viewer."
+      },
+      "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review",
+      "camera": {
+        "span": 2.95,
+        "targetY": 0.92
+      },
+      "notes": "Standard High-Bar Barbell Back Squat (parallel / slightly below parallel, vertical bar path & CoM over midfoot)"
+    },
+    "621": {
+      "clip_file": "clips/92-dumbbell-biceps-curl.json",
+      "clip_name": "dumbbell_biceps_curl",
+      "variant_label": "Standing bilateral supinated dumbbell bicep curl",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells, bilateral standing curl."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.82,
+          "brachioradialis": 0.6
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.38,
+          "deltoid_anterior": 0.32
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing bilateral supinated dumbbell bicep curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "627": {
       "clip_file": "clips/627-stiff-legged-deadlifts.json",
       "clip_name": "stiff_legged_deadlift",
@@ -1003,6 +1628,145 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
+    "912": {
+      "clip_file": "clips/95-cable-biceps-curl.json",
+      "clip_name": "cable_biceps_curl",
+      "variant_label": "Standing straight-bar cable curl from low pulley",
+      "setup": "cable_tower_low_bar",
+      "setup_file": "setups/cable_tower_low_bar.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "straight_bar",
+        "reference_mass_kg": 20,
+        "notes": "Low cable tower pulley with straight bar attachment."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.72
+        },
+        "assists": {
+          "brachioradialis": 0.56,
+          "deltoid_anterior": 0.28
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.48,
+          "flexor_digitorum_profundus": 0.48,
+          "flexor_pollicis_longus": 0.35,
+          "rectus_abdominis": 0.38,
+          "erector_spinae": 0.34
+        },
+        "notes": "Biomechanically solved standing straight-bar cable curl from low pulley; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.05,
+        "targetY": 1.05
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "914": {
+      "clip_file": "clips/914-reverse-ez-bar-cable-curl.json",
+      "clip_name": "reverse_cable_curl",
+      "variant_label": "Standing low-pulley pronated reverse bar cable curl",
+      "setup": "cable_tower_low_ez_bar",
+      "setup_file": "setups/cable_tower_low_ez_bar.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "ez_bar",
+        "reference_mass_kg": 15,
+        "notes": "Low cable tower pulley with cambered EZ-bar attachment."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachialis": 1,
+          "brachioradialis": 0.96
+        },
+        "assists": {
+          "biceps_brachii_long": 0.62,
+          "biceps_brachii_short": 0.56,
+          "extensor_carpi_radialis_longus": 0.42,
+          "extensor_carpi_radialis_brevis": 0.4
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.46,
+          "flexor_digitorum_profundus": 0.46,
+          "rectus_abdominis": 0.36,
+          "erector_spinae": 0.34
+        },
+        "notes": "Biomechanically solved standing low-pulley pronated reverse bar cable curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.05,
+        "targetY": 1.05
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1012": {
+      "clip_file": "clips/1012-alternating-bicep-curls.json",
+      "clip_name": "alternating_bicep_curl",
+      "variant_label": "Standing alternating dumbbell bicep curl with active supination",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "hands",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells, alternating bilateral with supination."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "high",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.82,
+          "brachioradialis": 0.64
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.34
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Standing alternating dumbbell bicep curl with neutral start and active supination into peak contraction."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "1088": {
       "clip_file": "clips/1088-dumbbell-sumo-deadlift.json",
       "clip_name": "dumbbell_sumo_deadlift",
@@ -1053,6 +1817,97 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
+    "1109": {
+      "clip_file": "clips/1109-cable-concentration-curl.json",
+      "clip_name": "cable_concentration_curl",
+      "variant_label": "Seated unilateral low-pulley cable concentration curl on flat bench",
+      "setup": "cable_tower_low_bench_handle",
+      "setup_file": "setups/cable_tower_low_bench_handle.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "single_d_handle",
+        "reference_mass_kg": 10,
+        "notes": "Seated on flat bench facing low cable pulley with single D-handle."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 0.96,
+          "biceps_brachii_short": 1,
+          "brachialis": 0.88
+        },
+        "assists": {
+          "brachioradialis": 0.54
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.48,
+          "flexor_digitorum_profundus": 0.48,
+          "rectus_abdominis": 0.34,
+          "erector_spinae": 0.36
+        },
+        "notes": "Biomechanically solved seated unilateral low-pulley cable concentration curl on flat bench; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.45,
+        "targetY": 0.98
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1192": {
+      "clip_file": "clips/1012-alternating-bicep-curls.json",
+      "clip_name": "alternating_bicep_curl",
+      "variant_label": "Standing alternating dumbbell biceps curl (supinated)",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "hands",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells, alternating bilateral with supination."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "high",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.82,
+          "brachioradialis": 0.64
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.34
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Standing alternating dumbbell bicep curl with neutral start and active supination into peak contraction."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "1198": {
       "clip_file": "clips/1198-inverted-row.json",
       "clip_name": "inverted_row",
@@ -1097,6 +1952,200 @@
         },
         "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
       }
+    },
+    "1205": {
+      "clip_file": "clips/1205-dumbbell-wrist-curl.json",
+      "clip_name": "dumbbell_wrist_curl",
+      "variant_label": "Seated supinated dumbbell wrist curl (forearms braced on thighs)",
+      "setup": "flat_bench_db",
+      "setup_file": "setups/flat_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells for seated wrist flexion."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "flexor_carpi_radialis": 1,
+          "flexor_carpi_ulnaris": 0.96,
+          "palmaris_longus": 0.88,
+          "flexor_digitorum_superficialis": 0.78,
+          "flexor_digitorum_profundus": 0.74
+        },
+        "assists": {
+          "flexor_pollicis_longus": 0.44,
+          "brachioradialis": 0.28
+        },
+        "holds": {
+          "erector_spinae": 0.3,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated supinated dumbbell wrist curl (forearms braced on thighs); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1224": {
+      "clip_file": "clips/1224-dumbbell-drag-curl.json",
+      "clip_name": "dumbbell_drag_curl",
+      "variant_label": "Standing bilateral dumbbell drag curl (elbows pulled back)",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells dragged close along torso."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.86,
+          "brachialis": 0.82
+        },
+        "assists": {
+          "deltoid_posterior": 0.42,
+          "trapezius_middle": 0.36,
+          "rhomboids": 0.34,
+          "brachioradialis": 0.48
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.26,
+          "erector_spinae": 0.28
+        },
+        "notes": "Biomechanically solved standing bilateral dumbbell drag curl (elbows pulled back); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1225": {
+      "clip_file": "clips/1225-dumbbell-wide-biceps-curl.json",
+      "clip_name": "dumbbell_wide_biceps_curl",
+      "variant_label": "Standing bilateral wide-angled supinated dumbbell biceps curl",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells angled outward toward outer shoulders."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_short": 1,
+          "biceps_brachii_long": 0.86,
+          "brachialis": 0.82
+        },
+        "assists": {
+          "brachioradialis": 0.54,
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.34,
+          "infraspinatus": 0.28
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing bilateral wide-angled supinated dumbbell biceps curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1226": {
+      "clip_file": "clips/1226-dumbbell-biceps-curl-to-overhead-press.json",
+      "clip_name": "dumbbell_curl_to_press",
+      "variant_label": "Standing dumbbell biceps curl to overhead press",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells curled then pressed overhead."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 0.92,
+          "biceps_brachii_short": 0.88,
+          "deltoid_anterior": 1,
+          "deltoid_lateral": 0.84,
+          "triceps_lateral": 0.72,
+          "triceps_medial": 0.68
+        },
+        "assists": {
+          "brachialis": 0.74,
+          "brachioradialis": 0.52,
+          "triceps_long": 0.56,
+          "trapezius_upper": 0.54,
+          "serratus_anterior": 0.5,
+          "pectoralis_major_clavicular": 0.42
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.56,
+          "flexor_digitorum_profundus": 0.56,
+          "flexor_pollicis_longus": 0.34,
+          "rectus_abdominis": 0.34,
+          "erector_spinae": 0.36
+        },
+        "notes": "Biomechanically solved standing dumbbell biceps curl to overhead press; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
     },
     "1245": {
       "clip_file": "clips/1245-front-lever.json",
@@ -1230,6 +2279,101 @@
         "notes": "Biomechanically authored cable chest fly variant; verify visually in 3D viewer."
       },
       "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1289": {
+      "clip_file": "clips/1289-seated-dumbbell-curls.json",
+      "clip_name": "seated_dumbbell_curl",
+      "variant_label": "Seated upright bilateral supinated dumbbell curl on flat bench",
+      "setup": "flat_bench_db",
+      "setup_file": "setups/flat_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells seated on flat bench."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.82,
+          "brachioradialis": 0.64
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.34
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated upright bilateral supinated dumbbell curl on flat bench; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1290": {
+      "clip_file": "clips/495-reverse-curl.json",
+      "clip_name": "barbell_reverse_curl",
+      "variant_label": "Standing bilateral reverse-grip barbell curl (pronated grip)",
+      "setup": "barbell_curl",
+      "setup_file": "setups/barbell_curl.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 20,
+        "notes": "Olympic barbell with pronated overhand grip (20 kg)."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachioradialis": 1,
+          "brachialis": 0.94,
+          "biceps_brachii_long": 0.66,
+          "biceps_brachii_short": 0.62
+        },
+        "assists": {
+          "extensor_carpi_radialis_longus": 0.54,
+          "extensor_carpi_radialis_brevis": 0.48,
+          "extensor_carpi_ulnaris": 0.42,
+          "extensor_digitorum": 0.38
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.58,
+          "flexor_digitorum_profundus": 0.58,
+          "flexor_pollicis_longus": 0.34,
+          "rectus_abdominis": 0.28,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved standing bilateral reverse-grip barbell curl (pronated grip); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.75,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
@@ -1387,6 +2531,51 @@
         "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
       }
     },
+    "1333": {
+      "clip_file": "clips/1205-dumbbell-wrist-curl.json",
+      "clip_name": "dumbbell_wrist_curl",
+      "variant_label": "Seated underhand dumbbell wrist curl (supinated wrist flexion)",
+      "setup": "flat_bench_db",
+      "setup_file": "setups/flat_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells for seated wrist flexion."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "flexor_carpi_radialis": 1,
+          "flexor_carpi_ulnaris": 0.96,
+          "palmaris_longus": 0.88,
+          "flexor_digitorum_superficialis": 0.78,
+          "flexor_digitorum_profundus": 0.74
+        },
+        "assists": {
+          "flexor_pollicis_longus": 0.44,
+          "brachioradialis": 0.28
+        },
+        "holds": {
+          "erector_spinae": 0.3,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated underhand dumbbell wrist curl (supinated wrist flexion); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "1370": {
       "clip_file": "clips/1370-dumbbell-deadlift.json",
       "clip_name": "dumbbell_deadlift",
@@ -1487,6 +2676,99 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
+    "1448": {
+      "clip_file": "clips/1448-seated-w-curl-with-dumbbells.json",
+      "clip_name": "seated_incline_w_curl",
+      "variant_label": "Seated incline dumbbell W-curl (elbows tucked, forearms angled outward)",
+      "setup": "incline_bench_db",
+      "setup_file": "setups/incline_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells curled outward in a W path on incline bench."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_short": 1,
+          "biceps_brachii_long": 0.88,
+          "brachialis": 0.82,
+          "brachioradialis": 0.62
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.32
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated incline dumbbell W-curl (elbows tucked, forearms angled outward); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.82
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1465": {
+      "clip_file": "clips/1465-dumbbell-spider-curl.json",
+      "clip_name": "dumbbell_spider_curl",
+      "variant_label": "Prone chest-supported dumbbell spider curl on incline bench",
+      "setup": "incline_bench_db",
+      "setup_file": "setups/incline_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells with chest prone on incline bench."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_short": 1,
+          "biceps_brachii_long": 0.88,
+          "brachialis": 0.84,
+          "brachioradialis": 0.62
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.56,
+          "flexor_digitorum_profundus": 0.56,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.26,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved prone chest-supported dumbbell spider curl on incline bench; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.82
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "1469": {
       "clip_file": "clips/1469-bent-over-cable-flye.json",
       "clip_name": "cable_fly_bent_over",
@@ -1532,6 +2814,104 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
+    "1482": {
+      "clip_file": "clips/1482-dumbbell-cheat-curl.json",
+      "clip_name": "dumbbell_cheat_curl",
+      "variant_label": "Standing dumbbell cheat curl with hip drive and controlled eccentric",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells with slight hip hinge momentum and strict eccentric."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.88,
+          "brachioradialis": 0.66
+        },
+        "assists": {
+          "gluteus_maximus": 0.38,
+          "erector_spinae": 0.44,
+          "deltoid_anterior": 0.38,
+          "flexor_carpi_radialis": 0.42
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.6,
+          "flexor_digitorum_profundus": 0.6,
+          "flexor_pollicis_longus": 0.36,
+          "rectus_abdominis": 0.34,
+          "quadratus_lumborum": 0.3
+        },
+        "notes": "Biomechanically solved standing dumbbell cheat curl with hip drive and controlled eccentric; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1483": {
+      "clip_file": "clips/1483-biceps-curl-trifecta.json",
+      "clip_name": "biceps_curl_trifecta",
+      "variant_label": "Standing dumbbell biceps curl trifecta (supinated, pronated cross-body, external)",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells across 3 curl phases."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.98,
+          "brachialis": 0.94
+        },
+        "assists": {
+          "brachioradialis": 0.78,
+          "infraspinatus": 0.46,
+          "teres_minor": 0.42,
+          "deltoid_anterior": 0.32,
+          "extensor_carpi_radialis_longus": 0.44
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.56,
+          "flexor_digitorum_profundus": 0.56,
+          "flexor_pollicis_longus": 0.34,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing dumbbell biceps curl trifecta (supinated, pronated cross-body, external); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "1484": {
       "clip_file": "clips/1484-omni-cable-crossover.json",
       "clip_name": "cable_fly_omni",
@@ -1574,6 +2954,288 @@
         "notes": "Biomechanically authored cable chest fly variant; verify visually in 3D viewer."
       },
       "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1493": {
+      "clip_file": "clips/1493-cable-bayesian-curl.json",
+      "clip_name": "cable_bayesian_curl",
+      "variant_label": "Standing forward-facing-away dual low-pulley cable Bayesian curl",
+      "setup": "dual_cable_crossover_low",
+      "setup_file": "setups/dual_cable_crossover_low.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "dual_d_handles",
+        "reference_mass_kg": 15,
+        "notes": "Dual low cable crossover pulleys behind torso."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1
+        },
+        "assists": {
+          "biceps_brachii_short": 0.76,
+          "brachialis": 0.74,
+          "brachioradialis": 0.48,
+          "deltoid_anterior": 0.28
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.46,
+          "flexor_digitorum_profundus": 0.46,
+          "rectus_abdominis": 0.42,
+          "erector_spinae": 0.36,
+          "gluteus_maximus": 0.28
+        },
+        "notes": "Biomechanically solved standing forward-facing-away dual low-pulley cable Bayesian curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.95,
+        "targetY": 1.08
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1502": {
+      "clip_file": "clips/1502-db-cross-body-hammer-curls.json",
+      "clip_name": "cross_body_hammer_curl",
+      "variant_label": "Standing alternating cross-body dumbbell hammer curl",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells, alternating cross-body neutral grip."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachialis": 1,
+          "brachioradialis": 0.94,
+          "biceps_brachii_long": 0.72,
+          "biceps_brachii_short": 0.66
+        },
+        "assists": {
+          "deltoid_anterior": 0.36,
+          "pectoralis_major_clavicular": 0.28,
+          "flexor_carpi_radialis": 0.4,
+          "extensor_carpi_radialis_longus": 0.44
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing alternating cross-body dumbbell hammer curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1511": {
+      "clip_file": "clips/1511-kong-curl.json",
+      "clip_name": "kong_curl",
+      "variant_label": "Standing alternating Kong curl (45-deg pronated brachialis curl)",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells curled thumb-first toward upper chest."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachialis": 1
+        },
+        "assists": {
+          "brachioradialis": 0.78,
+          "biceps_brachii_long": 0.66,
+          "biceps_brachii_short": 0.62,
+          "deltoid_anterior": 0.4,
+          "pectoralis_major_clavicular": 0.32,
+          "extensor_carpi_radialis_longus": 0.42
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing alternating Kong curl (45-deg pronated brachialis curl); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1512": {
+      "clip_file": "clips/1512-drop-curl.json",
+      "clip_name": "drop_curl",
+      "variant_label": "Standing alternating dumbbell drop curl (isometric top hold)",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells with alternating isometric peak hold."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.96
+        },
+        "assists": {
+          "brachioradialis": 0.56,
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.56,
+          "flexor_digitorum_profundus": 0.56,
+          "flexor_pollicis_longus": 0.34,
+          "rectus_abdominis": 0.26,
+          "erector_spinae": 0.28
+        },
+        "notes": "Biomechanically solved standing alternating dumbbell drop curl (isometric top hold); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1530": {
+      "clip_file": "clips/1530-lying-dumbbell-curl.json",
+      "clip_name": "lying_dumbbell_curl",
+      "variant_label": "Supine lying bilateral dumbbell curl on flat bench",
+      "setup": "flat_bench_db_supine",
+      "setup_file": "setups/flat_bench_db_supine.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells lying supine on flat bench."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.9,
+          "brachialis": 0.82,
+          "brachioradialis": 0.6
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.38,
+          "deltoid_anterior": 0.38
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved supine lying bilateral dumbbell curl on flat bench; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.8,
+        "targetY": 0.62
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1531": {
+      "clip_file": "clips/95-cable-biceps-curl.json",
+      "clip_name": "cable_biceps_curl",
+      "variant_label": "Standing low-pulley cable biceps curl (straight bar)",
+      "setup": "cable_tower_low_bar",
+      "setup_file": "setups/cable_tower_low_bar.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "straight_bar",
+        "reference_mass_kg": 20,
+        "notes": "Low cable tower pulley with straight bar attachment."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.72
+        },
+        "assists": {
+          "brachioradialis": 0.56,
+          "deltoid_anterior": 0.28
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.48,
+          "flexor_digitorum_profundus": 0.48,
+          "flexor_pollicis_longus": 0.35,
+          "rectus_abdominis": 0.38,
+          "erector_spinae": 0.34
+        },
+        "notes": "Biomechanically solved standing low-pulley cable biceps curl (straight bar); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.05,
+        "targetY": 1.05
+      },
+      "source": "openexercisedb/arm-curls-v1",
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
@@ -1665,6 +3327,53 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
+    "1608": {
+      "clip_file": "clips/1608-bodyweight-biceps-curl.json",
+      "clip_name": "bodyweight_biceps_curl",
+      "variant_label": "Inverted bodyweight biceps curl on low bar (supinated grip)",
+      "setup": "low_bar",
+      "setup_file": "setups/low_bar.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "bodyweight",
+        "notes": "Inverted bodyweight biceps curl on low bar."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.76
+        },
+        "assists": {
+          "brachioradialis": 0.56,
+          "deltoid_anterior": 0.34,
+          "latissimus_dorsi": 0.32,
+          "rhomboids": 0.28
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.54,
+          "flexor_digitorum_profundus": 0.54,
+          "flexor_pollicis_longus": 0.38,
+          "rectus_abdominis": 0.44,
+          "gluteus_maximus": 0.36,
+          "erector_spinae": 0.42
+        },
+        "notes": "Biomechanically solved inverted bodyweight biceps curl on low bar (supinated grip); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.6,
+        "targetY": 0.95
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "1652": {
       "clip_file": "clips/1652-dumbbell-romanian-deadlift.json",
       "clip_name": "dumbbell_romanian_deadlift",
@@ -1711,6 +3420,105 @@
         "notes": "Biomechanically authored deadlift variant; verify visually in 3D viewer."
       },
       "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1666": {
+      "clip_file": "clips/1666-curl-with-shoulder-elevated.json",
+      "clip_name": "elevated_shoulder_db_curl",
+      "variant_label": "Standing unilateral dumbbell curl with upper arm elevated at shoulder height",
+      "setup": "dumbbell_single_r",
+      "setup_file": "setups/dumbbell_single_r.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "single_dumbbell",
+        "reference_mass_kg": 10,
+        "notes": "Single 10 kg dumbbell with working shoulder flexed to 90 deg."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.94
+        },
+        "assists": {
+          "brachialis": 0.8,
+          "brachioradialis": 0.54,
+          "deltoid_anterior": 0.72,
+          "deltoid_lateral": 0.42,
+          "serratus_anterior": 0.36,
+          "flexor_carpi_radialis": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.28,
+          "erector_spinae": 0.3,
+          "external_oblique": 0.28
+        },
+        "notes": "Biomechanically solved standing unilateral dumbbell curl with upper arm elevated at shoulder height; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1683": {
+      "clip_file": "clips/1683-zottman-curl.json",
+      "clip_name": "zottman_curl",
+      "variant_label": "Standing dumbbell Zottman curl (supinated up, pronated down)",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells with supinated concentric and pronated eccentric."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 0.96,
+          "biceps_brachii_short": 0.92,
+          "brachialis": 0.96,
+          "brachioradialis": 0.94
+        },
+        "assists": {
+          "extensor_carpi_radialis_longus": 0.56,
+          "extensor_carpi_radialis_brevis": 0.52,
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.3
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.58,
+          "flexor_digitorum_profundus": 0.58,
+          "flexor_pollicis_longus": 0.34,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing dumbbell Zottman curl (supinated up, pronated down); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
@@ -2038,6 +3846,114 @@
         "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
       }
     },
+    "1771": {
+      "clip_file": "clips/1771-cable-wrist-curl.json",
+      "clip_name": "cable_wrist_curl",
+      "variant_label": "Seated low-pulley straight-bar cable wrist curl (forearms braced on thighs)",
+      "setup": "cable_tower_low_bench_bar",
+      "setup_file": "setups/cable_tower_low_bench_bar.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "straight_bar",
+        "reference_mass_kg": 10,
+        "notes": "Low cable tower pulley with straight bar for seated forearm-supported wrist curl."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "flexor_carpi_radialis": 1,
+          "flexor_carpi_ulnaris": 0.96,
+          "palmaris_longus": 0.88,
+          "flexor_digitorum_superficialis": 0.78,
+          "flexor_digitorum_profundus": 0.74
+        },
+        "assists": {
+          "flexor_pollicis_longus": 0.44,
+          "brachioradialis": 0.28
+        },
+        "holds": {
+          "biceps_brachii_short": 0.28,
+          "rectus_abdominis": 0.36,
+          "erector_spinae": 0.34,
+          "vastus_lateralis": 0.26
+        },
+        "notes": "Biomechanically solved standing unilateral low-pulley cable wrist curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.95,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "1801": {
+      "clip_file": "clips/1801-barbell-full-squat.json",
+      "clip_name": "barbell_full_squat",
+      "variant_label": "Conventional barbell deadlift from floor (45 cm IPF bumper plates)",
+      "setup": "barbell_deadlift",
+      "setup_file": "setups/barbell_deadlift.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 120,
+        "notes": "20 kg olympic barbell loaded with 45 cm IPF bumper plates resting on floor."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "gluteus_maximus": 1,
+          "biceps_femoris_long": 0.88,
+          "semitendinosus": 0.84,
+          "semimembranosus": 0.84,
+          "erector_spinae": 0.92,
+          "deep_spinal_muscles": 0.86,
+          "adductor_magnus": 0.72
+        },
+        "assists": {
+          "vastus_lateralis": 0.62,
+          "vastus_medialis": 0.58,
+          "vastus_intermedius": 0.54,
+          "rectus_femoris": 0.46,
+          "biceps_femoris_short": 0.42,
+          "latissimus_dorsi": 0.56,
+          "trapezius_upper": 0.62,
+          "trapezius_middle": 0.52,
+          "rhomboids": 0.46
+        },
+        "holds": {
+          "flexor_digitorum_profundus": 0.78,
+          "flexor_digitorum_superficialis": 0.74,
+          "flexor_pollicis_longus": 0.45,
+          "rectus_abdominis": 0.5,
+          "external_oblique": 0.44,
+          "transversus_abdominis": 0.42,
+          "quadratus_lumborum": 0.45,
+          "soleus": 0.32
+        },
+        "notes": "Biomechanically authored gym equipment showcase clip; verify visually in 3D viewer."
+      },
+      "source": "openexercisedb/gym-equipment-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review",
+      "camera": {
+        "span": 2.95,
+        "targetY": 0.92
+      },
+      "notes": "Deep Ass-to-Grass Barbell Full Squat (hips well below knees, CoM over midfoot)"
+    },
     "1846": {
       "clip_file": "clips/1846-side-split.json",
       "clip_name": "side_split",
@@ -2078,6 +3994,52 @@
         "confidence": "medium",
         "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
       }
+    },
+    "1881": {
+      "clip_file": "clips/1881-db-wrist-extension.json",
+      "clip_name": "dumbbell_reverse_wrist_curl",
+      "variant_label": "Seated pronated dumbbell wrist extension (reverse wrist curl)",
+      "setup": "flat_bench_db",
+      "setup_file": "setups/flat_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells for seated wrist extension."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "extensor_carpi_radialis_longus": 1,
+          "extensor_carpi_radialis_brevis": 0.96,
+          "extensor_carpi_ulnaris": 0.94,
+          "extensor_digitorum": 0.82
+        },
+        "assists": {
+          "brachioradialis": 0.42,
+          "thumb_extensors": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.46,
+          "flexor_digitorum_profundus": 0.46,
+          "erector_spinae": 0.3,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated pronated dumbbell wrist extension (reverse wrist curl); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
     },
     "1922": {
       "clip_file": "clips/1922-seated-cable-chest-fly.json",
@@ -2124,6 +4086,53 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
+    "1931": {
+      "clip_file": "clips/1465-dumbbell-spider-curl.json",
+      "clip_name": "dumbbell_spider_curl",
+      "variant_label": "Prone chest-supported dumbbell spider curl on 45-deg incline bench",
+      "setup": "incline_bench_db",
+      "setup_file": "setups/incline_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells with chest prone on incline bench."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_short": 1,
+          "biceps_brachii_long": 0.88,
+          "brachialis": 0.84,
+          "brachioradialis": 0.62
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "deltoid_anterior": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.56,
+          "flexor_digitorum_profundus": 0.56,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.26,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved prone chest-supported dumbbell spider curl on 45-deg incline bench; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.82
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
     "1938": {
       "clip_file": "clips/1938-cat-cow-stretch.json",
       "clip_name": "cat_cow",
@@ -2154,6 +4163,99 @@
         },
         "notes": "Upstream inverse-dynamics/static-optimization estimate (ADR 11) from human-muscle-rig."
       }
+    },
+    "2452": {
+      "clip_file": "clips/51-barbell-wrist-curl.json",
+      "clip_name": "barbell_wrist_curl",
+      "variant_label": "Supinated barbell wrist curl (forearms supported)",
+      "setup": "flat_bench_bb_light",
+      "setup_file": "setups/flat_bench_bb_light.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 20,
+        "notes": "Light 20 kg barbell for wrist flexion."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "flexor_carpi_radialis": 1,
+          "flexor_carpi_ulnaris": 0.96,
+          "palmaris_longus": 0.88,
+          "flexor_digitorum_superficialis": 0.78,
+          "flexor_digitorum_profundus": 0.74
+        },
+        "assists": {
+          "flexor_pollicis_longus": 0.44,
+          "brachioradialis": 0.28
+        },
+        "holds": {
+          "erector_spinae": 0.3,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved supinated barbell wrist curl (forearms supported); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.85,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "2504": {
+      "clip_file": "clips/272-hammer-curls.json",
+      "clip_name": "dumbbell_hammer_curl",
+      "variant_label": "Standing bilateral dumbbell hammer curls (neutral grip)",
+      "setup": "dumbbells_pair",
+      "setup_file": "setups/dumbbells_pair.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells in neutral grip."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachioradialis": 1,
+          "brachialis": 0.92,
+          "biceps_brachii_long": 0.74,
+          "biceps_brachii_short": 0.68
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.42,
+          "extensor_carpi_radialis_longus": 0.46,
+          "deltoid_anterior": 0.3
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing bilateral dumbbell hammer curls (neutral grip); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
     },
     "2525": {
       "clip_file": "clips/2525-couch-stretch.json",
@@ -2337,128 +4439,6 @@
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     },
-    "615": {
-      "clip_file": "clips/615-squats.json",
-      "clip_name": "barbell_back_squat",
-      "variant_label": "Conventional barbell deadlift from floor (45 cm IPF bumper plates)",
-      "setup": "barbell_deadlift",
-      "setup_file": "setups/barbell_deadlift.json",
-      "bodies": [
-        "male",
-        "female"
-      ],
-      "mirror_supported": true,
-      "load_model": {
-        "mode": "gravity_external",
-        "attachment": "olympic_barbell",
-        "reference_mass_kg": 120,
-        "notes": "20 kg olympic barbell loaded with 45 cm IPF bumper plates resting on floor."
-      },
-      "roles_overlay": {
-        "source": "human_curated",
-        "confidence": "medium",
-        "drives": {
-          "gluteus_maximus": 1,
-          "biceps_femoris_long": 0.88,
-          "semitendinosus": 0.84,
-          "semimembranosus": 0.84,
-          "erector_spinae": 0.92,
-          "deep_spinal_muscles": 0.86,
-          "adductor_magnus": 0.72
-        },
-        "assists": {
-          "vastus_lateralis": 0.62,
-          "vastus_medialis": 0.58,
-          "vastus_intermedius": 0.54,
-          "rectus_femoris": 0.46,
-          "biceps_femoris_short": 0.42,
-          "latissimus_dorsi": 0.56,
-          "trapezius_upper": 0.62,
-          "trapezius_middle": 0.52,
-          "rhomboids": 0.46
-        },
-        "holds": {
-          "flexor_digitorum_profundus": 0.78,
-          "flexor_digitorum_superficialis": 0.74,
-          "flexor_pollicis_longus": 0.45,
-          "rectus_abdominis": 0.5,
-          "external_oblique": 0.44,
-          "transversus_abdominis": 0.42,
-          "quadratus_lumborum": 0.45,
-          "soleus": 0.32
-        },
-        "notes": "Biomechanically authored gym equipment showcase clip; verify visually in 3D viewer."
-      },
-      "source": "openexercisedb/gym-equipment-v1",
-      "license": "CC-BY-4.0",
-      "review_status": "needs_review",
-      "camera": {
-        "span": 2.95,
-        "targetY": 0.92
-      },
-      "notes": "Standard High-Bar Barbell Back Squat (parallel / slightly below parallel, vertical bar path & CoM over midfoot)"
-    },
-    "1801": {
-      "clip_file": "clips/1801-barbell-full-squat.json",
-      "clip_name": "barbell_full_squat",
-      "variant_label": "Conventional barbell deadlift from floor (45 cm IPF bumper plates)",
-      "setup": "barbell_deadlift",
-      "setup_file": "setups/barbell_deadlift.json",
-      "bodies": [
-        "male",
-        "female"
-      ],
-      "mirror_supported": true,
-      "load_model": {
-        "mode": "gravity_external",
-        "attachment": "olympic_barbell",
-        "reference_mass_kg": 120,
-        "notes": "20 kg olympic barbell loaded with 45 cm IPF bumper plates resting on floor."
-      },
-      "roles_overlay": {
-        "source": "human_curated",
-        "confidence": "medium",
-        "drives": {
-          "gluteus_maximus": 1,
-          "biceps_femoris_long": 0.88,
-          "semitendinosus": 0.84,
-          "semimembranosus": 0.84,
-          "erector_spinae": 0.92,
-          "deep_spinal_muscles": 0.86,
-          "adductor_magnus": 0.72
-        },
-        "assists": {
-          "vastus_lateralis": 0.62,
-          "vastus_medialis": 0.58,
-          "vastus_intermedius": 0.54,
-          "rectus_femoris": 0.46,
-          "biceps_femoris_short": 0.42,
-          "latissimus_dorsi": 0.56,
-          "trapezius_upper": 0.62,
-          "trapezius_middle": 0.52,
-          "rhomboids": 0.46
-        },
-        "holds": {
-          "flexor_digitorum_profundus": 0.78,
-          "flexor_digitorum_superficialis": 0.74,
-          "flexor_pollicis_longus": 0.45,
-          "rectus_abdominis": 0.5,
-          "external_oblique": 0.44,
-          "transversus_abdominis": 0.42,
-          "quadratus_lumborum": 0.45,
-          "soleus": 0.32
-        },
-        "notes": "Biomechanically authored gym equipment showcase clip; verify visually in 3D viewer."
-      },
-      "source": "openexercisedb/gym-equipment-v1",
-      "license": "CC-BY-4.0",
-      "review_status": "needs_review",
-      "camera": {
-        "span": 2.95,
-        "targetY": 0.92
-      },
-      "notes": "Deep Ass-to-Grass Barbell Full Squat (hips well below knees, CoM over midfoot)"
-    },
     "x-192262dfff01": {
       "clip_file": "clips/x-192262dfff01-barbell-pause-squat.json",
       "clip_name": "barbell_pause_squat",
@@ -2520,60 +4500,10 @@
       },
       "notes": "Barbell Pause Squat with 1.8s isometric hold at the bottom before driving up"
     },
-    "73": {
-      "clip_file": "clips/73-bench-press.json",
-      "clip_name": "barbell_bench_press",
-      "variant_label": "Flat barbell bench press on competition flat bench with rack",
-      "setup": "flat_bench_bb",
-      "setup_file": "setups/flat_bench_bb.json",
-      "bodies": [
-        "male",
-        "female"
-      ],
-      "mirror_supported": true,
-      "load_model": {
-        "mode": "gravity_external",
-        "attachment": "olympic_barbell",
-        "reference_mass_kg": 80,
-        "notes": "20 kg olympic barbell loaded with 20 kg + 10 kg plates per side."
-      },
-      "roles_overlay": {
-        "source": "human_curated",
-        "confidence": "high",
-        "drives": {
-          "pectoralis_major_sternocostal": 1.0,
-          "pectoralis_major_clavicular": 0.82,
-          "pectoralis_major_abdominal": 0.78,
-          "triceps_lateral": 0.78,
-          "triceps_medial": 0.74,
-          "triceps_long": 0.64,
-          "deltoid_anterior": 0.72
-        },
-        "assists": {
-          "serratus_anterior": 0.42,
-          "pectoralis_minor": 0.3
-        },
-        "holds": {
-          "infraspinatus": 0.28,
-          "subscapularis": 0.3,
-          "flexor_digitorum_superficialis": 0.4,
-          "flexor_digitorum_profundus": 0.4,
-          "rectus_abdominis": 0.25
-        },
-        "notes": "Biomechanically solved flat barbell bench press with J-curve bar path and fixed grip."
-      },
-      "camera": {
-        "span": 3.05,
-        "targetY": 0.62
-      },
-      "source": "openexercisedb/gym-equipment-v1",
-      "license": "CC-BY-4.0",
-      "review_status": "needs_review"
-    },
-    "1012": {
-      "clip_file": "clips/1012-alternating-bicep-curls.json",
-      "clip_name": "alternating_bicep_curl",
-      "variant_label": "Standing alternating dumbbell bicep curl with active supination",
+    "x-b72ff9856cf1": {
+      "clip_file": "clips/x-b72ff9856cf1-dumbbell-reverse-curl.json",
+      "clip_name": "dumbbell_reverse_curl",
+      "variant_label": "Standing bilateral pronated dumbbell reverse curl",
       "setup": "dumbbells_pair",
       "setup_file": "setups/dumbbells_pair.json",
       "bodies": [
@@ -2583,37 +4513,466 @@
       "mirror_supported": true,
       "load_model": {
         "mode": "gravity_external",
-        "attachment": "hands",
+        "attachment": "dumbbells_pair",
         "reference_mass_kg": 20,
-        "notes": "Pair of 10 kg dumbbells, alternating bilateral with supination."
+        "notes": "Pair of 10 kg dumbbells with pronated overhand grip."
       },
       "roles_overlay": {
         "source": "human_curated",
-        "confidence": "high",
+        "confidence": "medium",
         "drives": {
-          "biceps_brachii_long": 1.0,
-          "biceps_brachii_short": 0.96,
-          "brachialis": 0.82,
-          "brachioradialis": 0.64
+          "brachioradialis": 1,
+          "brachialis": 0.92
         },
         "assists": {
-          "flexor_carpi_radialis": 0.4,
-          "deltoid_anterior": 0.34
+          "biceps_brachii_long": 0.62,
+          "biceps_brachii_short": 0.58,
+          "extensor_carpi_radialis_longus": 0.64,
+          "extensor_carpi_radialis_brevis": 0.6,
+          "extensor_carpi_ulnaris": 0.48,
+          "deltoid_anterior": 0.28
         },
         "holds": {
-          "flexor_digitorum_superficialis": 0.55,
-          "flexor_digitorum_profundus": 0.55,
-          "flexor_pollicis_longus": 0.32,
+          "flexor_digitorum_superficialis": 0.58,
+          "flexor_digitorum_profundus": 0.58,
+          "flexor_pollicis_longus": 0.34,
+          "extensor_digitorum": 0.42,
           "rectus_abdominis": 0.24,
           "erector_spinae": 0.26
         },
-        "notes": "Standing alternating dumbbell bicep curl with neutral start and active supination into peak contraction."
+        "notes": "Biomechanically solved standing bilateral pronated dumbbell reverse curl; verify visually in 3D viewer."
       },
       "camera": {
         "span": 2.35,
         "targetY": 0.92
       },
-      "source": "openexercisedb/gym-equipment-v1",
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-d869c431c6d6": {
+      "clip_file": "clips/x-d869c431c6d6-dumbbell-waiter-curl.json",
+      "clip_name": "dumbbell_waiter_curl",
+      "variant_label": "Standing two-hand dumbbell waiter curl (cupped under top plate)",
+      "setup": "dumbbell_waiter",
+      "setup_file": "setups/dumbbell_waiter.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "single_dumbbell",
+        "reference_mass_kg": 10,
+        "notes": "Single 10 kg vertical dumbbell cupped with both palms."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_short": 1,
+          "biceps_brachii_long": 0.94
+        },
+        "assists": {
+          "brachialis": 0.78,
+          "brachioradialis": 0.44,
+          "flexor_carpi_radialis": 0.46,
+          "flexor_carpi_ulnaris": 0.44,
+          "deltoid_anterior": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.38,
+          "flexor_digitorum_profundus": 0.38,
+          "rectus_abdominis": 0.24,
+          "erector_spinae": 0.26
+        },
+        "notes": "Biomechanically solved standing two-hand dumbbell waiter curl (cupped under top plate); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.35,
+        "targetY": 0.94
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-63e1a745ca93": {
+      "clip_file": "clips/x-63e1a745ca93-reverse-grip-dumbbell-concentration-curl.json",
+      "clip_name": "reverse_concentration_curl",
+      "variant_label": "Seated unilateral reverse-grip dumbbell concentration curl",
+      "setup": "flat_bench_db_single",
+      "setup_file": "setups/flat_bench_db_single.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "single_dumbbell",
+        "reference_mass_kg": 10,
+        "notes": "Single 10 kg dumbbell, pronated unilateral concentration curl."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachialis": 1,
+          "brachioradialis": 0.96,
+          "biceps_brachii_short": 0.68,
+          "biceps_brachii_long": 0.62
+        },
+        "assists": {
+          "extensor_carpi_radialis_longus": 0.52,
+          "extensor_carpi_radialis_brevis": 0.46,
+          "extensor_carpi_ulnaris": 0.4,
+          "extensor_digitorum": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.56,
+          "flexor_digitorum_profundus": 0.56,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.26,
+          "erector_spinae": 0.28
+        },
+        "notes": "Biomechanically solved seated unilateral reverse-grip dumbbell concentration curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.72
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-c6ea20d7f36f": {
+      "clip_file": "clips/x-c6ea20d7f36f-seated-incline-dumbbell-hammer-curl.json",
+      "clip_name": "incline_hammer_curl",
+      "variant_label": "Seated reclined neutral-grip dumbbell incline hammer curl",
+      "setup": "incline_bench_db",
+      "setup_file": "setups/incline_bench_db.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "dumbbells_pair",
+        "reference_mass_kg": 20,
+        "notes": "Pair of 10 kg dumbbells in neutral grip on incline bench."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "brachioradialis": 1,
+          "brachialis": 0.92,
+          "biceps_brachii_long": 0.82,
+          "biceps_brachii_short": 0.7
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.4,
+          "extensor_carpi_radialis_longus": 0.44,
+          "deltoid_anterior": 0.32
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.55,
+          "flexor_digitorum_profundus": 0.55,
+          "flexor_pollicis_longus": 0.32,
+          "rectus_abdominis": 0.24
+        },
+        "notes": "Biomechanically solved seated reclined neutral-grip dumbbell incline hammer curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.65,
+        "targetY": 0.82
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-046adb60cea4": {
+      "clip_file": "clips/x-046adb60cea4-barbell-21s-biceps-curl.json",
+      "clip_name": "barbell_21s_curl",
+      "variant_label": "Standing barbell 21s biceps curl (bottom-half, top-half, full ROM)",
+      "setup": "barbell_curl",
+      "setup_file": "setups/barbell_curl.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 30,
+        "notes": "Olympic barbell with light plates (30 kg total), 21s partial-to-full cycle."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.84,
+          "brachioradialis": 0.68
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.44,
+          "deltoid_anterior": 0.34
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.62,
+          "flexor_digitorum_profundus": 0.62,
+          "flexor_pollicis_longus": 0.36,
+          "rectus_abdominis": 0.28,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved standing barbell 21s biceps curl (bottom-half, top-half, full ROM); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.75,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-a680818eccb0": {
+      "clip_file": "clips/x-a680818eccb0-barbell-drag-curl.json",
+      "clip_name": "barbell_drag_curl",
+      "variant_label": "Standing barbell drag curl (elbows pulled back, bar skimming torso)",
+      "setup": "barbell_curl",
+      "setup_file": "setups/barbell_curl.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 30,
+        "notes": "Olympic barbell with light plates (30 kg total), elbows retracted."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.92,
+          "brachialis": 0.82,
+          "brachioradialis": 0.64
+        },
+        "assists": {
+          "deltoid_posterior": 0.56,
+          "trapezius_middle": 0.38,
+          "rhomboids": 0.34,
+          "flexor_carpi_radialis": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.58,
+          "flexor_digitorum_profundus": 0.58,
+          "flexor_pollicis_longus": 0.34,
+          "rectus_abdominis": 0.28,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved standing barbell drag curl (elbows pulled back, bar skimming torso); verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.75,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-63937b3d1b08": {
+      "clip_file": "clips/x-63937b3d1b08-barbell-spider-curl.json",
+      "clip_name": "barbell_spider_curl",
+      "variant_label": "Prone chest-supported barbell spider curl on incline bench",
+      "setup": "incline_bench_bb_free",
+      "setup_file": "setups/incline_bench_bb_free.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 30,
+        "notes": "Olympic barbell (30 kg) curled vertically with chest prone on incline bench."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_short": 1,
+          "biceps_brachii_long": 0.9,
+          "brachialis": 0.84,
+          "brachioradialis": 0.64
+        },
+        "assists": {
+          "flexor_carpi_radialis": 0.42,
+          "deltoid_anterior": 0.36
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.6,
+          "flexor_digitorum_profundus": 0.6,
+          "flexor_pollicis_longus": 0.34,
+          "rectus_abdominis": 0.26,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved prone chest-supported barbell spider curl on incline bench; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.85,
+        "targetY": 0.82
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-8914fdbf3196": {
+      "clip_file": "clips/x-8914fdbf3196-single-arm-cable-biceps-curl.json",
+      "clip_name": "single_arm_cable_curl",
+      "variant_label": "Standing unilateral low-pulley single-arm D-handle cable biceps curl",
+      "setup": "cable_tower_low_handle",
+      "setup_file": "setups/cable_tower_low_handle.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "single_d_handle",
+        "reference_mass_kg": 10,
+        "notes": "Low cable tower pulley with single D-handle."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_long": 1,
+          "biceps_brachii_short": 0.96,
+          "brachialis": 0.74
+        },
+        "assists": {
+          "brachioradialis": 0.56,
+          "deltoid_anterior": 0.28
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.48,
+          "flexor_digitorum_profundus": 0.48,
+          "rectus_abdominis": 0.4,
+          "external_oblique": 0.42,
+          "erector_spinae": 0.34
+        },
+        "notes": "Biomechanically solved standing unilateral low-pulley single-arm D-handle cable biceps curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.05,
+        "targetY": 1.05
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-582e711fbcd1": {
+      "clip_file": "clips/x-582e711fbcd1-dual-high-cable-overhead-curl.json",
+      "clip_name": "dual_high_cable_curl",
+      "variant_label": "Standing dual high-pulley overhead cable curl toward sides of head",
+      "setup": "dual_cable_crossover_high",
+      "setup_file": "setups/dual_cable_crossover_high.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "cable",
+        "attachment": "dual_d_handles",
+        "reference_mass_kg": 15,
+        "notes": "Dual high cable crossover pulleys with D-handles."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "biceps_brachii_short": 1,
+          "biceps_brachii_long": 0.78,
+          "brachialis": 0.76
+        },
+        "assists": {
+          "brachioradialis": 0.48,
+          "deltoid_lateral": 0.56,
+          "deltoid_anterior": 0.38,
+          "flexor_carpi_radialis": 0.34
+        },
+        "holds": {
+          "flexor_digitorum_superficialis": 0.46,
+          "flexor_digitorum_profundus": 0.46,
+          "trapezius_upper": 0.34,
+          "rectus_abdominis": 0.38,
+          "erector_spinae": 0.32
+        },
+        "notes": "Biomechanically solved standing dual high-pulley overhead cable curl toward sides of head; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 3.95,
+        "targetY": 1.08
+      },
+      "source": "openexercisedb/arm-curls-v1",
+      "license": "CC-BY-4.0",
+      "review_status": "needs_review"
+    },
+    "x-c757c7b537df": {
+      "clip_file": "clips/x-c757c7b537df-behind-the-back-barbell-wrist-curl.json",
+      "clip_name": "behind_back_barbell_wrist_curl",
+      "variant_label": "Standing behind-the-back barbell wrist curl",
+      "setup": "barbell_curl",
+      "setup_file": "setups/barbell_curl.json",
+      "bodies": [
+        "male",
+        "female"
+      ],
+      "mirror_supported": true,
+      "load_model": {
+        "mode": "gravity_external",
+        "attachment": "olympic_barbell",
+        "reference_mass_kg": 20,
+        "notes": "Standing 20 kg barbell held behind glutes for wrist flexion."
+      },
+      "roles_overlay": {
+        "source": "human_curated",
+        "confidence": "medium",
+        "drives": {
+          "flexor_carpi_radialis": 1,
+          "flexor_carpi_ulnaris": 0.96,
+          "palmaris_longus": 0.88,
+          "flexor_digitorum_superficialis": 0.78,
+          "flexor_digitorum_profundus": 0.74
+        },
+        "assists": {
+          "brachioradialis": 0.4,
+          "flexor_pollicis_longus": 0.42
+        },
+        "holds": {
+          "erector_spinae": 0.34,
+          "rectus_abdominis": 0.32,
+          "gluteus_maximus": 0.24
+        },
+        "notes": "Biomechanically solved standing behind-the-back barbell wrist curl; verify visually in 3D viewer."
+      },
+      "camera": {
+        "span": 2.75,
+        "targetY": 0.92
+      },
+      "source": "openexercisedb/arm-curls-v1",
       "license": "CC-BY-4.0",
       "review_status": "needs_review"
     }

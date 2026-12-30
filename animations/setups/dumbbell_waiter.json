@@ -1,0 +1,60 @@
+{
+  "dumbbell_waiter": {
+    "props": [
+      {
+        "id": "db_head_top",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0,
+          0,
+          -0.025
+        ],
+        "axis": "z",
+        "radius": 0.115,
+        "length": 0.045,
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "db_handle",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0,
+          0,
+          0.08
+        ],
+        "axis": "z",
+        "radius": 0.016,
+        "length": 0.165,
+        "finish": "steel",
+        "edge": 0.003
+      },
+      {
+        "id": "db_head_bottom",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0,
+          0,
+          0.185
+        ],
+        "axis": "z",
+        "radius": 0.115,
+        "length": 0.045,
+        "finish": "rubber",
+        "edge": 0.008
+      }
+    ]
+  }
+}

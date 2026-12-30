@@ -98,5 +98,57 @@
   "flat_bench_bb": {
     "span": 3.05,
     "targetY": 0.62
+  },
+  "barbell_curl": {
+    "span": 2.75,
+    "targetY": 0.92
+  },
+  "dumbbell_single_r": {
+    "span": 2.35,
+    "targetY": 0.92
+  },
+  "dumbbell_waiter": {
+    "span": 2.35,
+    "targetY": 0.94
+  },
+  "flat_bench_db": {
+    "span": 2.65,
+    "targetY": 0.72
+  },
+  "flat_bench_db_single": {
+    "span": 2.65,
+    "targetY": 0.72
+  },
+  "flat_bench_bb_light": {
+    "span": 2.85,
+    "targetY": 0.72
+  },
+  "incline_bench_bb_free": {
+    "span": 2.85,
+    "targetY": 0.82
+  },
+  "cable_tower_low_bar": {
+    "span": 3.05,
+    "targetY": 1.05
+  },
+  "cable_tower_mid_bar": {
+    "span": 3.05,
+    "targetY": 1.08
+  },
+  "cable_tower_low_rope": {
+    "span": 3.05,
+    "targetY": 1.05
+  },
+  "cable_tower_low_handle": {
+    "span": 3.05,
+    "targetY": 1.05
+  },
+  "cable_tower_low_bench_handle": {
+    "span": 3.45,
+    "targetY": 0.98
+  },
+  "flat_bench_db_supine": {
+    "span": 3.8,
+    "targetY": 0.62
   }
 }

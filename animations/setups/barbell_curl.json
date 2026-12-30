@@ -1,0 +1,131 @@
+{
+  "barbell_curl": {
+    "props": [
+      {
+        "id": "bar_shaft",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.014,
+        "length": 1.31,
+        "finish": "steel"
+      },
+      {
+        "id": "bar_sleeve_r",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          -0.86,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.025,
+        "length": 0.41,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "bar_sleeve_l",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0.86,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.025,
+        "length": 0.41,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "bar_collar_in_r",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          -0.665,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.042,
+        "length": 0.028,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "bar_collar_in_l",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0.665,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.042,
+        "length": 0.028,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "plate_1_r",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          -0.699,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.145,
+        "length": 0.036,
+        "finish": "rubber",
+        "edge": 0.006
+      },
+      {
+        "id": "plate_1_l",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0.699,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.145,
+        "length": 0.036,
+        "finish": "rubber",
+        "edge": 0.006
+      }
+    ]
+  }
+}

@@ -1,0 +1,780 @@
+{
+  "cable_tower_low_rope": {
+    "props": [
+      {
+        "id": "tower_rail_r",
+        "kind": "box",
+        "at": [
+          -0.24,
+          0.025,
+          1.08
+        ],
+        "size": [
+          0.06,
+          0.05,
+          0.72
+        ],
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "tower_rail_l",
+        "kind": "box",
+        "at": [
+          0.24,
+          0.025,
+          1.08
+        ],
+        "size": [
+          0.06,
+          0.05,
+          0.72
+        ],
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "tower_base_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.025,
+          0.78
+        ],
+        "size": [
+          0.54,
+          0.05,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.006
+      },
+      {
+        "id": "tower_base_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.025,
+          1.38
+        ],
+        "size": [
+          0.54,
+          0.05,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.006
+      },
+      {
+        "id": "tower_post_r",
+        "kind": "box",
+        "at": [
+          -0.24,
+          1.11,
+          1.14
+        ],
+        "size": [
+          0.06,
+          2.18,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.006
+      },
+      {
+        "id": "tower_post_l",
+        "kind": "box",
+        "at": [
+          0.24,
+          1.11,
+          1.14
+        ],
+        "size": [
+          0.06,
+          2.18,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.006
+      },
+      {
+        "id": "guide_rod_r",
+        "kind": "cylinder",
+        "at": [
+          -0.11,
+          1.09,
+          1.14
+        ],
+        "axis": "y",
+        "radius": 0.012,
+        "length": 2.08,
+        "finish": "steel"
+      },
+      {
+        "id": "guide_rod_l",
+        "kind": "cylinder",
+        "at": [
+          0.11,
+          1.09,
+          1.14
+        ],
+        "axis": "y",
+        "radius": 0.012,
+        "length": 2.08,
+        "finish": "steel"
+      },
+      {
+        "id": "tower_header",
+        "kind": "box",
+        "at": [
+          0,
+          2.19,
+          0.92
+        ],
+        "size": [
+          0.54,
+          0.07,
+          0.62
+        ],
+        "finish": "plain",
+        "edge": 0.008
+      },
+      {
+        "id": "pulley_rail",
+        "kind": "box",
+        "at": [
+          0,
+          1.105,
+          0.82
+        ],
+        "size": [
+          0.045,
+          2.11,
+          0.045
+        ],
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "pulley_carriage",
+        "kind": "box",
+        "at": [
+          0,
+          0.3,
+          0.765
+        ],
+        "size": [
+          0.064,
+          0.09,
+          0.14
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "pulley_clevis_r",
+        "kind": "box",
+        "at": [
+          -0.018,
+          0.3,
+          0.675
+        ],
+        "size": [
+          0.008,
+          0.05,
+          0.11
+        ],
+        "finish": "plain",
+        "edge": 0.002
+      },
+      {
+        "id": "pulley_clevis_l",
+        "kind": "box",
+        "at": [
+          0.018,
+          0.3,
+          0.675
+        ],
+        "size": [
+          0.008,
+          0.05,
+          0.11
+        ],
+        "finish": "plain",
+        "edge": 0.002
+      },
+      {
+        "id": "pulley_front",
+        "kind": "cylinder",
+        "at": [
+          0,
+          0.3,
+          0.63
+        ],
+        "axis": "z",
+        "radius": 0.055,
+        "length": 0.024,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "pulley_top_front",
+        "kind": "cylinder",
+        "at": [
+          0,
+          2.09,
+          0.74
+        ],
+        "axis": "x",
+        "radius": 0.055,
+        "length": 0.024,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "pulley_back",
+        "kind": "cylinder",
+        "at": [
+          0,
+          2.09,
+          1.14
+        ],
+        "axis": "x",
+        "radius": 0.055,
+        "length": 0.024,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "cable_top_run",
+        "kind": "cylinder",
+        "at": [
+          0,
+          2.145,
+          0.94
+        ],
+        "axis": "z",
+        "radius": 0.003,
+        "length": 0.4,
+        "finish": "steel"
+      },
+      {
+        "id": "cable_stack_run",
+        "kind": "cylinder",
+        "at": [
+          0,
+          1.43,
+          1.14
+        ],
+        "axis": "y",
+        "radius": 0.003,
+        "length": 1.32,
+        "finish": "steel"
+      },
+      {
+        "id": "stack_plate_1",
+        "kind": "box",
+        "at": [
+          0,
+          0.055,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_2",
+        "kind": "box",
+        "at": [
+          0,
+          0.093,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_3",
+        "kind": "box",
+        "at": [
+          0,
+          0.131,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_4",
+        "kind": "box",
+        "at": [
+          0,
+          0.169,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_5",
+        "kind": "box",
+        "at": [
+          0,
+          0.207,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_6",
+        "kind": "box",
+        "at": [
+          0,
+          0.245,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_7",
+        "kind": "box",
+        "at": [
+          0,
+          0.283,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_8",
+        "kind": "box",
+        "at": [
+          0,
+          0.321,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_9",
+        "kind": "box",
+        "at": [
+          0,
+          0.359,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_10",
+        "kind": "box",
+        "at": [
+          0,
+          0.397,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_11",
+        "kind": "box",
+        "at": [
+          0,
+          0.435,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_12",
+        "kind": "box",
+        "at": [
+          0,
+          0.473,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_13",
+        "kind": "box",
+        "at": [
+          0,
+          0.511,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_14",
+        "kind": "box",
+        "at": [
+          0,
+          0.549,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003
+      },
+      {
+        "id": "stack_plate_15",
+        "kind": "box",
+        "at": [
+          0,
+          0.587,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003,
+        "slide": {
+          "cable": "rope_branch_r",
+          "axis": "y",
+          "ratio": 0.5,
+          "rest": 0.4924,
+          "max": 0.75
+        }
+      },
+      {
+        "id": "stack_plate_16",
+        "kind": "box",
+        "at": [
+          0,
+          0.625,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003,
+        "slide": {
+          "cable": "rope_branch_r",
+          "axis": "y",
+          "ratio": 0.5,
+          "rest": 0.4924,
+          "max": 0.75
+        }
+      },
+      {
+        "id": "stack_plate_17",
+        "kind": "box",
+        "at": [
+          0,
+          0.663,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003,
+        "slide": {
+          "cable": "rope_branch_r",
+          "axis": "y",
+          "ratio": 0.5,
+          "rest": 0.4924,
+          "max": 0.75
+        }
+      },
+      {
+        "id": "stack_plate_18",
+        "kind": "box",
+        "at": [
+          0,
+          0.701,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003,
+        "slide": {
+          "cable": "rope_branch_r",
+          "axis": "y",
+          "ratio": 0.5,
+          "rest": 0.4924,
+          "max": 0.75
+        }
+      },
+      {
+        "id": "stack_plate_19",
+        "kind": "box",
+        "at": [
+          0,
+          0.739,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003,
+        "slide": {
+          "cable": "rope_branch_r",
+          "axis": "y",
+          "ratio": 0.5,
+          "rest": 0.4924,
+          "max": 0.75
+        }
+      },
+      {
+        "id": "stack_plate_20",
+        "kind": "box",
+        "at": [
+          0,
+          0.777,
+          1.14
+        ],
+        "size": [
+          0.34,
+          0.034,
+          0.12
+        ],
+        "finish": "rubber",
+        "edge": 0.003,
+        "slide": {
+          "cable": "rope_branch_r",
+          "axis": "y",
+          "ratio": 0.5,
+          "rest": 0.4924,
+          "max": 0.75
+        }
+      },
+      {
+        "id": "rope_handle_r",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.017,
+        "length": 0.13,
+        "finish": "textile",
+        "edge": 0.004
+      },
+      {
+        "id": "rope_handle_l",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.017,
+        "length": 0.13,
+        "finish": "textile",
+        "edge": 0.004
+      },
+      {
+        "id": "rope_cap_r",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          0.075,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.028,
+        "length": 0.024,
+        "finish": "rubber",
+        "edge": 0.005
+      },
+      {
+        "id": "rope_cap_l",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          0.075,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.028,
+        "length": 0.024,
+        "finish": "rubber",
+        "edge": 0.005
+      },
+      {
+        "id": "rope_branch_r",
+        "kind": "cable",
+        "at": [
+          0,
+          0.3,
+          0.63
+        ],
+        "to": "palm_r",
+        "offset": [
+          -0.065,
+          0,
+          0
+        ],
+        "radius": 0.015,
+        "finish": "textile",
+        "pulley": {
+          "wheel": "pulley_front",
+          "radius": 0.055,
+          "feed": [
+            0,
+            2.09,
+            0.685
+          ]
+        }
+      },
+      {
+        "id": "rope_branch_l",
+        "kind": "cable",
+        "at": [
+          0,
+          0.3,
+          0.63
+        ],
+        "to": "palm_l",
+        "offset": [
+          -0.065,
+          0,
+          0
+        ],
+        "radius": 0.015,
+        "finish": "textile",
+        "pulley": {
+          "wheel": "pulley_front",
+          "radius": 0.055,
+          "feed": [
+            0,
+            2.09,
+            0.685
+          ]
+        }
+      },
+      {
+        "id": "rope_ball_r",
+        "kind": "cylinder",
+        "attach": "palm_r",
+        "at": [
+          -0.065,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.017,
+        "length": 0.032,
+        "finish": "textile",
+        "edge": 0.015
+      },
+      {
+        "id": "rope_ball_l",
+        "kind": "cylinder",
+        "attach": "palm_l",
+        "at": [
+          -0.065,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.017,
+        "length": 0.032,
+        "finish": "textile",
+        "edge": 0.015
+      }
+    ]
+  }
+}

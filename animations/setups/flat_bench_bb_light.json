@@ -1,0 +1,259 @@
+{
+  "flat_bench_bb_light": {
+    "props": [
+      {
+        "id": "pad",
+        "kind": "box",
+        "at": [
+          0,
+          0.39,
+          -0.25
+        ],
+        "size": [
+          0.3,
+          0.06,
+          1.22
+        ],
+        "finish": "padding",
+        "edge": 0.015
+      },
+      {
+        "id": "frame_spine",
+        "kind": "box",
+        "at": [
+          0,
+          0.24,
+          -0.25
+        ],
+        "size": [
+          0.06,
+          0.06,
+          1.06
+        ],
+        "finish": "plain",
+        "edge": 0.006
+      },
+      {
+        "id": "riser_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.315,
+          0.2
+        ],
+        "size": [
+          0.06,
+          0.09,
+          0.14
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "riser_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.315,
+          -0.7
+        ],
+        "size": [
+          0.06,
+          0.09,
+          0.14
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "leg_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.19,
+          0.22
+        ],
+        "size": [
+          0.06,
+          0.34,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "leg_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.19,
+          -0.72
+        ],
+        "size": [
+          0.06,
+          0.34,
+          0.06
+        ],
+        "finish": "plain",
+        "edge": 0.005
+      },
+      {
+        "id": "foot_front",
+        "kind": "box",
+        "at": [
+          0,
+          0.0225,
+          0.22
+        ],
+        "size": [
+          0.46,
+          0.045,
+          0.06
+        ],
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "foot_back",
+        "kind": "box",
+        "at": [
+          0,
+          0.0225,
+          -0.72
+        ],
+        "size": [
+          0.54,
+          0.045,
+          0.06
+        ],
+        "finish": "rubber",
+        "edge": 0.008
+      },
+      {
+        "id": "bar_shaft",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.014,
+        "length": 1.31,
+        "finish": "steel"
+      },
+      {
+        "id": "bar_sleeve_r",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          -0.86,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.025,
+        "length": 0.41,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "bar_sleeve_l",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0.86,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.025,
+        "length": 0.41,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "bar_collar_in_r",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          -0.665,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.042,
+        "length": 0.028,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "bar_collar_in_l",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0.665,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.042,
+        "length": 0.028,
+        "finish": "steel",
+        "edge": 0.004
+      },
+      {
+        "id": "plate_1_r",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          -0.699,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.145,
+        "length": 0.036,
+        "finish": "rubber",
+        "edge": 0.006
+      },
+      {
+        "id": "plate_1_l",
+        "kind": "cylinder",
+        "attach": [
+          "palm_r",
+          "palm_l"
+        ],
+        "at": [
+          0.699,
+          0,
+          0
+        ],
+        "axis": "x",
+        "radius": 0.145,
+        "length": 0.036,
+        "finish": "rubber",
+        "edge": 0.006
+      }
+    ]
+  }
+}
